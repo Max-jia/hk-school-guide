@@ -7497,287 +7497,266 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   },
 ],
   "spk": [
-  {
-    label: "教育局2026/27幼稚园概览：圣保禄幼稚园",
-    url: "https://kgp2026.kindergartenprofile.com/school/?schid=2146120001",
-    scope: "核对学校身份、班制、收费及2025年9月师生比例；整体比例不代表每班配置，也不提供升小率。",
-    sourceType: "school-profile",
-    academicYear: "2026/27；师生比例统计时点为2025年9月",
-    checkedOn: "2026-10-29",
-  },
-  {
-    label: "教育局学校搜寻：圣保禄幼稚园",
-    url: "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=214612000112",
-    scope: "核对注册学校身份及幼稚园收生资料。",
-    sourceType: "government",
-    checkedOn: "2026-10-29",
-  },
-  {
-    label: "圣保禄幼稚园校方学校资料",
-    url: "https://www.spk.edu.hk/w2/public/schoolinfo.php?id=1",
-    scope: "学校背景与办学联系；不支持升小比例、保证学位或唯一入口说法。",
-    sourceType: "school-official",
-    checkedOn: "2026-10-29",
-  },
-  {
-    label: "圣保禄幼稚园校方招生系统",
-    url: "https://apply.spk.edu.hk/",
-    scope: "申请入口；招生年级、轮次与资格以当届校方公告为准。",
-    sourceType: "school-official",
-    checkedOn: "2026-10-29",
-  },
-],
-  "stcat": [
-  {
-    "label": "教育局登记：国际英文幼稚园215120",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=215120000111",
-    "scope": "核对九龙塘学校身份、两校址及私立类型；红磡586625不并入同一学校编号。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-25"
-  },
-  {
-    "label": "2026/27幼稚园概览：罗福道",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2151200001",
-    "scope": "核课程、持续观察、升小支援及2025年9月师生比1:7.4；整体比例不等于班额；收费与教育局证书交叉。",
-    "sourceType": "school-profile",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27；人员统计2025年9月"
-  },
-  {
-    "label": "2026/27幼稚园概览：雅息士道",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2151200002",
-    "scope": "核课程、持续观察、升小支援及2025年9月师生比1:7.9；整体比例不等于班额；收费与教育局证书交叉。",
-    "sourceType": "school-profile",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27；人员统计2025年9月"
-  },
-  {
-    "label": "教育局：九龙塘2026/27收费证",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215120.pdf",
-    "scope": "2026-09-01生效；K1 7294×11=80234，K2下午及K3上午7931×11=87241。Nursery在本证为K1，非PN。三年254716为费率不变的静态估算。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27"
-  },
-  {
-    "label": "校方：2027/28 K1招生须知",
-    "url": "https://admission.ekinder.com.hk/stcikg/",
-    "scope": "核报名8月28日至9月8日、40元、生日范围、11月2/3日两部分面见、英/粤面见及英普另加普通话、11月26日结果。只用本校明确须知，不把共用表单隐藏字段当招生政策。面见通知日中英文有差异，未择一发布。",
-    "sourceType": "school-official",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2027/28；2026年申请"
-  },
-  {
-    "label": "2026/27概览：红磡海滨南岸586625",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5866250001",
-    "scope": "PN幼儿服务栏为2025年9月，年费90244仅该旧快照；在读382不是可申请学额，不与九龙塘合算。",
-    "sourceType": "school-profile",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27概览；PN统计2025年9月"
-  },
-  {
-    "label": "教育局：红磡幼稚园级别收费证",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/586625.pdf",
-    "scope": "2026-08-01生效64328列K1/K2/K3，不列PN，不能拿这笔费用当PN新报价。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27"
-  },
-  {
-    "label": "教育王国：2014/15升小讲座的2016讨论",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3236355",
-    "scope": "家长转述旧讲座，讨论名小offer与重复录取；小学整体学额不是St. Cat毕业分母。仅说明历史路线，不作当前前三或录取率。",
-    "sourceType": "parent-discussion",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2016年讨论；2014/15历史届"
-  },
-  {
-    "label": "教育局：基督堂2026/27收费证",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/210196.pdf",
-    "scope": "用于同类对比；2026-09-01生效，K2/K3上午7650×10=76500。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27"
-  },
-  {
-    "label": "基督堂：年级与2027年申请",
-    "url": "https://www.cckg.edu.hk/application-for-admission",
-    "scope": "核只有K2/K3、不设K1；用于转校代价比较，不把取录等同升两拔保证。",
-    "sourceType": "school-official",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2027/28申请"
-  },
-  {
-    "label": "学之园：2026/27分校费用",
-    "url": "https://www.learninghabitat.org/en/admission/fees",
-    "scope": "凯帆薈K1–K3英粤7500×12=90000、英普7800×12=93600；杂费另计。不是所有分校一致价格。",
-    "sourceType": "school-official",
-    "checkedOn": "2026-10-25",
-    "academicYear": "2026/27"
-  },
-  {
-    "label": "VEO：2026/27分校学费",
-    "url": "https://www.victoria.edu.hk/tution/",
-    "scope": "同类比较按K1半日111221–143495、11期；不将PN、K2/K3或独立铜锣湾学校混作集团同价。",
-    "sourceType": "school-official",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-10-25"
-  },
-  {
-    "label": "親子講場：有冇st cat用家分享（2020）",
-    "url": "https://www.babydiscuss.com/t/topic/11823",
-    "scope": "已读原帖；2020年自述用家／毕业生家长谈上学快乐、表达与家长阅读参与，也有课程深度顾虑；校区未明，账号身份未独立核实，不代表现届满意度或升学率。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2020年发帖；历史个人经验",
-    "checkedOn": "2026-10-25"
-  },
-  {
-    "label": "教育王國：請問SC用英式定美式英文?（2012）",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=2370402",
-    "scope": "已读原帖；校本phonics及家庭辅助方式的历史讨论，不能作2026课时、NET配置或相对其他学校的成效证明。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2012年发帖；历史个人经验",
-    "checkedOn": "2026-10-25"
-  },
-  {
-    "label": "教育王國：sc英文勁???!!!!靠補習????（2010）",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=2181645",
-    "scope": "已读原帖；同帖含外补、无外补和家庭语言互动的不同自述，不能归因所有升小成绩来自外补，不能默认所有回复来自同校舍。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2010年发帖；历史个人经验",
-    "checkedOn": "2026-10-25"
-  }
-],
-  "rcps": [
     {
-      "label": "小学概览2026官方原始数据",
-      "url": "https://www.chsc.hk/datagovhk/psp_2026_tc.csv",
-      "scope": "学校性质、级别班数、语言、评估、费用、作息与支援；本学年2026/27、教师2025/26分开",
+      "label": "教育局《幼稚园概览2026/27》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2146120001",
+      "scope": "半日、男女、非牟利、本地课程、不参加计划、学费、2025年9月师生与幼儿服务数据；小一模拟及家庭活动。",
       "sourceType": "school-profile",
-      "checkedOn": "2026-11-21",
+      "checkedOn": "2026-11-22",
       "academicYear": "2026/27"
     },
     {
-      "label": "2027/28小一报名截止已过",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/information/admission/",
-      "scope": "主页有链接不代表仍开；平台403不采为现届轮次证据",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "小一完整轮次、年龄优先未核",
-      "url": "https://rcps.ievent.hk/event/2027-28?lang=zh",
-      "scope": "不沿用旧稿两轮面试及旧题；公开主页缺项须个人通知",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "中文P1–6普通话；高小辩论须甄选",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/curriculum/%E4%B8%AD%E6%96%87%E7%A7%91/",
-      "scope": "三四集诵及高小辩论不推全体入队",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "英文资源与高小创意写作",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/curriculum/english/",
-      "scope": "不推外教课时或全科英语",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "数学加入适量英文，不是全英文",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/curriculum/mathematics/",
-      "scope": "五范畴螺旋、电子学习与能力理解分开",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "2024/2026获派高主教79，无分母",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/achievement/secondary-school-places-allocation/",
-      "scope": "去向人数非全届升读率，页面无整届毕业数",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "2026/27P1–6年费60000分十期",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/575240.pdf",
-      "scope": "PDF文本与首页图像均已读；六年360000仅静态算术",
+      "label": "教育局学校登记：上午班",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=214612000111",
+      "scope": "校号214612、地点0001、男女、私立与上午时段。",
       "sourceType": "government",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "插班范围P2–5来自现链申请表",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/wp-content/uploads/2021/12/Application-form-for-P.2-P.5-admission_12.2021.pdf",
-      "scope": "表URL2021路径；现2026/27招生页继续链接，正文不称2027/28已开",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "插班三科、100不退、笔试后两周结果",
-      "url": "https://drive.google.com/file/d/1kGyyBYcpeHQ8s0jDJH_URS6oQ6uDFI4B/view?usp=sharing",
-      "scope": "实际PDF已下载读中英两页；个别电话邀请非人人有空缺",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "助学现链仅2025/26文件，不当当届额度",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/wp-content/uploads/2025/09/Financial-Assistance-Schemes-Guidance-Notes-3-pages_25-26.pdf",
-      "scope": "三页原件已读；上限、审查及突发入口仅旧届参考，要求新文件",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "POA不是私立收生；尚未读小学且未获派P1等资格须分别核",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/FAQ_TC.pdf",
-      "scope": "政府制度、适用年份及学校关系分开；不套其他类别",
+      "label": "教育局学校登记：下午班",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=214612000112",
+      "scope": "同一登记实体的下午时段。",
       "sourceType": "government",
-      "checkedOn": "2026-11-21",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "教育局收费证明书214612",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214612.pdf",
+      "scope": "生效日期2021年9月1日；K1–K3上午下午均为3,405元×10，2026/27概览与校方简章金额相同。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "校方学校资料与作息",
+      "url": "https://spk.edu.hk/w2/public/schoolinfo.php?id=1",
+      "scope": "修会、1950年设幼稚园部、与小中学联系但行政独立、上午及下午半日时段。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "校方课程简介",
+      "url": "https://www.spk.edu.hk/w2/public/schoolinfo.php?id=2",
+      "scope": "主题和方案活动、实验参观模拟、集体及分组活动、持续观察评估。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "校方通讯地址",
+      "url": "https://www.spk.edu.hk/w2/public/contact.php",
+      "scope": "核对140B、礼顿道1018地段及电话。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2027/28校方招生简章",
+      "url": "https://www.spk.edu.hk/w2/public/admission.php?id=7",
+      "scope": "K1预计180人，总容额540，师生比标1:11而无统计时点；本学年用品参考，申请记录入口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28招生"
+    },
+    {
+      "label": "校方招生流程图",
+      "url": "https://www.spk.edu.hk/media/image/page/item/admission_procedure_chi.png",
+      "scope": "报名、接获面见通知、面见、结果通知；没有列日期、形式或陪同细则。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2027/28网上报名指引",
+      "url": "https://apply.spk.edu.hk/guide.php",
+      "scope": "报名日期、年龄、HK$40、所需文件、不可重复递交及电邮通知。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28招生"
+    },
+    {
+      "label": "校方报名状态",
+      "url": "https://spk.edu.hk/w2/public/admission.php?id=13",
+      "scope": "2027/28 K1常规报名已经结束。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28招生"
+    },
+    {
+      "label": "圣保禄幼儿园独立招生简章",
+      "url": "https://www.spn.edu.hk/prospectus",
+      "scope": "140A另一登记实体；该园简章列当时在读儿童与申请SPK的限制，不把SPN当作SPK的PN。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28招生"
+    },
+    {
+      "label": "教育局《小学概览2026》：圣保禄学校小学部",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=1&sch_id=425",
+      "scope": "私立全日女校，POA不适用；小一55,000元；中学列直属而非一条龙，不用以推算幼稚园升小。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "圣保禄天主教小学官网",
+      "url": "https://www.sppcs.edu.hk/",
+      "scope": "另列小一自行分配学位，与圣保禄学校小学部并非同校。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "教育局：2027/28非计划幼稚园收生措施名单",
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/2027-28%20K1%20Admission%20Arrangements%20-%20list%20of%20local%20non-scheme%20KGs_SC.pdf",
+      "scope": "第27项圣保禄幼稚园只勾选网上／不设限额派表。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22",
       "academicYear": "2027/28"
     },
     {
-      "label": "2026一般直属保留位分母与条件",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/SSPA_2026_leaflet_TC.pdf",
-      "scope": "政府制度、适用年份及学校关系分开；不套其他类别",
+      "label": "教育局：2027小一入学统筹资格",
+      "url": "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html",
+      "scope": "按家庭资格、住址及当届制度规划官津小一；只作现行机制说明。",
       "sourceType": "government",
-      "checkedOn": "2026-11-21",
-      "academicYear": "2025/26（2026升中）"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "正文同类校或补充官方原件",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/information/financial-assistance-schemes/",
-      "scope": "相应正文段落；已核既有官方原件或当日下载",
-      "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "正文同类校或补充官方原件",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/517372.pdf",
-      "scope": "相应正文段落；已核既有官方原件或当日下载",
-      "sourceType": "government",
-      "checkedOn": "2026-11-21"
-    },
-    {
-      "label": "高主教书院官方中学概览",
-      "url": "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=2&sch_id=116",
-      "scope": "资助、男女、地点及政府升中参与；仅作中学关系性质核对",
+      "label": "教育局《幼稚园概览2026/27》：大坑真光",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1320470001",
+      "scope": "同年对照：半日各级49,600元、10期，男女。",
       "sourceType": "school-profile",
-      "checkedOn": "2026-11-21",
-      "academicYear": "2025/26"
+      "checkedOn": "2026-11-22",
+      "academicYear": "2026/27"
     },
     {
-      "label": "2025/26六天循环课表与Broadening Course",
-      "url": "https://rcps.raimondi.edu.hk/wordpress/wp-content/uploads/2026/07/%E9%AB%98%E4%B8%BB%E6%95%99%E6%9B%B8%E9%99%A2%E5%B0%8F%E5%AD%B8%E9%83%A82025-2026%E6%A0%A1%E8%A8%8A-20260715.pdf",
-      "scope": "校讯第一页原PDF与图已读，未逐级版本/难度，不写全员读原著；六天循环非每周六天上课",
+      "label": "大坑真光2027/28招生及升小条款",
+      "url": "https://www.tlhkps.edu.hk/kindergarten/tc/content.php?wid=6",
+      "scope": "K1年龄与协同评核、真光小学有条件录取与派位条款。",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28"
     },
     {
-      "label": "教育局HK2预计乙部高主教3非保留/74直属联系，与79实际人数分开",
-      "url": "https://www.ktgps-smr.edu.hk/sites/default/files/download/2426_%E7%81%A3%E4%BB%94%E5%8D%80.pdf",
-      "scope": "学校托管教育局原件，印刷p4/PDF第6页(0-based5)，图核deep-HK2-p4.png；74非全届录取率，不以79-74推自行人数，未来容量另查",
+      "label": "国际英文九龍塘K1官方申请",
+      "url": "https://admission.ekinder.com.hk/stcikg/",
+      "scope": "同届同年龄入口、英粤／英普评核。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "教育局：国际英文九龍塘收费证明",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215120.pdf",
+      "scope": "K1年费80,234元；校舍限定。",
       "sourceType": "government",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-22",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "基督堂2027年官方申请",
+      "url": "https://www.cckg.edu.hk/application-for-admission",
+      "scope": "从K2或K3申请，无K1。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "基督堂官方教学语言",
+      "url": "https://www.cckg.edu.hk/medium-of-instruction",
+      "scope": "英语为主，每日中文课。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "教育局：基督堂收费证明",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/210196.pdf",
+      "scope": "K2/K3上午各76,500元，10期。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育王国：2019年铜锣湾SPK旧生家庭讨论",
+      "url": "https://m.edu-kingdom.com/post.php?fid=6&page=2&tid=3747979",
+      "scope": "一名自述旧用家谈儿子升小与课程感受，身份和班别未核，不能当作现届数据。",
+      "sourceType": "parent-discussion",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2019年讨论"
+    },
+    {
+      "label": "教育王国：2009年幼稚园面见分享",
+      "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=2153948",
+      "scope": "一名自述申请家长谈同轮比较，历史个案，不用于当届面见题目。",
+      "sourceType": "parent-discussion",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2009年讨论"
+    },
+    {
+      "label": "2023/24幼稚园概览：SPK高班在读",
+      "url": "https://kgp2023.azurewebsites.net/edb/SchoolPDF/214612c-0001.pdf",
+      "scope": "2022年9月高班上午90、下午90。仅是在读统计，未按性别列出毕业、申请、获录、已注册人数。",
+      "sourceType": "school-profile",
+      "academicYear": "2023/24；2022年9月统计",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2016年Oh!爸妈专栏",
+      "url": "https://www.ohpama.com/92563/%E6%9C%AC%E5%9C%B0%E5%8D%87%E5%AD%B8/%E5%B9%BC%E7%A8%9A%E5%9C%92/%E3%80%90%E9%98%BF%E7%B1%B3%E7%88%B8%E3%80%91%E6%83%B3%E5%85%A5%E8%81%96%E4%BF%9D%E7%A5%BF-%E5%A0%B1%E5%90%8D%E5%89%8D%E5%BF%85%E8%AE%80/",
+      "scope": "2016年8月9日把SPN和SPK一起谈，称约八成为流传说法；无分校、分性别及届别的原表。",
+      "sourceType": "media-report",
+      "academicYear": "2016年报道",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2021年《星岛》升学信箱",
+      "url": "https://www.stheadline.com/article/76383/576%E6%9C%9F-%E5%8D%87%E5%AD%B8%E4%BF%A1%E7%AE%B1%E8%81%AF%E7%B9%AB%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%8D%87%E5%9B%9E%E5%B0%8F%E5%AD%B8%E6%A9%9F%E6%9C%83%E5%A4%A7",
+      "scope": "2021年6月10日的问答泛称约八成毕业生；未交代哪届、分母性别或人数。",
+      "sourceType": "media-report",
+      "academicYear": "2021年报道",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2024年《香港经济日报》TOPick招生报道",
+      "url": "https://topick.hket.com/article/3837132/%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%85%A5%E5%AD%B8%EF%BD%9C%E8%81%96%E4%BF%9D%E7%A5%BF%E5%B9%BC%E7%A8%9A%E5%9C%9225-26%E5%AD%B8%E5%B9%B4K1%E6%8B%9B%E7%94%9F%E3%80%80%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95-%E6%89%80%E9%9C%80%E6%96%87%E4%BB%B6-%E6%88%AA%E6%AD%A2%E6%97%A5%E6%9C%9F?mtc=10016",
+      "scope": "2024年10月4日报道开头称近八成毕业生，正文转述多数女生升读，未附统计原件。2025/26是报道所指K1招生届别，不是升小统计届别。",
+      "sourceType": "media-report",
+      "academicYear": "2024年报道",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2026年《香港经济日报》TOPSchool招生报道",
+      "url": "https://topschool.hket.com/article/4190010/%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%85%A5%E5%AD%B82027%EF%BD%9C%E6%B8%AF%E5%B3%B6%E9%BE%8D%E5%B9%BC%E7%A5%9E%E6%A0%A1%E8%81%96%E4%BF%9D%E7%A5%BF%E5%B9%BC%E7%A8%9A%E5%9C%929.14%E8%B5%B7%E6%8B%9B%E6%94%B6K1%E3%80%80%E4%B8%80%E6%96%87%E7%9D%87%E6%B8%85%E5%A0%B1%E5%90%8D%E8%A9%B3%E6%83%85-%E7%86%B1%E9%96%80%E9%9D%A2%E8%A9%A6%E9%A1%8C%E7%9B%AE-%E6%95%99%E5%AD%B8%E7%89%B9%E8%89%B2",
+      "scope": "2026年9月8日报道用70%至80%毕业女生，未列届别、实际人数、取录或入读定义或出处。2027/28是报道的K1招生届别。",
+      "sourceType": "media-report",
+      "academicYear": "2026年报道",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "学之园官方小一入学数据",
+      "url": "https://www.learninghabitat.org/zh-hk/p1-placement-results",
+      "scope": "校方原页抓取版：与2025/26已核表合计匹配的首个直资及私立组总数697、官津组128；前组明确列圣保禄学校(小学部)2名入学人数。数据属于学之园，不是SPK升小或小学全体外校生统计。",
+      "sourceType": "school-official",
+      "academicYear": "2025/26毕业届",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "绿茵英文国际幼稚园官方升小记录",
+      "url": "https://www.greenfield.edu.hk/en/placement_results.php?id=27",
+      "scope": "校方原页抓取版2022–23小一结果将圣保禄学校(小学部)列1名，表头为获取录／获派，不当成最终入读。",
+      "sourceType": "school-official",
+      "academicYear": "2022/23小一",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "My School HK升小对照表",
+      "url": "https://www.myschool.hk/kg/guide811.php",
+      "scope": "将SPK对应小学部列为女生优先考虑且须面试，未注明适用届别或附校方条款。属第三方线索。",
+      "sourceType": "third-party-estimate",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "2021年教育王国SPK升小讨论",
+      "url": "https://m.edu-kingdom.com/post.php?fid=7&page=3&tid=3855409",
+      "scope": "个别家长提及小学部到K3观课及候补结果。属历史个案，不能用于确认当届程序、取录准则或比率。",
+      "sourceType": "parent-discussion",
+      "academicYear": "2021年讨论",
+      "checkedOn": "2026-11-22"
     }
   ],
   "tlps": [
