@@ -1370,83 +1370,123 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "ycps": [
     {
-      "label": "家校會PSP2026：油蔴地天主教小學（海泓道）",
       "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=518",
-      "scope": "完整PSP2026官方HTML：海泓道10號31網、535796、1968、資助男女天主教、無三類中學關係、中文含普及英文；2026/27家教80／非標準750另雜費、30班；2025/26教師62含校長、師訓92%、學位98%、碩博32%、SEN29%、10年以上65%；小一0測2考、小二六0測3考、平均分班、3操場、STR²EA²M及學習支援。",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27（教師2025/26）"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局2027小一自行分配學位：31網名冊",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net31.pdf",
-      "scope": "完整2026-08名冊，535796海泓道與511021東莞街各自行63，不能說海泓道必較多；31網共10列校，油尖旺另有32網，非全區唯一校網；嘉諾撒聖瑪利與天神及聖瑪利書院屬U3一條龍，非85%直屬。",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28"
-    },
-    {
-      "label": "校方2025/26升中概況兩頁原表",
       "url": "https://www.ycps.edu.hk/attachment/upload/files/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/202608/25-26%20%E6%B4%BE%E4%BD%8D%E7%B0%A1%E5%A0%B1_0714.pdf",
-      "scope": "完整兩頁文字並渲染原圖校對，2026-07-14更新：各中學去向長條圖及首三志願99%、其他1%。非多offer表，亦無官方Band1或全英中合計；未明示全屆總分母或各申請渠道。刪未公開年度派位統計舊結論，不能99%當名校率。",
+      "label": "2025/26升中简报",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2025/26"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方2027/28小一入學申請須知",
-      "url": "https://www.ycps.edu.hk/tc/content.php?wid=255",
-      "scope": "完整PDF1頁：紙本2026-09-21至25、9–12／14–16；身份居留／父母或兄姊本校畢業證／天主教領洗紙（延誤可本堂神父書面證明）／兄姊在讀證／地址／回郵信封；11-23電郵、大堂、網站及平台放榜。未列最低錄取分或111候補規則。",
+      "url": "https://www.ycps.edu.hk/attachment/upload/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2627_j1Wait-listed_notes_.pdf",
+      "label": "2026/27候补及评分",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方2026/27小一至小五插班須知",
-      "url": "https://www.ycps.edu.hk/tc/content.php?wid=110",
-      "scope": "完整PDF：2026-10-16至11-04、平日8–16:30／六9–12親交，郵電傳真逾期不接；75報名、近兩次成績、證明最多5張10頁、居留及領洗證。11-14 8:45報到9:15–11:15中英數筆試（繁體印刷不讀卷），12-01至15電話通知通過者面試；無通知落選。非泛稱4–6月或小二五。",
+      "url": "https://www.ycps.edu.hk/tc/content.php?wid=454",
+      "label": "海泓道油天校本课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方2026/27插班申請表",
-      "url": "https://www.ycps.edu.hk/tc/content.php?wid=111",
-      "scope": "完整PDF正文，實際小一至五、家長／學生／地址及本校兄姊舊生關係；與當用須知同屆，不用表格欄位推宗教額外加分或保證面試。",
+      "url": "https://www.ycps.edu.hk/tc/content.php?wid=155",
+      "label": "海泓道油天小三中文作品选页",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方中文科課程及普教中安排",
-      "url": "https://www.ycps.edu.hk/tc/content.php?wid=300",
-      "scope": "完整正文：一年級下開始普通話教授中文、二至四全普教中、五六全粵教中；小一上調適中普及漢拼，中文自學冊／實用文／寫作校本教材。不是全六年統一普教中，也不是僅開普通話科。",
+      "url": "https://ycps.edu.hk/tc/content.php?wid=165",
+      "label": "海泓道油天小一入学资讯",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育王國2012：新舊油天比較原帖",
-      "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=2425046",
-      "scope": "原帖2012-08至11全文已讀：校舍、上課時段、功課及兩校差異的零散看法；其中上午／下午沿革互相矛盾，不能當官方歷史或2026滿意度。不能回填成2016–2025約20帖或2021–24合成引語。",
-      "sourceType": "parent-discussion",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2012（歷史討論）"
+      "url": "https://www.ycps.edu.hk/tc/content.php?wid=66",
+      "label": "海泓道油天校本STEM课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局：2027年9月小一入學資料單張",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-      "scope": "完整讀取2026年8月原件：自行甲類必收與乙類計分、首五項只能擇一、宗教／主辦社團擇一、父母或兄姊舊生10分；統一派位按兒童住址而非幼稚園地址；已核2027申請、結果及註冊日期。",
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "government",
-      "academicYear": "2027/28小一",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局：2025/2027中學學位分配辦法常見問題",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_TC.pdf",
-      "scope": "完整讀取2026年9月原件，特別核第1–5及10題：自行最多兩校；統一按派位組別、選校意願與隨機編號；聯繫保留是扣除自行／重讀後餘額25%，不等於小學畢業生比例，須合資格且乙部首選、跨網失保留資格。",
+      "url": "https://www.ycps.edu.hk/tc/content.php?wid=86",
+      "label": "海泓道油天升中派位报表索引",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.ycps.edu.hk/attachment/upload/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2027P1_AdmissionsCalendar.pdf",
+      "label": "海泓道油天2027/28小一行事历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://mail.ycps.edu.hk/tc/news_detail.php?cid=1&id=1926&wid=9",
+      "label": "海泓道油天2027/28小一自行公告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "government",
-      "academicYear": "2027/28中一",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局2027年度小一安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.ycps.edu.hk/attachment/upload/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2627transferAdmission_notice2.pdf",
+      "label": "海泓道油天2026/27小二至小六插班通知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=513",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=17",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=507",
+      "label": "循道学校《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
     }
   ],
   "ylaps": [
@@ -3791,76 +3831,158 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "smcs": [
     {
-      "label": "家校会《小学概览2026》：嘉诺撒圣玛利学校",
       "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=513",
-      "scope": "31网、柯士甸道162号、资助全日女校；一条龙圣玛利书院而非直属；2026/27收费及24班；2025/26小学教师45含校长，分班、评估与支援",
+      "label": "圣玛利《小学概览2026》",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "school-profile",
-      "academicYear": "2026/27（教师统计2025/26）",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方：2027/28小一自行分配学位申请须知",
-      "url": "https://www.smcs.edu.hk/download/LatestNews/524/202609041712196634744-126509560c.pdf",
-      "scope": "2026年9月电子与纸本申请窗口、身份住址与亲属旧生文件、儿童天主教领洗证明及海外领洗附加材料、11月23日公布",
+      "url": "https://www.smcs.edu.hk/CP/pG/4/4/6",
+      "label": "小学校史与一条龙",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "school-official",
-      "academicYear": "2027/28",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方：2026/27小二至小六插班申请须知",
-      "url": "https://www.smcs.edu.hk/download/LatestNews/440/202603251152236143297182599762c.pdf",
-      "scope": "已结束4月30日截止、5月16日首轮甄选、合适者再面试、电话通知及两工作天注册；按实际空缺、文件清单，不含85分门槛或固定三轮",
+      "url": "https://www.smcs.edu.hk/download/document/2025121008303428454792107006232.pdf",
+      "label": "2024/25周年报告，印页7–10",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "school-official",
-      "academicYear": "2026/27（已结束申请轮次）",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "校方：2026/27小一候补生申请须知",
-      "url": "https://www.smcs.edu.hk/download/LatestNews/439/2026032511483794251811558968376c.pdf",
-      "scope": "已结束6月4日截止、6月20日首轮甄选、合适者面试与电话通知、两工作天注册；没有1-1-1必需或固定候补人数",
+      "url": "https://www.smcs.edu.hk/download/document/202512100830494287759283687348.pdf",
+      "label": "2024/25周年报告，学生表现",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "school-official",
-      "academicYear": "2026/27（已结束申请轮次）",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局：2027自行分配阶段31网名册",
+      "url": "https://www.smcs.edu.hk/CustomPage/paragraphGroup.aspx?nnnid=38&pageId=103&webPageId=21",
+      "label": "小学英文科课程",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.smcs.edu.hk/CustomPage/paragraphGroup.aspx?nnnid=36&pageId=141&webPageId=19",
+      "label": "小学中文科课程",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=2&sch_id=153",
+      "label": "书院《中学概览2025/2026》",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局2025/2027升中问答第6–7题",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "label": "教育局2027中一时间表",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
       "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net31.pdf",
-      "scope": "本校自行50为按暂定班数计算的阶段配额；U3与天神、圣玛利书院一条龙脚注，不倒推最终总学额",
+      "label": "教育局2027小一自行名册，31网",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "government",
-      "academicYear": "2027/28（2026年8月版）",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局：2026/27一条龙学校名单",
-      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/applicable-to-primary-secondary/through-train/sch-list.html",
-      "scope": "圣玛利学校及天神嘉诺撒学校同与嘉诺撒圣玛利书院结龙；其他资助一条龙存在，不可称唯一免费一条龙",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/NET31.pdf",
+      "label": "教育局2026小一统派原表，31网",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "government",
-      "academicYear": "2026/27",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "家校会《小学概览2026》：天神嘉诺撒学校（比较）",
-      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=106",
-      "scope": "35网、鹤园街21号、2300平方米、18班；一条龙嘉诺撒圣玛利书院，直属及联系均无，用于比较关系与校网",
-      "sourceType": "school-profile",
-      "academicYear": "2026/27",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局：2027年9月小一入学资料单张",
       "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-      "scope": "甲类必收与计分区别；旧生10与首名5不能相加，适龄10、宗教与主办社团择一；统一派位随机机制与2027日程",
+      "label": "教育局小一计分和派位说明",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "government",
-      "academicYear": "2027/28",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局：2025/2027升中常见问题（2026年9月）",
-      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_SC.pdf",
-      "scope": "一条龙毕业生直接升读选择及外报后不能保留直升权；不套直属85%或联系25%分母",
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html?print=1",
+      "label": "教育局2027小一安排",
+      "scope": "正文所列年级、学年、课程或招生程序。",
       "sourceType": "government",
-      "academicYear": "2027/28",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027小一行事历",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.smcs.edu.hk/download/LatestNews/568/2026112109272631932281743671108c.pdf",
+      "label": "圣玛利2027/28放榜及注册原件",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.smcs.edu.hk/download/LatestNews/439/2026032511483794251811558968376c.pdf",
+      "label": "圣玛利2026/27小一候补原件",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.smcs.edu.hk/download/LatestNews/440/202603251152236143297182599762c.pdf",
+      "label": "圣玛利2026/27小二至小六插班原件",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.smcs.edu.hk/CP/pG/26/113/43",
+      "label": "校方宗教教育科",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=106",
+      "label": "天神嘉诺撒《小学概览2026》",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=99",
+      "label": "协恩《小学概览2026》",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/uploads/files/%E9%80%9A%E5%91%8A/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2026%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E5%AE%B6%E9%95%B7%E9%A0%88%E7%9F%A5V2.pdf",
+      "label": "协恩小学家长须知，升中安排",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=518",
+      "label": "海泓道油天《小学概览2026》",
+      "scope": "正文所列年级、学年、课程或招生程序。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
     }
   ],
   "smm": [
@@ -4965,164 +5087,116 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "skhsm": [
     {
-      "label": "教育局《小学概览2026》：聖公會聖彼得小學",
       "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=17",
-      "scope": "核对11网、山道70及88号、1884创校、资助全日男女、无三种正式中学关系、中文教学；2026/27家教会50／核准450／补证40、36班每级6班、36课室2礼堂4操场2图书馆、占地7960平方米。2025/26教师75含校长、核准67、学士100%／硕博44%／10年以上60%／SEN65%。小一1测1考且上学期多元评估，二至六2测2考；7:55上学，周一至四15:05／周五13:30放学。教师与班数不换算课堂师生比。",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-profile",
-      "academicYear": "2026/27；教师2025/26",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "圣彼得小学：学校联系资料",
-      "url": "https://www.spps.edu.hk/",
-      "scope": "校方页脚确认矶法楼山道70号、彼得楼88号及联络方式，与概览交叉；首页新闻有旧日期，不能只凭首页早期插班消息代替更新的插班专题及PDF。",
-      "sourceType": "school-official",
-      "academicYear": "现行联系资料",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：班级结构",
-      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=145",
-      "scope": "校方列各级6班，与PSP2026核准36班交叉；没有实际学生总人数或当前逐级空位。",
-      "sourceType": "school-official",
-      "academicYear": "现行页面，未另标学年",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：中文课程特色",
-      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=339",
-      "scope": "古典诗文、以西游记三国演义作语文经典、电子互动、自主学习、四至六中文写作拔尖。未列逐级粤普教学时数，不把有普通话科等同全校普教中。",
-      "sourceType": "school-official",
-      "academicYear": "现行学科页",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：英文Curriculum",
-      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=351",
-      "scope": "完整正文含高频词／拼读／词汇、DTS文本集跨科阅读、General English与NET读本、NET表达讨论辩论训练。没有逐班每日外教课表，不推每日固定时数或英文小学身份。",
-      "sourceType": "school-official",
-      "academicYear": "现行学科页",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：普通话课程特色",
-      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=401",
-      "scope": "核对三至六报幕、五六分享与小主播、游戏区、电视台、拼音与比赛。个别段落有跨科重复文字，只采用清楚对应普通话的内容，不当作每名学生同样参与量。",
-      "sourceType": "school-official",
-      "academicYear": "现行学科页",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：2025/26升中结果8月4日更新",
-      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2526/25-26%E8%8B%B1%E4%B8%AD%E8%A1%A8(%E5%B1%95%E7%A4%BA)_20260804.pdf",
-      "scope": "原题派往有英文班中学82%，29校获分配学额逐项列：英皇15、英华女14、圣类斯及圣嘉勒各12、圣士提反女子7、圣士提反书院4、协恩3、SPCC／DBS／皇仁／圣若瑟书院／港同各2、喇沙1等。没有完整毕业生或性别分母、逐校最终注册；不倒算人数、不重算官方Band1率。",
-      "sourceType": "school-official",
-      "academicYear": "2025/26，2026-08-04更新",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：2025/26升中结果7月7日版本",
-      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2526/25-26_20260707.pdf",
-      "scope": "同届早期派往有英文班中学79.2%，部分人数随后更新；保留版本差异，不把两个版本当两届或猜修订原因。报告采用8月4日82%较新版。",
-      "sourceType": "school-official",
-      "academicYear": "2025/26，2026-07-07",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：2024/25升中结果",
-      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2425/2425%E8%8B%B1%E4%B8%AD%E8%A1%A803092025.pdf",
-      "scope": "原题派往有英文班中学82%，2025-09-03；英皇和英华女各18等逐校获分配数。无毕业生完整分母及性别分母，不把82%等同Band1或个人概率。",
-      "sourceType": "school-official",
-      "academicYear": "2024/25，2025-09-03",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：2023/24升中结果",
-      "url": "https://intranet.spps.edu.hk/2notice&news/23-24/news/%E5%8D%87%E4%B8%AD%E6%B4%BE%E4%BD%8D%E7%B5%90%E6%9E%9C2324.pdf",
-      "scope": "原题入读有英文班中学约77%、2024-07-15更新，纠正旧文把77%标成2025。分项英华女14／英皇15等，不沿用旧文15／15／14等混配表。无完整毕业生分母，不支持旧文82/144=56.94%官方Band1率。",
-      "sourceType": "school-official",
-      "academicYear": "2023/24，2024-07-15",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "圣彼得小学：2027年9月小一入学原件",
       "url": "https://www.spps.edu.hk/attachment/upload/files/news/2627/2027_09v2.pdf",
-      "scope": "2026电子9/17–25、纸本9/21–25、11/23结果、11/25–26注册、11/27备取、2027电子1/18–24、6/2–3结果6/10–11注册。唯一／主要居所及住址文件；旧生10和首名5不得叠加。宗教可儿童基督教／天主教领洗或奉献礼，或经审核父母监护人受洗加牧者证明恒常跟随聚会；非父母自动加分，非只限圣公会。自行阶段不收学习档案。",
+      "label": "圣彼得2027/28小一自行须知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "academicYear": "2027/28小一",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "圣彼得小学：2026/27小一候补须知",
+      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2526/25-26%E8%8B%B1%E4%B8%AD%E8%A1%A8%28%E5%B1%95%E7%A4%BA%29_20260804.pdf",
+      "label": "2025/26升中派位表",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.spps.edu.hk/attachment/upload/files/about_us/2023-2024%E8%87%B32025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%83%83.pdf",
+      "label": "圣彼得小学三年学校发展计划",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=339",
+      "label": "圣彼得中文科名著与写作",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.spps.edu.hk/attachment/upload/files/about_us/2023-2024%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf",
+      "label": "圣彼得2023/24学校报告读写支援",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.spps.edu.hk/attachment/upload/files/about_us/schoolrem/202502schoolrem.pdf",
+      "label": "圣彼得校讯2025年2月，数学建模",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2425/2425%E8%8B%B1%E4%B8%AD%E8%A1%A803092025.pdf",
+      "label": "圣彼得2024/25英文班中学分配学额原表",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局2027年度小一安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
       "url": "https://www.spps.edu.hk/attachment/upload/files/news/2526/%E6%8B%9B%E6%94%B62026-2027%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E5%80%99%E8%A3%9C%E7%94%9F_%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
-      "scope": "2026/6/3–6亲交山道70号，不邮寄；6/13上午面试，交表即获随机场次，提前10分钟，一成人陪同；身份、学习评估、适用活动／选校存根，学生简介非必需且最多4页A4。未列固定6学额或1-1-1硬门槛；该轮已结束，不能移植2027。",
+      "label": "2026/27候补须知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "academicYear": "2026/27入学，已结束轮次",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "圣彼得小学：插班资讯专题",
+      "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=229",
+      "label": "圣彼得小一入学资讯",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
       "url": "https://www.spps.edu.hk/tc/content.php?ispoint=1&wid=231",
-      "scope": "现行专题写2026/27下学期插班2026-10-27至11-01，与PDF交叉；比首页旧2026春季三至五消息更新。",
+      "label": "圣彼得插班生资讯",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-official",
-      "academicYear": "2026/27下学期",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "圣彼得小学：2026/27下学期一至五年级插班PDF",
-      "url": "https://www.spps.edu.hk/attachment/upload/files/news/2627/2026-2027%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%AD%B8%E6%9C%9F%E6%8F%92%E7%8F%AD%E7%94%9F%E5%B0%87%E6%96%BC2026%E5%B9%B410%E6%9C%8827%E6%97%A5%E8%87%B311%E6%9C%881%E6%97%A5%E6%8E%A5%E5%8F%97%E5%A0%B1%E5%90%8Dv2.pdf",
-      "scope": "正文一至五年级网上申请11/1 23:59截止，只收网上；初选合资格SMS及电邮邀笔试、11/27举行、通过再面试。未列75元、固定科目语言、考试时长、面试和结果日期，未进入表单递交，不沿用2025旧细则。",
-      "sourceType": "school-official",
-      "academicYear": "2026/27下学期；截至2026-10-28开放",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局：2027小一入学单张",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-      "scope": "核对当届日期、甲类必收与计分、前五项择一、宗教／社团择一、适龄10、统一10%不限校网90%按居所。阶段比例不是个人概率；父母在本小学任职非额外计分项；未规定提前3–6月搬家。",
-      "sourceType": "government",
-      "academicYear": "2027年度，2026-08出版",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局：2027年度11校网名册",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net11.pdf",
-      "scope": "校号513628圣彼得自行配额75，不是旧90–96或全级180–190实收。册中般咸道25、圣心资助63、基本小班派位每班25属制度额不等于课堂小组及最终人数；不倒算当前实际班额。",
-      "sourceType": "government",
-      "academicYear": "2027年度，8/2026名册",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局：2025/2027升中制度FAQ",
-      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_EN.pdf",
-      "scope": "核对自行及统一派位机制。直属85%／联系25%分母扣除重读及自行后的中一余额，须适用组别及乙部首选等条件，不是小学毕业生获录比例；跨网或超额影响资格。圣彼得无正式关系，不可把主要获派学校当联系。",
-      "sourceType": "government",
-      "academicYear": "2025/2027升中周期",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局《小学概览2026》：般咸道官立小学（比较校）",
-      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=21",
-      "scope": "比较用11网、官立男女、中文、2026/27每级2班；联系英皇／庇理罗士／金文泰／邓肇坚维多利亚4校。小一全科测考0、二至六表列一测两考但正文说明小六两次呈分与毕业试；仅用小学一评估与规模，不推保证。",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=422",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-profile",
-      "academicYear": "2026/27",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     },
     {
-      "label": "教育局《小学概览2026》：嘉诺撒圣心学校资助部（比较校）",
-      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=9",
-      "scope": "比较用11网、资助女、天主教、每级5班、中文含普通话及英文，直属嘉诺撒圣心书院；小一2考。纠正旧表把直属误作联系25%，不套私立部升中数字。",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=518",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
       "sourceType": "school-profile",
-      "academicYear": "2026/27",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "教育局《小学概览2026》：轩尼诗道官立小学（比较校）",
-      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=421",
-      "scope": "比较用湾仔谭臣道169号／12网／官立男女／中文／每级5班，小一1考。联系皇仁、庇理罗士、金文泰、邓肇坚维多利亚、何东5校。不是铜锣湾同名校；不单列皇仁保证或旧65–70%估算。",
-      "sourceType": "school-profile",
-      "academicYear": "2026/27",
-      "checkedOn": "2026-10-28"
+      "checkedOn": "2026-11-22"
     }
   ],
   "py2": [
@@ -9248,27 +9322,152 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   hyps: [
     {
-      label: "協恩中學附屬小學官方網站",
-      url: "https://www.hyps.edu.hk/",
-      scope: "查閱校方發布的學校資訊、課程、學生支援和最新消息；報告中的平台分析不代表校方立場。",
-      sourceType: "school-official",
-      checkedOn: "2026-10-15",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=99",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
     },
     {
-      label: "協恩中學附屬小學：辦學宗旨及校訓",
-      url: "https://www.hyps.edu.hk/site/view?name=%E8%BE%A6%E5%AD%B8%E5%AE%97%E6%97%A8%E5%8F%8A%E6%A0%A1%E8%A8%93",
-      scope: "查閱校方公布的辦學宗旨和校訓；內容屬校方自述。",
-      sourceType: "school-official",
-      checkedOn: "2026-10-15",
+      "url": "https://www.hyps.edu.hk/uploads/files/%E9%80%9A%E5%91%8A/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2026%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E5%AE%B6%E9%95%B7%E9%A0%88%E7%9F%A5V2.pdf",
+      "label": "小学入学须知与升中说明",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
     },
     {
-      label: "協恩中學附屬小學：2027 年度小一入學須知",
-      url: "https://www.hyps.edu.hk/news/137",
-      scope: "校方公布的 2027 年度小一自行分配學位申請期為 2026 年 9 月 17 日至 25 日（電子申請）及 9 月 21 日至 25 日（紙本）；截至查閱日申請期已結束。後續派位安排依教育局程序及校方最新公告。",
-      sourceType: "school-official",
-      academicYear: "2027 年度入學（自行分配學位申請已截止）",
-      checkedOn: "2026-10-15",
+      "url": "https://www.hyps.edu.hk/uploads/files/%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A/2025-26%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf",
+      "label": "协恩2025/26周年报告，印页15–17",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
     },
+    {
+      "url": "https://hyps.edu.hk/site/view?name=%E8%A9%95%E4%BC%B0%E6%94%BF%E7%AD%96",
+      "label": "协恩小学评估政策",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://hyps.edu.hk/site/view?name=%E8%B3%87%E5%84%AA%E6%95%99%E8%82%B2",
+      "label": "协恩小学资优教育",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://hys.edu.hk/en/admission/form1admissions/",
+      "label": "协恩中学2027/28中一招生",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://hys.edu.hk/en/news/virtualinfoday2627/",
+      "label": "协恩中学2027/28入学资讯日",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "label": "教育局2027年度小一自行学校名册",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局2027年度小一安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/news/137",
+      "label": "协恩2027小一入学须知公告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/uploads/files/%E9%80%9A%E5%91%8A/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2026%E5%B0%8F%E4%B8%80%E8%87%AA%E8%A1%8C%E8%A8%BB%E5%86%8A%E4%BA%8B%E5%AE%9Cweb%2024.11.25%209am.pdf",
+      "label": "2026年度小一自行注册公告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/news/134",
+      "label": "2026小一候补首轮通知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/uploads/files/%E9%80%9A%E5%91%8A/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/2025%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E8%BC%AA%E5%BE%8C%E8%A3%9C%E7%94%9F%E9%80%9A%E7%9F%A5%281%29.pdf",
+      "label": "协恩2025年度首轮后补原件",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/uploads/files/2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E8%BC%AA%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B.pdf",
+      "label": "协恩2026年度第一轮插班原件",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/news/136",
+      "label": "协恩小学2026年度第二轮插班公告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hyps.edu.hk/site/view?name=%E6%A0%A1%E6%9C%AC%E8%BC%94%E5%B0%8E%E6%B4%BB%E5%8B%95",
+      "label": "协恩校本辅导安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=513",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=106",
+      "label": "天神嘉诺撒《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=518",
+      "label": "海泓道油天《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    }
   ],
   "hkups": [
     {
@@ -15570,55 +15769,119 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "wyps": [
-  {
-    "label": "《小學概覽2026》：番禺會所華仁小學",
-    "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=416",
-    "scope": "学校提供并核实的资料，明确列香港华仁书院为直属中学；2026/27班级、收费及评估资料。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-10-27"
-  },
-  {
-    "label": "教育局：2027年度中学学位分配常见问题",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_TC.pdf",
-    "scope": "直属中学保留学额规则及资格；85%是中学统一派位余下学额上限，不是小学毕业生直升比例。",
-    "sourceType": "government",
-    "academicYear": "2027/28",
-    "checkedOn": "2026-10-27"
-  },
-  {
-    "label": "番禺会所华仁小学：学校网选择与直属学额说明",
-    "url": "https://www.puwy.edu.hk/doc/%E4%B8%AD%E5%AD%B8%E5%AD%B8%E4%BD%8D%E5%88%86%E9%85%8D%E8%BE%A6%E6%B3%95%EF%BC%9A%E5%AD%B8%E6%A0%A1%E7%B6%B2%E9%81%B8%E6%93%87%E8%88%87%E7%9B%B4%E5%B1%AC%E4%B8%AD%E5%AD%B8%E5%AD%B8%E9%A1%8D%E4%BF%9D%E7%95%99%E7%9A%84%E5%AE%89%E6%8E%92.pdf",
-    "scope": "校方较早说明以120名P6学生、79个直属学额作假设案例；不是现届名额或毕业生升读比例。",
-    "sourceType": "school-official",
-    "academicYear": "历史示例",
-    "checkedOn": "2026-10-27"
-  },
-  {
-    "label": "教育王国：番禺会所华仁小学讨论",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3878263",
-    "scope": "2023年匿名家长意见涉及功课体验且存在差异；不代表全体家庭或当前安排。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2023",
-    "checkedOn": "2026-10-27"
-  },
-  {
-    "label": "教育局：2027年9月小一入学资料单张",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-    "scope": "完整四页再次读取并保留本地原文；自行可跨网只申一所官津、甲类在读兄姊/父母任职必收与乙类计分分开；第1–5只取一项、6–7只取一项；同分处理另见官方FAQ。统一乙部按儿童住址，幼稚园校址不提供校网；直资接受学位后退出官津统筹，与私校获录名单送交私校参考及各校持位条款不同。2027统一结果6月2–3日、指定注册6月10–11日，非放榜当天注册。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-28",
-    "academicYear": "2027/28小一；8/2026版"
-  },
-  {
-    "label": "教育局：2027年度小一入学常见问题",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/FAQ_TC.pdf",
-    "scope": "完整五页读取；第8题明确甲类必收与乙类分数排序，同分超额由学校自行抽签或交教育局随机处理；第12题不设笔面试。第4题只交一份官津自行申请，重复电子/纸本亦不可；第7题接受直资学位的统筹后果。只支持制度，不证明本校某分数稳入。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-28",
-    "academicYear": "2027/28小一；2026年9月更新"
-  }
-],
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=416",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/upload/files/2_%E7%AE%A1%E7%90%86%E8%88%87%E7%B5%84%E7%B9%94/7_%E5%AD%B8%E6%A0%A1%E8%A8%88%E5%8A%83%E8%88%87%E5%A0%B1%E5%91%8A/1_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A/2024-25_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf",
+      "label": "2024/25华小年报",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/doc/%E4%B8%AD%E5%AD%B8%E5%AD%B8%E4%BD%8D%E5%88%86%E9%85%8D%E8%BE%A6%E6%B3%95%EF%BC%9A%E5%AD%B8%E6%A0%A1%E7%B6%B2%E9%81%B8%E6%93%87%E8%88%87%E7%9B%B4%E5%B1%AC%E4%B8%AD%E5%AD%B8%E5%AD%B8%E9%A1%8D%E4%BF%9D%E7%95%99%E7%9A%84%E5%AE%89%E6%8E%92.pdf",
+      "label": "华小直属保留位说明",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "label": "教育局2027年度小一自行学校名册",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://puwy.edu.hk/en/content.php?wid=407",
+      "label": "华小英文课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/tc/content.php?wid=551",
+      "label": "华小中文课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/upload/files/learning/issue_19.pdf",
+      "label": "华小第19期校讯，升中体验与校友分享",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/news/newsPdf/1794964673Q1ynf.pdf",
+      "label": "华小2027/28小一自行注册须知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/news/newsPdf/1788418037v6JIN.pdf",
+      "label": "华小2027/28小一自行证明文件",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/tc/news.php?cid=3&wid=441",
+      "label": "华小入学资讯",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/news/newsPdf/1772693268uhTq3.pdf",
+      "label": "2026/27小一候补通告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.puwy.edu.hk/attachment/news/newsPdf/1772767290o3YLD.pdf",
+      "label": "华小2026/27小二至小五插班通告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=422",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=17",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    }
+  ],
   "cmask": [
   {
     "label": "教育局《小學概覽2026》：基督教宣道會宣基小學",
@@ -16464,55 +16727,91 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     },
   ],
   "hrgps": [
-  {
-    "label": "教育局《小學概覽2026》：軒尼詩道官立小學（銅鑼灣）",
-    "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=422",
-    "scope": "核對灣仔區12校網、官立男女校、校址與校舍、聯繫中學名單、2026/27核准30班；2025/26教師55人（師資培訓100%、學士98%、碩博36%、特殊教育培訓77%、十年以上年資70%）。授課語言欄列中文，沒有據此推定各科實際教學語言；概覽未列班師比。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27核准班數；教師資料為2025/26",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局：2027年度12校網小一學校名冊",
-    "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net12.pdf",
-    "scope": "核對軒尼詩道官立小學（銅鑼灣）列於12校網及2027年度自行分配學位配額63個。這是自行分配配額，不是小一總招生數。",
-    "sourceType": "government",
-    "academicYear": "2027年度小一入學",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "軒尼詩道官立小學（銅鑼灣）：2027/28小一申請安排",
-    "url": "https://www.hrgpscwb.edu.hk/CustomPage/paragraphGroup.aspx?cpmId=369&ct=customPage&pageId=417&webPageId=12",
-    "scope": "校方列出2027/28小一自行分配申請日期為2026年9月17日至25日，已於本報告核對日截止。",
-    "sourceType": "school-official",
-    "academicYear": "2027/28小一招生",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "軒尼詩道官立小學（銅鑼灣）：升中派位公告",
-    "url": "https://www.hrgpscwb.edu.hk/CustomPage/paragraphGroup.aspx?cpmId=382&ct=customPage&nnnid=13&pageId=429&webPageId=11",
-    "scope": "校方公開2025/26年度升中派位結果頁，但沒有以文字列出逐校人數或可計算的畢業生分母；因此不把2024/25統計外推為最新一屆，也不推算2025/26比例。",
-    "sourceType": "school-official",
-    "academicYear": "2025/26升中派位結果公告",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局：2027年小一入学单张",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-    "scope": "核对甲类必收、计分首五项互斥、宗教与主办社团成员互斥、同分甄选及2027年度自行/统一派位节点；不提供本校申请人数或胜算。",
-    "sourceType": "government",
-    "academicYear": "2027年度小一入学",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局：2027年中学学位分配常见问题",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_TC.pdf",
-    "scope": "核对直属85%、联系25%一般以扣除自行分配及重读生后的统一派位余额为分母；学校网组别、乙部首选、跨网和超额随机排序均影响资格，不是毕业生升读率。",
-    "sourceType": "government",
-    "academicYear": "2027年9月中一入学；2026年9月发布",
-    "checkedOn": "2026-10-28"
-  }
-],
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=422",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hrgpscwb.edu.hk/download/document/202511260805568517554-249871222.pdf",
+      "label": "2024/25校方年报第64页",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hrgpscwb.edu.hk/CustomPage/paragraphGroup.aspx?cpmId=369&ct=customPage&nnnid=14&pageId=417&webPageId=12",
+      "label": "轩铜入学公告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "label": "教育局2027年度小一自行学校名册",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hrgpscwb.edu.hk/download/document/2024110814560418381341395642937.pdf",
+      "label": "轩铜2023/24校方年报，印页51",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局2027年度小一安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hrgpscwb.edu.hk/CustomPage/12/2627_%E7%94%B3%E8%AB%8B2728%E5%B0%8F%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E5%85%AC%E4%BD%88%E5%8F%8A%E8%A8%BB%E5%86%8A%E4%BA%8B%E5%AE%9C.pdf.pdf",
+      "label": "轩铜2027/28小一自行查榜及注册原件",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.hrgpscwb.edu.hk/CustomPage/12/%E6%8B%9B%E7%94%9F%E9%A0%88%E7%9F%A5%E6%8F%922026-9%E6%9C%88%E8%B2%BC%E6%A0%A1%E9%96%80_2526%20-%2020260325%20%E6%96%B0%E9%83%B5%E8%B3%87%E7%89%88.pdf",
+      "label": "轩铜2026/27小二至小五插班须知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=416",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=17",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    }
+  ],
   "hy": [
   {
     "label": "協恩中學附屬幼稚園：官方課程及招生頁",
@@ -17297,15 +17596,111 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     { label: "教育王國：铜锣湾灵粮堂家长讨论（历史个案）", url: "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3809454", scope: "2019年前后家长比较铜锣湾灵粮堂与其他幼稚园的讨论，只作为历史个别意见；不能代表当前课程、招生难度或全体家庭体验。", sourceType: "parent-discussion", academicYear: "约2019年讨论", checkedOn: "2026-10-28" },
   ],
   "lmc": [
-    { label: "教育局《小学概览2026》：浸信會呂明才小學", url: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=304", scope: "核对91校网、资助男女校、办学团体、收费、班数、教师资料、课程及联系中学；班数分别标示2025/26实际与2026/27核准，教师资料为2025/26。", sourceType: "school-profile", academicYear: "2026/27概览；教师与实际班数为2025/26", checkedOn: "2026-10-28" },
-    { label: "浸信會呂明才小學：2025/26升中派位结果", url: "https://blmcps.edu.hk/news/detail?post_id=93", scope: "校方于2026-07-08公布该届毕业生120人、98人获校方归类英文中学取录（81.7%）及部分去向；取录不等于最终入读，不等于Band 1比例，亦不能推作个别学生概率。", sourceType: "school-official", academicYear: "2025/26届升中", checkedOn: "2026-10-28" },
-    { label: "浸信會呂明才小學：2027/28小一招生", url: "https://www.blmcps.edu.hk/index.php?category_id=47&route=information", scope: "核对2027/28自行分配申请、结果、注册及统一派位申请日期；截至2026-10-28自行分配申请期已结束。学校没有公开可计算个别录取概率的申请人数或分阶段实际学额。", sourceType: "school-official", academicYear: "2027/28小一入学", checkedOn: "2026-10-28" },
-    { label: "浸信會呂明才小學：插班生申请", url: "https://www.blmcps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B", scope: "核对现行插班申请入口；空缺、年级、截止日期与评核按当届页面和校方回复为准，不将上一年度日期外推。", sourceType: "school-official", academicYear: "2027/28插班入口", checkedOn: "2026-10-28" },
-    { label: "教育局：中学学位分配办法家长须知", url: "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/NotesForParents_tc_2025.pdf", scope: "核对联系小学保留学额的制度与限制；联系关系不等于自动直升，保留比例不是中学总学额的25%。", sourceType: "government", academicYear: "2025/27中学学位分配周期", checkedOn: "2026-10-28" },
-    { label: "教育局《小学概览2026》：浸信會沙田圍呂明才小學", url: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=325", scope: "核对91校网、资助基督教男女校、2026/27核准30班、联系浸信会吕明才中学及平均分班安排；用作一吕对比，说明两校共同竞争联系学额。", sourceType: "school-profile", academicYear: "2026/27班数；教师资料为2025/26", checkedOn: "2026-10-28" },
-    { label: "教育局《小学概览2026》：培基小學", url: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=323", scope: "核对91校网、资助基督教男女校、2026/27核准24班、未列直属或联系中学，以及数学和科学以英语为主的官方教学安排。", sourceType: "school-profile", academicYear: "2026/27班数；教师资料为2025/26", checkedOn: "2026-10-28" },
-    { label: "教育局《小学概览2026》：沙田官立小學", url: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=294", scope: "核对88校网、官立男女校、2026/27核准29班及两所联系中学；在对比中明确标作跨网参照，不作为91校网学校。", sourceType: "school-profile", academicYear: "2026/27班数；教师资料为2025/26", checkedOn: "2026-10-28" },
-    { label: "教育王國：浸信會呂明才小學課程與家長體驗討論", url: "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3828213", scope: "2020年家长讨论涉及普通话分班、功课量和学习压力，样本为个别留言且距今较久；只作为访校提问线索，不推断当前教学或整体家长共识。", sourceType: "parent-discussion", academicYear: "2020年讨论", checkedOn: "2026-10-28" },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=304",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://blmcps.edu.hk/news/detail?post_id=93",
+      "label": "2025/26小六取录结果",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/download/pdf?file_id=90",
+      "label": "吕明才2025/26周年计划，印页5、教学发展部分",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/download/pdf?file_id=94",
+      "label": "吕明才小学2024/25全方位学习活动表",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/gallery/detail?gallery_id=4",
+      "label": "浸信会吕明才小学学生作品与活动纪录",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/%E6%A0%A1%E9%95%B7%E7%9A%84%E8%A9%B1",
+      "label": "吕明才小学校长说明上午课堂及下午活动",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2026_Sept_General_EN.pdf",
+      "label": "教育局升中一条龙、直属及联系问答",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/index.php?category_id=47&route=information",
+      "label": "浸信会吕明才小学入学及插班资讯",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptKG.pdf",
+      "label": "教育局2027年度小一程序与日历",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局2027年度小一安排",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/image/catalog/pdf/2026/177976736500609100.pdf",
+      "label": "2026/27备取甄选原件",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/image/catalog/pdf/2026/177336376508819700.pdf",
+      "label": "吕明才小学2026/27小二至小五插班须知",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.blmcps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+      "label": "吕明才小学2027/28插班预告",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=422",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=17",
+      "label": "家校会《小学概览2026》",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-22"
+    }
   ],
   "ly": [
     { label: "教育局《幼稚园概览2025/26》：绿杨幼稚园", url: "https://kgp2025.azurewebsites.net/edb/schoolinfo.php?schid=6645", scope: "核对学校类别、班级及2024年9月学生/教师快照、师生比例、2025/26学费和课程摘要；比例包括2至3岁服务，不能解释为K1班额或K1名额。", sourceType: "government", academicYear: "2025/26；人员数据为2024年9月", checkedOn: "2026-10-28" },
@@ -19174,7 +19569,293 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "sourceType": "school-official",
       "checkedOn": "2026-11-22"
     }
-  ]
+  ],
+  "gsis-primary": [
+    {
+      "url": "https://internationalschools.edb.gov.hk/tc/schools/95.html",
+      "label": "教育局德瑞英文部校舍资料",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://internationalschools.edb.gov.hk/tc/schools/101.html",
+      "label": "教育局德瑞德文部校舍资料",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/primary/",
+      "label": "英文部小学课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/german-international-stream/primary/",
+      "label": "德文部小学及CLIPPY",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/admissions/how-to-apply",
+      "label": "年龄、候补和分部评估",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://gsis-r2.parallel-technology.com/prod/Age-Guidelines-Website-27-28_IEkl9vHc7c.pdf",
+      "label": "德瑞招生处2027/28分部年龄表",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/about-us/campuses",
+      "label": "德瑞国际学校校舍分工",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/departments/academics/german-international-stream/primary/clippy-programme",
+      "label": "德瑞CLIPPY年龄、课时与甄选",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/german-international-stream",
+      "label": "德瑞德文部课程及学制",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/",
+      "label": "英文部中学路线",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/german-international-stream/secondary/",
+      "label": "德文部中学路线",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/admissions/fees-and-debenture",
+      "label": "校方学费及债券",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学部及双语课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "Pre-Prep校方课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "cdnis-primary": [
+    {
+      "url": "https://internationalschools.edb.gov.hk/tc/schools/61.html",
+      "label": "教育局香港加拿大国际学校资料",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/upload/page/17/self/CDNIS_Admissions_eng.pdf",
+      "label": "2027/28官方招生指南：课程、年龄与评估",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际学校Lower School及双语课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://cdnis.edu.hk/en/our-programmes/upper-school/1/",
+      "label": "校方Upper School课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://resources.finalsite.net/images/v1764660820/cdniseduhk/nm5p1mguxzwbkmlhkzei/ReimaginingCreativeLearningatCDNIS_final.pdf",
+      "label": "加拿大国际课程案例：结构设计与PYP展示",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/admissions/tuition-fees",
+      "label": "2026/27学费及收费细则",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/admissions/key-dates/",
+      "label": "2027/28招生日期",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/primary",
+      "label": "汉基小学招生原页",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "Pre-Prep校方课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/primary/",
+      "label": "英文部小学课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "harrow-primary": [
+    {
+      "url": "https://internationalschools.edb.gov.hk/tc/schools/14.html",
+      "label": "教育局哈罗香港国际学校资料",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "Pre-Prep校方课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/upper-school/curriculum/",
+      "label": "Prep及Upper School课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/admissions/age-guidelines/",
+      "label": "哈罗分学年年龄表",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/theschool/faqs/",
+      "label": "校方FAQ：中文课时、课程及支援",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/wp-content/uploads/2025/03/HISHK_Teaching-Learning-Curriculum-Policy-Lower-School_2024-25.pdf",
+      "label": "哈罗2024/25 Lower School教与学政策",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/wp-content/uploads/2025/02/HISHK-Personal-Social-Health-and-Economic-PSHE-Policy_2024-25.pdf",
+      "label": "哈罗2024/25低年级课程图",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/lower-school-harrowideas-2021/",
+      "label": "哈罗Year 3及4项目旧例：HarrowIDEAS",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/",
+      "label": "校方全校学段",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/admissions/fees/",
+      "label": "当届学费及年度资本费",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/admissions/offer-and-acceptance/",
+      "label": "哈罗录取与接纳条款",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/admissions/application-timeline/",
+      "label": "2027年入学日程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/admissions/assessments/",
+      "label": "官方分年级评估",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/school-day/",
+      "label": "哈罗低年级学校作息",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学部及双语课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/primary/",
+      "label": "英文部小学课程",
+      "scope": "核对正文所列年级、学年、课程、升中或招生资料。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
 };
 
 export function getReportSourceReferences(slug: string): ReportSourceReference[] {

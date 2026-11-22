@@ -6,7 +6,7 @@
   "counts": {
    "primary": 669,
    "kindergarten": 949,
-   "reports": 133
+   "reports": 136
   },
   "nets": {
    "11": "中環、山頂、上環、西營盤、石塘咀、堅尼地城",
@@ -28810,9 +28810,9 @@
   {
    "slug": "hyps",
    "name": "協恩中學附屬小學",
-   "tier": "A+",
+   "tier": "A",
    "district": "九龙城区",
-   "headline": "34校网皇牌·87%直升协恩·德育体育顶尖",
+   "headline": "34校网资助女校 · 主科分组 · 协恩中学独立收生",
    "url": "/reports/hyps",
    "premium": true
   },
@@ -28882,9 +28882,9 @@
   {
    "slug": "smcs",
    "name": "嘉諾撒聖瑪利學校",
-   "tier": "A",
+   "tier": "A+",
    "district": "油尖旺区",
-   "headline": "一条龙SMCC·7名DSE状元·31校网",
+   "headline": "31校网资助女校 · 粤普中文分班 · 一条龙升圣玛利书院",
    "url": "/reports/smcs",
    "premium": true
   },
@@ -29062,9 +29062,9 @@
   {
    "slug": "hrgps",
    "name": "軒尼詩道官立小學(銅鑼灣)",
-   "tier": "B",
+   "tier": "A",
    "district": "灣仔區",
-   "headline": "Hennessy Road Government Primary School ",
+   "headline": "12校网官立男女校 · 跨科读写 · 五所联系中学",
    "url": "/reports/hrgps",
    "premium": true
   },
@@ -29125,9 +29125,9 @@
   {
    "slug": "lmc",
    "name": "浸信會呂明才小學",
-   "tier": "B",
+   "tier": "A",
    "district": "沙田區",
-   "headline": "Baptist Lui Ming Choi Primary School · 沙",
+   "headline": "91校网资助男女校 · 跨科探究 · 联系吕明才中学",
    "url": "/reports/lmc",
    "premium": true
   },
@@ -29206,9 +29206,9 @@
   {
    "slug": "skhsm",
    "name": "聖公會聖彼得小學",
-   "tier": "B",
+   "tier": "A",
    "district": "中西區",
-   "headline": "S.K.H. St. Peter's Primary School · 中西区(",
+   "headline": "11校网资助男女校 · 跨科阅读 · 2025/26去向表",
    "url": "/reports/skhsm",
    "premium": true
   },
@@ -29251,9 +29251,9 @@
   {
    "slug": "wyps",
    "name": "番禺會所華仁小學",
-   "tier": "B",
+   "tier": "A+",
    "district": "東區",
-   "headline": "Pun U Association Wah Yan Primary School",
+   "headline": "14校网资助男校 · 小一无测考 · 直属香港华仁",
    "url": "/reports/wyps",
    "premium": true
   },
@@ -29323,9 +29323,9 @@
   {
    "slug": "ycps",
    "name": "油蔴地天主教小學(海泓道)",
-   "tier": "B",
+   "tier": "A",
    "district": "油尖旺區",
-   "headline": "31校网·千禧校舍·天主教男女校·学术扎实",
+   "headline": "31校网资助男女校 · 下午导修 · 两轮候补",
    "url": "/reports/ycps",
    "premium": true
   },
@@ -29921,6 +29921,33 @@
    "district": "赤柱／上环／海怡／爱秩序湾",
    "headline": "3–6岁英普混龄·半日转全日·六岁接赤柱小学要另核续读与供款",
    "url": "/reports/ims-kindergarten",
+   "premium": false
+  },
+  {
+   "slug": "gsis-primary",
+   "name": "德瑞國際學校（小學部）",
+   "tier": "A+",
+   "district": "香港島",
+   "headline": "国际小学 · 英文Y1–6／德文K1–4 · 分流评核",
+   "url": "/reports/gsis-primary",
+   "premium": false
+  },
+  {
+   "slug": "cdnis-primary",
+   "name": "香港加拿大國際學校（小學部）",
+   "tier": "A+",
+   "district": "南區",
+   "headline": "双语PYP · Grade 6起MYP · 一年级双语评估",
+   "url": "/reports/cdnis-primary",
+   "premium": false
+  },
+  {
+   "slug": "harrow-primary",
+   "name": "哈羅香港國際學校（小學部）",
+   "tier": "A+",
+   "district": "屯門區",
+   "headline": "英格兰课程Y1–5 · Year 6进Prep · 分龄面试",
+   "url": "/reports/harrow-primary",
    "premium": false
   }
  ]
