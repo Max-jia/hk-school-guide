@@ -969,140 +969,147 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "ycis": [
     {
-      "label": "家校会幼概2026/27：耀中根德道29号",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5661280001",
-      "scope": "2025/9教师11、学位11，上午1:1.4／下午1:1.2；全年2027/28申请、报名0、全日注册1570；KGP收费有旧额，不覆盖最新证书；非牟利未参加计划，1932为档案创校年不能证当前校址1932已使用",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资2025年9月"
-    },
-    {
-      "label": "家校会幼概2026/27：耀中窝打老道151–153地下",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5661100001",
-      "scope": "2025/9教师20、学位20，上午1:3.7／下午1:3.4；K1／K2全日；不套Kent；非牟利未参加计划，1932为档案创校年不能证当前校址1932已使用",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资2025年9月"
-    },
-    {
-      "label": "家校会幼概2026/27：耀中森麻实道20号",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5671400001",
-      "scope": "2025/9教师11、学位11，上午下午均1:4.3；与3251470006是不同注册；非牟利未参加计划，1932为档案创校年不能证当前校址1932已使用",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资2025年9月"
-    },
-    {
-      "label": "家校会幼概2026/27：耀中森麻实道3／3A及22号",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3251470006",
-      "scope": "2025/9教师11、学位10，上午下午均1:4.5，容量83；不同于20号；非牟利未参加计划，1932为档案创校年不能证当前校址1932已使用",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资2025年9月"
-    },
-    {
-      "label": "家校会幼概2026/27：耀中将军澳Savannah Place",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6135170001",
-      "scope": "2025/9教师17、学位17，上午1:4.2／下午1:1.4，容量79；K1至K3费用均有列；非牟利未参加计划，1932为档案创校年不能证当前校址1932已使用",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资2025年9月"
-    },
-    {
-      "label": "教育局：耀中根德道收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566128.pdf",
-      "scope": "以web直接读最新2026/8/1版覆盖Exa旧缓存：K1全日235730、K2全日244233，另膳食7403，11期；仅K1／K2无K3，不把PN半日当K班",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "教育局：耀中窝打老道收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566110.pdf",
-      "scope": "2026/8/1：K1全日235730、K2全日244233，另膳食7403，11期",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "教育局：耀中森麻实道20号收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/567140.pdf",
-      "scope": "2026/8/1：K1全日235730、K2全日244233，另膳食7403，11期",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "教育局：耀中森麻实道3／3A／22及小学收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325147.pdf",
-      "scope": "幼稚园2026/8/1半日K1至K3均136070，全日235730／244233／256674，另膳食7480；与品牌总表午膳合计有77差异，须确认校址实际开班；小学2026/9/1年费273380，10期",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "教育局：耀中将军澳收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/613517.pdf",
-      "scope": "2026/8/1：K1至K3半日136070，全日235730／244233／256674，另膳食7403；不称没有K3",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "校方2026/27学费及付款政策（2026年10月14日）",
-      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/2026/Admissions%20Tuitions%20and%20Fees/YCIS-HK_Parent_School%20Fees%20and%20Payment%20Policies%20(Parents)_%2014%20Oct%202026.pdf",
-      "scope": "两岁半日136070／全日225214，三岁243133、四岁251636，11期含午膳；债券三岁以上首名15万、两岁不适用；TKO20%学费折扣、一般不叠加、非学费不减；2027/28五岁半日不适用；退学需完整历月通知",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，2026年10月更新"
-    },
-    {
-      "label": "校方幼儿课程",
+      "label": "幼儿部课程、语言、分龄人员与日程",
       "url": "https://www.ycis-hk.com/en/academics/early-childhood",
-      "scope": "EYFS及校本游戏学习；ITLP需成人、英粤、两岁3教员1:8、三四岁2教员1:12、普通话老师到访、四岁过渡小学；不同于KGP时段统计，非幼稚园IB",
+      "scope": "ITLP/Twos/Threes-Fours各自配置，不能互套",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "现行网页未署年"
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "校方招生及分班概览",
+      "label": "现行学费及额外费用",
       "url": "https://www.ycis-hk.com/en/admissions/tuition-n-fees",
-      "scope": "网页返回招生总览：年龄／语言／发展等评估、waiting pool、兄姊旧生优先；跨网络转校仍评估；未取得无条件直升条文",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "现行网页未署年"
-    },
-    {
-      "label": "校方2026/27幼教校历",
-      "url": "https://object.ycyw.com/media-library/ycis-hk/school-calendar/2026-2027/YCIS%20HK%20School%20calendar%202026-2027_ECE_School_with%20color%20index_R02.pdf",
-      "scope": "列29Kent、151Waterloo、3及20Somerset、TKO；2026/12/12开放日，非报名截止或新增学位承诺",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
+      "checkedOn": "2026-11-21",
       "academicYear": "2026/27"
     },
     {
-      "label": "校方2024香港中学IB结果",
-      "url": "https://www.ycis-hk.com/en/article/school-news/ycis-celebrates-remarkable-ib-results-of-the-2024-cohort-with-two-perfect-scorers",
-      "scope": "香港122注册考生、27人40+、2人45、76双语；不属全网络或某幼稚园追踪，全球比较使用2023口径不能称同届",
+      "label": "网上申请手续",
+      "url": "https://info.ycis-hk.com/en/application-procedure",
+      "scope": "申请系统、证件及分龄资料",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2024"
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "校方香港中学2025/26升学简介",
-      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/CUGO/YCIS_HK_CUGO%20Profile%202025.pdf",
-      "scope": "Y10–11 IGCSE、Y12–13 IBDP、亦有YCIS Diploma；2023–25大学offer／matriculation混合名单未列人数；IB34/96/56%图未署考试届别，不升级成2025或2026考试",
+      "label": "Stay and Play及现行资源连结",
+      "url": "https://info.ycis-hk.com/en/ece-stay-and-play-infant-toddler-6-months-to-2-years",
+      "scope": "只用来核资源入口，不把活动登记优先当录取",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2025/26"
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "教育王国：耀中家长请分享（2016）",
-      "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3365808",
-      "scope": "gthchau指early learning、etpianist自称该年8月入读家长、Moonlight819自称曾读nursery：关顾／开心／词汇／家校沟通；未注明Kent，不能归根德道现届",
-      "sourceType": "parent-discussion",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2016年10月历史自述"
+      "label": "2024退学退款政策旧文件",
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/20240318_Withdrawals%20Cancellations%20and%20Refunds_Final.pdf",
+      "scope": "历史补充；冲突以当前2026-10政策及合约为准",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "幼教升小学活动介绍",
+      "url": "https://www.ycis-hk.com/en/article/school-news/139-transition-from-kindergarten-to-primary-school",
+      "scope": "衔接活动线索，不据此推定保证录取",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026年10月家长收费政策",
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/2026/Admissions%20Tuitions%20and%20Fees/YCIS-HK_Parent_School%20Fees%20and%20Payment%20Policies%20(Parents)_%2014%20Oct%202026.pdf",
+      "scope": "20%将军澳折扣、11期、债券转学部、退学完整历月",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局收费证明 566128",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566128.pdf",
+      "scope": "逐注册地址、全日学费及膳食分项；325147膳食7480与品牌表差77",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局收费证明 566110",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566110.pdf",
+      "scope": "逐注册地址、全日学费及膳食分项；325147膳食7480与品牌表差77",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局收费证明 567140",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/567140.pdf",
+      "scope": "逐注册地址、全日学费及膳食分项；325147膳食7480与品牌表差77",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局收费证明 325147",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325147.pdf",
+      "scope": "逐注册地址、全日学费及膳食分项；325147膳食7480与品牌表差77",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局收费证明 613517",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/613517.pdf",
+      "scope": "逐注册地址、全日学费及膳食分项；325147膳食7480与品牌表差77",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "校方仍连结的招生指南（文件名20221011）",
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/admissions_booklet-20221011.pdf",
+      "scope": "旧文件面谈形式参考，不作2027/28题目、时长或评分保证",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "校方仍连结的年龄比较表（20221011）",
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/grade-comparison-20221011.pdf",
+      "scope": "年龄与本地年级比较参考，不代替2027/28具体出生日期分班",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局2026-08-28家长电子通讯：2027小一资格",
+      "url": "https://www.edb.gov.hk/en/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html",
+      "scope": "2027小一：未入读任何小学及从未获派P1等条件；原FAQ链接现已替换放榜版本，资格引用本页",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "教育局收费证明213772",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "scope": "2026/9/1生效，R1halfday115800/full231600，R2 231600；半日现时能否选未知",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "当前申请及评估政策",
+      "url": "https://www.hkis.edu.hk/admissions/how-to-apply",
+      "scope": "2027/28期限、完整申请/选择性评估/年龄、R1R2发展动作行为英语、3月起结果、优先ABC与轻度需要资源限制",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.ims.edu.hk/en/admission/school-fees",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "url": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "label": "香港国际学校2026/27收费",
+      "scope": "Reception学费及年度资本费分两期，一次性新生入学费及留位款另按条款",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
     }
   ],
   "ycis-kt": [
@@ -1935,134 +1942,262 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "tutor": [
     {
-      "label": "家校会幼稚园概览2026/27：多多宝马山",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5758520001",
-      "scope": "2025年9月教师8、学位7、上午1:7.5／下午1:1.1；幼稚园注册低层地下6–10铺；2026/27 K班158730／11期；私立独立、不参加计划；不作PN或全校园统计",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资为2025年9月"
+      "label": "多多官网・地区校舍",
+      "url": "https://www.tutortime.com.hk/locations/",
+      "scope": "目前官网四校及地址，各校舍覆盖年级另看分校页",
+      "sourceType": "operator-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "家校会幼稚园概览2026/27：多多半山",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5931330001",
-      "scope": "2025年9月教师4、学位3、上午1:3.3；B铺；2026/27只列K1 158730／11期，与现行可读费证冲突；私立独立、不参加计划；不作PN或全校园统计",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资为2025年9月"
-    },
-    {
-      "label": "家校会幼稚园概览2026/27：多多九龙塘",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5425040001",
-      "scope": "多实街1号1楼；2025年9月教师7、学位6、上午1:5.6／下午1:1.4；K班上午166080／下午161760，12期；仅本篇品牌比较；私立独立、不参加计划；不作PN或全校园统计",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资为2025年9月"
-    },
-    {
-      "label": "家校会幼稚园概览2026/27：多多形点",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6057940001",
-      "scope": "YOHO I G011地下及夹层；2025年9月教师7、学位5、上午1:7.7／下午1:2.2；K班上午133760／下午120890，11期；私立独立、不参加计划；不作PN或全校园统计",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，师资为2025年9月"
-    },
-    {
-      "label": "教育局：多多宝马山现行可读收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/575852.pdf",
-      "scope": "K1至K3上午／下午158730，11期；不作PN及活动组收费",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，2026-09-01生效"
-    },
-    {
-      "label": "教育局：多多半山现行可读收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/593133.pdf",
-      "scope": "当前可读证书只列K1上午／下午151030，11期，生效2025-09-01；与KGP2026金额158730不符，未擅改成2026批准；不作PN及活动组收费",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2025/26，2025-09-01生效"
-    },
-    {
-      "label": "教育局：多多九龙塘现行可读收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542504.pdf",
-      "scope": "K1至K3上午166080／下午161760，12期；不作PN及活动组收费",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，2026-09-01生效"
-    },
-    {
-      "label": "教育局：多多形点现行可读收费证",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/605794.pdf",
-      "scope": "K1至K3上午133760／下午120890，11期；不作PN及活动组收费",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27，2026-09-01生效"
-    },
-    {
-      "label": "多多官网品牌及课程",
-      "url": "https://www.tutortime.com.hk/",
-      "scope": "2001年来港、四校区、现行英普50/50、年龄课程与家校观看服务；不独立证实全港唯一或母语级成效",
+      "label": "多多官网・九龍塘",
+      "url": "https://www.tutortime.com.hk/locations/dorset-crescent/",
+      "scope": "多实街1号、官网列由亲子班至K3",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多：宝马山校区",
+      "label": "多多官网・寶馬山",
       "url": "https://www.tutortime.com.hk/locations/braemar-hill/",
-      "scope": "全校园逾20000呎、9课室，校园范围大于KGP幼稚园注册部分；英普品牌定位",
+      "scope": "宝马上课、活动空间及校舍远程观察功能",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多：半山校区",
+      "label": "多多官网・半山",
       "url": "https://www.tutortime.com.hk/locations/caine-road/",
-      "scope": "坚道A／B铺校园、粤语课程、部分时间PN；年龄／K1后年级说明不一致，不承诺K1至K3全开",
+      "scope": "实际介绍写PlayLab至K1，粤语课及过渡班按校舍确认",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多：形点校区",
+      "label": "多多官网・形點",
       "url": "https://www.tutortime.com.hk/locations/yoho/",
-      "scope": "逾20000呎、双室内空间及不同年龄层分区；不把校区配置推广全集团",
+      "scope": "儿童厨房、分层上课及双语活动",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多2027/28新生申请",
-      "url": "https://www.tutortime.com.hk/admission/2027-2028-nursery-kindergarten-application-new-students/",
-      "scope": "30至60分钟一对一观察、2至5工作天、滚动按龄收生；90%为在读学生来源构成，不是PG升PN成功率",
+      "label": "多多官网・PN课程",
+      "url": "https://www.tutortime.com.hk/our-programs/nursery/",
+      "scope": "2–3岁、三小时、英普各1.5小时、不用家长在课室陪同、分离过渡及反馈",
       "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28"
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多FAQ",
+      "label": "多多官网・K1课程",
+      "url": "https://www.tutortime.com.hk/our-programs/kindergarten/k1/",
+      "scope": "3–4岁、早期读写、语言分配、小组和升学咨询；列四校",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・K2课程",
+      "url": "https://www.tutortime.com.hk/our-programs/kindergarten/k2/",
+      "scope": "4–5岁、记录比较及表达；半山不在开班校舍列表",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・K3课程",
+      "url": "https://www.tutortime.com.hk/our-programs/kindergarten/k3/",
+      "scope": "K3及校舍名单",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・幼稚園课程",
+      "url": "https://www.tutortime.com.hk/our-programs/kindergarten/",
+      "scope": "英语普通话浸润、情绪课程、值日及升小支持",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・官网FAQ",
       "url": "https://www.tutortime.com.hk/about-us/faq/",
-      "scope": "现有生优先、年龄及适应一般说明；包含旧防疫段落，不将全篇当现行政策；师资宣传不能盖过KGP统计",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
+      "scope": "一般品牌师生比例上限口径与课程页不同；PN滚动招生及小一",
+      "sourceType": "operator-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "多多Our Approach",
-      "url": "https://www.tutortime.com.hk/about-us/our-approach/",
-      "scope": "持续观察、小组、英普、Second Step及Emomo社交情感教学；学校理念不保证个体成效",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28"
-    },
-    {
-      "label": "多多升小统计及校区结果",
+      "label": "多多官网・升小结果",
       "url": "https://www.tutortime.com.hk/about-us/school-placement/",
-      "scope": "2024–2026品牌国际78／直私17.1／本地官立4.9%；宝马山半山合计92.1、九龙塘80多offer、形点43／43及首志愿分口径；均未列人数，不当个人概率",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2024–2026品牌统计，校区段未另署届别"
+      "scope": "2026去向类型78.0%、17.1%、4.9%，未披露分母，个别分校统计口径不相同",
+      "sourceType": "operator-official",
+      "academicYear": "2026及2024–2026页面范围",
+      "checkedOn": "2026-11-21"
     },
     {
-      "label": "教育局2027小一入学资料",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-      "scope": "官津资格、住址校网与私立／直资接受学位边界；幼稚园校区地址不赋校网",
+      "label": "多多官网・K2至K3升小练习",
+      "url": "https://www.tutortime.com.hk/userfiles/home_flash/p1interview.pdf",
+      "scope": "校方升小练习宣传原件，针对K2及K3，未列对口小学",
+      "sourceType": "school-official",
+      "academicYear": "未标学年",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・品牌招生",
+      "url": "https://www.tutortime.com.hk/admission/",
+      "scope": "当届及下学年入口、原校生办理、无空缺列候补",
+      "sourceType": "operator-official",
+      "academicYear": "2026/27与2027/28",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・2027/28新生",
+      "url": "https://www.tutortime.com.hk/admission/2027-2028-nursery-kindergarten-application-new-students/",
+      "scope": "已开、线上申请、教师一对一观察约30–60分钟、2–5个工作天通知、滚动及需适龄",
+      "sourceType": "operator-official",
+      "academicYear": "2027/28",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・2027/28在读生",
+      "url": "https://www.tutortime.com.hk/admission/2027-2028-nursery-kindergarten-application-existing-students/",
+      "scope": "适龄续读优先、免再面试和申请费、留位970元抵首月，适用范围按校舍",
+      "sourceType": "operator-official",
+      "academicYear": "2027/28",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・校方天气安排",
+      "url": "https://www.tutortime.com.hk/school-policy/",
+      "scope": "一般停课及校车政策，仍以当日学校和政府公告为准",
+      "sourceType": "operator-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "九龍塘《幼稚園及幼稚園暨幼兒中心概覽》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5425040001",
+      "scope": "学校类别、2026/27学费、报名注册费与历史师生情况",
+      "sourceType": "school-profile",
+      "academicYear": "2026/27与2025年9月",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "九龍塘教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542504.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
       "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28"
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "寶馬山《幼稚園及幼稚園暨幼兒中心概覽》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5758520001",
+      "scope": "学校类别、2026/27学费、报名注册费与历史师生情况",
+      "sourceType": "school-profile",
+      "academicYear": "2026/27与2025年9月",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "寶馬山教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/575852.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "半山《幼稚園及幼稚園暨幼兒中心概覽》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5931330001",
+      "scope": "学校类别、2026/27学费、报名注册费与历史师生情况",
+      "sourceType": "school-profile",
+      "academicYear": "2026/27与2025年9月",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "半山教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/593133.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "形點《幼稚園及幼稚園暨幼兒中心概覽》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6057940001",
+      "scope": "学校类别、2026/27学费、报名注册费与历史师生情况",
+      "sourceType": "school-profile",
+      "academicYear": "2026/27与2025年9月",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "形點教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/605794.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "社署幼稚園暨幼兒中心登记补充资料",
+      "url": "https://www.swd.gov.hk/storage/asset/section/644/tc/Child%20Care%20Centre%20Co-registered%20with%20Kindergarten%20%28as%20at%20April%202026%29.pdf",
+      "scope": "幼儿中心PN和幼稚园K1收费为不同口径；历史班制不能当当前报价",
+      "sourceType": "government",
+      "academicYear": "2026-04",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局小一入学统筹",
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "scope": "官津小一自行和统一派位，按当届资格及时间",
+      "sourceType": "government",
+      "academicYear": "2027/28说明",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.victoria.edu.hk/tution/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "校内衔接路线",
+      "url": "https://www.victoria.edu.hk/student-roadmap/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA收费",
+      "url": "https://www.vsa.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://join-us.esf.edu.hk/school-fees/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027/28关联学校详则",
+      "url": "https://join-us.esf.edu.hk/earlyyearsnewapproach/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多2026升小统计中文版",
+      "url": "https://www.tutortime.com.hk/sc/about-us/school-placement/",
+      "scope": "2026图表三个比例为78.0%、17.1%、4.9%；第三类中文版为本地小学，英文版为Local and Government。",
+      "sourceType": "operator-official",
+      "checkedOn": "2026-11-22"
     }
   ],
   "tutor-klt": [
@@ -7933,319 +8068,228 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "victoria": [
-  {
-    "label": "VEO现行八校区目录",
-    "url": "https://www.victoria.edu.hk/campuses/",
-    "scope": "核对VEO八校区，兴发街学校不在此目录内；一个物理校区可有不同注册实体。",
-    "sourceType": "school-official",
-    "academicYear": "现行八校区目录",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO 2026/27收费表",
-    "url": "https://www.victoria.edu.hk/tution/",
-    "scope": "八校区逐级半日学费；PN/K1为11期、K2/K3为10期。PN按官网报价；幼稚园三年合计只属同年费率静态情景。",
-    "sourceType": "school-official",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO当届班表",
-    "url": "https://www.victoria.edu.hk/programme-class-schedule/",
-    "scope": "核对当届实际公开班表与时段；不同于教育局所有核准收费班别，不将核准全日项目写成现正招生。",
-    "sourceType": "school-official",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO申请程序",
-    "url": "https://www.victoria.edu.hk/application-procedure/",
-    "scope": "K1常规已截止、后续申请2027年1月起处理；PN仍开放。核生日分校差异、六志愿、申请费及第二轮豁免。",
-    "sourceType": "school-official",
-    "academicYear": "2027/28；兼列2026/27滚动申请",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO年级路线",
-    "url": "https://www.victoria.edu.hk/student-roadmap/",
-    "scope": "现读PN自动升同校区K1、K2家庭学习及K3准备；不推成跨校区、指定班别或小学保证。",
-    "sourceType": "school-official",
-    "academicYear": "现行年级路线",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA招生政策",
-    "url": "https://www.vsa.edu.hk/admissions/how-to-apply",
-    "scope": "Y1优先仍须评估；Y1–2至少一种语言有沟通强项；70%为永久居民学位要求。新转K3待空缺，与逾期规则受理衔接须确认。",
-    "sourceType": "school-official",
-    "academicYear": "现行网页；政策PDF版本08/2025",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局中康收费证",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/569828.pdf",
-    "scope": "核对中康K1–K3核准收费及K3英普项目；核准收费不证明当届实际开班或空缺。",
-    "sourceType": "government",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO PYP",
-    "url": "https://www.victoria.edu.hk/nursery-kindergarten/ib-primary-years-programme-k1-k3/",
-    "scope": "核对PYP适用K1–K3；课程授权不自动覆盖PN或每个新注册实体。",
-    "sourceType": "school-official",
-    "academicYear": "现行K1–K3课程说明",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "语文读写",
-    "url": "https://www.victoria.edu.hk/nursery-kindergarten/language-literacy-programme/",
-    "scope": "核对生活化听说读写、阅读讨论及分享；未有逐班英语、普通话和粤语课时比例，不填固定百分比。",
-    "sourceType": "school-official",
-    "academicYear": "现行网页",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "创客课程",
-    "url": "https://www.victoria.edu.hk/nursery-kindergarten/maker-centered-learning/",
-    "scope": "校方创客及STEAM课程设计；与大学历史案例分开，不能推断全部课堂当前实施及个体成效。",
-    "sourceType": "school-official",
-    "academicYear": "现行网页",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "Project Zero 2019课堂案例",
-    "url": "https://pz.harvard.edu/resources/developing-perspective-taking-through-maker-centered-learning-sneak-peek-early-childhood",
-    "scope": "校方创客及STEAM课程设计；与大学历史案例分开，不能推断全部课堂当前实施及个体成效。",
-    "sourceType": "university-official",
-    "academicYear": "2019-11-23；案例2018/19",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "2023年课程专访",
-    "url": "https://www.champimom.com/posts/%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E6%95%99%E8%82%B2%E6%A9%9F%E6%A7%8BPN%E8%87%B3K3%E5%9F%B9%E9%A4%8A%E8%AE%80%E5%AF%AB%E8%83%BD%E5%8A%9B",
-    "scope": "学校课程说明并附招生提示；PN口语及动作、K1字形音义与拼读、K2/K3读写工作坊和写作题材。非独立效果测试，不代表当前各班统一达标。",
-    "sourceType": "media-report",
-    "academicYear": "2023-11-10课程专访",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "君汇港概览",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5747080001",
-    "scope": "按对应学校编号及楼层核对师资、AM/PM比例及明确设施；比例包括2–3岁班，不代表实际班额，亦非集团平均。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27概览；师资2025年9月",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "海之恋概览",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6198500001",
-    "scope": "按对应学校编号及楼层核对师资、AM/PM比例及明确设施；比例包括2–3岁班，不代表实际班额，亦非集团平均。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27概览；师资2025年9月",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "海峰园2楼概览",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5669340001",
-    "scope": "按对应学校编号及楼层核对师资、AM/PM比例及明确设施；比例包括2–3岁班，不代表实际班额，亦非集团平均。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27概览；师资2025年9月",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "IB何文田",
-    "url": "https://www.ibo.org/school/002865/",
-    "scope": "核对何文田2010-05-13、海之恋2024-12-20的PYP授权；不将授权年份当创校年份或PN认证。",
-    "sourceType": "exam-authority",
-    "academicYear": "IB名录现行记录",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "IB海之恋",
-    "url": "https://www.ibo.org/school/063055/",
-    "scope": "核对何文田2010-05-13、海之恋2024-12-20的PYP授权；不将授权年份当创校年份或PN认证。",
-    "sourceType": "exam-authority",
-    "academicYear": "IB名录现行记录",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO四届升小offer",
-    "url": "https://www.victoria.edu.hk/school-placement/",
-    "scope": "四届完成K3学生获各小学offer人数，VSA692/苏浙76/圣士提反附小69；缺总分母、逐校区与最终入读数。",
-    "sourceType": "school-official",
-    "academicYear": "2022/23–2025/26；校方更新2026-09-04",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA当前招生日期",
-    "url": "https://www.vsa.edu.hk/admissions/how-to-apply/key-dates",
-    "scope": "2027/28常规Closed；2028/29申请截止2027-02-16，首轮2027年3月、二轮4月、结果5月24–28。",
-    "sourceType": "school-official",
-    "academicYear": "2027/28状态及2028/29 Y1",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA年龄条件",
-    "url": "https://www.vsa.edu.hk/admissions/how-to-apply/age-requirements",
-    "scope": "最低为入学年8月5岁8个月；未取得完整出生日期上下界，临界生日由招生处确认。",
-    "sourceType": "school-official",
-    "academicYear": "现行Y1年龄条件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "2028/29致K2家长通告",
-    "url": "https://drive.google.com/file/d/1_E08-yPZQzh9UpovSea7e4VflB1OxNGl/view",
-    "scope": "原始通告致K2家长，核对2026/27 K2至2028/29 Y1及各申请日期。",
-    "sourceType": "school-official",
-    "academicYear": "2026-08-31通告；2028/29 Y1",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO升小支援",
-    "url": "https://www.victoria.edu.hk/primary-transition/",
-    "scope": "列路线、申请及portfolio、面试、讲座与活动册等服务范围，未公开逐校区次数或独立成效。",
-    "sourceType": "school-official",
-    "academicYear": "现行K2/K3升小支援",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "兴发街2024/25入读去向",
-    "url": "https://www.cbvictoria.edu.hk/en/school_placement/",
-    "scope": "兴发街独立学校122名毕业生入读去向：VSA60、圣士提反12、蔡继有4；77%私立/直资包含VSA。非报考录取率。",
-    "sourceType": "school-official",
-    "academicYear": "2024/25",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VEO招生日期",
-    "url": "https://www.victoria.edu.hk/key-dates/",
-    "scope": "K1/PN申请、面见与结果日期及K2–K3申请入口；与程序同属校方内部一致性核对。",
-    "sourceType": "school-official",
-    "academicYear": "2027/28 VEO招生",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "2026：IMS与VEO本人比较",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3886382",
-    "scope": "自述读过IMS/VEO用家，谈中文、VSA/通勤、正式沟通及K2/K3任务；校区未明，匿名未核，不能推算补习率。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2026年1月讨论",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "2025：中康AM与灵粮堂PM",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3884900",
-    "scope": "北角十月细B准家长比较中康AM及灵粮堂PM，属申请取舍；另一匿名课程批评无可核作品，不当全品牌事实。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2025年6–7月讨论",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "2023–2024：本地小学衔接",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3878019",
-    "scope": "自述孩子小二的毕业家庭，既珍惜学习体验又担心中文数学衔接；分校未明，无标准化成绩。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2023–2024年讨论",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA 2026/27费用",
-    "url": "https://www.vsa.edu.hk/admissions/school-fees",
-    "scope": "Y1–Y5每年191700，10期；五年静态958500。非债券新生发展金60000另按退款政策；不算强制购买债券。",
-    "sourceType": "school-official",
-    "academicYear": "2026/27",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA可退发展金政策",
-    "url": "https://www.vsa.edu.hk/fs/resource-manager/view/ff837c84-1cf1-4125-aba7-6ba10a0137c2",
-    "scope": "可退发展金60000，首学年首学期后退30000，余款按毕业或合规退学退；提前放弃另有扣款，按签署协议。",
-    "sourceType": "school-official",
-    "academicYear": "现行网页所连政策版本2020-01-22",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "VSA Y1发展金协议",
-    "url": "https://www.vsa.edu.hk/fs/resource-manager/view/7d4632fe-c454-4cbd-b28d-4a9cc28acdaa",
-    "scope": "核对接受offer时付款、退款及通知条件；具体年份和条款以家庭正式协议为准。",
-    "sourceType": "school-official",
-    "academicYear": "现行Y1发展金协议",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：宝翠园（542164）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542164.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：君汇港（574708）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/574708.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：海峰园2楼（566934）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566934.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：海峰园1楼（566942）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566942.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。本证未列K2，不借另一实体证补作此证数据。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：海峰园南峰阁（629758）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/629758.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：何文田地下（618039）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/618039.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：下康（325481）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325481.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：海之恋（619850）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/619850.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  },
-  {
-    "label": "教育局收费证：海怡（216194）",
-    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216194.pdf",
-    "scope": "核对该注册实体2026/27证中所列半日年费，与VEO报价相符；核准项目不等于当前招生，Nursery为K1而非PN。",
-    "sourceType": "government",
-    "academicYear": "2026/27；各证生效日见原件",
-    "checkedOn": "2026-11-14"
-  }
-],
+    {
+      "label": "八校区",
+      "url": "https://www.victoria.edu.hk/campuses/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "招生程序",
+      "url": "https://www.victoria.edu.hk/application-procedure/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "招生时间表",
+      "url": "https://www.victoria.edu.hk/key-dates/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.victoria.edu.hk/tution/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "班制时间",
+      "url": "https://www.victoria.edu.hk/programme-class-schedule/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "校内衔接路线",
+      "url": "https://www.victoria.edu.hk/student-roadmap/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "小学课程／升小支持",
+      "url": "https://www.victoria.edu.hk/primary-transition/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "升小录取统计",
+      "url": "https://www.victoria.edu.hk/school-placement/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "语言与读写",
+      "url": "https://www.victoria.edu.hk/nursery-kindergarten/language-literacy-programme/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "PYP课程",
+      "url": "https://www.victoria.edu.hk/nursery-kindergarten/ib-primary-years-programme-k1-k3/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "制作学习",
+      "url": "https://www.victoria.edu.hk/nursery-kindergarten/maker-centered-learning/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA招生政策",
+      "url": "https://www.vsa.edu.hk/admissions/how-to-apply",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA申请时点",
+      "url": "https://www.vsa.edu.hk/admissions/how-to-apply/key-dates",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA收费",
+      "url": "https://www.vsa.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局中康怡收费证",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/569828.pdf",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "君汇港官方概览",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5747080001",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "海之恋官方概览",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6198500001",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "海峰园注册单位概览",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5669340001",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "哈佛Project Zero历史案例",
+      "url": "https://pz.harvard.edu/resources/developing-perspective-taking-through-maker-centered-learning-sneak-peek-early-childhood",
+      "scope": "历史教学案例，仅2018/19。",
+      "sourceType": "university-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA年龄要求",
+      "url": "https://www.vsa.edu.hk/admissions/how-to-apply/age-requirements",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA发展金合同样本",
+      "url": "https://www.vsa.edu.hk/fs/resource-manager/view/7d4632fe-c454-4cbd-b28d-4a9cc28acdaa",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA发展金政策",
+      "url": "https://www.vsa.edu.hk/fs/resource-manager/view/ff837c84-1cf1-4125-aba7-6ba10a0137c2",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "CB Victoria独立官网",
+      "url": "https://www.cbvictoria.edu.hk/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027/28关联学校详则",
+      "url": "https://join-us.esf.edu.hk/earlyyearsnewapproach/",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://join-us.esf.edu.hk/school-fees/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "九龍塘教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542504.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "形點教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/605794.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・半山",
+      "url": "https://www.tutortime.com.hk/locations/caine-road/",
+      "scope": "实际介绍写PlayLab至K1，粤语课及过渡班按校舍确认",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・升小结果",
+      "url": "https://www.tutortime.com.hk/about-us/school-placement/",
+      "scope": "2026去向类型78.0%、17.1%、4.9%，未披露分母，个别分校统计口径不相同",
+      "sourceType": "operator-official",
+      "academicYear": "2026及2024–2026页面范围",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局小一入学统筹",
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "scope": "说明官津小学申请为独立程序，资格及时间以当届教育局公布为准。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-22"
+    }
+  ],
   "canaan-klt": [
   {
     "label": "教育局：迦南九龙塘收费证明书",
@@ -18111,6 +18155,1026 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "academicYear": "2024/2026"
     }
   ],
+
+  "esf-kindergartens": [
+    {
+      "label": "当届招生入口",
+      "url": "https://join-us.esf.edu.hk/admissions-kindergarten/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "申请与Play Visit",
+      "url": "https://join-us.esf.edu.hk/kindergarten-admissions-process/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "网上申请文件",
+      "url": "https://join-us.esf.edu.hk/kindergarten-online-application/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "旧通用衔接规则",
+      "url": "https://join-us.esf.edu.hk/transitions-and-transfers/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://join-us.esf.edu.hk/school-fees/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方常见问题",
+      "url": "https://join-us.esf.edu.hk/admissions-faq/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "幼稚园课程",
+      "url": "https://join-us.esf.edu.hk/kindergarten/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "西九龙及Abacus过渡",
+      "url": "https://join-us.esf.edu.hk/esf-to-open-new-kindergarten-in-west-kowloon/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "鲗鱼涌新幼稚园公告",
+      "url": "https://join-us.esf.edu.hk/esf-to-open-new-kindergarten-in-kornhill/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Hillside实际课堂",
+      "url": "https://hillside.esf.edu.hk/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-attributed-social",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "机构介绍",
+      "url": "https://www.esf.edu.hk/about-esf/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "新关联学校公告",
+      "url": "https://join-us.esf.edu.hk/news-esf-to-bring-kindergartens-into-associated-school-model/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027/28关联学校详则",
+      "url": "https://join-us.esf.edu.hk/earlyyearsnewapproach/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA招生政策",
+      "url": "https://www.vsa.edu.hk/admissions/how-to-apply",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "小学课程／升小支持",
+      "url": "https://www.victoria.edu.hk/primary-transition/",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.victoria.edu.hk/tution/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "校内衔接路线",
+      "url": "https://www.victoria.edu.hk/student-roadmap/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA收费",
+      "url": "https://www.vsa.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "九龍塘教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542504.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "形點教育局收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/605794.pdf",
+      "scope": "现行ED314按幼稚园级别及班别列总额和期数",
+      "sourceType": "government",
+      "academicYear": "2026-09-01生效",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・半山",
+      "url": "https://www.tutortime.com.hk/locations/caine-road/",
+      "scope": "实际介绍写PlayLab至K1，粤语课及过渡班按校舍确认",
+      "sourceType": "school-official",
+      "academicYear": "现行",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "多多官网・升小结果",
+      "url": "https://www.tutortime.com.hk/about-us/school-placement/",
+      "scope": "2026去向类型78.0%、17.1%、4.9%，未披露分母，个别分校统计口径不相同",
+      "sourceType": "operator-official",
+      "academicYear": "2026及2024–2026页面范围",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Hillside官方一日流程",
+      "url": "https://hillside.esf.edu.hk/en/outstanding_experiences/daily_life/",
+      "scope": "Hillside小组探究、Community Play与K1及K2混龄环节，示例不代表英基全体校舍",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "Hillside官方K1艺术探究记录",
+      "url": "https://hillside.esf.edu.hk/en/",
+      "scope": "Hillside校园主页内2026年6月13日K1共同创作记录；不代表其他校舍",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2025/26"
+    }
+  ],
+  "cis-reception": [
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方常见问题",
+      "url": "https://www.cis.edu.hk/admissions/admissions-faq",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "小学课程／升小支持",
+      "url": "https://www.cis.edu.hk/academics/primary",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.cis.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "学校历史与管治",
+      "url": "https://www.cis.edu.hk/about-us/history-governance",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "小学学习支持",
+      "url": "https://www.cis.edu.hk/academics/primary/student-support",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "小学学科课程",
+      "url": "https://www.cis.edu.hk/academics/primary/primary-programme",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Year 1–6独立申请程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/primary",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026/27官方学费图",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1782266092/chineseis/enu1mtfoiivduffdetyi/schoolfee.png",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "年度杂费官方图",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1782200455/chineseis/gfwa5ovujintguwtaaxh/Screenshot2026-06-23at34033PM.png",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "入学语言与身份要求",
+      "url": "https://www.cis.edu.hk/admissions/entry-requirements",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027/28关联学校详则",
+      "url": "https://join-us.esf.edu.hk/earlyyearsnewapproach/",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA招生政策",
+      "url": "https://www.vsa.edu.hk/admissions/how-to-apply",
+      "scope": "对比校官方事实。正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明213772",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "scope": "2026/9/1生效，R1halfday115800/full231600，R2 231600；半日现时能否选未知",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "当前申请及评估政策",
+      "url": "https://www.hkis.edu.hk/admissions/how-to-apply",
+      "scope": "2027/28期限、完整申请/选择性评估/年龄、R1R2发展动作行为英语、3月起结果、优先ABC与轻度需要资源限制",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明216003",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216003.pdf",
+      "scope": "PY1 LowerKG下午/PY2 UpperKG上午，各26525×4=106100；现批准费，不代表未来冻结",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "官方费用及退出条款",
+      "url": "https://www.singapore.edu.hk/finance-matters/",
+      "scope": "2026/27 PY106100四期；强制债券、入学费、资本费仍标2025/26；90日不含暑假、赎回6个月；津贴不套PY",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方年级出生年表",
+      "url": "https://www.singapore.edu.hk/admissions/",
+      "scope": "2027/28 PY1生于2023/PY2生于2022；2028/29分别2024/2023；校车或公共交通及14年路径",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "url": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "label": "香港国际学校2026/27收费",
+      "scope": "Reception学费及年度资本费分两期，一次性新生入学费及留位款另按条款",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "汉基Reception主班及晨间班级活动",
+      "url": "https://www.cis.edu.hk/student-life/homerooms-advisory",
+      "scope": "校方主班配置说明及Classroom Community Time，没有逐班点名册或具体年度",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "汉基教学语言及小学阶段说明",
+      "url": "https://www.cis.edu.hk/academics/overview",
+      "scope": "小学层面的两语用时整体说明、校本课程及中学分段",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "sishk-preparatory-years": [
+    {
+      "label": "教育局2026/27幼稚园概览",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2160030002",
+      "scope": "2160030002注册、非牟利男女、不参加计划；PY与K2/K3行政栏对照，2025/9人数不作当届学额",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "官方年级出生年表",
+      "url": "https://www.singapore.edu.hk/admissions/",
+      "scope": "2027/28 PY1生于2023/PY2生于2022；2028/29分别2024/2023；校车或公共交通及14年路径",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "PY班制与教学语言",
+      "url": "https://www.singapore.edu.hk/preparatory-years-2/",
+      "scope": "PY1 12–15/PY2 8:20–12:20，每班22/教师助教比约1:11；数学英语、普通话简体；PY2 MindUP及同校衔接",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "PY具体课程说明",
+      "url": "https://www.singapore.edu.hk/py_prospectus/",
+      "scope": "游戏探究、双语读写、PY1下学期阅读、数学四范畴及建构/跨文化实例；无标学年，不作每周时数",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "PY当届及后续招生",
+      "url": "https://www.singapore.edu.hk/preparatory-years-admissions/",
+      "scope": "两届期限、逾期限制、材料、2800、英普双语评估主语言选择、可能视频/面见、通常11月中至12月初",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28及2028/29"
+    },
+    {
+      "label": "官方费用及退出条款",
+      "url": "https://www.singapore.edu.hk/finance-matters/",
+      "scope": "2026/27 PY106100四期；强制债券、入学费、资本费仍标2025/26；90日不含暑假、赎回6个月；津贴不套PY",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明216003",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216003.pdf",
+      "scope": "PY1 LowerKG下午/PY2 UpperKG上午，各26525×4=106100；现批准费，不代表未来冻结",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "同校小学外部申请范围",
+      "url": "https://www.singapore.edu.hk/primary-admissions/",
+      "scope": "P1–6外部申请有位限制，英语普通话中文数学笔试为小学，不套PY",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "弘立幼稚园课程比较",
+      "url": "https://preschool.isf.edu.hk/en/program/",
+      "scope": "70%普语繁体30%英语及半日/延展时长，仅比较课程特征",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "HKIS DLI官方比较",
+      "url": "https://www.hkis.edu.hk/student-learning/dual-language-immersion",
+      "scope": "主班约50/50、简体、R1抽签及截至G5；非SISHK招生规则",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "HKIS Reception入门年龄",
+      "url": "https://www.hkis.edu.hk/admissions/how-to-apply",
+      "scope": "比较R1于入学年8/31前满4岁，不套用SISHK出生年",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.cis.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026/27官方学费图",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1782266092/chineseis/enu1mtfoiivduffdetyi/schoolfee.png",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明213772",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "scope": "2026/9/1生效，R1halfday115800/full231600，R2 231600；半日现时能否选未知",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "url": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "label": "香港国际学校2026/27收费",
+      "scope": "Reception学费及年度资本费分两期，一次性新生入学费及留位款另按条款",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "isf-preschool": [
+    {
+      "label": "教育局2026/27幼稚园概览",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6006010002",
+      "scope": "6006010002、非牟利男女、不参加计划、非本地课程；2025/9师生数据不作当前班额",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "官方课程与时段",
+      "url": "https://preschool.isf.edu.hk/en/program/",
+      "scope": "70%普语繁体30%英语、六领域/数周探究/诊断形成评估及portfolio报告家长会；9–12/13:15–16:15/9–15:15",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027/28招生及2026/27费用",
+      "url": "https://preschool.isf.edu.hk/en/admissions/",
+      "scope": "K1截止9/30、K2 11/30、出生区间；EOI按位；半日159665延展319330、11期、资本费及留位定金、1000",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明600601",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/600601.pdf",
+      "scope": "2026/8/12生效，半日各级14515×11=159665；未独立列延展319330，不作互证",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "2026年官方概览",
+      "url": "https://preschool.isf.edu.hk/wp-content/uploads/2026/08/ISF_Pre-School_Overview.pdf",
+      "scope": "2026/08发布的课程及设施概览；平台花园/烹饪/创客、延展探索、午餐与校车覆盖；web可读PDF，直连403",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "书院招生政策：非保证升读",
+      "url": "https://academy.isf.edu.hk/index.php/welcome-from-dean-of-admissions/admissions-policy/",
+      "scope": "书院不保证幼稚园/债券/兄弟姐妹获录；Foundation无语言先决要求，非幼稚园当届评核规则",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "书院2027/28申请时间",
+      "url": "https://academy.isf.edu.hk/index.php/welcome-from-dean-of-admissions/admissions-policy/admissions-timeline/",
+      "scope": "幼稚园学生属于FY relationship applicants，2026/8/31截止，非自动升入；新入幼稚园者按未来届别重核",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "SISHK官方PY课程比较",
+      "url": "https://www.singapore.edu.hk/preparatory-years-2/",
+      "scope": "数学英语、普语简体、PY1下午PY2上午，比较条件不排名",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "HKIS DLI课程比较",
+      "url": "https://www.hkis.edu.hk/student-learning/dual-language-immersion",
+      "scope": "主班50/50英中、简体、抽签，非弘立规则",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.ims.edu.hk/en/admission/school-fees",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.victoria.edu.hk/tution/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "校内衔接路线",
+      "url": "https://www.victoria.edu.hk/student-roadmap/",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "VSA收费",
+      "url": "https://www.vsa.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "弘立书院2026/27学费",
+      "url": "https://academy.isf.edu.hk/index.php/welcome-from-dean-of-admissions/fees-tuition/?lang=zh",
+      "scope": "Foundation Year至Grade 5年度学费及期数，只作同学年后续学段预算参照；不套用于幼稚园或未来学年",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "弘立《2024–2029年策略规划》中文版",
+      "url": "https://academy.isf.edu.hk/wp-content/uploads/2024-29-%E7%AD%96%E7%95%A5%E8%A6%8F%E5%8A%83.pdf",
+      "scope": "附录七第51页写约95%的幼稚园毕业生获弘立书院录取。未列逐届原始人数、统计期间或注册比例。2024年330人为幼稚园两个年级的在读规模。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "弘立《2024–2029年策略规划》英文版",
+      "url": "https://academy.isf.edu.hk/wp-content/uploads/Strategic-Plan-2024-29.pdf",
+      "scope": "附录七第51页使用 accepted to study，与中文版获录口径一致。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "弘立总校长2024/25开学寄语",
+      "url": "https://academy.isf.edu.hk/index.php/messages/imagination-and-innovation/?lang=zh",
+      "scope": "书院小一预备班将迎来200名新生，大部分来自弘立幼稚园；未列幼稚园来源确数。",
+      "sourceType": "school-official",
+      "academicYear": "2024/25",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "hkis-reception": [
+    {
+      "label": "当前申请及评估政策",
+      "url": "https://www.hkis.edu.hk/admissions/how-to-apply",
+      "scope": "2027/28期限、完整申请/选择性评估/年龄、R1R2发展动作行为英语、3月起结果、优先ABC与轻度需要资源限制",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "当前招生状态",
+      "url": "https://www.hkis.edu.hk/admissions/welcome-to-admissions",
+      "scope": "2027/28小学已关闭，仅海外个案可能；不当全年无限收表",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Lower Primary日常与课程",
+      "url": "https://www.hkis.edu.hk/student-learning/lower-primary",
+      "scope": "游戏学习、轮流协作、主班及专科、7:50–13:50 R1R2、强制校车及浅水湾",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "双语沉浸及抽签规则",
+      "url": "https://www.hkis.edu.hk/student-learning/dual-language-immersion",
+      "scope": "主班约50/50按日轮换、专科英文、简体、R1无中文前置要求、抽签/拒绝回waitpool、截至G5、无LowerPrimary功课要求",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026/27费用与定金退款",
+      "url": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "scope": "全年231600、24500资本、2000报名、15000新生；可选债券3m/5m不保证、定金时间及退款边界",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局收费证明213772",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "scope": "2026/9/1生效，R1halfday115800/full231600，R2 231600；半日现时能否选未知",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "2026年11月20日材料清单",
+      "url": "https://www.hkis.edu.hk/userfiles/hkismvc/documents/Admission/HKIS%20Admission%20Supporting%20Documents_2026_11_20.pdf",
+      "scope": "R1–G2前学年全年/当学年首学期成绩、保密教师推荐、Billing；无中学问卷/数学推荐套用",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "新生定金政策原件2026/27",
+      "url": "https://www.hkis.edu.hk/userfiles/hkismvc/Finance/New%20Students%20Reservation%20Deposit%20Payment%20and%20Refund%20Policy%202026-27.pdf",
+      "scope": "定金抵当年学费资本入学费；应书面通知招生和财务，10日或开学取较早，非一般任意退学退款",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "官方家长FAQ",
+      "url": "https://www.hkis.edu.hk/admissions/faq",
+      "scope": "普通话R1–G5必修、信仰多元、成绩与班额等边界；R1–G8基本用品含学费",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "弘立普通话比例比较",
+      "url": "https://preschool.isf.edu.hk/en/program/",
+      "scope": "70%普语繁体/30英语，三小时及延展；非HKIS评估条件",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "SISHK PY班制比较",
+      "url": "https://www.singapore.edu.hk/preparatory-years-2/",
+      "scope": "数学英语及普通话简体，PY1下午PY2上午，非HKIS程序",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "SISHK官方债券与费用",
+      "url": "https://www.singapore.edu.hk/finance-matters/",
+      "scope": "比较强制债券与资本费结构，不套HKIS费用",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "弘立幼稚园年龄及资本费",
+      "url": "https://preschool.isf.edu.hk/en/admissions/",
+      "scope": "比较K1/K2年龄及年度资本/Capital Note，非HKIS规则",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.cis.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026/27官方学费图",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1782266092/chineseis/enu1mtfoiivduffdetyi/schoolfee.png",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.harrowhongkong.hk/his/admissions/fees/",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局注册590800收费证明",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/590800.pdf",
+      "scope": "Nursery/Reception学费182493及膳食2748+2061x2，不计寄宿",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "资本年费、资本证书及优先",
+      "url": "https://www.harrowhongkong.hk/his/admissions/capital-levy-certificates-and-debentures/",
+      "scope": "60000年度费不退；旧债券已售罄，优先不保证",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "url": "https://www.hkis.edu.hk/userfiles/hkismvc/Finance/Existing%20Student%20Reservation%20Deposit%20Payment%20and%20Refund%20Policy%202026-27.pdf",
+      "label": "香港国际2026/27在校生留位及退款政策",
+      "scope": "适用于现有学生；全额付费留位，抵年度学费及资本费；按学期退款期限，并无单独刊载R2升G1人数或DLI保证",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "HKIS低小手册Reception数学大纲",
+      "url": "https://lphandbook.hkis.edu.hk/reception-overviews",
+      "scope": "R1一一对应点数及数量守恒、R2加减概念及11–19位值为教学内容",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "HKIS低小手册学习反馈",
+      "url": "https://lphandbook.hkis.edu.hk/reporting-on-student-learning",
+      "scope": "R1至G2报告发放月份、家长会及下学期由学生带领的活动式家长会",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "HKIS校刊低小活动实录",
+      "url": "https://pages.hkis.edu.hk/collections/dragontales-spring-2026/primary-highlights-2026",
+      "scope": "2026春季校刊提到R2中环行走活动；属校方纪录，仅作当季R2实例",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2025/26"
+    },
+    {
+      "label": "HKIS浅水湾校园联络资料",
+      "url": "https://www.hkis.edu.hk/contact",
+      "scope": "官方联络页所列Lower and Upper Primary地址为23 South Bay Close",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "harrow-early-years": [
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.harrowhongkong.hk/his/admissions/fees/",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "2027/28等三个学年年龄表",
+      "url": "https://www.harrowhongkong.hk/his/admissions/age-guidelines/",
+      "scope": "摘2027/28对应出生日期，不抄2029/30首表",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "正式申请流程",
+      "url": "https://www.harrowhongkong.hk/his/admissions/admissions-process/",
+      "scope": "证件、报告、申请费和海外幼教不可套线上测评",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2027年8月入学截止与逾期原则",
+      "url": "https://www.harrowhongkong.hk/his/admissions/application-timeline/",
+      "scope": "10-10-2026已过；海外无香港学位逾期按空位",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "Gold Coast现行Little Lions课程",
+      "url": "https://www.harrowhongkong.hk/his/academic/harrow-little-lions/curriculum/",
+      "scope": "3–5岁K1/K2、自家课程映照EYFS，五学科十领域",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Gold Coast幼教一天",
+      "url": "https://www.harrowhongkong.hk/his/academic/harrow-little-lions/school-day/",
+      "scope": "8–14时，中文每周2x30、游泳体育音乐与午餐",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "分年级评估格式",
+      "url": "https://www.harrowhongkong.hk/his/admissions/assessments/",
+      "scope": "Nursery/Reception45分钟游戏面谈，区别Y1–2",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "接受学位及留位款",
+      "url": "https://www.harrowhongkong.hk/his/admissions/offer-and-acceptance/",
+      "scope": "10%不可退抵首学期、候补、期中比例计费",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "资本年费、资本证书及优先",
+      "url": "https://www.harrowhongkong.hk/his/admissions/capital-levy-certificates-and-debentures/",
+      "scope": "60000年度费不退；旧债券已售罄，优先不保证",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局注册590800收费证明",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/590800.pdf",
+      "scope": "Nursery/Reception学费182493及膳食2748+2061x2，不计寄宿",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "教育局2026-08-28家长电子通讯：2027小一资格",
+      "url": "https://www.edb.gov.hk/en/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html",
+      "scope": "2027小一：未入读任何小学及从未获派P1等条件；原FAQ链接现已替换放榜版本，资格引用本页",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "教育局收费证明213772",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "scope": "2026/9/1生效，R1halfday115800/full231600，R2 231600；半日现时能否选未知",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "当前申请及评估政策",
+      "url": "https://www.hkis.edu.hk/admissions/how-to-apply",
+      "scope": "2027/28期限、完整申请/选择性评估/年龄、R1R2发展动作行为英语、3月起结果、优先ABC与轻度需要资源限制",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "官方收费",
+      "url": "https://www.cis.edu.hk/admissions/school-fees",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "2026/27官方学费图",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1782266092/chineseis/enu1mtfoiivduffdetyi/schoolfee.png",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Reception招生程序",
+      "url": "https://www.cis.edu.hk/admissions/admissions-process/reception",
+      "scope": "正文相应课程、招生、升学或收费事实；以所列学年和届别为限。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "url": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "label": "香港国际学校2026/27收费",
+      "scope": "Reception学费及年度资本费分两期，一次性新生入学费及留位款另按条款",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/hll/the-school/faqs/",
+      "label": "九龍 Little Lions 官方常见问题",
+      "scope": "九龙独立幼稚园学生Year 1有优先，不能用于证明屯门本校Reception内部升班条件",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "屯门强制校车及车辆许可",
+      "url": "https://www.harrowhongkong.hk/his/admissions/bus-service/",
+      "scope": "屯门校车原则强制；无校车路线的Nursery或Reception学生及有医疗等特殊情况者可申请有限车证",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "屯门幼教学习环境",
+      "url": "https://www.harrowhongkong.hk/his/academic/harrow-little-lions/learning-environment/",
+      "scope": "课室、户外建构与活动空间及早期编程资源，不用于推断每周具体使用次数",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "屯门哈罗校方常见问题",
+      "url": "https://www.harrowhongkong.hk/his/theschool/faqs/",
+      "scope": "屯门Nursery及Reception为Early Years，课程及年龄与启德Little Lions的招生关系分开核对。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ],
+  "ims-kindergarten": [
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.ims.edu.hk/en/admission/school-fees",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "Casa dei Bambini课程",
+      "url": "https://www.ims.edu.hk/en/programmes/casa-dei-bambini",
+      "scope": "3–6岁三年目标、混龄材料及报告家长会",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "主招生流程",
+      "url": "https://www.ims.edu.hk/en/admission",
+      "scope": "按年龄评估、录取因素及10工作天接受",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "招生FAQ动态原始资料",
+      "url": "https://www.ims.edu.hk/en/admission/faqs",
+      "scope": "滚动招生、签证、优先、2–3周结果、7工作天与各校舍作息",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "课程总览",
+      "url": "https://www.ims.edu.hk/en/programmes",
+      "scope": "各年龄段及后续小学学段分开",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "普通话沉浸与共同教学",
+      "url": "https://www.ims.edu.hk/en/programmes/immersive-chinese-learning",
+      "scope": "每班英普两老师；45分钟中文小组只属Elementary",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "Foundation现行课程",
+      "url": "https://www.ims.edu.hk/en/programmes/foundation-programme",
+      "scope": "2–3岁前置课程、日常生活与自理",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "教育局2026-08-28家长电子通讯：2027小一资格",
+      "url": "https://www.edb.gov.hk/en/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html",
+      "scope": "2027小一：未入读任何小学及从未获派P1等条件；原FAQ链接现已替换放榜版本，资格引用本页",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2027/28"
+    },
+    {
+      "label": "教育局收费证明600601",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/600601.pdf",
+      "scope": "2026/8/12生效，半日各级14515×11=159665；未独立列延展319330，不作互证",
+      "sourceType": "government",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "2027/28招生及2026/27费用",
+      "url": "https://preschool.isf.edu.hk/en/admissions/",
+      "scope": "K1截止9/30、K2 11/30、出生区间；EOI按位；半日159665延展319330、11期、资本费及留位定金、1000",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21"
+    },
+    {
+      "label": "现行学费及额外费用",
+      "url": "https://www.ycis-hk.com/en/admissions/tuition-n-fees",
+      "scope": "2026/27收费与资本工具、退出条款分别核读",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "label": "2026年10月家长收费政策",
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/2026/Admissions%20Tuitions%20and%20Fees/YCIS-HK_Parent_School%20Fees%20and%20Payment%20Policies%20(Parents)_%2014%20Oct%202026.pdf",
+      "scope": "20%将军澳折扣、11期、债券转学部、退学完整历月",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-21",
+      "academicYear": "2026/27"
+    },
+    {
+      "url": "https://academy.isf.edu.hk/index.php/welcome-from-dean-of-admissions/admissions-policy/",
+      "label": "弘立书院招生政策",
+      "scope": "Foundation Year年龄、甄选及幼稚园学生升读限制",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "IMS官网家长分享",
+      "url": "https://www.ims.edu.hk/en",
+      "scope": "校方选载家庭对混龄、英普交流及家庭陪伴方式的自述，未注明校舍、学段和届别，不用于整体满意度",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "label": "IMS参观与家长工作坊",
+      "url": "https://www.ims.edu.hk/en/events",
+      "scope": "公开有按校舍及年龄筛选的参观、试课和家长工作坊。具体日期、对象及是否有名额看活动报名页",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-22"
+    }
+  ]
 };
 
 export function getReportSourceReferences(slug: string): ReportSourceReference[] {

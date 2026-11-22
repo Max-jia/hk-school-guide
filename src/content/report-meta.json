@@ -1371,10 +1371,10 @@
       "premium": true
     },
     {
-      "n": "維多利亞幼稚園",
-      "t": "brand",
-      "d": "VEO八校区",
-      "h": "VEO品牌总览·IB PYP·两文三语·1965年创校",
+      "n": "维多利亚幼稚园（VEO）",
+      "t": "A+",
+      "d": "八校区 · 多语PYP · VSA另行申请",
+      "h": "八校舍与多语班｜K3下午接送｜PN续读与VSA另申",
       "c": "victoria",
       "premium": false
     },
@@ -1388,9 +1388,9 @@
     },
     {
       "n": "耀中国际幼稚园",
-      "t": "brand",
-      "d": "全港3校",
-      "h": "耀中品牌总览·双教师制·一条龙IB·IGCSE",
+      "t": "A+",
+      "d": "九龍塘／将军澳",
+      "h": "英粤共同教学｜校舍与班型｜五岁升Year 1及债券",
       "c": "ycis",
       "premium": true
     },
@@ -1435,10 +1435,10 @@
       "premium": true
     },
     {
-      "n": "多多幼稚园",
-      "t": "brand",
-      "d": "全港4校",
-      "h": "多多品牌总览·英语沉浸·内地家庭欢迎",
+      "n": "多多國際幼兒園暨幼稚園",
+      "t": "A",
+      "d": "九龍塘／北角／半山／元朗",
+      "h": "两岁PN英普课堂｜半山K1后安排｜下午班三年预算",
       "c": "tutor",
       "premium": true
     },
@@ -1552,6 +1552,62 @@
       "d": "九龙城区",
       "h": "红磡黄埔·中英教师配置·2026/27年费75,515元·小学衔接比例中英文页不一致",
       "c": "kowloon-true-light-kindergarten",
+      "premium": false
+    },
+    {
+      "n": "英基幼稚园",
+      "d": "K1–K2 · 2027/28关联小学路线",
+      "h": "六所幼稚园怎么选、2029年可衔接哪所小学、Play Visit与迟交候补。",
+      "t": "A+",
+      "c": "esf-kindergartens",
+      "premium": false
+    },
+    {
+      "n": "汉基国际学校 Reception",
+      "d": "四岁半日入口 · 中英教学伙伴",
+      "h": "四岁半日学段、中英双师、家长KIRA、96个学位及升Year 1的费用变化。",
+      "t": "A+",
+      "c": "cis-reception",
+      "premium": false
+    },
+    {
+      "n": "新加坡國際學校（Preparatory Years）",
+      "d": "Singapore International School (Hong Kong) · Preparatory Years 1 and 2 · 南朗山道 · 英语与普通话",
+      "h": "学前年级与家庭适配分析",
+      "t": "A+",
+      "c": "sishk-preparatory-years",
+      "premium": false
+    },
+    {
+      "n": "弘立幼稚園",
+      "d": "The ISF Pre-School · 坚尼地城 · K1／K2 · 普通话及英语",
+      "h": "普通话及繁体中文教学 · 校方披露约95%毕业生获书院录取",
+      "t": "A+",
+      "c": "isf-preschool",
+      "premium": false
+    },
+    {
+      "n": "香港國際學校（Reception）",
+      "d": "Hong Kong International School · Reception 1 and 2 · 浅水湾 · 美国式早期教育",
+      "h": "R1／R2年龄与实际评估，主流或DLI、校车日程及首年定金。",
+      "t": "A+",
+      "c": "hkis-reception",
+      "premium": false
+    },
+    {
+      "n": "哈罗香港国际学校幼教部",
+      "d": "屯门Gold Coast",
+      "h": "2026/27：年学费HK$182,493；另资本年费$60,000（适用者）及膳食$6,870。",
+      "t": "A",
+      "c": "harrow-early-years",
+      "premium": false
+    },
+    {
+      "n": "蒙特梭利国际学校幼教部",
+      "d": "赤柱／上环／海怡／爱秩序湾",
+      "h": "3–6岁英普混龄·半日转全日·六岁接赤柱小学要另核续读与供款",
+      "t": "A",
+      "c": "ims-kindergarten",
       "premium": false
     }
   ],
