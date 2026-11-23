@@ -389,6 +389,64 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "checkedOn": "2026-11-19",
       "academicYear": "2027/28"
     }
+  ,
+    {
+      "label": "英华英文刊物《Flame》第36期",
+      "url": "https://drive.google.com/file/d/129bIfWNJJNyyXWz5fYlZs-qV4nXbx2rj/view?usp=drive_link",
+      "scope": "第2章。低小先说和读，高小要能写出自己的判断。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "英华2024/25校务报告",
+      "url": "https://drive.google.com/file/d/1AvxyLwe2Si3-ehgaQebH999VRIhcUEqR/view?usp=drive_link",
+      "scope": "第2章。低小先说和读，高小要能写出自己的判断。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "数学科语言和课程",
+      "url": "https://www.yingwaps.edu.hk/tc/content.php?wid=45",
+      "scope": "第2章。低小先说和读，高小要能写出自己的判断。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "教育局小学分科安排",
+      "url": "https://www.edb.gov.hk/tc/curriculum-development/kla/overview.html",
+      "scope": "第3章。英华书院有一条龙，承诺书仍会因评估作废。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "英华书院IAL课程",
+      "url": "https://www.yingwa.edu.hk/index.php?s=2_42",
+      "scope": "第3章。英华书院有一条龙，承诺书仍会因评估作废。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "英华书院2026 DSE",
+      "url": "https://www.yingwa.edu.hk/school-news.php?n=903",
+      "scope": "第3章。英华书院有一条龙，承诺书仍会因评估作废。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "英华小一及插班官方入口",
+      "url": "https://www.yingwaps.edu.hk/tc/content.php?wid=21",
+      "scope": "第5章。三份笔试有原文，最新开放日期仍待校方公告。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "英华书院当届外校中一招生原文",
+      "url": "https://www.yingwa.edu.hk/index.php?s=3_48",
+      "scope": "第3章。对外中一已列人文及科学，原校升中仍须另核。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
   ],
   "veo-cwb": [
     {
@@ -965,6 +1023,71 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "sourceType": "government",
       "academicYear": "2027/28",
       "checkedOn": "2026-11-21"
+    }
+  ,
+    {
+      "label": "王锦辉英文科课业",
+      "url": "https://www.hkbuas.edu.hk/primary/curriculum/english-language",
+      "scope": "第2章。从英文食谱到小六STEAM，每级专题有甚么。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2023/24专题学习回顾",
+      "url": "https://www.hkbuas.edu.hk/en/project-based-learning",
+      "scope": "第2章。从英文食谱到小六STEAM，每级专题有甚么。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "STEAM评估",
+      "url": "https://www.hkbuas.edu.hk/zh_HK/primary/curriculum/steam",
+      "scope": "第2章。从英文食谱到小六STEAM，每级专题有甚么。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "教育局升中一般资料",
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "scope": "第3章。不呈分，原校续读和外报要分开准备。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "王锦辉2026两路公开试及取录",
+      "url": "https://www.hkbuas.edu.hk/achievements/academic-examination-results-of-hkdse-and-gce-al-2026",
+      "scope": "第3章。不呈分，原校续读和外报要分开准备。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "王锦辉2024/25小学周年报告，印页4至5",
+      "url": "https://www.hkbuas.edu.hk/sites/hkbuas/files/web/primary_division/plans_and_reports/type_Annual%20Report/PS%20Annual%20Report%202024-2025.pdf",
+      "scope": "第2章。年报所载的普通课业和分级要求。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "小学数学科",
+      "url": "https://www.hkbuas.edu.hk/primary/curriculum/mathematics",
+      "scope": "第2章。年报所载的普通课业和分级要求。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "校方2026/27科目简章及高中课程图",
+      "url": "https://www.hkbuas.edu.hk/sites/hkbuas/files/web/fields/publication_file/202526_InformationBrochure_Eng_26-27_final_0.pdf",
+      "scope": "第3章。高中分流在十一年级，十年级先有IGCSE加修。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "中学数学课程",
+      "url": "https://www.hkbuas.edu.hk/secondary/curriculum/mathematics",
+      "scope": "第3章。高中分流在十一年级，十年级先有IGCSE加修。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
     }
   ],
   "ycis": [
@@ -6323,6 +6446,88 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "checkedOn": "2026-11-19",
       "academicYear": "2026/27"
     }
+  ,
+    {
+      "label": "培侨2025/26至2027/28学校发展计划，印页7至8",
+      "url": "https://puikiu.edu.hk/attachment/achievementCover/1762149881QT7Uz.pdf",
+      "scope": "第2章。校历和课程计划，分别告诉家长甚么。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2026/27校历",
+      "url": "https://puikiu.edu.hk/attachment/upload/files/2026-2027_Calendar_student_version_20260709_new_format.pdf",
+      "scope": "第2章。校历和课程计划，分别告诉家长甚么。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "NCUK培侨课程页",
+      "url": "https://www.ncuk.ac.uk/where-can-i-study/pui-kiu-college/",
+      "scope": "第3章。小六先问升中说明会，高中再决定路线。",
+      "sourceType": "operator-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "培侨官网招生目录",
+      "url": "https://www.puikiu.edu.hk/tc/achievements.php?cate=31&cid=75",
+      "scope": "第4章。2027/28小一已出现首轮结果入口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "首次面见结果入口，学校最新消息",
+      "url": "https://www.puikiu.edu.hk/tc/news.php",
+      "scope": "第4章。2027/28小一已出现首轮结果入口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2027/28小一简介会报道",
+      "url": "https://puikiucollege.edu.hk/tc/news_detail.php?id=468",
+      "scope": "第4章。2027/28小一已出现首轮结果入口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "蔡继有学校课程入口",
+      "url": "https://www.cky.edu.hk/en/",
+      "scope": "第7章。比较英普小学时，先看升中与语文任务。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "王锦辉小学科目语言",
+      "url": "https://www.hkbuas.edu.hk/zh_HK/primary/curriculum/language-environment",
+      "scope": "第7章。比较英普小学时，先看升中与语文任务。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "蔡继有学校课程入口",
+      "url": "https://www.cky.edu.hk/en/site/view?name=bilingual-teaching",
+      "scope": "第7章。比较英普小学时，先看升中与语文任务。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "培侨小学英文科PEN，2021年12月各级课例",
+      "url": "https://www.puikiu.edu.hk/attachment/achievementCover/1644373483p4aLo.pdf",
+      "scope": "第2章。英文课从感谢信走到专题短片。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "培侨2024/25非华语学生支援摘要",
+      "url": "https://www.puikiu.edu.hk/attachment/upload/files/2024-25%20%E5%AD%B8%E5%B9%B4%20%E5%AD%B8%E6%A0%A1%E6%94%AF%E6%8F%B4%E6%91%98%E8%A6%81_%E5%9F%B9%E5%83%91%E6%9B%B8%E9%99%A2%281%29.pdf",
+      "scope": "第2章。语言支援要看对象和起点。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
   ],
   "pkps": [
     {
@@ -9562,6 +9767,127 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "sourceType": "government",
       "academicYear": "2027/28",
       "checkedOn": "2026-11-21"
+    }
+  ,
+    {
+      "label": "港大同学会小学英文科，分年级真实课例",
+      "url": "https://www.hkugaps.edu.hk/tc/learning-and-teaching/key-learning-areas/english-language",
+      "scope": "第2章。由写食谱到用英文讲解纸马为什么会走。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "数学科及低小绘本",
+      "url": "https://www.hkugaps.edu.hk/tc/learning-and-teaching/key-learning-areas/mathematics",
+      "scope": "第2章。由写食谱到用英文讲解纸马为什么会走。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "书院2027/28中一预计学额FAQ",
+      "url": "https://hkugac.edu.hk/tc/engage/as-a-student/faq",
+      "scope": "第3章。有原校预留，仍要核续读和高中选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "书院IAL课程",
+      "url": "https://www.hkugac.edu.hk/nurture/quest-for-truth/the-quest/my-alternative-curriculum",
+      "scope": "第3章。有原校预留，仍要核续读和高中选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "书院2026 DSE",
+      "url": "https://www.hkugac.edu.hk/explore/our-updates/what-s-on/2026-hkdse-results",
+      "scope": "第3章。有原校预留，仍要核续读和高中选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "书院2026 IAL",
+      "url": "https://www.hkugac.edu.hk/tc/explore/our-updates/what-s-on/2026-international-a-level-results",
+      "scope": "第3章。有原校预留，仍要核续读和高中选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "书院2026联招遴选结果",
+      "url": "https://hkugac.edu.hk/tc/explore/our-updates/what-s-on/jupas-offer-2026",
+      "scope": "第3章。有原校预留，仍要核续读和高中选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "小一招生现行页面",
+      "url": "https://www.hkugaps.edu.hk/tc/page/detail/455",
+      "scope": "第4章。小一11月23日查结果，25至26日注册。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2027/28小一须知更新PDF",
+      "url": "https://www.hkugaps.edu.hk/tc/f/page/455/6974/sy_2027-2028_flow.pdf",
+      "scope": "第4章。小一11月23日查结果，25至26日注册。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2026/27小二至五插班须知原件",
+      "url": "https://www.hkugaps.edu.hk/tc/f/page/456/6593/sy_2026-27_flow%28p2-p5%29.pdf",
+      "scope": "第5章。九月入学和学年中插班，曾用不同年级与窗口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2026/27插班结果及注册",
+      "url": "https://www.hkugaps.edu.hk/tc/about-us/admissions/p2-p5-admission",
+      "scope": "第5章。九月入学和学年中插班，曾用不同年级与窗口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2025/26第二学期小二至三插班原件",
+      "url": "https://www.hkugaps.edu.hk/tc/f/page/456/6309/sy_2025-2026_flow%28p2-p3%29.pdf",
+      "scope": "第5章。九月入学和学年中插班，曾用不同年级与窗口。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "港大学习时间表及家课政策",
+      "url": "https://www.hkugaps.edu.hk/tc/learning-and-teaching/class-schedule",
+      "scope": "第2章。用一天的课表读懂港同的学习量。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2026/27单元课程",
+      "url": "https://www.hkugaps.edu.hk/tc/learning-and-teaching/modules",
+      "scope": "第2章。用一天的课表读懂港同的学习量。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "中文科",
+      "url": "https://www.hkugaps.edu.hk/tc/learning-and-teaching/key-learning-areas/chinese-language",
+      "scope": "第2章。用一天的课表读懂港同的学习量。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2024/25非华语学生支援报告",
+      "url": "https://www.hkugaps.edu.hk/f/student_achievements_category/1683/NCS_Report_2024-25.pdf",
+      "scope": "第2章。用一天的课表读懂港同的学习量。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "小学至书院衔接活动，学校官网",
+      "url": "https://www.hkugaps.edu.hk/tc/",
+      "scope": "第3章。住柴湾读小学，连黄竹坑的中学车程也试一次。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
     }
   ],
   ltmps: [
@@ -18373,6 +18699,38 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "scope": "中学公布的2026衔接课分开安排：小学部学生为4月27日至6月12日，外校生为7月13日及15–18日。内容包括中英数和STEM；英语有两人合作写诗并展示，中文数学校本练习，STEM用OctoStudio编程，小学部学生另有普通话。这说明衔接要面对阅读、合作表达及数码作业，不能只理解成熟悉校园。；这是2026已举行的升中课程，不是小学所有年级的常规课，也没有提供原小学毕业生总数与实际升读人数，不能据参加课程便计算直升率。对打算留校的家庭，更有用的是在高小观察英语读写、中文整理和独立交作业的能力，并按所属届别确认内部录取条件。",
       "sourceType": "school-official",
       "checkedOn": "2026-11-21"
+    }
+  ,
+    {
+      "label": "中学2025/26简介绍和2025毕业去向",
+      "url": "https://www.spcs.edu.hk/Prospectus2025-2026.pdf",
+      "scope": "第3章。原校生衔接、中一对外申请和高中选科是三件事。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  
+  ,
+    {
+      "label": "拔萃女小学招生",
+      "url": "https://www.dgjs.edu.hk/?page_id=14231",
+      "scope": "第7章。三所英文私立女校与一所官津女校。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ,
+    {
+      "label": "小学2025/26活动记录",
+      "url": "http://www.spcspr.edu.hk/2025eoty.html",
+      "scope": "第2章。小课业的要求，和高小专题怎样接。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "label": "2025/26中学校务计划",
+      "url": "https://spcs.edu.hk/w/wp-content/uploads/2025/11/School-Plan-2025-26.pdf",
+      "scope": "第3章。高中先查中四选择，再看中五能开哪些课。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
     }
   ],
   "mcs": [
