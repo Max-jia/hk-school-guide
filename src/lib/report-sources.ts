@@ -19856,6 +19856,1076 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "checkedOn": "2026-11-22"
     }
   ],
+  "sishk-primary": [
+    {
+      "url": "https://www.singapore.edu.hk/primary-admissions/",
+      "label": "小学招生及逐届时序",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/primary-2/",
+      "label": "校方小学课程及核心科目",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/secondary-2/",
+      "label": "校方中学课程及续读口径",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/wp-content/uploads/Comparison-of-grade-levels-092022-1.pdf",
+      "label": "校方香港、新加坡及英美年级对照",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=216003000223",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/innovation-and-design-primary/",
+      "label": "小学创新及设计课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/ibdp-results-class-of-2026/",
+      "label": "校方2026年IBDP及大学去向",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/finance-matters/",
+      "label": "校方学费、入学费及债券",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/primary/",
+      "label": "德瑞英文部小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/primary",
+      "label": "法国国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "malvern-primary": [
+    {
+      "url": "https://malverncollege.org.hk/prep/",
+      "label": "Prep小学部课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/faqs/",
+      "label": "学校常见问题、评估及中小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/admissions-process/",
+      "label": "校方招生流程及可申届别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=606766000123",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/prep/projects-and-assessments/",
+      "label": "Prep课业及Prep 6项目",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/academic-performance/",
+      "label": "香港墨尔文校方IBDP结果与大学录取",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/admissions-process/age-guidelines/",
+      "label": "校方入学年龄指引",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/admissions-process/documents-required/",
+      "label": "校方申请文件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/fees-and-charges/",
+      "label": "学费、资本费及提名安排",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://sjs.esf.edu.hk/en/outstanding_education/curriculum/",
+      "label": "英基沙田小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "香港加拿大国际小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "哈罗低年级课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "stamford-primary": [
+    {
+      "url": "https://www.sais.edu.hk/curriculum/elementary/",
+      "label": "何文田小学部课程及校园",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/curriculum/curriculum-overview/",
+      "label": "校方课程及美式升学路线",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/first-round-admissions/",
+      "label": "2027/28招生与滚动申请",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/curriculum/bilingual-program/",
+      "label": "小学英普双语课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=605638000123",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/blog/defining-stem-education/",
+      "label": "校方STEM教育与学生造船例",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/school-news/results/",
+      "label": "斯坦福2026届IB分数与大学录取",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/curriculum/graduation-pathways/",
+      "label": "斯坦福校方高中毕业路线",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/admissions/assessment-overview/",
+      "label": "官方分级入学评估",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/admissions/fees-hmt/",
+      "label": "何文田校舍费单及资本费原页",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/admissions/grade-listings/",
+      "label": "2027/28公布年级及出生日期",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "香港加拿大国际小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.gsis.edu.hk/en/academics/english-international-stream/primary/",
+      "label": "德瑞英文部小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/primary",
+      "label": "诺德安达港校小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "kellett-primary": [
+    {
+      "url": "https://www.kellettschool.com/admissions/admissions-process",
+      "label": "2027/28校方申请流程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/userfiles/kellettv2mvc/Document/Admissions/ADMISSIONS%20Policy%20-%2020250911.pdf",
+      "label": "校方招生政策2025年9月原件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/preparatory-4-to-11-/curriculum/academic",
+      "label": "Prep学科及中文课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/preparatory-4-to-11-/transition-to-senior",
+      "label": "Prep至Senior校方衔接",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=215406000423",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/userfiles/kellettv2mvc/Document/230314-kellett-bso-report_feb2023.pdf",
+      "label": "2023英国海外学校外评原件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/admissions/fees-debenture-information",
+      "label": "学费及资本费",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/news/2026-08-19/a-level-results-2026",
+      "label": "启历2026年A Level及大学去向",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/sixth-form/university-careers-guidance",
+      "label": "启历升学及职涯指导",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "哈罗香港低年级课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/primary",
+      "label": "诺德安达港校小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/primary",
+      "label": "法国国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "esf-sjs-primary": [
+    {
+      "url": "https://sjs.esf.edu.hk/en/outstanding_education/curriculum/",
+      "label": "沙田小学课程及语言",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://internationalschools.edb.gov.hk/en/schools/52.html",
+      "label": "教育局沙田小学资料",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/transitions-and-transfers/",
+      "label": "英基跨学段及校内转校",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=190543000123",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://sjs.esf.edu.hk/en/",
+      "label": "校方课业与校园活动旧例",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://sjs.esf.edu.hk/en/outstanding_education/specialist_provision/",
+      "label": "沙田小学专科及语言支援",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/primary-secondary-admissions-process/",
+      "label": "英基生日分级、甄选及接纳规则",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://shatincollege.esf.edu.hk/en/outstanding_education/curriculum/curriculum_overview/years-7-9/",
+      "label": "沙田学院Year 7至9课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://shatincollege.esf.edu.hk/upload/page/119/self/6a7d5b9797acd.pdf",
+      "label": "沙田学院2026年IBDP与IBCP官方考试报告",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://shatincollege.esf.edu.hk/en/outstanding_education/university_destinations/",
+      "label": "沙田学院校方大学去向页",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/admissions-primary-secondary/",
+      "label": "英基小学及中学中央收生",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/school-fees/",
+      "label": "英基2026/27学费及资本费",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://kjs.esf.edu.hk/en/outstanding_education/curriculum/",
+      "label": "九龙小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/prep/",
+      "label": "墨尔文小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "esf-kjs-primary": [
+    {
+      "url": "https://kjs.esf.edu.hk/upload/page/122/self/6732a5f470143.pdf",
+      "label": "九龙小学2024/25逐级探究计划",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://kjs.esf.edu.hk/en/outstanding_education/curriculum/",
+      "label": "九龙小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/transitions-and-transfers/",
+      "label": "英基跨学段及校内转校",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://internationalschools.edb.gov.hk/en/schools/48.html",
+      "label": "教育局九龙小学校址资料",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=170909000123",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://kjs.esf.edu.hk/parent/upload/tab/68/self/699e56f89cb03.pdf",
+      "label": "九龙小学2024/25年报及小六毕业去向，第23页",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/primary-secondary-admissions-process/",
+      "label": "英基生日分级、甄选及接纳规则",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kgv.edu.hk/wp-content/uploads/2023/10/KGV-School-Profile-2023-24-Oct-2023.pdf",
+      "label": "英皇佐治五世学校官方课程简介",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://kgv.esf.edu.hk/en/outstanding_education/curriculum/curriculum_overview/years-12-13/",
+      "label": "英皇佐治五世学校Year 12至13课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://kgv.esf.edu.hk/parent/academic/exam_results/",
+      "label": "英皇佐治五世学校公开试结果",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/admissions-primary-secondary/",
+      "label": "英基小学及中学中央收生",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://join-us.esf.edu.hk/school-fees/",
+      "label": "英基2026/27学费及资本费",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://sjs.esf.edu.hk/en/outstanding_education/curriculum/",
+      "label": "沙田小学课程及语言",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://malverncollege.org.hk/prep/",
+      "label": "墨尔文小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "aishk-primary": [
+    {
+      "url": "https://www.aishk.edu.hk/admissions/faq",
+      "label": "校方FAQ、全年申请及校舍地址",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.aishk.edu.hk/admissions",
+      "label": "校方招生、面试、2027费用及退款",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/post/staring-aishk-2026-secondary-school",
+      "label": "2026小学开学及接送安排",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=216275000623",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/resourcesforparent",
+      "label": "校方各年级课业原件索引",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.aishk.edu.hk/learning/primary-school",
+      "label": "澳洲国际小学ACARA课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/_files/ugd/ba6bd4_9ade131bc093488b8b7d2a56277655d5.pdf",
+      "label": "2026第一学期Year 1课业",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/_files/ugd/ba6bd4_14cf45648dad4ba7934599d5a9f039be.pdf",
+      "label": "2026第一学期Year 2课业",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/_files/ugd/ba6bd4_da5da320561c4515b119be4298b944c3.pdf",
+      "label": "2026第一学期Year 3课业",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/post/year-4-ges-geography-english-science-website-reveal",
+      "label": "校方Year 4地理英语科学作品",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/_files/ugd/ba6bd4_5ab9f776b6a141c6bcbe6bab363a8ed2.pdf",
+      "label": "2026第一学期Year 5课业",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/_files/ugd/ba6bd4_4dc5a1163a4740c5ad68b1790e9f6623.pdf",
+      "label": "2026第一学期Year 6课业",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://dhanara.aishk.edu.hk/post/stepping-into-secondary-webinar-19-nov-2026",
+      "label": "校方2026升中简介",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.aishk.edu.hk/learning/results-and-pathways",
+      "label": "澳洲国际2025届HSC与IB结果及路径",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/preparatory-4-to-11-/curriculum/academic",
+      "label": "启历Prep课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "加拿大国际小学课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.singapore.edu.hk/primary-admissions/",
+      "label": "新加坡国际小学招生",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "nais-primary": [
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/primary",
+      "label": "校方小学及两学段课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/admissions",
+      "label": "校方滚动收生与优先",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/secondary",
+      "label": "中学课程、IGCSE与IBDP",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=598356000223",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/news/2026/10/5/primary-campus-weekly-update-5-oct-2026",
+      "label": "蓝田小学2026年10月课堂及活动记录",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/news/2026/4/27/primary-campus-weekly-update-27-apr-2026",
+      "label": "蓝田小学2026年4月Year 6课堂项目",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/admissions/tuition-fees",
+      "label": "2026/27收费及资本费",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/news/2026/7/7/outstanding-ib-diploma-results-for-the-class-of-2026",
+      "label": "诺德安达香港2026年IBDP考试结果",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/admissions/entry-requirements",
+      "label": "分级评估及申请要求",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.nordangliaeducation.com/nais-hong-kong/admissions/year-groups",
+      "label": "校方年级及年龄表",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/preparatory-4-to-11-/curriculum/academic",
+      "label": "启历Prep课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "哈罗香港低年级课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/curriculum/bilingual-program/",
+      "label": "斯坦福美国学校小学双语课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "fis-primary": [
+    {
+      "url": "https://www.fis.edu.hk/primary",
+      "label": "法国国际法文部小学与语言安排",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/ipc",
+      "label": "国际部IPC逐学段课例及法文目标",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/campuses",
+      "label": "校舍与学段一览",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=214949000523",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/highschool",
+      "label": "法文部高中及法国会考",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/igcse",
+      "label": "国际部IGCSE及Year 9选科",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/results-university",
+      "label": "法国国际学校大学去向及公开试",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/admission-calendar",
+      "label": "两学部校方招生时间表",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/student-application",
+      "label": "校方电子申请及文件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/school-fees",
+      "label": "学费、评估费及债券",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/assessment-invitation",
+      "label": "两学部获邀评估后的手续",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/_files/ugd/fecce6_b16256c0554b42a59c34d51291d554eb.pdf",
+      "label": "校方法文部CP至CM2评估原件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/_files/ugd/fecce6_2dc0845a35f544f3a5f685bd9a5a64c2.pdf",
+      "label": "校方国际部Year 1至6评估原件",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/admission-offer",
+      "label": "校方接受录取与债券细则",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.kellettschool.com/preparatory-4-to-11-/curriculum/academic",
+      "label": "启历Prep课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "香港加拿大国际小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.harrowhongkong.hk/his/academic/lower-school/curriculum/",
+      "label": "哈罗香港低年级课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
+  "ycis-primary": [
+    {
+      "url": "https://www.ycis-hk.com/en/academics/primary/1000",
+      "label": "校方小学学习社群资料",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.ycis-hk.com/en/admissions/overview",
+      "label": "校方评估、优先条件及候补制度",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325147.pdf",
+      "label": "教育局核准收费证明书第二页",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/CUGO/YCIS_HK_CUGO%20Profile%202025.pdf",
+      "label": "校方中学课程及IBDP路线",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=325147000223",
+      "label": "教育局学校搜寻、小学校址及办学类别",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://info.ycis-hk.com/experience-learning-day-at-ycis-primary-section",
+      "label": "校方Year 1及2家长课堂体验旧例",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.ycef.com/en/programme/",
+      "label": "耀中教育机构中文及音乐安排",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/20240318_Withdrawals%20Cancellations%20and%20Refunds_Final.pdf",
+      "label": "校方接纳、退学及退款条款",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://object.ycyw.com/media-library/ycis-hk/resources/admissions/2026/YCHK-SchoolFeesAndPolicies_Mar2026_EDB.pdf",
+      "label": "校方2025/26费用政策及债券表",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.ycis-hk.com/en/article/school-news/ycis-hong-kong-celebrates-the-class-of-2025s-outstanding-university-offers",
+      "label": "耀中香港2025届大学录取公告",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://info.ycis-hk.com/en/application-procedure",
+      "label": "耀中小学入学申请清单",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "label": "教育局小一入学统筹办法",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.sais.edu.hk/curriculum/bilingual-program/",
+      "label": "斯坦福美国学校小学双语课程",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.cdnis.edu.hk/en/our-programmes/lower-school/",
+      "label": "香港加拿大国际小学",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    },
+    {
+      "url": "https://www.fis.edu.hk/primary",
+      "label": "法国国际法文部小学与语言安排",
+      "scope": "核对正文相应学年、课程、升中、招生或费用。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-23"
+    }
+  ],
 };
 
 export function getReportSourceReferences(slug: string): ReportSourceReference[] {

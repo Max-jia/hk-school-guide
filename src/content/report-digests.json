@@ -4852,5 +4852,355 @@
   "suitable": "英格兰课程Y1–5 · Year 6进Prep · 分龄面试",
   "pros": [],
   "cons": []
+ },
+ "sishk-primary": {
+  "slug": "sishk-primary",
+  "title": "新加坡国际学校（香港）（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "新加坡國際學校香港小學部擇校報告。看小三編程、高小設計、英普及簡體要求，核小一至六筆試、S1銜接、學費和債券。",
+  "suitable": "新加坡课程 · 英普与简体中文 · 小一至六笔试",
+  "pros": [
+   "能核到小三至小六由程式概念进到制作的课程。",
+   "校方说大部分续读，有中学课程路线，缺逐届分母。"
+  ],
+  "cons": [
+   "简体读写、南区车程与债券要一并接受。"
+  ]
+ },
+ "malvern-primary": {
+  "slug": "malvern-primary",
+  "title": "香港墨尔文国际学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "香港墨爾文小學部。由每日中文、戶外學習到Prep 6研究展，核對評估、提名優先、Foundation 1銜接與學費。",
+  "suitable": "Prep 1–6 PYP · 每日中文 · Prep 6个人项目",
+  "pros": [
+   "PYP阶段完整，Prep 6研究与展示有具体步骤。",
+   "同校PYP至MYP、DP路线清晰，未列逐届续读数。"
+  ],
+  "cons": [
+   "白石角接送、各学段费用和英文工作量需预先试算。"
+  ]
+ },
+ "stamford-primary": {
+  "slug": "stamford-primary",
+  "title": "香港斯坦福美国学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "斯坦福美國學校小學部。看Grade 4摩打艇及Grade 5列印模型、雙語班、分級入學評估、Grade 6升段和資本費。",
+  "suitable": "美式标准 · STEMinn · Grade 6衔接初中",
+  "pros": [
+   "有具体高小工程课业、双语分年段和美式标准。",
+   "同校Grade 6进中学部，欠逐届注册和续读条款。"
+  ],
+  "cons": [
+   "跨至西九龙的长线通勤及资本费需重算。"
+  ]
+ },
+ "kellett-primary": {
+  "slug": "kellett-primary",
+  "title": "启历学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 10
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "啟歷小學部擇校報告。比較薄扶林與九龍灣、英式分科與中文、Year 7續讀條件、2027/28截止、各級評估與費用。",
+  "suitable": "英式Prep · 薄扶林或九龙湾 · Year 7续读有条件",
+  "pros": [
+   "英式分科、主题课程及近母语中文方向可核。",
+   "同校衔接有书面续读要求，两校舍接九龙湾。"
+  ],
+  "cons": [
+   "跨港九校区和中学费用上调是实际取舍。"
+  ]
+ },
+ "esf-sjs-primary": {
+  "slug": "esf-sjs-primary",
+  "title": "英基沙田小学 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 8
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 10
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 8
+   }
+  ],
+  "positioning": "英基沙田小學擇校報告。看PYP課業、多語教學、沙田學院Year 7及小六晚插例外，核英基首輪、後輪和接納費用。",
+  "suitable": "PYP · 校方多语支援 · 接沙田学院",
+  "pros": [
+   "课程有PYP与多语学习做法，已查年级作品有限。",
+   "沙田学院有指定关系，英基公开晚插和支援例外。"
+  ],
+  "cons": [
+   "沙田小学到中学通勤变动较小，仍要试路和预算。"
+  ]
+ },
+ "esf-kjs-primary": {
+  "slug": "esf-kjs-primary",
+  "title": "英基九龙小学 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 10
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "英基九龍小學擇校報告。對照PYP各級探究、2024/25屆96%往KGV及小六晚插，核對首輪和一般插班。",
+  "suitable": "PYP探究 · 逐级单元 · 接英皇佐治五世学校",
+  "pros": [
+   "逐级探究计划可看课业概念如何由低小走到高小。",
+   "有英基指定KGV规则与2024/25年报去向。分母未载。"
+  ],
+  "cons": [
+   "两所校舍和预算计算须各自实测。"
+  ]
+ },
+ "aishk-primary": {
+  "slug": "aishk-primary",
+  "title": "香港澳洲国际学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "香港澳洲國際小學部。看澳洲曆年學制、逐級課業、Year 7同校課程、跨制插班與2027學費及按金。",
+  "suitable": "澳洲历年学制 · 逐级课业 · HSC或IBDP",
+  "pros": [
+   "校方有逐级逐学期的课业简报，能比较读写和数学要求。",
+   "Year 7同校衔接与HSC／IB两路清楚，欠续读分母。"
+  ],
+  "cons": [
+   "九龙塘路程清楚，但一月排期和退款条件要重算。"
+  ]
+ },
+ "nais-primary": {
+  "slug": "nais-primary",
+  "title": "香港诺德安达国际学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 8
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 10
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "香港諾德安達小學部。查藍田課程、低小拼讀與高小語言、Year 7轉觀塘，拆45／60／120分鐘評估和年資本費。",
+  "suitable": "英格兰课程 · 蓝田Year 1–6 · 观塘中学",
+  "pros": [
+   "低小拼读与口算、高小主题课和外语起点可核。",
+   "同校Year 7至IBDP路线清楚，未公布实际续读人数。"
+  ],
+  "cons": [
+   "蓝田及观塘两段通勤，另须核新生每年资本费。"
+  ]
+ },
+ "fis-primary": {
+  "slug": "fis-primary",
+  "title": "香港法国国际学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 10
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 10
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "法國國際學校小學部。比較法文部BIM／SIA、國際部IPC、兩套招生與插班，核對升中分流、學費及留位款。",
+  "suitable": "法文部与国际部 · BIM／SIA及IPC · 分流收生",
+  "pros": [
+   "两部及双语课时有区别，IPC列分阶段课例。",
+   "已核同校中学两条路线，未有小六实际续读比例。"
+  ],
+  "cons": [
+   "先决定法语投入与适用校舍，预算须按学部。"
+  ]
+ },
+ "ycis-primary": {
+  "slug": "ycis-primary",
+  "title": "香港耀中国际学校（小学部） 深度择校报告",
+  "scores": [
+   {
+    "label": "课程特色",
+    "score": 8
+   },
+   {
+    "label": "学习支援",
+    "score": 8
+   },
+   {
+    "label": "升中路径",
+    "score": 8
+   },
+   {
+    "label": "招生透明",
+    "score": 8
+   },
+   {
+    "label": "家庭适配",
+    "score": 6
+   }
+  ],
+  "positioning": "香港耀中小學部。核低小學習社群、中文及音樂例子、Year 7銜接、插班文件、評估和2026核准學費。",
+  "suitable": "英语与中文 · 学习社群 · Year 7校内衔接",
+  "pros": [
+   "有学习社群、语言、音乐及低小体验材料。",
+   "Year 7至IGCSE及IBDP衔接可核，欠同届实际续读率。"
+  ],
+  "cons": [
+   "核准学费外，债券及升段费用需以书面确认。"
+  ]
  }
 }

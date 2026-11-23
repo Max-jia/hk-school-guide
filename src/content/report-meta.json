@@ -1031,6 +1031,86 @@
       "h": "英格兰课程Y1–5 · Year 6进Prep · 分龄面试",
       "c": "harrow-primary",
       "premium": false
+    },
+    {
+      "n": "新加坡國際學校（香港）（小學部）",
+      "t": "A+",
+      "d": "南區",
+      "h": "新加坡课程 · 英普与简体中文 · 小一至六笔试",
+      "c": "sishk-primary",
+      "premium": false
+    },
+    {
+      "n": "香港墨爾文國際學校（小學部）",
+      "t": "A",
+      "d": "大埔區",
+      "h": "Prep 1–6 PYP · 每日中文 · Prep 6个人项目",
+      "c": "malvern-primary",
+      "premium": false
+    },
+    {
+      "n": "香港斯坦福美國學校（小學部）",
+      "t": "A",
+      "d": "九龍城區",
+      "h": "美式标准 · STEMinn · Grade 6衔接初中",
+      "c": "stamford-primary",
+      "premium": false
+    },
+    {
+      "n": "啟歷學校（小學部）",
+      "t": "A+",
+      "d": "南區及觀塘區",
+      "h": "英式Prep · 薄扶林或九龙湾 · Year 7续读有条件",
+      "c": "kellett-primary",
+      "premium": false
+    },
+    {
+      "n": "英基沙田小學",
+      "t": "A",
+      "d": "沙田區",
+      "h": "PYP · 校方多语支援 · 接沙田学院",
+      "c": "esf-sjs-primary",
+      "premium": false
+    },
+    {
+      "n": "英基九龍小學",
+      "t": "A+",
+      "d": "九龍城區",
+      "h": "PYP探究 · 逐级单元 · 接英皇佐治五世学校",
+      "c": "esf-kjs-primary",
+      "premium": false
+    },
+    {
+      "n": "香港澳洲國際學校（小學部）",
+      "t": "A+",
+      "d": "九龍城區",
+      "h": "澳洲历年学制 · 逐级课业 · HSC或IBDP",
+      "c": "aishk-primary",
+      "premium": false
+    },
+    {
+      "n": "香港諾德安達國際學校（小學部）",
+      "t": "A",
+      "d": "觀塘區",
+      "h": "英格兰课程 · 蓝田Year 1–6 · 观塘中学",
+      "c": "nais-primary",
+      "premium": false
+    },
+    {
+      "n": "香港法國國際學校（小學部）",
+      "t": "A+",
+      "d": "灣仔區、東區及西貢區",
+      "h": "法文部与国际部 · BIM／SIA及IPC · 分流收生",
+      "c": "fis-primary",
+      "premium": false
+    },
+    {
+      "n": "香港耀中國際學校（小學部）",
+      "t": "A",
+      "d": "九龍城區",
+      "h": "英语与中文 · 学习社群 · Year 7校内衔接",
+      "c": "ycis-primary",
+      "premium": false
     }
   ],
   "KG_REPORTS": [

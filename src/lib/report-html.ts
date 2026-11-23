@@ -3,6 +3,16 @@ import reportMeta from "@/content/report-meta.json";
 
 /** Every report JSON, including the archived direct route, is admitted after content-parity checks. */
 export const EDITORIAL_REPORT_SLUGS = [
+  "sishk-primary",
+  "malvern-primary",
+  "stamford-primary",
+  "kellett-primary",
+  "esf-sjs-primary",
+  "esf-kjs-primary",
+  "aishk-primary",
+  "nais-primary",
+  "fis-primary",
+  "ycis-primary",
   "gsis-primary",
   "cdnis-primary",
   "harrow-primary",
@@ -559,6 +569,7 @@ export function buildEditorialHeroHtml(hero: string, body: string, locale: Local
     "spcps", "hkups", "wkf", "logos", "evangel", "gt", "vsa-primary", "pcps", "munsangps", "aps",
     "kts", "sfa", "ghps", "spcs", "sscps", "rcps", "shckps", "lsps", "mcs", "sjps",
     "smcs", "hyps", "skhsm", "wyps", "hrgps", "ycps", "lmc", "gsis-primary", "cdnis-primary", "harrow-primary",
+    "sishk-primary", "malvern-primary", "stamford-primary", "kellett-primary", "esf-sjs-primary", "esf-kjs-primary", "aishk-primary", "nais-primary", "fis-primary", "ycis-primary",
   ].includes(slug));
   const isSecondaryReport = !isPrimaryReport && /中学|中學/.test(`${title} ${cleanText(tier)}`);
   const facts = isSecondaryReport ? getSecondaryHeroFacts(slug, hero, locale) : getReportFacts(body);

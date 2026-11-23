@@ -6,7 +6,7 @@
   "counts": {
    "primary": 669,
    "kindergarten": 949,
-   "reports": 136
+   "reports": 146
   },
   "nets": {
    "11": "中環、山頂、上環、西營盤、石塘咀、堅尼地城",
@@ -29948,6 +29948,96 @@
    "district": "屯門區",
    "headline": "英格兰课程Y1–5 · Year 6进Prep · 分龄面试",
    "url": "/reports/harrow-primary",
+   "premium": false
+  },
+  {
+   "slug": "sishk-primary",
+   "name": "新加坡國際學校（香港）（小學部）",
+   "tier": "A+",
+   "district": "南區",
+   "headline": "新加坡课程 · 英普与简体中文 · 小一至六笔试",
+   "url": "/reports/sishk-primary",
+   "premium": false
+  },
+  {
+   "slug": "malvern-primary",
+   "name": "香港墨爾文國際學校（小學部）",
+   "tier": "A",
+   "district": "大埔區",
+   "headline": "Prep 1–6 PYP · 每日中文 · Prep 6个人项目",
+   "url": "/reports/malvern-primary",
+   "premium": false
+  },
+  {
+   "slug": "stamford-primary",
+   "name": "香港斯坦福美國學校（小學部）",
+   "tier": "A",
+   "district": "九龍城區",
+   "headline": "美式标准 · STEMinn · Grade 6衔接初中",
+   "url": "/reports/stamford-primary",
+   "premium": false
+  },
+  {
+   "slug": "kellett-primary",
+   "name": "啟歷學校（小學部）",
+   "tier": "A+",
+   "district": "南區及觀塘區",
+   "headline": "英式Prep · 薄扶林或九龙湾 · Year 7续读有条件",
+   "url": "/reports/kellett-primary",
+   "premium": false
+  },
+  {
+   "slug": "esf-sjs-primary",
+   "name": "英基沙田小學",
+   "tier": "A",
+   "district": "沙田區",
+   "headline": "PYP · 校方多语支援 · 接沙田学院",
+   "url": "/reports/esf-sjs-primary",
+   "premium": false
+  },
+  {
+   "slug": "esf-kjs-primary",
+   "name": "英基九龍小學",
+   "tier": "A+",
+   "district": "九龍城區",
+   "headline": "PYP探究 · 逐级单元 · 接英皇佐治五世学校",
+   "url": "/reports/esf-kjs-primary",
+   "premium": false
+  },
+  {
+   "slug": "aishk-primary",
+   "name": "香港澳洲國際學校（小學部）",
+   "tier": "A+",
+   "district": "九龍城區",
+   "headline": "澳洲历年学制 · 逐级课业 · HSC或IBDP",
+   "url": "/reports/aishk-primary",
+   "premium": false
+  },
+  {
+   "slug": "nais-primary",
+   "name": "香港諾德安達國際學校（小學部）",
+   "tier": "A",
+   "district": "觀塘區",
+   "headline": "英格兰课程 · 蓝田Year 1–6 · 观塘中学",
+   "url": "/reports/nais-primary",
+   "premium": false
+  },
+  {
+   "slug": "fis-primary",
+   "name": "香港法國國際學校（小學部）",
+   "tier": "A+",
+   "district": "灣仔區、東區及西貢區",
+   "headline": "法文部与国际部 · BIM／SIA及IPC · 分流收生",
+   "url": "/reports/fis-primary",
+   "premium": false
+  },
+  {
+   "slug": "ycis-primary",
+   "name": "香港耀中國際學校（小學部）",
+   "tier": "A",
+   "district": "九龍城區",
+   "headline": "英语与中文 · 学习社群 · Year 7校内衔接",
+   "url": "/reports/ycis-primary",
    "premium": false
   }
  ]
