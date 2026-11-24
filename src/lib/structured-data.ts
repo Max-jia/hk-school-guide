@@ -91,7 +91,7 @@ export function webPageJsonLd({
     publisher: { "@id": ORGANIZATION_ID },
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity,
-    breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+    ...(path !== "/" ? { breadcrumb: { "@id": `${pageUrl}#breadcrumb` } } : {}),
   };
 }
 

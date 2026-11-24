@@ -212,7 +212,7 @@ export default function SchoolCompare({
     }
     if ((schoolA.through_train || "") !== (schoolB.through_train || "")) {
       out.push(
-        `升中保障不同：${schoolA.through_train || "无公开关系"} vs ${schoolB.through_train || "无公开关系"}——一条龙 > 直属 > 联系 > 无，直接影响初中路径。`
+        `升中路径不同：${schoolA.through_train || "无公开关系"}；${schoolB.through_train || "无公开关系"}。按孩子届时的派位资格及校方条件核对。`
       );
     }
     if (schoolA.inRoster && schoolB.inRoster) {

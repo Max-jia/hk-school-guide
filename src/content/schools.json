@@ -8698,10 +8698,10 @@
   "finance_type": "资助",
   "gender": "女校",
   "religion_zh": "天主教",
-  "fees": "免费（政府资助）",
+  "fees": "2026/27免学费；全年堂费HK$6,000",
   "teaching_language": "英文",
   "school_net": "41",
-  "through_train": "直属 瑪利諾修院學校（中學部）",
+  "through_train": "直属 瑪利諾修院學校（中學部）；保留学位须符合当届派位条件",
   "school_bus": "有",
   "sessions": [
    "全日"
@@ -9994,10 +9994,10 @@
   "finance_type": "资助",
   "gender": "男校",
   "religion_zh": "天主教",
-  "fees": "免费（政府资助）",
+  "fees": "2026/27免学费及堂费；概览列非标准项目HK$3,300",
   "teaching_language": "中文（包括：普通話）及英文",
   "school_net": "41",
-  "through_train": "直属 喇沙書院",
+  "through_train": "直属 喇沙書院；保留学位须符合当届派位条件",
   "school_bus": "有",
   "sessions": [
    "全日"
@@ -11962,7 +11962,7 @@
   "finance_type": "直资",
   "gender": "男女校",
   "religion_zh": "不適用",
-  "fees": "\"$25980\"",
+  "fees": "2026/27小一至小六本地生HK$31,260（十期）",
   "teaching_language": "中文（包括：普通話）及英文",
   "school_net": "不限校网",
   "through_train": "一条龙 培僑書院",
@@ -15516,10 +15516,10 @@
   "finance_type": "私立",
   "gender": "女校",
   "religion_zh": "天主教",
-  "fees": "约 $5.5万/年",
+  "fees": "2026/27小一至小六全年HK$55,000（十期）",
   "teaching_language": "英文",
   "school_net": "不限校网",
-  "through_train": "一条龙 聖保祿學校",
+  "through_train": "直属 聖保祿學校；向校方核对当届升读条件",
   "school_bus": "有",
   "sessions": [
    "全日"

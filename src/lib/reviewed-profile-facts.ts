@@ -100,6 +100,30 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
     };
   }
   const number = school.schoolNumber?.match(/^\d{6}/)?.[0];
+  if (school.stage === "primary" && number === "560553") {
+    const feeUrl = "https://applications.edb.gov.hk/schoolsearch/schoolfee/560553.pdf";
+    const psp = "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=327";
+    const tuition = "2026/27小一至小六本地生HK$31,260（十期）";
+    return {
+      ...school,
+      tuition,
+      sources: [...school.sources,
+        { label: "教育局收費證明書", url: feeUrl, scope: "本地小一至小六每期HK$3,126、共十期。" },
+        { label: "培僑書院2026/27收費", url: "https://www.puikiu.edu.hk/tc/school.php?id=35", scope: "本地和非本地生收費分列。" },
+        { label: "培僑書院《小學概覽2026》", url: psp, scope: "概覽列HK$30,000及有校車；本地生核准學費見收費證明書。" },
+      ],
+      detailSections: school.detailSections?.map((section) => ({
+        ...section,
+        note: section.title.startsWith("小學概覽｜") ? "收費按教育局收費證明書及校方學費表。教師與班級比例沿用《小學概覽》所列年度。" : section.note,
+        details: section.details.map((detail) => detail.label === "學費與校車" ? {
+          ...detail,
+          value: "本地生小一至小六每期HK$3,126，十期共HK$31,260。《小學概覽2026》列HK$30,000；收費按教育局證明書及校方學費表列示。概覽列有校車，費用及路線另向校方查詢。",
+          period: "2026/27學年",
+          sourceUrl: feeUrl,
+        } : detail),
+      })),
+    };
+  }
   if (school.stage === "primary" && number === "607371") {
     const admissions = "https://dshk.edu.hk/zh-hant/admissions-international-program/";
     const certificate = "https://applications.edb.gov.hk/schoolsearch/schoolfee/607371.pdf";
@@ -590,7 +614,33 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
       detailSections: [...(school.detailSections || []).map((section) => !section.title.startsWith("小學概覽｜") ? section : { ...section, details: section.details.map((detail) => detail.label === "小一校網與班制" ? { ...detail, value: "國際學校；報讀及班制請按所選學部向校方確認。", sourceUrl: english } : detail) }), { title: "學部及課程", details: [{ label: "英文部", value: "教育局國際學校資料列英文為主要教學語言，並列IB小學課程（PYP）；具體年級、收費及升讀條件請向英文部確認。", sourceUrl: english }, { label: "日文部", value: "教育局資料列日文為主要教學語言，採日本課程，亦有英語課；實際年級及入讀資格請向日文部確認。", sourceUrl: japanese }] }],
     };
   }
-  if (school.stage === "primary" && number && ["575399", "529770", "579319", "588130", "212326", "514055", "133442", "510050", "513849", "115703", "518468", "114863", "114910", "114529", "114960", "575500", "511315", "560642", "114820", "572357", "543195", "618128", "115568", "115789", "113000", "511579", "115479", "511420", "115614", "115720", "511749", "138177", "115576", "115746", "114804", "510882", "535630", "510017"].includes(number)) {
+  if (school.stage === "primary" && (number === "212326" || number === "512826" || number === "512591")) {
+    const primaryFees = {
+      "212326": { pspId: 425, fee: "2026/27小一至小六全年學費HK$55,000，十期", note: "收費證明書列小一至小六每期HK$5,500，共十期。《小學概覽2026》另列小一報名費HK$50及有校車。", relation: "直屬聖保祿學校；中學部為直資，向校方核對當屆內部升讀條件。" },
+      "512826": { pspId: 88, fee: "2026/27免學費；小一至小六全年堂費HK$6,000", note: "收費證明書列每期堂費HK$600，共十期。《小學概覽2026》另列家長教師會會費HK$100及有校車。", relation: "直屬瑪利諾修院學校（中學部）；保留學位按當屆派位條件處理。" },
+      "512591": { pspId: 87, fee: "2026/27免學費及堂費；非標準項目另計", note: "《小學概覽2026》列非標準項目核准收費HK$3,300、家長教師會會費HK$800（六年）及有校車。項目與付款安排請向學校核對。", relation: "直屬喇沙書院；保留學位按當屆派位條件處理。" },
+    };
+    const fact = primaryFees[number];
+    const psp = `https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=${fact.pspId}`;
+    const certificate = `https://applications.edb.gov.hk/schoolsearch/schoolfee/${number}.pdf`;
+    return {
+      ...school,
+      tuition: fact.fee,
+      sources: [...school.sources,
+        { label: "本校《小學概覽2026》", url: psp, scope: "校網、辦學類別、收費欄和直屬中學。" },
+        { label: "教育局收費證明書", url: certificate, scope: "按年級核對核准學費、堂費與期數。" },
+      ],
+      detailSections: school.detailSections?.map((section) => !section.title.startsWith("小學概覽｜") ? section : {
+        ...section,
+        details: section.details.map((detail) => {
+          if (detail.label === "學費與校車") return { ...detail, value: fact.note, period: "2026/27", sourceUrl: number === "512591" ? psp : certificate };
+          if (["直屬中學", "一條龍中學", "聯繫中學"].includes(detail.label)) return { ...detail, label: "直屬中學", value: fact.relation, sourceUrl: psp };
+          return detail;
+        }),
+      }),
+    };
+  }
+  if (school.stage === "primary" && number && ["575399", "529770", "579319", "588130", "514055", "133442", "510050", "513849", "115703", "518468", "114863", "114910", "114529", "114960", "575500", "511315", "560642", "114820", "572357", "543195", "618128", "115568", "115789", "113000", "511579", "115479", "511420", "115614", "115720", "511749", "138177", "115576", "115746", "114804", "510882", "535630", "510017"].includes(number)) {
     const facts: Record<string, { id: string; tuition: string; detail: string }> = {
       "510017": { id: "457", tuition: "2026/27學費及堂費欄列「—」；其他費用另計", detail: "2026/27概覽列家長教師會會費HK$25、非標準項目核准收費HK$400；概覽列校車及保姆車，路線及費用向校方確認；概覽聯絡電話為23372058，與登記資料所列號碼不同，請向校方核實。" },
       "535630": { id: "471", tuition: "2026/27學費及堂費欄列「—」；其他費用另計", detail: "2026/27概覽列家長教師會會費HK$20及學校設備費HK$470；概覽列保姆車，路線及費用向校方確認。" },
@@ -626,7 +676,6 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
       "529770": { id: "474", tuition: "2026/27學費及堂費欄列「—」；其他費用另計", detail: "2026/27學費及堂費欄列「—」；家長教師會會費HK$30、非標準項目核准收費HK$300，補發證件另收費。概覽列校車及保姆車，路線及費用向校方確認。" },
       "579319": { id: "150", tuition: "2026/27全年學費HK$45,800，分十期繳交；其他費用另計", detail: "2026/27學費HK$45,800，分十期繳交；家長教師會會費HK$50，部分書簿、校車及午膳等另計。概覽列有校車，路線及收費請向校方確認。" },
       "588130": { id: "443", tuition: "2026/27小一至小三學費HK$56,500，小四至小六HK$57,500", detail: "2026/27小一至小三學費HK$56,500，小四至小六HK$57,500；概覽列有校車，路線及收費請向校方確認。" },
-      "212326": { id: "425", tuition: "2026/27小一全年學費HK$55,000；其他年級請向校方核實", detail: "2026/27概覽列小一學費HK$55,000、入學報名費HK$50；其他年級及費用請向校方確認。概覽列有校車，路線及費用另行核實。" },
       "514055": { id: "266", tuition: "2026/27學費及堂費欄列「—」；其他費用另計", detail: "2026/27概覽學費及堂費欄列「—」；家長教師會會費HK$50、非標準項目核准收費HK$400。概覽列有校車，路線及費用向校方確認。" },
       "133442": { id: "89", tuition: "2026/27全年學費HK$64,250，分十期繳交", detail: "2026/27概覽列全年學費HK$64,250，分十期繳交；校車服務欄列保姆車，路線及費用向校方確認。" },
       "510050": { id: "98", tuition: "2026/27學費及堂費欄列「—」；其他費用另計", detail: "2026/27概覽列家長教師會會費HK$50、非標準項目校本管理費HK$300；校車欄列「—」，實際交通請向校方確認。" },

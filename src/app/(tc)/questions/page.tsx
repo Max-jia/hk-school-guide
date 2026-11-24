@@ -10,7 +10,7 @@ import SiteFooter from "@/components/SiteFooter";
 import questions from "@/content/questions.json";
 
 type Q = {
-  n: string; t?: string; d?: string; lvl?: string; yr?: string; format?: string;
+  n: string; t?: string; d?: string; lvl?: string; yr?: string; format?: string; officialSource?: string;
   rounds?: { title: string; items: string[] }[]; sources?: string[];
 };
 type QaItem = { id: string; school: string; category: string; question: string; createdAt: number; replies?: number; likes?: number; favorites?: number; shares?: number };
@@ -216,22 +216,15 @@ export default function QuestionsPage({ locale = "tc" }: { locale?: Locale }) {
       <SiteHeader locale={locale} />
       <div className="mx-auto max-w-[980px] px-4 pb-24">
         <div className="py-8">
-          <p className="font-mono text-sm uppercase text-[var(--p-secondary)]">Interview Questions · 面试真题</p>
+          <p className="font-mono text-sm uppercase text-[var(--p-secondary)]">Interview Questions · 面试参考</p>
           <h1 className="font-serif text-[clamp(36px,6vw,56px)] font-bold leading-[1.05] tracking-[-1px] text-[var(--p-fg)]">
-            25 所学校的面试真题库
+            25 所学校的面试参考库
           </h1>
           <p className="mt-2 max-w-[560px] text-[var(--p-secondary)]">
-            每套真题标注多源核实，来源见题内标注。点击展开面试流程与题目。
+            点开学校可查看历年面见经验和来源。家长分享反映个别经历，当届安排以校方通知为准。
           </p>
           <p className="mt-4 max-w-[760px] text-sm leading-relaxed text-[var(--p-secondary)]">
-            面试题库按学校、类型、评级整理，收录直资、私立、资助小学与名幼的历年面试形式、
-            常见题目与家长问卷要点。题目来源为校方公布资料与家长分享，部分年份题目可能调整，
-            实际面试内容以学校当年通知为准。
-          </p>
-          <p className="mt-4 max-w-[760px] text-sm leading-relaxed text-[var(--p-secondary)]">
-            题库的整理逻辑是「流程 + 题目 + 考察点」三层：先看学校面试怎么组织（个人/小组/家长环节），
-            再看历年出现过的真题类型，最后拆解学校真正考察的能力。直资与私立小学更看重表达与逻辑，
-            幼稚园则普遍采用情境观察，了解差异能帮你把准备时间花在刀刃上。
+            官津小学在小一自行分配阶段不设面试或笔试，统一派位由教育局处理。学校如在派位后接受申请，属于叩门；插班须另查目标年级的安排。
           </p>
         </div>
 
@@ -441,7 +434,7 @@ export default function QuestionsPage({ locale = "tc" }: { locale?: Locale }) {
                   <span>
                     <span className="font-serif text-xl font-bold text-[var(--p-fg)]">{x.n}</span>
                     <span className="ml-2 font-mono text-xs uppercase text-[var(--p-secondary)]">
-                      {x.t} · {x.lvl} 级 · {x.d} · {x.yr}
+                      {x.t} · {x.lvl} 级 · {x.d}{x.yr ? ` · ${x.yr}` : ""}
                     </span>
                   </span>
                   <span className="shrink-0 font-mono text-sm uppercase text-[var(--p-secondary)]">
@@ -461,6 +454,11 @@ export default function QuestionsPage({ locale = "tc" }: { locale?: Locale }) {
                         </ul>
                       </div>
                     ))}
+                    {x.officialSource && (
+                      <p className="mt-4 text-xs text-[var(--p-secondary)]">
+                        <a href={x.officialSource} className="underline">《小学概览 2026》</a>
+                      </p>
+                    )}
                     {x.sources && (Array.isArray(x.sources) ? x.sources : [x.sources]).length > 0 && (
                       <p className="mt-4 text-xs text-[var(--p-secondary)]">
                         来源：{(Array.isArray(x.sources) ? x.sources : [x.sources]).join(" · ")}
