@@ -12,6 +12,9 @@ export type BlogRelatedConfig = {
 const guide = (slug: string, label: string, description: string): BlogRelatedLink => ({ label, href: `/blog/${slug}`, description });
 const topic = (slug: string, label: string, description: string): BlogRelatedLink => ({ label, href: `/blog/topics/${slug}`, description });
 const G = {
+  kCalendar: guide("hk-k1-results-calendar-2027-28", "K1放榜日历", "逐校核对查榜及留位日期"),
+  kLhResult: guide("learning-habitat-k1-results-2027-28", "学之园K1查榜", "核对查询入口、截止时间和注册信"),
+  kResultActions: guide("kg-interview-results-waitlist-registration", "候补与多校录取", "把回复期限和注册文件放在一起核对"),
   kTypes: guide("kg-school-types-guide", "幼稚园类型与免费计划", "把办学类别、课程和资助分别看"),
   kHours: guide("kg-school-hours-care-guide", "半日、全日与照顾安排", "核对接送、假期和加班时的照顾空档"),
   kWait: guide("kg-waitlist-transfer-guide", "没有offer、转校与停办后备", "确认空缺、取消注册和原校手续"),
@@ -106,6 +109,10 @@ function entry(stage: BlogRelatedConfig["stage"], focus: string, guides: BlogRel
 // One reviewed selection per article; deliberately no same-stage first-N fallback.
 // New articles must be added here and pass scripts/validate-blog-related-links.mjs.
 export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
+  "hk-k1-results-calendar-2027-28": entry("kindergarten", "K1放榜 · 注册", [G.kLhResult, G.kResultActions], [G.stcat, G.kWait], "校本通知与候补"),
+  "learning-habitat-k1-results-2027-28": entry("kindergarten", "学之园K1 · 查榜", [G.kCalendar, G.kResultActions], [guide("learning-habitat-chatham-lv-kg-interview-guide", "学之园昇御海逸面试", "核对校舍与面试安排"), G.kWait], "面试与候补"),
+  "hk-english-putonghua-kindergarten-comparison": entry("kindergarten", "教学语言 · 英普班", [G.english, G.pn], [guide("tsung-tsin-kg-interview-guide", "崇真幼稚园面试", "分清中英文部及英普部"), G.stcat], "校本申请"),
+  "hk-s1-discretionary-new-arrivals-2027": entry("secondary", "新来港 · 中一申请", [G.sNew, G.sSelf], [G.sTransfer, G.sOverview], "后续入学途径"),
   "primary-net-62-analysis": entry("primary", "校网分析 · 申请与升学", [G.through, G.net], [G.psp, G.pNetTopic], "制度与选校", [A.net, A.simulator]),
   "primary-net-64-analysis": entry("primary", "校网分析 · 申请与升学", [G.through, G.net], [G.psp, G.pNetTopic], "制度与选校", [A.net, A.simulator]),
   "primary-net-65-analysis": entry("primary", "校网分析 · 申请与升学", [G.through, G.net], [G.psp, G.pNetTopic], "制度与选校", [A.net, A.simulator]),

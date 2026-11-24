@@ -318,6 +318,8 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     "kg-interview-child-silent",
     "kg-parent-child-interview-parents-guide",
     "kg-interview-results-waitlist-registration",
+    "hk-k1-results-calendar-2027-28",
+    "learning-habitat-k1-results-2027-28",
     "victoria-ocean-pride-kg-interview-guide",
     "learning-habitat-hampton-loft-kg-interview-guide",
     "topkids-yuen-long-kg-interview-guide",
@@ -384,7 +386,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     description: "不只看热度或校名，比较课程、语言、收费、照顾安排与升小路径。个别学校的公开数据和家庭体验要分开读，联系或衔接也不等于保证升读。",
     intent: "在几所幼稚园之间取舍，或想判断幼稚园特点是否适合孩子的家庭",
     coreSlug: "kg-school-types-guide",
-    articleSlugs: ["kg-school-types-guide", "kg-school-hours-care-guide", "kg-english-guide", "kg-primary-outcomes-guide", "kg-open-day-guide-2026", "trending-kindergartens-2026", "plk-skh-kg-comparison", "ma-on-shan-kg-2026", "cheungchau-kg", "munsang-kg-search", "soka-kg-search", "pooi-to-kg", "skh-kg", "lh-kg"],
+    articleSlugs: ["kg-school-types-guide", "kg-school-hours-care-guide", "kg-english-guide", "hk-english-putonghua-kindergarten-comparison", "kg-primary-outcomes-guide", "kg-open-day-guide-2026", "trending-kindergartens-2026", "plk-skh-kg-comparison", "ma-on-shan-kg-2026", "cheungchau-kg", "munsang-kg-search", "soka-kg-search", "pooi-to-kg", "skh-kg", "lh-kg"],
   },
   {
     slug: "kindergarten-fees-support",
@@ -400,7 +402,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     description: "从2027/28升中总流程，进入自行两校、统一派位、直资offer与叩门插班。分别核对文件、时限及后备安排，校本日期和空缺以当届公告为准。",
     intent: "正在准备升中申请、比较offer，或需要叩门与转校安排的家庭",
     coreSlug: "secondary-admission-guide",
-    articleSlugs: ["secondary-admission-guide", "secondary-discretionary-guide", "secondary-central-allocation-guide", "secondary-dss-offer-guide", "secondary-transfer-guide", "secondary-new-arrival-guide", "through-train-guide"],
+    articleSlugs: ["secondary-admission-guide", "secondary-discretionary-guide", "hk-s1-discretionary-new-arrivals-2027", "secondary-central-allocation-guide", "secondary-dss-offer-guide", "secondary-transfer-guide", "secondary-new-arrival-guide", "through-train-guide"],
   },
   {
     slug: "secondary-selection",
