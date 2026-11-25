@@ -43,6 +43,20 @@ const reportCount = reportMeta.PS_REPORTS.length + reportMeta.KG_REPORTS.length 
 fs.writeFileSync(path.join(generated, "report-count.json"), JSON.stringify({ total: reportCount }) + "\n");
 console.log(`Generated ${Object.keys(manifest).length} versioned static directory datasets`);
 
+// Use the report renderer's actual anchors. Older layouts without chapter IDs keep their full-report link.
+const { enhanceReportHtml, reportChapterItems, usesEditorialReportLayout } = require("../src/lib/report-html.ts");
+const { L } = require("../src/lib/i18n.ts");
+const topics = [/學費|收費|費用/, /課程|教學|課堂/, /升小|升中|升學|畢業去向/, /插班/];
+const chapterLinks = {};
+for (const row of [...reportMeta.KG_REPORTS, ...reportMeta.PS_REPORTS, ...reportMeta.SS_REPORTS]) {
+  if (!usesEditorialReportLayout(row.c)) continue;
+  const report = JSON.parse(fs.readFileSync(path.join(root, "src/content/reports", row.c + ".json"), "utf8"));
+  const chapters = reportChapterItems(enhanceReportHtml(L(report.body + "\n" + (report.premiumHtml || ""), "tc"), "tc", true));
+  const selected = topics.map(pattern => chapters.find(ch => pattern.test(ch.title))).filter(Boolean);
+  chapterLinks[row.c] = { name: row.n, chapters: [...new Set(selected)] };
+}
+fs.writeFileSync(path.join(generated, "directory-report-chapters.json"), JSON.stringify(chapterLinks) + "\n");
+
 // Keep the complete article index out of initial HTML; fetch only when searching.
 const { blogSearchRows } = require("../src/lib/blog-search-index.ts");
 const blogRows = blogSearchRows();

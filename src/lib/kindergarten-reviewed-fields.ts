@@ -18,6 +18,8 @@ export function applyKindergartenReviewedFields(school: PilotSchool): PilotSchoo
   const number = school.schoolNumber?.match(/^\d{6}/)?.[0];
   const reviewed = number ? kindergartenReviewedFields(number) : undefined;
   if (!reviewed) return school;
+  // The matched fee and language records belong to the former Mei Foo premises.
+  if (number === "324159") return school;
   const details: SchoolDetail[] = [];
   for (const [key, label] of [["sessions", "登記班制"], ["language", "語言安排核對"], ["fee", "全年學費核對"], ["pn", "PN服務記錄"]] as const) {
     const fact = reviewed[key];

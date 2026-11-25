@@ -131,6 +131,7 @@ export type SchoolDetailSection = {
 };
 
 export type PilotSchool = {
+  familyGuide?: { slug: string; title: string };
   stage: SchoolStage;
   slug: string;
   name: string;
@@ -3093,7 +3094,7 @@ export const PILOT_SCHOOLS: PilotSchool[] = [
       { title: "新設幼稚園部與探索學習", featured: true, note: "本園於 2026 年成立，校方公布的招生年度和課程介紹較新；部分運作經驗仍待首屆家長累積。", details: [
         { label: "2026 年新成立", value: "校方於 2026 年 7 月公布幼稚園部正式成立，並接受 2026/27 插班及 2027/28 新生申請。新園選擇不能只看辦學團體既有小學的口碑；家長應親自了解幼稚園團隊、課室日程、照顧安排及首屆家校溝通機制。", period: "校方公告：2026-07", sourceUrl: KAI_CHI_HOME },
         { label: "愉快、體驗與探索", value: "校方以「從我開始，探索世界」描述課程方向，強調愉快學習、體驗學習及安全、溫馨、具啟發性的環境。這些是辦學理念而非成效證據；參觀時可觀察孩子是否有自主操作時間，以及教師如何把探索活動連回語言、思考和生活習慣。", sourceUrl: KAI_CHI_HOME },
-        { label: "招生與升小關係須問清楚", value: "現行招生頁把面見安排放在親子體驗課中，也列出幼稚園部與小學部關係的常見問題。不要由「同一校名」推斷自動直升或保留學位；報名前應索取幼稚園生升讀小學部的正式條款和適用年度。", sourceUrl: "https://ccskg.edu.hk/en/join-us/" },
+        { label: "招生與升小關係須問清楚", value: "現行招生頁把面見安排放在親子體驗課中，也列出幼稚園部與小學部關係的常見問題。校方稱完成幼稚園部課程可銜接小學部；該頁未列逐屆人數及確認手續。選校前可向小學部確認適用條件。", sourceUrl: "https://ccskg.edu.hk/en/join-us/" },
       ] },
       { title: "家庭報名前核對", details: [
         { label: "首屆校園日常", value: "新設園的首要核對點是實際運作：每日作息、午膳和午睡、師生安排、代課支援、家長通訊頻率，以及新生適應方案。現有公開資料未提供逐項細節，宜在校園參觀時逐一確認。", sourceUrl: KAI_CHI_HOME },

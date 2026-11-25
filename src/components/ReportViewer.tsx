@@ -161,36 +161,6 @@ export default function ReportViewer({
           {editorialDates.updatedAt && <> · {z("內容修訂")}：<time dateTime={editorialDates.updatedAt}>{editorialDates.updatedAt}</time></>}
           <br />{z("適用學年以各項來源為準。")}{" "}<a href={localeHref("/about/data-methodology", locale)} className="underline underline-offset-4">{z("審核與更正方法")}</a>
         </p>}
-        <section data-nosnippet="" className="report-contact-cta" aria-label={z("微信及 WhatsApp 咨询")}>
-          <div className="report-contact-cta__copy">
-            <p className="report-contact-cta__eyebrow">{z("港学荟 · 家长择校支持")}</p>
-            <h2>{z("如有深度择校及插班申请需求，扫码咨询！")}</h2>
-          </div>
-          <div className="report-contact-cta__channels">
-            <div className="report-contact-cta__channel">
-              <Image
-                src="/brand/wechat-qr.jpg"
-                alt={z("微信二维码：扫码添加为朋友")}
-                width={630}
-                height={630}
-                unoptimized
-                className="report-contact-cta__qr"
-              />
-              <span>{z("微信")}</span>
-            </div>
-            <div className="report-contact-cta__channel">
-              <Image
-                src="/brand/whatsapp-qr.jpg"
-                alt={z("WhatsApp 联系二维码")}
-                width={515}
-                height={515}
-                unoptimized
-                className="report-contact-cta__qr"
-              />
-              <span>WhatsApp</span>
-            </div>
-          </div>
-        </section>
         <div data-nosnippet="" className="report-export-actions report-screen-only mb-5 flex flex-wrap items-center justify-between gap-3">
           <div className="text-sm text-[var(--p-secondary)]">{z("完整报告可打印或保存为 PDF")}</div>
           <button
@@ -260,6 +230,36 @@ export default function ReportViewer({
         </div>
 
         <ReportSourcePanel sources={sourceReferences} locale={locale} />
+        <section data-nosnippet="" className="report-contact-cta" aria-label={z("微信及 WhatsApp 咨询")}>
+          <div className="report-contact-cta__copy">
+            <p className="report-contact-cta__eyebrow">{z("港学荟 · 家长择校支持")}</p>
+            <h2>{z("择校与插班咨询")}</h2>
+          </div>
+          <div className="report-contact-cta__channels">
+            <div className="report-contact-cta__channel">
+              <Image
+                src="/brand/wechat-qr.jpg"
+                alt={z("微信二维码：扫码添加为朋友")}
+                width={630}
+                height={630}
+                unoptimized
+                className="report-contact-cta__qr"
+              />
+              <span>{z("微信")}</span>
+            </div>
+            <div className="report-contact-cta__channel">
+              <Image
+                src="/brand/whatsapp-qr.jpg"
+                alt={z("WhatsApp 联系二维码")}
+                width={515}
+                height={515}
+                unoptimized
+                className="report-contact-cta__qr"
+              />
+              <span>WhatsApp</span>
+            </div>
+          </div>
+        </section>
         {supplementaryTools}
 
         {related.length > 0 && (

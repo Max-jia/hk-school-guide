@@ -58,6 +58,9 @@ export function schoolProfileSummary(school: PilotSchool): string {
   };
   const number = school.schoolNumber?.match(/^\d{6}/)?.[0];
   const reviewed = school.stage === "kindergarten" && number ? kindergartenReviewedFields(number) : undefined;
+  if (school.stage === "kindergarten" && number === "324159") return "佳寶幼稚園正校已由美孚遷至東涌。查找東涌佳寶的家庭可致電正校2743 2800，核對面見地點及擬報班別；美孚是舊址。";
+  if (school.stage === "kindergarten" && number === "563862") return "沙田靈光幼兒學校位於廣源邨廣柏樓地下。2027/28全日K1與兩歲預備班分開申請；校方列明全日K1結果於2026年12月11日前以郵遞或電郵通知。";
+  if (school.stage === "primary" && number === "114871") return "救世軍田家炳學校位於沙田博康邨，屬91校網。校方列小一全年一次考試，小二至小五兩次，小六三次；另公布畢業生派位結果，供家長按屆查閱。";
   if (reviewed?.closed) {
     sentences.push("校方已公告停辦；歷史班制、收費及課程資料不代表當屆招生。");
     return sentences.join("");

@@ -147,6 +147,14 @@ export function kindergartenDirectoryRows(schools: PilotSchool[]): KindergartenR
     else if (/兩文三語/.test(`${language.text} ${language.detail}`)) language = { ...language, text: "列兩文三語；主導語言未明" };
     else if (!language.text || language.text === "待確認" || language.text === "按校址查看") language = { ...language, text: "主導授課語言待確認" };
 
+    if (number === "324159") {
+      const schoolUrl = "https://www.guideposts.edu.hk/";
+      const period = "東涌正校・2027/28招生";
+      sessions = { text: "上午／下午／全日", values: ["上午", "下午", "全日"], detail: "正校班級表列K1至K3各班制；可申請學額請向正校查詢。", period, sourceUrl: "https://www.guideposts.edu.hk/application2027-2028/Guideosts_KinSang_Admisson_cht.pdf" };
+      fee = { text: "東涌收費待確認", detail: "遷校後的學費請索取東涌校舍收費證明書。", period, sourceUrl: schoolUrl };
+      pn = { text: "東涌PN待確認", value: "unknown", detail: "現有班級表只列K1至K3，兩歲班請向正校查詢。", period, sourceUrl: schoolUrl };
+      language = { text: "東涌主要授課語言待確認", values: [], detail: "請向東涌正校查詢所報班別的語言安排。", period, sourceUrl: schoolUrl };
+    }
     const schemeRecord = schemeBySchoolNumber[number];
     const scheme: KindergartenRow["scheme"] = schemeRecord
       ? { text: schemeRecord.text, value: schemeRecord.value, detail: schemeRecord.detail, period: schemeRecord.period, sourceUrl: schemeRecord.sourceUrl }

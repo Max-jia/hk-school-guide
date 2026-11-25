@@ -854,7 +854,10 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
     return { ...school,
       curriculumType: "校本科學探究課程",
       sources: [...school.sources, { label: "校方校本課程", url: curriculum, scope: "校方公布的科學探究及學習安排。" }],
-      detailSections: [...(school.detailSections || []), { title: "校本課程", details: [
+      detailSections: [...(school.detailSections || []), { title: "沙田田家炳怎樣選：看考評與畢業去向", featured: true, details: [
+        { label: "沙田田家炳是哪所小學？", value: "沙田博康邨這所小學的正式名稱是救世軍田家炳學校，校網編號91。查小一選校資料時，以校名、校址及校網三項核對，免把其他田家炳冠名學校的成績算進來。", period: "小學概覽2026", sourceUrl: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=313" },
+        { label: "想比較學術要求，可先看考試次數", value: "校方考評安排列出小一全年一次考試，小二至小五每年兩次，小六三次。這是考試次數，不能直接換算平日家課量。孩子正由幼稚園升小，參觀時可請老師展示小一平日課業及回饋方式，再判斷孩子能否適應。", sourceUrl: "https://satkp.edu.hk/%E8%80%83%E8%A9%A6%E5%8F%8A%E8%A9%95%E4%BC%B0" },
+        { label: "學校排名與升中派位怎樣看？", value: "校方於2026年7月7日公布該屆學生派位結果。比較心儀中學時，應先查同一屆的實際去向；單屆的中學名單無法推算全港小學名次，也不能保證下一屆獲派同校。", period: "2026年7月公布", sourceUrl: "https://satkp.edu.hk/latest_news/%E5%AD%B8%E7%94%9F%E6%B4%BE%E4%BD%8D%E7%B5%90%E6%9E%9C" },
         { label: "科學探究", value: "校方列有田小玩轉「海陸空」探究課程，培養科學觀察與研究能力；各年級安排可向學校查詢。", sourceUrl: curriculum },
       ] }],
     };

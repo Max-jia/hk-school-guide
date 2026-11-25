@@ -1,7 +1,7 @@
 {
   "kindergarten": {
-    "url": "/directory-data/kindergarten.7e42c2ca76192e50.json",
-    "total": 958,
+    "url": "/directory-data/kindergarten.9f996a06e1841f2b.json",
+    "total": 961,
     "options": {
       "districts": [
         "九龍城區",
@@ -26,7 +26,7 @@
     }
   },
   "primary-tc": {
-    "url": "/directory-data/primary-tc.21044bd747d75b5b.json",
+    "url": "/directory-data/primary-tc.a30f43cf891f3f2e.json",
     "total": 648,
     "options": {
       "districts": [
@@ -127,7 +127,7 @@
     }
   },
   "primary-sc": {
-    "url": "/directory-data/primary-sc.99472a55ddeb66f9.json",
+    "url": "/directory-data/primary-sc.bcd058133a4af474.json",
     "total": 648,
     "options": {
       "districts": [
