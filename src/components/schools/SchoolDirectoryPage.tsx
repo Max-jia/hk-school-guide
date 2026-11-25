@@ -68,6 +68,13 @@ export default function SchoolDirectoryPage({ stage, locale = "tc", page = 1 }: 
             <SchoolDirectoryGuides locale={locale} stage={stage} compact />
             <div className={guideStyles.main}>
               <h2 className="sr-only">{L("搜尋及瀏覽學校", locale)}</h2>
+              {stage === "kindergarten" && page === 1 && (
+                <section aria-labelledby="international-early-years" className="mb-4 rounded-lg border border-[var(--p-gray-300)] p-4 text-sm">
+                  <h2 id="international-early-years" className="font-semibold">{L("國際學校學前部", locale)}</h2>
+                  <p className="mt-1">{L("香港國際學校的 Reception 1 和 2 由淺水灣低小部開辦。", locale)}</p>
+                  <a className="mt-2 inline-block underline" href={localeHref("/reports/hkis-reception", locale)}>{L("香港國際學校 Reception 深度報告", locale)}</a>
+                </section>
+              )}
               {stage === "kindergarten" ? <KindergartenDirectory initialSchools={kgDirectoryRows().slice(offset, offset + DIRECTORY_PAGE_SIZE)} asset={asset} locale={locale} initialPage={page} /> : <SchoolStageDirectory initialSchools={directorySchools.slice(offset, offset + DIRECTORY_PAGE_SIZE)} asset={asset} stage={stage} locale={locale} initialPage={page} />}
             </div>
             <SchoolDirectoryGuides locale={locale} stage={stage} />

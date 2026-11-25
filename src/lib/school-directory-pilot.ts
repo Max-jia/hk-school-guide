@@ -5168,12 +5168,12 @@ const normalizeSchoolName = (value?: string) => String(value || "").normalize("N
 
 // Keep the hand-checked pages as the preferred version when they refer to a registered school.
 for (const sample of PILOT_SCHOOLS) {
-  let index = sample.reportSlug
-    ? directoryRecords.findIndex((school) => school.stage === sample.stage && school.slug === sample.reportSlug)
+  const sampleCode = registrationCode(sample.schoolNumber);
+  let index = sampleCode
+    ? directoryRecords.findIndex((school) => school.stage === sample.stage && school.registryKey === `${sample.stage}/${sampleCode}`)
     : -1;
-  if (index < 0 && sample.schoolNumber) {
-    const sampleCode = registrationCode(sample.schoolNumber);
-    if (sampleCode) index = directoryRecords.findIndex((school) => school.stage === sample.stage && school.registryKey === `${sample.stage}/${sampleCode}`);
+  if (index < 0 && sample.reportSlug) {
+    index = directoryRecords.findIndex((school) => school.stage === sample.stage && school.slug === sample.reportSlug && (!sampleCode || !school.schoolNumber));
   }
   if (index < 0) {
     const sampleName = normalizeSchoolName(sample.name);
@@ -5238,6 +5238,19 @@ const publishedReports = new Set([...reportMeta.PS_REPORTS, ...reportMeta.KG_REP
 const reviewedKindergartenReportByNumber = new Map([
   ["600601", "isf-preschool"],
   ["324779", "veo-cwb"],
+  // The ESF report covers the 2027/28 K1 associated-school campuses.
+  ["532541", "esf-kindergartens"],
+  ["578509", "esf-kindergartens"],
+  ["579149", "esf-kindergartens"],
+  ["629162", "esf-kindergartens"],
+  ["629529", "esf-kindergartens"],
+  ["629910", "esf-kindergartens"],
+  ["215589", "cis-reception"],
+  ["216003", "sishk-preparatory-years"],
+  ["325147", "ycis"],
+  ["548430", "ims-kindergarten"],
+  // Gold Coast Early Years. The Kowloon East Little Lions campus has a different registration.
+  ["590800", "harrow-early-years"],
   ["212466", "st-johannes-college-kg"],
   ["312479", "st-rose-of-lima-kg"],
   ["324230", "dominic-savio-kindergarten-324230"],
