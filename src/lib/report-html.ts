@@ -562,16 +562,7 @@ export function buildEditorialHeroHtml(hero: string, body: string, locale: Local
   const [englishName, ...details] = cleanText(subtitle).split(/\s*·\s*/);
   const isUnrated = /暂缓评级|暂不评级|未作评级|未评级|暂无评级|暫緩評級|暫不評級|未作評級|未評級|暫無評級/i.test(cleanText(tier));
   const tierGrade = cleanText(tier).match(/^(?:(?:✅|✔️?)\s*)?(S|A\+?|B|C)(?=[\s级級·]|$)/)?.[1];
-  // Keep this correction within the primary reports reviewed in this batch.
-  const isPrimaryReport = Boolean(slug && [
-    "spccps", "dgjs", "dbs", "ywps", "tsl", "pkcps",
-    "plk-choi-kai-yau-primary", "isf-academy-primary", "cis-primary", "hkis-primary",
-    "spcps", "hkups", "wkf", "logos", "evangel", "gt", "vsa-primary", "pcps", "munsangps", "aps",
-    "kts", "sfa", "ghps", "spcs", "sscps", "rcps", "shckps", "lsps", "mcs", "sjps",
-    "smcs", "hyps", "skhsm", "wyps", "hrgps", "ycps", "lmc", "gsis-primary", "cdnis-primary", "harrow-primary",
-    "sishk-primary", "malvern-primary", "stamford-primary", "kellett-primary", "esf-sjs-primary", "esf-kjs-primary", "aishk-primary", "nais-primary", "fis-primary", "ycis-primary",
-  ].includes(slug));
-  const isSecondaryReport = !isPrimaryReport && /中学|中學/.test(`${title} ${cleanText(tier)}`);
+  const isSecondaryReport = SECONDARY_REPORT_SLUGS.has(slug);
   const facts = isSecondaryReport ? getSecondaryHeroFacts(slug, hero, locale) : getReportFacts(body);
   const freeBadge = free ? `<span class="hero-free-badge">${L("本报告完全免费", locale)}</span>` : "";
   const secondaryRatingStatus = isSecondaryReport
@@ -589,8 +580,9 @@ export function buildEditorialHeroHtml(hero: string, body: string, locale: Local
   }).join("");
   const secondaryFactClass = isSecondaryReport ? " fact-ribbon--secondary" : "";
   const factsRibbon = factMarkup ? `<div class="fact-ribbon fact-ribbon--${ribbonFacts.length}${secondaryFactClass}">${factMarkup}</div>` : "";
-  const indexLabel = L("平台评级", locale);
-  const indexNumber = isUnrated ? L("暂缓", locale) : tierGrade ?? "—";
+  const archived = /历史档案|歷史檔案/.test(cleanText(tier));
+  const indexLabel = L(archived ? "报告状态" : "平台评级", locale);
+  const indexNumber = archived ? L("历史档案", locale) : isUnrated ? L("暂缓", locale) : tierGrade ?? "—";
 
   return `<section class="shell hero"><div class="hero-grid${isSecondaryReport ? " hero-grid--secondary" : ""}"><div><div class="hero-kicker">${tier}${secondaryRatingStatus}${freeBadge}</div><h1 id="school-title">${titleMarkup}</h1><div class="english-name">${escapeHtml(englishName ?? "")}</div>${details.length ? `<p class="dek">${escapeHtml(details.join(" · "))}</p>` : ""}</div>${isSecondaryReport ? "" : `<aside class="hero-index${isUnrated ? " hero-index--unrated" : ""}" aria-label="${escapeHtml(indexLabel)}"><span class="hero-index-label">${escapeHtml(indexLabel)}</span><span class="hero-index-number">${escapeHtml(indexNumber)}</span></aside>`}</div>${factsRibbon}</section>`;
 }
