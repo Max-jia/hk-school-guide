@@ -4210,6 +4210,14 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "soka": [
     {
+      "label": "創價：2027/28 K1及K2／K3招生",
+      "url": "https://www.soka.edu.hk/en/admission",
+      "scope": "K1在2026年12月11日電郵發榜、2027年1月7日至9日註冊；同頁舊報名與面見日期不採用。K2／K3為2027年1月5日至2月4日報名，4月24日面見，5月29日電郵結果，6月5日註冊。學額及個人安排按校方通知。",
+      "sourceType": "school-official",
+      "academicYear": "2027/28",
+      "checkedOn": "2026-11-25"
+    },
+    {
       "label": "家校會KGP2026/27：香港創價幼稚園",
       "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3258560001",
       "scope": "完整讀取本校條目，並下載原始HTML核對逐行學生人數與全年學費，避免提取器漏0／免費／空白欄。身份、校址、2026/27計劃及收費、課程／支援；教師、師生比、學生為2025年9月資料，教育用品收費屬2025/26。",
@@ -10874,10 +10882,10 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     {
       label: "教育局收費證明書：寶山幼兒園",
       url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/565938.pdf",
-      scope: "證明書列明半日班每月 $11,550、全年 12 期（全年 $138,600），並於 2026 年 8 月 1 日起生效。報告正文仍列 2025/26 學年每年 $135,000，屬較早年度數字；請以證明書核對現屆學費。",
+      scope: "K1 至 K3 各列上午、下午班，每期 $11,550，分 12 期，全年 $138,600。2026 年 8 月 1 日起生效；這張證明書不列 PN 收費。",
       sourceType: "government",
       academicYear: "2026/27 學年（2026-08-01 起生效）",
-      checkedOn: "2026-10-15",
+      checkedOn: "2026-11-25",
     },
   ],
   "spcc-secondary": [
