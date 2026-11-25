@@ -6422,6 +6422,41 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "scope": "第2章新增分析的事实依据",
       "sourceType": "school-official",
       "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正小学学校资料",
+      "url": "https://pcps.edu.hk/tc/school-information",
+      "scope": "全年三次评估、不按学业成绩分班、义工队与校车。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正小学科学、常识及资讯科技课程",
+      "url": "https://www.pcps.edu.hk/tc/subject/about-curriculum",
+      "scope": "校本课程公开的实验、科学探究、信息处理与应用目标。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正中学开设科目",
+      "url": "https://www.puiching.edu.hk/tc/%E9%96%8B%E8%A8%AD%E7%A7%91%E7%9B%AE",
+      "scope": "中学现有科目及数学延伸模块，须向校方核孩子届别的选科。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "《中学概览2025/26》培正中学条目",
+      "url": "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=2&sch_id=379",
+      "scope": "初中教学语言与数学、科学教材的语言口径；区分授课和用书。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "九龙塘宣道小学音乐课程",
+      "url": "https://www.apskt.edu.hk/course.php",
+      "scope": "同类校比较；音乐评估中声乐、器乐、报告及乐理的安排。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
     }
   ],
   "pkcps": [
@@ -9000,7 +9035,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     {
       "label": "教育局幼稚園質素評核報告：基督教中心幼稚園",
       "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/ChristianYouthCentre.pdf",
-      "scope": "核對教育局質素評核結果；報告中的課程觀察不等同現行招生名額、語言課時或NET人數。",
+      "scope": "2022年12月九龙塘校舍视学。核对自选区角、小社区模型、静电探究，以及减少低、高班抄写和取消模拟小一面试的历史建议；不用于判断本届授课或收生。",
       "sourceType": "government",
       "checkedOn": "2026-10-28"
     },
@@ -9011,6 +9046,20 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "sourceType": "government",
       "checkedOn": "2026-10-28",
       "academicYear": "2027/28小一；8/2026版"
+    },
+    {
+      "label": "香港创价幼稚园2023/24学校报告",
+      "url": "https://soka.edu.hk/uploads/pages_blocks/XvwE6hLQoW9PkZtdBGEhlaffSFnQWcThvoDb1DTR.pdf",
+      "scope": "比较该届老师讲故事及自主选阅活动；不套作本届安排。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "九龙灵粮堂幼儿园服务介绍",
+      "url": "https://kllck.edu.hk/kllcdn/%E5%AD%B8%E6%A0%A1%E8%B3%87%E6%96%99/%E6%9C%8D%E5%8B%99%E4%BB%8B%E7%B4%B9/",
+      "scope": "同址幼儿园及幼稚园入口须分开；仅用于比较。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
     }
   ],
   "cccwhcsw": [
