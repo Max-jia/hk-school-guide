@@ -6216,18 +6216,102 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "pcps": [
     {
+      "label": "校方2026年升中结果公告",
+      "url": "https://www.pcps.edu.hk/tc/latest_new/%E5%8D%87%E4%B8%AD%E8%B3%87%E8%A8%8A",
+      "scope": "2026年7月7日公布204名升培中、首志愿92%及首三志愿96%；公告未列比例分母及各渠道人数。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "教育局2025/2027升中派位单张",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/SSPA_2027_leaflet_TC.pdf",
+      "scope": "2025/2027届直属保留位规则、呈分、跨网和志愿。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "《小学概览2026》培正小学条目",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=79",
+      "scope": "2026/27费额及班数、评估、语言、校车和午膳。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "校方小学各科佳作",
+      "url": "https://www.pcps.edu.hk/tc/profile",
+      "scope": "小一至小六的中英文公开作品，避免用佳作估计所有学生表现。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "校方各科佳作往期示例",
+      "url": "https://www.pcps.edu.hk/tc/profile?page=1",
+      "scope": "图书课书签及班报等往年作品。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "图书课安排",
+      "url": "https://www.pcps.edu.hk/tc/subject/library-about-curriculum",
+      "scope": "各年级每周课节、读本及图书馆活动。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "小六校本AI课程",
+      "url": "https://www.pcps.edu.hk/tc/subject/%E6%A0%A1%E6%9C%ACai%E8%AA%B2%E7%A8%8B",
+      "scope": "小六校本人工智能课程举例与作品。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正小学2026年8月面试变更公告",
+      "url": "https://www.pcps.edu.hk/tc/latest_new/%E6%9C%89%E9%97%9C8%E6%9C%8827%E6%97%A5%E5%B0%8F%E4%B8%80%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92",
+      "scope": "2026年8月27日小一面试遇红雨顺延；非全体面试分轮公告。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正中学2024/25学校周年报告",
+      "url": "https://www.puiching.edu.hk/sites/default/files/file/24-25annual_report.pdf",
+      "scope": "中学2025届文凭试及JUPAS披露；与小学去向分开。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "培正中学2026文凭试放榜",
+      "url": "https://www.puiching.edu.hk/tc/latest_news/2026-%E6%96%87%E6%86%91%E8%A9%A6%E6%94%BE%E6%A6%9C",
+      "scope": "中学2026届文凭试部分表现；未有同口径全级升学数据。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "《小学概览2026》民生书院小学条目",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=104",
+      "scope": "同类校性质、收费、教学语言及直属中学。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "《小学概览2026》九龙塘宣道小学条目",
+      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=89",
+      "scope": "同类校性质、收费、教学语言及直属和联系栏。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-25"
+    },
+    {
       "label": "2027/28小一现况",
       "url": "https://www.pcps.edu.hk/tc/2027%E8%87%B32028%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%EF%BB%BF",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "2026/27插班",
       "url": "https://www.pcps.edu.hk/tc/2026%E8%87%B32027%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%BA%8C%E8%87%B3%E5%B0%8F%E4%BA%94%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-20"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "课程理念",
@@ -6241,28 +6325,28 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "url": "https://www.pcps.edu.hk/tc/subject/chinese-about-curriculum",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-20"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "英文科",
       "url": "https://www.pcps.edu.hk/tc/subject/english-about-curriculum",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-20"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "数学科",
       "url": "https://www.pcps.edu.hk/tc/subject/maths-about-curriculum",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-20"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "2026/27收费证",
       "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/513350.pdf",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "government",
-      "checkedOn": "2026-11-21",
+      "checkedOn": "2026-11-25",
       "academicYear": "2026/27"
     },
     {
@@ -6270,7 +6354,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "url": "https://www.puiching.edu.hk/tc/f1",
       "scope": "小学阶段；适用学年见正文",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-25"
     },
     {
       "label": "小学概览2026完整官方数据",
@@ -6279,14 +6363,6 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "sourceType": "school-profile",
       "checkedOn": "2026-11-20",
       "academicYear": "2026/27"
-    },
-    {
-      "label": "教育局2026中学学位分配办法简介",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/SSPA_2026_leaflet_TC.pdf",
-      "scope": "直属85%分母、资格、跨网及派位机制；未来届别重新确认",
-      "sourceType": "government",
-      "checkedOn": "2026-11-20",
-      "academicYear": "2024/2026"
     },
     {
       "label": "教育局2027小一入学常见问题",
@@ -6329,7 +6405,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/575399.pdf",
       "scope": "第7章同学年学费比较；已在相应研究目录下载图文核验",
       "sourceType": "government",
-      "checkedOn": "2026-11-21",
+      "checkedOn": "2026-11-25",
       "academicYear": "2026/27"
     },
     {
@@ -6337,7 +6413,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133442.pdf",
       "scope": "第7章同学年学费比较；已在相应研究目录下载图文核验",
       "sourceType": "government",
-      "checkedOn": "2026-11-21",
+      "checkedOn": "2026-11-25",
       "academicYear": "2026/27"
     },
     {
@@ -6345,7 +6421,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
       "url": "https://www.pcps.edu.hk/tc/subject/school-based-gifted-education",
       "scope": "第2章新增分析的事实依据",
       "sourceType": "school-official",
-      "checkedOn": "2026-11-21"
+      "checkedOn": "2026-11-25"
     }
   ],
   "pkcps": [
@@ -8829,61 +8905,114 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "ccc": [
-  {
-    "label": "教育局《幼稚園及幼稚園暨幼兒中心概覽2025/26》：基督教中心幼稚園",
-    "url": "https://kgp2025.azurewebsites.net/edb/schoolinfo.php?schid=6024",
-    "scope": "核對學校編號315907、非牟利及參加教育計劃、課室容量210（2024年9月）、2024年9月在讀人數及師生比例、2025/26 K1-K3半日班資助學費，以及校方填報的三語課程與教學理念。2024年9月的K1在讀40人不是招生名額；PN收費$54,060為2024年9月記錄。",
-    "sourceType": "school-profile",
-    "academicYear": "2025/26；學生、人手及幼兒服務資料截至2024年9月",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "基督教中心幼稚園：九龍塘校舍入學申請",
-    "url": "https://www.cyckg.edu.hk/kowloontong/?lang=en&page_id=1160",
-    "scope": "核對2026/27 K1申請頁所列申請表不設限額、報名費、面見及註冊安排；頁面列出的N1收生準則不得轉用為K1優先政策。該屆申請時程已結束，不能代表下一屆安排。",
-    "sourceType": "school-official",
-    "academicYear": "2026/27；2025年申請",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育王國：九龍塘基督教中心幼稚園在讀家長分享",
-    "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3883115",
-    "scope": "2026-10-29重读全文：2024-11-17自称N班家长认可孩子适应、教师沟通及亲子活动；2025-01-20为邻居转述课堂/身体不适观察及退学疑虑。区分亲历与转述，未独立核实，不当现届全体共识或已证实事故；不支持阅读计划/普通话配置等误归。",
-    "sourceType": "parent-discussion",
-    "academicYear": "2024年11月—2025年1月历史N班经验",
-    "checkedOn": "2026-10-29"
-  },
-  {
-    "label": "教育王國：基督教中心幼稚園討論區索引",
-    "url": "https://www.edu-kingdom.com/forum.php?fid=778&mod=forumdisplay",
-    "scope": "公开论坛索引，不作为独立口碑样本或当届事实认证；具体经验仅使用已读并列明的tid3883115原帖。",
-    "sourceType": "parent-discussion",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "Champimom：幼稚園候補名單求位信建議（2025）",
-    "url": "https://experts.champimom.com/article/champimom/%E5%B9%BC%E7%A8%9A%E5%9C%92_waiting_list_%E6%B1%82%E4%BD%8D%E4%BF%A1",
-    "scope": "只支持一般候補名單求位信的內容與寫法建議，不代表基督教中心幼稚園的個別候補政策、候補高峰月份或錄取概率。",
-    "sourceType": "media-report",
-    "academicYear": "2025",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局幼稚園質素評核報告：基督教中心幼稚園",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/ChristianYouthCentre.pdf",
-    "scope": "核對教育局質素評核結果；報告中的課程觀察不等同現行招生名額、語言課時或NET人數。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局：2027年9月小一入学资料单张",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-    "scope": "完整四页再次读取并保留本地原文；自行可跨网只申一所官津、甲类在读兄姊/父母任职必收与乙类计分分开；第1–5只取一项、6–7只取一项；同分处理另见官方FAQ。统一乙部按儿童住址，幼稚园校址不提供校网；直资接受学位后退出官津统筹，与私校获录名单送交私校参考及各校持位条款不同。2027统一结果6月2–3日、指定注册6月10–11日，非放榜当天注册。",
-    "sourceType": "government",
-    "checkedOn": "2026-10-28",
-    "academicYear": "2027/28小一；8/2026版"
-  }
-],
+    {
+      "label": "教育局《幼稚园概览2026/27》九龙塘条目",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3159070001",
+      "scope": "九龙塘3159070001；2026/27费用与资助、2025年9月班级、人手及PN收费；课程及支援为校方填报。",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "教育局《幼稚园概览2026/27》原始数据",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/free-quality-kg-edu/KGP_2026_tc.csv",
+      "scope": "教育局原始下载；对照九龙塘、油塘、九龙灵粮堂幼稚园及香港创价的注册条目、班型及幼儿服务。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "九龙塘校舍收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/315907.pdf",
+      "scope": "2024年9月1日起生效的公开费证，列九龙塘K1–K3半日资助后学费；2026/27以同期概览交叉核对。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "校方九龙塘2026/27入学申请",
+      "url": "https://www.cyckg.edu.hk/kowloontong/?lang=en&page_id=74",
+      "scope": "2026/27历史K1、N1申请指引及仅标作2025/26的插班入口；不套用到2027/28。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "教育局2027/28 K1收生安排",
+      "url": "https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html",
+      "scope": "2027/28计划幼稚园结果、电子注册文件、统一注册及取消注册；全港安排。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "教育局2026年5月12日学位空缺表",
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/Vacancy%20Info_Districts/TC/Kowloon%20City_K1-K3%20Vacancy.pdf",
+      "scope": "2026/27年K1–K3的2026年5月12日空缺截面；不作现时空缺。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "校方2023/24学校报告",
+      "url": "https://www.cyckg.edu.hk/kowloontong/wp-content/uploads/2024/11/2023-2024%E5%AD%B8%E6%A0%A1%E8%87%AA%E8%A9%95%E5%A0%B1%E5%91%8A%E4%B9%9D%E9%BE%8D%E5%A1%981-9-2023.pdf",
+      "scope": "2023/24校本报告；低班与高班主题活动、参观小学及小学模拟，属于历史衔接记录。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "校方九龙塘校舍消息",
+      "url": "https://www.cyckg.edu.hk/kowloontong/?lang=zh",
+      "scope": "2026年4至5月K1–K3故事活动及九龙塘校舍公告；不用于推定每周语言课时。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "九龙塘校舍联络资料",
+      "url": "https://www.cyckg.edu.hk/kowloontong/?lang=zh&page_id=25",
+      "scope": "九龙塘独立校舍地址及招生查询电话。",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "九龙灵粮堂幼稚园费证",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324680.pdf",
+      "scope": "2026/27半日班核准扣资助后学费。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "香港创价幼稚园费证",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325856.pdf",
+      "scope": "2026/27半日班核准扣资助后学费。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "基督教中心幼稚园（油塘）费证",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/595837.pdf",
+      "scope": "独立费证分别列全日学费及膳食费；下轮实收与空缺须向油塘校舍核查。",
+      "sourceType": "government",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "label": "教育王國：九龍塘基督教中心幼稚園在讀家長分享",
+      "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3883115",
+      "scope": "2026-10-29重读全文：2024-11-17自称N班家长认可孩子适应、教师沟通及亲子活动；2025-01-20为邻居转述课堂/身体不适观察及退学疑虑。区分亲历与转述，未独立核实，不当现届全体共识或已证实事故；不支持阅读计划/普通话配置等误归。",
+      "sourceType": "parent-discussion",
+      "academicYear": "2024年11月—2025年1月历史N班经验",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "label": "教育局幼稚園質素評核報告：基督教中心幼稚園",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/ChristianYouthCentre.pdf",
+      "scope": "核對教育局質素評核結果；報告中的課程觀察不等同現行招生名額、語言課時或NET人數。",
+      "sourceType": "government",
+      "checkedOn": "2026-10-28"
+    },
+    {
+      "label": "教育局：2027年9月小一入学资料单张",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
+      "scope": "完整四页再次读取并保留本地原文；自行可跨网只申一所官津、甲类在读兄姊/父母任职必收与乙类计分分开；第1–5只取一项、6–7只取一项；同分处理另见官方FAQ。统一乙部按儿童住址，幼稚园校址不提供校网；直资接受学位后退出官津统筹，与私校获录名单送交私校参考及各校持位条款不同。2027统一结果6月2–3日、指定注册6月10–11日，非放榜当天注册。",
+      "sourceType": "government",
+      "checkedOn": "2026-10-28",
+      "academicYear": "2027/28小一；8/2026版"
+    }
+  ],
   "cccwhcsw": [
   {
     "label": "教育局《小學概覽2026》：中華基督教會協和小學（長沙灣）",
