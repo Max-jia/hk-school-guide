@@ -6,6 +6,9 @@ export type BlogTopic = "admissions" | "fees" | "schools" | "comparison" | "prac
 // Editorial classification is explicit so a school name or a translated title
 // cannot silently put an article in the wrong parent-facing filter.
 const STAGES: Record<string, BlogStage> = {
+  "p1-discretionary-results-2027": "primary",
+  "k1-multiple-offers-family-choice-2027": "kg",
+  "pn-application-deadlines-december-2027": "kg",
   "tai-po-secondary-net-analysis": "secondary",
   "kwai-tsing-secondary-net-analysis": "secondary",
   "tsuen-wan-secondary-net-analysis": "secondary",
@@ -167,6 +170,9 @@ const STAGES: Record<string, BlogStage> = {
 };
 
 const TOPICS: Partial<Record<string, BlogTopic>> = {
+  "p1-discretionary-results-2027": "admissions",
+  "k1-multiple-offers-family-choice-2027": "comparison",
+  "pn-application-deadlines-december-2027": "admissions",
   "tai-po-secondary-net-analysis": "comparison",
   "kwai-tsing-secondary-net-analysis": "comparison",
   "tsuen-wan-secondary-net-analysis": "comparison",

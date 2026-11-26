@@ -1,6 +1,36 @@
 [
   {
     "cat": "guide",
+    "slug": "p1-discretionary-results-2027",
+    "date": "11月26日",
+    "tag": "小一入學",
+    "cover": "/shots/2025_03_language.jpg",
+    "title": "小一自行分配落選，20分報喇沙還有機會嗎？看懂2027放榜數字與一月選校",
+    "tease": "喇沙今屆取錄35名必收生及55名計分生。用41網往屆乙部志願結果，說明網內和網外家庭一月還能怎樣選。",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "cat": "guide",
+    "slug": "k1-multiple-offers-family-choice-2027",
+    "date": "11月26日",
+    "tag": "幼稚園入學",
+    "cover": "/shots/2025_03_language.jpg",
+    "title": "拿到幾份香港幼稚園Offer，哪一份值得交留位費？",
+    "tease": "逐封核對校舍、班別、繳費期限和退款條款，再比較下午誰接、課堂語言及同系小學取錄條件。附候補轉正換校次序。",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "cat": "guide",
+    "slug": "pn-application-deadlines-december-2027",
+    "date": "11月26日",
+    "tag": "兩歲班報名",
+    "cover": "/shots/2025_03_language.jpg",
+    "title": "2027/28香港PN報名：按出生月份選校，核對維多利亞、民生及聖保祿日期",
+    "tease": "按出生月份核對兩歲班資格，對照維多利亞、香港民生及兩所聖保祿的報名時間，提早安排面見及開學照顧。",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "cat": "guide",
     "slug": "chans-creative-kindergarten-half-day-or-full-day",
     "date": "11月25日",
     "tag": "幼稚園入學",
