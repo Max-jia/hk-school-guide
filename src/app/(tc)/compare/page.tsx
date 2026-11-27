@@ -21,8 +21,30 @@ const META = reportMeta as any;
 const DIGESTS = reportDigests as Record<string, any>;
 const TIER_CFG = META.TIER_CFG as Record<string, { c: string; b: string }>;
 
-const PS_CODE: Record<string, string> = {};
-(META.PS_REPORTS as { n: string; c: string }[]).forEach((r) => (PS_CODE[r.n] = r.c));
+// The directory sometimes uses the registered whole-school or English name.
+const PS_REPORT_BY_CODE = new Map(reportMeta.PS_REPORTS.map(report => [report.c, report]));
+const PS_CODE: Record<string, string> = Object.fromEntries(reportMeta.PS_REPORTS.map(report => [report.n, report.c]));
+Object.assign(PS_CODE, {
+  "拔萃男書院": "dbs",
+  "保良局蔡繼有學校": "plk-choi-kai-yau-primary",
+  "弘立書院": "isf-academy-primary",
+  "漢基國際學校": "cis-primary",
+  "HONG KONG INTERNATIONAL SCHOOL": "hkis-primary",
+  "滬江維多利亞學校": "vsa-primary",
+  "德瑞國際學校": "gsis-primary",
+  "香港加拿大國際學校": "cdnis-primary",
+  "哈羅香港國際學校": "harrow-primary",
+  "新加坡國際學校": "sishk-primary",
+  "香港墨爾文國際學校": "malvern-primary",
+  "STAMFORD AMERICAN SCHOOL HONG KONG": "stamford-primary",
+  "KELLETT SCHOOL": "kellett-primary",
+  "SHATIN JUNIOR SCHOOL": "esf-sjs-primary",
+  "KOWLOON JUNIOR SCHOOL": "esf-kjs-primary",
+  "香港澳洲國際學校": "aishk-primary",
+  "NORD ANGLIA INTERNATIONAL SCHOOL, HONG KONG": "nais-primary",
+  "LYC'EE FRANCAIS INTERNATIONAL (FRENCH INTERNATIONAL SCHOOL)": "fis-primary",
+  "耀中國際學校": "ycis-primary",
+});
 const KG_CODE: Record<string, string> = {};
 (META.KG_REPORTS as { n: string; c: string }[]).forEach((r) => (KG_CODE[r.n] = r.c));
 
@@ -43,6 +65,11 @@ function reportCode(x: Item, isKg: boolean): string | undefined {
   const map = isKg ? KG_CODE : PS_CODE;
   const n = (x as any).name_display || (x as any).name_zh;
   return map[(x as any).name_zh] || map[n];
+}
+
+function comparisonTier(x: Item, isKg: boolean): string {
+  const report = isKg ? undefined : PS_REPORT_BY_CODE.get(reportCode(x, false) || "");
+  return tierLabel(report ? report.t : x.tier);
 }
 
 function scoreColor(score: number): string {
@@ -67,18 +94,24 @@ export default function ComparePage({ locale = "tc" }: { locale?: Locale }) {
   const suggestions = useMemo(() => {
     const chars = q.trim().toLowerCase().split("");
     if (!q.trim()) return [];
+    const query = q.trim().toLowerCase();
     return pool
-      .filter((item) => {
+      .map((item) => {
         const source = item as { name_display?: string; name_zh?: string; simp?: string };
-        const names = [source.name_display, source.name_zh, source.simp]
+        const report = tab === "ps" ? PS_REPORT_BY_CODE.get(reportCode(item, false) || "") : undefined;
+        const names = [source.name_display, source.name_zh, source.simp, report?.n]
           .filter((name): name is string => Boolean(name));
         const searchableNames = names.flatMap((name) => [name, L(name, "tc"), L(name, "sc")])
           .map((name) => name.toLowerCase());
-        return searchableNames.some((name) => chars.every((char) => name.includes(char)));
+        const rank = searchableNames.includes(query) ? 0 : searchableNames.some(name => name.includes(query)) ? 1 : 2;
+        const matches = searchableNames.some(name => chars.every(char => name.includes(char)));
+        return { item, rank, matches };
       })
-      .filter((item) => !selected.includes(item))
+      .filter(hit => hit.matches && !selected.includes(hit.item))
+      .sort((a, b) => a.rank - b.rank)
+      .map(hit => hit.item)
       .slice(0, 8);
-  }, [q, pool, selected]);
+  }, [q, pool, selected, tab]);
 
   function add(x: Item) {
     if (selected.length >= 3) return;
@@ -98,7 +131,7 @@ export default function ComparePage({ locale = "tc" }: { locale?: Locale }) {
 
   const dims: { label: string; get: (x: Item) => string | null }[] = isKg
     ? [
-        { label: "评级", get: (x) => tierLabel((x as any).tier) },
+        { label: "评级", get: (x) => comparisonTier(x, isKg) },
         { label: "类型", get: (x) => (x as any).kg_type || "—" },
         { label: "地区", get: (x) => (x as any).district_zh || "—" },
         {
@@ -117,7 +150,7 @@ export default function ComparePage({ locale = "tc" }: { locale?: Locale }) {
         { label: "升小衔接", get: (x) => (x as any).feeder_primary || "—" },
       ]
     : [
-        { label: "评级", get: (x) => tierLabel((x as any).tier) },
+        { label: "评级", get: (x) => comparisonTier(x, isKg) },
         { label: "类型", get: (x) => (x as any).finance_type || "—" },
         { label: "地区", get: (x) => (x as any).district_zh || "—" },
         { label: "校网", get: (x) => (x as any).school_net ? `${(x as any).school_net} 网` : "不限校网" },
@@ -231,7 +264,7 @@ export default function ComparePage({ locale = "tc" }: { locale?: Locale }) {
               <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {selected.map((x, i) => {
                   const dig = digests[i];
-                  const t = tierLabel((x as any).tier);
+                  const t = comparisonTier(x, isKg);
                   const cfg = TIER_CFG[t] || { c: "#9CA3AF", b: t };
                   const code = reportCode(x, isKg);
                   return (
@@ -265,8 +298,8 @@ export default function ComparePage({ locale = "tc" }: { locale?: Locale }) {
                                   }}
                                 />
                               </span>
-                              <span className="w-[30px] shrink-0 text-right font-mono text-xs font-bold text-[var(--p-fg)]">
-                                {s.score}
+                              <span className="min-w-[30px] shrink-0 text-right font-mono text-xs font-bold text-[var(--p-fg)]">
+                                {s.score}{!isKg && "/10"}
                               </span>
                             </div>
                           ))}
