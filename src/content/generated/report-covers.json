@@ -899,6 +899,18 @@
       "version": "27e9972d8659"
     }
   },
+  "kowloon-ling-liang-church-kg": {
+    "tc": {
+      "name": "九龍靈糧堂幼稚園",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "b545edeb08f2"
+    },
+    "sc": {
+      "name": "九龙灵粮堂幼稚园",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "da246310b2e6"
+    }
+  },
   "mosllps": {
     "tc": {
       "name": "馬鞍山靈糧小學",

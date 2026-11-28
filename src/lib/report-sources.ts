@@ -9,6 +9,160 @@ export type ReportSourceReference = {
 
 /** Explicit, reviewed source links for reports. Keep this separate from report copy. */
 const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
+  "kowloon-ling-liang-church-kg": [
+    {
+      "label": "教育局《幼稚园概览2026/27》",
+      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001",
+      "scope": "学校编号与楼层、半日班，无2至3岁服务、课程、2025年9月在读与师生比例、支援、收费用途。",
+      "sourceType": "school-profile",
+      "academicYear": "2026/27；人数为2025年9月",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局收费证明书 E.D.314",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324680.pdf",
+      "scope": "三楼上午和下午K1–K3资助后免费，2026年9月1日生效。",
+      "sourceType": "government",
+      "academicYear": "2026/27",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "校方幼稚园招生资料",
+      "url": "https://kllck.edu.hk/kllckg/招生資料/",
+      "scope": "可读版本载2026/27收生及翻译安排，不推定2027/28细则。",
+      "sourceType": "school-official",
+      "academicYear": "2026/27",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "校方幼稚园网报系统",
+      "url": "https://admission.ekinder.com.hk/llc",
+      "scope": "核对校名及公开入口状态，表格模板不视为实际开班或当届日期。",
+      "sourceType": "school-official",
+      "academicYear": "核对当日",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "同址幼儿园的服务介绍",
+      "url": "https://kllck.edu.hk/kllcdn/學校資料/服務介紹/",
+      "scope": "四至五楼的全日两岁组、全日幼班至高班，与三楼分别办理。",
+      "sourceType": "school-official",
+      "academicYear": "网站公开服务",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局2021年质量评核报告",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/KlnLingLiangCh.pdf",
+      "scope": "该校通过评核，供了解历史课堂观察与改进意见。",
+      "sourceType": "government",
+      "academicYear": "2021年10月视学",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局2027/28 K1收生安排",
+      "url": "https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html",
+      "scope": "电子注册文件和统一注册程序。",
+      "sourceType": "government",
+      "academicYear": "2027/28",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局通函80/2026",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf",
+      "scope": "教育局统一时间表，非个别学校面试日期。",
+      "sourceType": "government",
+      "academicYear": "2027/28",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局小一入学填表须知",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Notes_application_form.pdf",
+      "scope": "自行分配及统一派位的住址、校网与申请规则。",
+      "sourceType": "government",
+      "academicYear": "2027小一入学",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局2027年小一入学时间表",
+      "url": "https://www.edb.gov.hk/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+      "scope": "2026-11-23自行结果、11-25及26注册，2027-01-22未交表家庭补办期限。",
+      "sourceType": "government",
+      "academicYear": "2027入学制度参考",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局统一派位甲乙部说明",
+      "url": "https://www.edb.gov.hk/tc/student-parents/ncs-students/support-to-parents-and-students/poa.html",
+      "scope": "甲部不受校网限制最多三所，乙部一般按住址校网，另有适用例外。",
+      "sourceType": "government",
+      "academicYear": "2027入学制度参考",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "九龙城浸信会幼稚园招生资料",
+      "url": "https://www.kcbckg.edu.hk/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/",
+      "scope": "同区备选提供全日班，有家庭需要的申请人可获优先考虑。",
+      "sourceType": "school-official",
+      "academicYear": "网站公开收生准则",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局《幼稚园概览2025/26》",
+      "url": "https://kgp2025.azurewebsites.net/edb/schoolinfo.php?schid=6038",
+      "scope": "2024年9月各级人数、上午和下午时段师生比例、2025/26半日资助后学费。",
+      "academicYear": "2025/26",
+      "sourceType": "school-profile",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局2027/28 K1家长专递",
+      "url": "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html",
+      "scope": "2027/28入学出生界线及申请注册证期间。",
+      "academicYear": "2027/28",
+      "sourceType": "government",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局九龙城区K1至K3空缺表",
+      "url": "https://www.edb.gov.hk/attachment/en/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/Vacancy%20Info_Districts/TC/Kowloon%20City_K1-K3%20Vacancy.pdf",
+      "scope": "2026年11月3日快照，三楼K1至K3均列有空缺，同址四至五楼各级均在处理候补。",
+      "academicYear": "2026/27",
+      "sourceType": "government",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局2027小一学校名册",
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "scope": "核对34及41网样例学校及类别。",
+      "academicYear": "2027",
+      "sourceType": "government",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "保良局陈守仁小学当届招生简章",
+      "url": "https://plkctslps.edu.hk/en/content.php?wid=87",
+      "scope": "陈守仁小一自行招生的2027/28申请截止及结果日期。",
+      "academicYear": "2027/28",
+      "sourceType": "school-official",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局九龙城浸信会幼稚园收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324078.pdf",
+      "scope": "全日班K1至K3资助后学费及膳食。",
+      "academicYear": "2026/27",
+      "sourceType": "government",
+      "checkedOn": "2026-11-20"
+    },
+    {
+      "label": "教育局圣三一中心幼稚园收费证明书",
+      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325180.pdf",
+      "scope": "马头涌道139号全日班K1至K3学费及膳食。",
+      "academicYear": "2026/27",
+      "sourceType": "government",
+      "checkedOn": "2026-11-20"
+    }
+  ],
   "york": [
     {
       "label": "教育局《幼稚园概览2026/27》：约克国际幼稚园51号",

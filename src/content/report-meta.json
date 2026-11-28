@@ -1713,6 +1713,14 @@
       "t": "A",
       "c": "ims-kindergarten",
       "premium": false
+    },
+    {
+      "n": "九龍靈糧堂幼稚園",
+      "t": "B",
+      "d": "九龙城嘉林边道 · 半日K1至K3",
+      "h": "三楼半日班与同址全日园的区别、小一适应安排，以及毕业生去向可核实到哪一步。",
+      "c": "kowloon-ling-liang-church-kg",
+      "premium": false
     }
   ],
   "TIER_CFG": {

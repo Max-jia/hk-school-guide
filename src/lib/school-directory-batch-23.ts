@@ -105,16 +105,19 @@ export const KINDERGARTEN_BATCH_23: PilotSchool[] = [
     { label: "與同一辦學團體的中小學有教育脈絡連結", value: "校方列出同屬寶血會辦學團體的幼稚園、小學及中學。這是辦學團體關係，並不表示幼稚園學生可自動升讀團體旗下小學或中學；升學須按各校招生安排申請。", sourceUrl: "https://www.tckg.edu.hk/本校概況/本校概況/" },
   ] }]),
 
-  profile("324680", "教育局概覽：2026/27；校方課程資料查核：2026-10", "九龍靈糧堂幼稚園位於九龍城嘉林邊道，教育局概覽列有PN及上午、下午、全日班。校方介紹兒童本位、螺旋式主題課程、自由遊戲及普通話／外籍英語語文活動；幼兒園另址服務不與此校址混為一談。", [
-    { label: "教育局《學校位置及資料》", scope: "校號324680、校址0001及九龍城嘉林邊道地址。", url: EDB_LOCATION },
-    { label: "教育局《幼稚園概覽 2026/27》：九龍靈糧堂幼稚園", scope: "校址0001班制、PN、師生比例、語言及核准收費。", url: "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001" },
-    { label: "九龍靈糧堂幼稚園：課程介紹", scope: "兒童本位、螺旋式課程、兩文三語、自由遊戲、家長參與和非華語支援。", url: "https://kllck.edu.hk/kllckg/學校資料/課程介紹/" },
-    { label: "九龍靈糧堂幼稚園：招生資料", scope: "校方公布的2026/27招生安排入口；下一屆日期須重新核對。", url: "https://kllck.edu.hk/kllckg/招生資料/" },
-  ], [{ title: "兒童本位、自由遊戲與多語接觸", featured: true, note: "課程及語文安排屬校方自述；不把「兩文三語」解讀成平均課時。", details: [
-    { label: "按生活經驗與發展需要設計螺旋式課程", value: "校方稱以幼兒生活經驗和發展需要規劃課程，透過螺旋式主題教學、專題研習和藝術活動逐步建構概念。家長可詢問主題如何從孩子的觀察延伸到表達、數概念或生活自理，判斷學習是否貼近孩子的步伐。", sourceUrl: "https://kllck.edu.hk/kllckg/學校資料/課程介紹/" },
-    { label: "自由遊戲讓幼兒自行選擇活動", value: "校方介紹幼兒可自行選擇是否參與、和誰玩、玩甚麼及何時玩，教師則透過環境和材料支持探索。這類模式重視自主性；對仍需要較多成人引導的孩子，家長可了解老師如何觀察和介入。", sourceUrl: "https://kllck.edu.hk/kllckg/學校資料/課程介紹/" },
-    { label: "普通話及外籍英語教師參與語文活動", value: "學校稱設普通話教師及外籍英語教師進行語文活動，但沒有公布各級每日時數。家長若需要特定語言沉浸程度，應索取校址0001現行課表核對。", sourceUrl: "https://kllck.edu.hk/kllckg/學校資料/課程介紹/" },
-  ] }]),
+  {
+    ...profile("324680", "教育局概覽及收費：2026/27，2026-11-20核對", "九龍城嘉林邊道1號3樓，設上午及下午K1至K3。全日班及2至3歲服務請另查同址4至5樓的九龍靈糧堂幼兒園。", [
+      { label: "教育局《幼稚園概覽2026/27》", scope: "校址0001的半日班、幼兒服務欄、課程及支援。", url: "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001" },
+      { label: "教育局收費證明書", scope: "2026年9月1日起三樓K1至K3上午及下午班扣減政府資助後免費。", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/324680.pdf" },
+      { label: "九龍靈糧堂幼兒園服務介紹", scope: "同址4至5樓的全日兩歲組及全日K1至K3。", url: "https://kllck.edu.hk/kllcdn/學校資料/服務介紹/" },
+    ], [{ title: "半日課程與升小準備", featured: true, details: [
+      { label: "主題活動及自由遊戲", value: "概覽列本地課程，設主題活動、自由遊戲及學習歷程記錄。", sourceUrl: "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001" },
+      { label: "小一模擬活動", value: "概覽列高班小一模擬活動、畢業班家長會及升小家長分享會。", sourceUrl: "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001" },
+    ] }]),
+    gradeSpan: "K1至K3（上午或下午班）",
+    reportSlug: "kowloon-ling-liang-church-kg",
+    replaceDirectoryDetails: true,
+  },
 
   profile("324787", "教育局概覽：2026/27；校方課程與學生支援資料查核：2026-10", "佛教曾果成中英文幼稚園位於深水埗麗閣邨，校方2026/27招生資訊介紹探索式課程、英語及普通話教師、戶外學習與特色運動；另公開到校支援服務。校方宣傳的課程理念不代表每項活動必然適用每名幼兒。", [
     { label: "教育局《學校位置及資料》", scope: "校號324787、校址0001及深水埗麗閣邨登記資料。", url: EDB_LOCATION },
