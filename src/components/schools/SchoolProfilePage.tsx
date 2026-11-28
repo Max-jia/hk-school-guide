@@ -1,3 +1,5 @@
+import SchoolDecisionSummary from "./SchoolDecisionSummary";
+import { schoolDecisionForProfile } from "@/lib/school-decision-facts";
 import ShortlistButton from "@/components/ShortlistButton";
 import type { Metadata } from "next";
 import type { Locale } from "@/lib/i18n";
@@ -48,6 +50,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
   if (!school) return null;
   const path = `/schools/${stage}/${slug}`;
   const summary = schoolProfileSummary(school);
+  const decision = schoolDecisionForProfile(path);
   const registryPhone = stage === "kindergarten" ? undefined : registeredPhone(school);
   const phone = school.telephone || (registryPhone ? `${registryPhone.value}（登記資料截至 ${registryPhone.date}）` : undefined);
   const reportSlugs = school.relatedReportSlugs?.length ? [...new Set(school.relatedReportSlugs)] : school.reportSlug ? [school.reportSlug] : [];
@@ -63,7 +66,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
   })).filter((section) => section.details.length).sort((a, b) => sectionPriority(a) - sectionPriority(b));
   const hasFeeBreakdown = orderedSections.some(section => section.details.some(detail => detail.label === "全年學費核對"));
   const factGroups = [
-    { title: stage === "secondary" ? "課程、語言與費用" : stage === "primary" ? "入學與學習安排" : "課程與費用", entries: [["schoolType", school.schoolType], ["schoolNet", school.schoolNet], ["curriculumType", school.curriculumType], ["gradeSpan", school.gradeSpan], ["language", school.language], ["tuition", stage === "primary" ? school.tuition?.replace(/^"|"$/g, "") : school.tuition]] },
+    { title: stage === "secondary" ? "課程、語言與費用" : stage === "primary" ? "入學與學習安排" : "課程與費用", entries: [["schoolType", school.schoolType], ["schoolNet", school.schoolNet], ["curriculumType", school.curriculumType], ["gradeSpan", school.gradeSpan], ["language", school.language], ["tuition", stage === "primary" ? school.tuition?.replace(/^"|"$/g, "") : decision?.fee || school.tuition]] },
     { title: "校址與聯絡", entries: [["district", school.district], ["address", school.address], ["telephone", phone]] },
     { title: "學校背景", entries: [["principal", school.principal], ["establishedYear", school.establishedYear], ["sponsoringBody", school.sponsoringBody], ["gender", school.gender], ["religion", school.religion], ["schoolNumber", school.schoolNumber], ["registrationStatus", school.registrationStatus]] },
   ].map((group) => ({ ...group, entries: group.entries.filter((entry): entry is [string, string] => Boolean(entry[1])) })).filter((group) => group.entries.length);
@@ -113,12 +116,13 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
             </div>
             <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}</h1>
             {school.nameEn && <p className="mt-2 text-sm text-[var(--p-secondary)]">{school.nameEn}</p>}
-            <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(summary, locale)}</p>
+            <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(decision?.campus || summary, locale)}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <ShortlistButton name={school.name} kind={stage} href={path} locale={locale} />
-              {school.website && <a href={school.website} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-lg bg-[var(--p-fg)] px-4 py-2 text-sm font-bold text-[var(--p-bg)] no-underline">{L("學校官方網站", locale)} <span aria-hidden="true" className="ml-2">↗</span></a>}
-              {reportSlugs.map((reportSlug) => <a key={reportSlug} href={localeHref(`/reports/${reportSlug}`, locale)} className="inline-flex min-h-11 items-center rounded-lg border border-[var(--p-fg)] px-4 py-2 text-sm font-bold text-[var(--p-fg)] no-underline hover:bg-black/5 dark:hover:bg-white/10">{L(reportSlugs.length > 1 ? `${reportIndex[reportSlug]?.name || reportSlug}深度報告` : "閱讀深度報告", locale)} →</a>)}
+              {school.website && <a href={school.website} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold text-[var(--p-fg)] underline underline-offset-4">{L("學校官方網站", locale)} <span aria-hidden="true" className="ml-2">↗</span></a>}
+              {reportSlugs.map((reportSlug) => <a key={reportSlug} href={localeHref(`/reports/${reportSlug}`, locale)} className="order-first inline-flex min-h-11 items-center rounded-lg border border-[#155a4f] bg-[#155a4f] px-4 py-2 text-sm font-bold text-white no-underline hover:bg-[#20493f]">{L(reportSlugs.length > 1 ? `${reportIndex[reportSlug]?.name || reportSlug}深度報告` : "閱讀深度報告", locale)} →</a>)}
             </div>
+            {decision && <SchoolDecisionSummary slug={decision.report} locale={locale} />}
           </header>
 
           <nav aria-label={L("本頁內容", locale)} className="mt-4 flex flex-wrap gap-x-5 border-b border-black/10 text-sm font-semibold dark:border-white/10">

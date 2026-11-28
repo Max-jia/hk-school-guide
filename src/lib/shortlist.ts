@@ -1,3 +1,5 @@
+import { schoolDecisionForProfile, schoolDecisionForReport } from "./school-decision-facts";
+
 export type ShortlistKind = "primary" | "kindergarten" | "secondary";
 
 export type ShortlistEntry = {
@@ -17,12 +19,27 @@ export function shortlistId(kind: ShortlistKind, name: string): string {
   return `${kind}:${name.trim()}`;
 }
 
+export function shortlistSchool(entry: Pick<ShortlistEntry, "kind" | "href">) {
+  if (entry.kind !== "kindergarten") return undefined;
+  const decision = schoolDecisionForProfile(entry.href) ??
+    schoolDecisionForReport(entry.href?.match(/^\/(?:cn\/)?reports\/([^/?#]+)\/?$/)?.[1]);
+  return decision && "profile" in decision ? decision : undefined;
+}
+
 export function readShortlist(): ShortlistEntry[] {
   if (typeof window === "undefined") return [];
   try {
     const raw = JSON.parse(window.localStorage.getItem(SHORTLIST_KEY) || "[]") as unknown;
     if (!Array.isArray(raw)) return [];
-    return raw.filter(isShortlistEntry).slice(0, MAX_SHORTLIST_SIZE);
+    const entries = new Map<string, ShortlistEntry>();
+    for (const entry of raw.filter(isShortlistEntry)) {
+      const school = shortlistSchool(entry);
+      const canonical = school ? {
+        ...entry, name: school.name, id: `${entry.kind}:edb:${school.number}`, href: school.profile,
+      } : entry;
+      if (!entries.has(canonical.id)) entries.set(canonical.id, canonical);
+    }
+    return [...entries.values()].slice(0, MAX_SHORTLIST_SIZE);
   } catch {
     return [];
   }
@@ -35,6 +52,9 @@ export function writeShortlist(entries: ShortlistEntry[]): void {
 }
 
 export function matchesShortlistEntry(stored: ShortlistEntry, entry: Pick<ShortlistEntry, "kind" | "name" | "href">) {
+  const school = shortlistSchool(entry);
+  const savedSchool = shortlistSchool(stored);
+  if ((school || savedSchool) && stored.href && entry.href) return school?.number === savedSchool?.number;
   return stored.kind === entry.kind && (stored.id === shortlistId(entry.kind, entry.name) || Boolean(entry.href && stored.href === entry.href));
 }
 

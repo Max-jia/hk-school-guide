@@ -5,7 +5,7 @@ import Localize from "@/components/Localize";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { localeHref, L, type Locale } from "@/lib/i18n";
-import { readShortlist, SHORTLIST_CHANGE_EVENT, writeShortlist, type ShortlistEntry } from "@/lib/shortlist";
+import { shortlistSchool, readShortlist, SHORTLIST_CHANGE_EVENT, writeShortlist, type ShortlistEntry } from "@/lib/shortlist";
 
 import { comparisonHref, type ComparisonStage } from "@/lib/comparison-link";
 import { updateDirectoryQuery, useDirectoryQuery } from "@/lib/use-directory-query";
@@ -139,6 +139,7 @@ export default function ShortlistPage({ locale = "tc" }: { locale?: Locale }) {
             <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {visible.map((entry) => {
                 const id = idByEntry.get(entry.id);
+                const school = shortlistSchool(entry);
                 const checked = stage === entry.kind && !!id && picked.includes(id);
                 return (
                 <article key={entry.id} className={`rounded-[12px] border bg-[var(--p-card)] p-4 ${checked ? "border-[#155a4f]" : "border-[var(--p-gray-300)]"}`}>
@@ -157,6 +158,7 @@ export default function ShortlistPage({ locale = "tc" }: { locale?: Locale }) {
                         {L(entry.href.startsWith("/schools/") ? "查看学校资料" : "查看报告", locale)}
                       </a>
                     )}
+                    {school && <a href={localeHref(`/reports/${school.report}`, locale)} className="inline-flex min-h-11 items-center rounded-md border px-3 text-sm">{L("查看报告", locale)}</a>}
                     {entry.kind === "secondary" ? (
                       <a href={localeHref("/planning?stage=secondary" + (planningRoute ? "&route=" + planningRoute : ""), locale)} className="rounded-md border px-3 py-2 text-sm">
                         {L("中学升学规划", locale)}

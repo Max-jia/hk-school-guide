@@ -1,5 +1,6 @@
 "use client";
 
+import { schoolDecisionForReport } from "@/lib/school-decision-facts";
 import Localize from "@/components/Localize";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 
@@ -101,10 +102,21 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
     return facts[x.report.c];
   }
 
+  function decisionFor(item: Item) {
+    const decision = schoolDecisionForReport(item.report?.c);
+    return decision && (item.id === `report:${decision.report}` || item.id.slice(0, 6) === decision.number) ? decision : undefined;
+  }
+
+  function teachingLanguage(item: Item) {
+    const decision = decisionFor(item);
+    return decision && "language" in decision ? decision.language :
+      reviewedFacts(item)?.language || item.teaching_language || "资料未列";
+  }
+
   const dims: { label: string; get: (x: Item) => string }[] = [
-    { label: "学费", get: x => reviewedFacts(x)?.fee || x.fees?.replace(/^"|"$/g, "") || (x.fee_year ? `HK$${x.fee_year}/年` : "待核实") },
-    { label: "教学语言", get: x => reviewedFacts(x)?.language || x.teaching_language || "资料未列" },
-    { label: isKg ? "升小衔接" : "升中衔接", get: x => reviewedFacts(x)?.pathway || (isKg ? x.feeder_primary : x.through_train) || "资料未列" },
+    { label: "学费", get: x => decisionFor(x)?.fee || reviewedFacts(x)?.fee || x.fees?.replace(/^"|"$/g, "") || (x.fee_year ? `HK$${x.fee_year}/年` : "待核实") },
+    { label: "教学语言", get: teachingLanguage },
+    { label: isKg ? "升小衔接" : "升中衔接", get: x => decisionFor(x)?.pathway || reviewedFacts(x)?.pathway || (isKg ? x.feeder_primary : x.through_train) || "资料未列" },
     { label: "地区", get: x => x.district_zh || x.report?.d || "资料未列" },
     { label: "类型", get: x => (isKg ? x.kg_type : x.finance_type) || "资料未列" },
     { label: "平台评级", get: x => publicSchoolGrade(x.report) },
@@ -120,6 +132,11 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
       { label: "校车", get: (x: Item) => x.school_bus || "资料未列" },
     ]),
   ];
+
+  function comparisonValue(label: string, item: Item, value: string) {
+    const source = label === "学费" ? decisionFor(item)?.feeSource : undefined;
+    return <>{value}{source && <a className="mt-1 block text-xs underline" href={source}>教育局资料</a>}</>;
+  }
 
   const digests = selected.map((x) => {
     const code = x.report?.c;
@@ -220,6 +237,10 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
             <>
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="font-serif text-xl font-bold">逐项比较</h2>
+                <div className="ml-auto flex flex-wrap gap-3 text-sm font-semibold">
+                  <a className="inline-flex min-h-11 items-center underline" href="#compare-scores">查看评分</a>
+                  <a className="inline-flex min-h-11 items-center underline" href={localeHref("/shortlist", locale)}>我的候选</a>
+                </div>
                 <button onClick={share} className="min-h-11 rounded-md border border-[#176659] px-3 text-sm font-bold text-[#115849]">
                   {shareStatus === "copied" ? "已复制链接" : "复制比较链接"}
                 </button>
@@ -230,7 +251,7 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
                   <h3 className="mb-1 font-bold text-[#185a50]">{d.label}</h3>
                   <dl className="m-0 space-y-1">
                     {selected.map(x => <div key={x.id} className="grid grid-cols-[minmax(0,4fr)_minmax(0,5fr)] gap-3 text-sm leading-relaxed">
-                      <dt className="text-[var(--p-secondary)]">{x.name_display || x.name_zh}</dt><dd className="m-0 break-words">{d.get(x)}</dd>
+                      <dt className="text-[var(--p-secondary)]">{x.name_display || x.name_zh}</dt><dd className="m-0 break-words">{comparisonValue(d.label, x, d.get(x))}</dd>
                     </div>)}
                   </dl>
                 </section>)}
@@ -261,7 +282,7 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
                             key={si}
                             className="border-l border-black/10 py-3 pl-3 text-sm text-[var(--p-fg)] dark:border-white/10"
                           >
-                            {d.get(x) || "—"}
+                            {comparisonValue(d.label, x, d.get(x) || "—")}
                           </td>
                         ))}
                       </tr>
@@ -270,7 +291,7 @@ export default function SchoolComparisonPage({ locale, facts }: { locale: Locale
                   </tbody>
                 </table>
               </div>
-              <h2 className="mb-3 mt-7 font-serif text-xl font-bold">学校报告与评分</h2>
+              <h2 className="mb-3 mt-7 scroll-mt-6 font-serif text-xl font-bold" id="compare-scores">学校报告与评分</h2>
               {/* 评分条与摘要卡 */}
               <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {selected.map((x, i) => {

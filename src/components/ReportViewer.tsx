@@ -1,5 +1,6 @@
 "use client";
 
+import SchoolDecisionSummary from "@/components/schools/SchoolDecisionSummary";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
@@ -177,6 +178,7 @@ export default function ReportViewer({
             {shortcuts.length > 0 && <nav aria-label={z("择校重点")} className="report-cover-jumps report-screen-only">
               {shortcuts.map(({ id, label }) => <a key={id} href={`#${id}`}>{z(label)} <span aria-hidden="true">↓</span></a>)}
             </nav>}
+            <SchoolDecisionSummary slug={slug} locale={locale} />
             {cover.factsRibbon && <div id="report-key-facts" dangerouslySetInnerHTML={{ __html: cover.factsRibbon }} />}
           </section>
         </div>
