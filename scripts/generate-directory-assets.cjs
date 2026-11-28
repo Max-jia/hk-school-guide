@@ -78,3 +78,8 @@ fs.writeFileSync(path.join(generated, "blog-search-asset.json"), JSON.stringify(
 
 const { blogListData } = require("../src/lib/blog-list-data.ts");
 fs.writeFileSync(path.join(generated, "blog-list-data.json"), JSON.stringify({ tc: blogListData("tc"), sc: blogListData("sc") }) + "\n");
+
+require("./build-report-covers.cjs")(root).catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

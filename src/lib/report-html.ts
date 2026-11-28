@@ -574,17 +574,22 @@ function getSecondaryHeroFacts(slug: string, hero: string, locale: Locale): { la
   ];
 }
 
-export function editorialHeroParts(hero: string, body: string, locale: Locale, free: boolean, slug = "", gradeScope: "school" | "group" | "archive" = "school") {
+export function reportCoverIdentity(hero: string) {
   const tier = hero.match(/<div\b[^>]*class=(['"])[^'"]*\btier-mega\b[^'"]*\1[^>]*>([\s\S]*?)<\/div>/i)?.[2] ?? "";
   const originalTitle = hero.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "";
   const title = cleanText(originalTitle)
     .replace(/\s*深度择校报告\s*$/i, "")
     .replace(/\s*深度擇校報告\s*$/i, "")
     .trim();
-  const subtitle = hero.match(/<p\b[^>]*class=(['"])[^'"]*\bsub\b[^'"]*\1[^>]*>([\s\S]*?)<\/p>/i)?.[2] ?? "";
-  const [englishName, ...details] = cleanText(subtitle).split(/\s*·\s*/);
   const isUnrated = /暂缓评级|暂不评级|未作评级|未评级|暂无评级|暫緩評級|暫不評級|未作評級|未評級|暫無評級/i.test(cleanText(tier));
   const tierGrade = cleanText(tier).match(/^(?:(?:✅|✔️?)\s*)?(S|A\+?|B|C)(?=[\s级級·]|$)/)?.[1];
+  return { title, tier, tierGrade, isUnrated };
+}
+
+export function editorialHeroParts(hero: string, body: string, locale: Locale, free: boolean, slug = "", gradeScope: "school" | "group" | "archive" = "school") {
+  const { title, tier, tierGrade, isUnrated } = reportCoverIdentity(hero);
+  const subtitle = hero.match(/<p\b[^>]*class=(['"])[^'"]*\bsub\b[^'"]*\1[^>]*>([\s\S]*?)<\/p>/i)?.[2] ?? "";
+  const [englishName, ...details] = cleanText(subtitle).split(/\s*·\s*/);
   const isSecondaryReport = SECONDARY_REPORT_SLUGS.has(slug);
   const facts = isSecondaryReport ? getSecondaryHeroFacts(slug, hero, locale) : getReportFacts(body);
   const freeBadge = free ? `<span class="hero-free-badge">${L("本报告完全免费", locale)}</span>` : "";

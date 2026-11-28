@@ -1,3 +1,4 @@
+import { reportCover } from "./report-cover";
 import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
@@ -263,10 +264,7 @@ export function reportTitle(d: ReportData, locale: Locale): string {
 }
 
 export function reportOgImage(slug: string, locale: Locale = "tc"): string {
-  const localized = `/covers/reports/${slug}-${locale}.png`;
-  if (fs.existsSync(path.join(process.cwd(), "public", localized))) return localized;
-  const png = path.join(process.cwd(), "public", "covers", `${slug}.png`);
-  return fs.existsSync(png) ? `/covers/${slug}.png` : "/og-home.png";
+  return reportCover(slug, locale)?.share ?? "/og-home.png";
 }
 
 function reportSourceNotes(d: ReportData, locale: Locale): string[] {

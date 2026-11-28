@@ -1,0 +1,3170 @@
+{
+  "st-johannes-college-kg": {
+    "tc": {
+      "name": "聖若望英文書院",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "7fdbf8f908e9"
+    },
+    "sc": {
+      "name": "圣若望英文书院",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "a6c864b07abc"
+    }
+  },
+  "st-rose-of-lima-kg": {
+    "tc": {
+      "name": "聖羅撒幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "29e5e01662aa"
+    },
+    "sc": {
+      "name": "圣罗撒幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "40add9229a62"
+    }
+  },
+  "yau-yat-chuen-school-kg": {
+    "tc": {
+      "name": "又一村學校",
+      "label": "幼稚園報告 · 平台評級暫緩",
+      "version": "9826786bc676"
+    },
+    "sc": {
+      "name": "又一村学校",
+      "label": "幼稚园报告 · 平台评级暂缓",
+      "version": "64c86aa12e54"
+    }
+  },
+  "skh-holy-trinity-tsang-shiu-tim-kg": {
+    "tc": {
+      "name": "聖公會聖三一堂曾肇添幼稚園",
+      "label": "幼稚園報告 · 平台評級暫緩",
+      "version": "b72bb89c52e2"
+    },
+    "sc": {
+      "name": "圣公会圣三一堂曾肇添幼稚园",
+      "label": "幼稚园报告 · 平台评级暂缓",
+      "version": "6076714b399a"
+    }
+  },
+  "dominic-savio-kindergarten-324230": {
+    "tc": {
+      "name": "明我幼稚園（筲箕灣）",
+      "label": "幼稚園報告 · 平台評級暫緩",
+      "version": "dba898e57f08"
+    },
+    "sc": {
+      "name": "明我幼稚园（筲箕湾）",
+      "label": "幼稚园报告 · 平台评级暂缓",
+      "version": "32da837d1c33"
+    }
+  },
+  "holy-trinity-centre-kindergarten": {
+    "tc": {
+      "name": "聖三一中心幼稚園暨幼兒園",
+      "label": "幼稚園報告 · 平台評級暫緩",
+      "version": "d8f702307e46"
+    },
+    "sc": {
+      "name": "圣三一中心幼稚园暨幼儿园",
+      "label": "幼稚园报告 · 平台评级暂缓",
+      "version": "297f0ea9e644"
+    }
+  },
+  "braemar-hill": {
+    "tc": {
+      "name": "寶山幼兒園",
+      "label": "幼稚園報告 · 平台評級 S",
+      "version": "06f2f846e4c4"
+    },
+    "sc": {
+      "name": "宝山幼儿园",
+      "label": "幼稚园报告 · 平台评级 S",
+      "version": "f1d3fd52e2b5"
+    }
+  },
+  "cckg": {
+    "tc": {
+      "name": "基督堂幼稚園",
+      "label": "幼稚園報告 · 平台評級 S",
+      "version": "b8f11b318d77"
+    },
+    "sc": {
+      "name": "基督堂幼稚园",
+      "label": "幼稚园报告 · 平台评级 S",
+      "version": "78edb0c73e28"
+    }
+  },
+  "stcat": {
+    "tc": {
+      "name": "國際英文幼稚園",
+      "label": "幼稚園報告 · 平台評級 S",
+      "version": "29e4cf84cdbb"
+    },
+    "sc": {
+      "name": "国际英文幼稚园",
+      "label": "幼稚园报告 · 平台评级 S",
+      "version": "439da06f3442"
+    }
+  },
+  "soka": {
+    "tc": {
+      "name": "香港創價幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "dd3ec6732365"
+    },
+    "sc": {
+      "name": "香港创价幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "e811eb657523"
+    }
+  },
+  "spk": {
+    "tc": {
+      "name": "聖保祿幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "b9619cc2a9a0"
+    },
+    "sc": {
+      "name": "圣保禄幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "5fdba1df1d90"
+    }
+  },
+  "hy": {
+    "tc": {
+      "name": "協恩中學附屬幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "ec99888e3540"
+    },
+    "sc": {
+      "name": "协恩中学附属幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "49ae8a7378ca"
+    }
+  },
+  "munsang": {
+    "tc": {
+      "name": "民生書院幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "cf11166efc98"
+    },
+    "sc": {
+      "name": "民生书院幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "b3e5f92f2460"
+    }
+  },
+  "alliance": {
+    "tc": {
+      "name": "宣道幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "fa1051ecd68f"
+    },
+    "sc": {
+      "name": "宣道幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "4787ab6a7469"
+    }
+  },
+  "smm": {
+    "tc": {
+      "name": "天主教聖瑪加利大幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "374e4c1e60a3"
+    },
+    "sc": {
+      "name": "天主教圣玛加利大幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "7ef3af80b6c3"
+    }
+  },
+  "pc": {
+    "tc": {
+      "name": "香港培正小學（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "9eb3b999ce90"
+    },
+    "sc": {
+      "name": "香港培正小学（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "50c768dc93ac"
+    }
+  },
+  "skh": {
+    "tc": {
+      "name": "聖公會幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "0d6dd32f2385"
+    },
+    "sc": {
+      "name": "圣公会幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "f18560f4e27a"
+    }
+  },
+  "kentville": {
+    "tc": {
+      "name": "根德園幼稚園 深度擇校報告（歷史檔案）",
+      "label": "幼稚園報告 · 歷史檔案",
+      "version": "3dc41ecdabdc"
+    },
+    "sc": {
+      "name": "根德园幼稚园 深度择校报告（历史档案）",
+      "label": "幼稚园报告 · 历史档案",
+      "version": "fa53379d8257"
+    }
+  },
+  "ssgc": {
+    "tc": {
+      "name": "聖士提反女子中學附屬幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "b6f753505786"
+    },
+    "sc": {
+      "name": "圣士提反女子中学附属幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "c301397c7fe8"
+    }
+  },
+  "veo-cwb": {
+    "tc": {
+      "name": "銅鑼灣維多利亞幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "07a8b60f89a3"
+    },
+    "sc": {
+      "name": "铜锣湾维多利亚幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "1c2910464559"
+    }
+  },
+  "veo-hmt": {
+    "tc": {
+      "name": "維多利亞(何文田)國際幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "53ce3cc7548d"
+    },
+    "sc": {
+      "name": "维多利亚(何文田)国际幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "b5d699e6e92e"
+    }
+  },
+  "veo-bcy": {
+    "tc": {
+      "name": "維多利亞(寶翠園)幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "562fca402d86"
+    },
+    "sc": {
+      "name": "维多利亚(宝翠园)幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "9535e97e3c44"
+    }
+  },
+  "lh-hp": {
+    "tc": {
+      "name": "學之園幼稚園(海翩康城)",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "eaeab2dc8072"
+    },
+    "sc": {
+      "name": "学之园幼稚园(海翩康城)",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "73ebbff1257f"
+    }
+  },
+  "lh-sf": {
+    "tc": {
+      "name": "學之園幼稚園（凱帆薈）",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "8f11408b1999"
+    },
+    "sc": {
+      "name": "学之园幼稚园（凯帆荟）",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "e6164bfbb5bb"
+    }
+  },
+  "ycis-kt": {
+    "tc": {
+      "name": "耀中國際幼稚園（根德道）",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "0864fb50735b"
+    },
+    "sc": {
+      "name": "耀中国际幼稚园（根德道）",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "616885317b6a"
+    }
+  },
+  "keenmind": {
+    "tc": {
+      "name": "劍鳴幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "631489c191e9"
+    },
+    "sc": {
+      "name": "剑鸣幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "e30d4c775baf"
+    }
+  },
+  "kiangsu": {
+    "tc": {
+      "name": "蘇浙小學校（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "72acad615591"
+    },
+    "sc": {
+      "name": "苏浙小学校（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "16da3acf185f"
+    }
+  },
+  "ky": {
+    "tc": {
+      "name": "救恩學校（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "f19e6a5199f4"
+    },
+    "sc": {
+      "name": "救恩学校（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "fd78cfda9a0f"
+    }
+  },
+  "llc": {
+    "tc": {
+      "name": "香港靈糧堂幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "536c04fb6a72"
+    },
+    "sc": {
+      "name": "香港灵粮堂幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "3a170d0518d7"
+    }
+  },
+  "ly": {
+    "tc": {
+      "name": "綠楊幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "158cd5359dd8"
+    },
+    "sc": {
+      "name": "绿杨幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "c2cad9f00552"
+    }
+  },
+  "pb": {
+    "tc": {
+      "name": "寶血幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "af627b635882"
+    },
+    "sc": {
+      "name": "宝血幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "415f41b2cc59"
+    }
+  },
+  "rc": {
+    "tc": {
+      "name": "高主教書院幼稚園部",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "0992fa094614"
+    },
+    "sc": {
+      "name": "高主教书院幼稚园部",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "89d860d136ff"
+    }
+  },
+  "snicholas": {
+    "tc": {
+      "name": "金巴倫英文幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "9b4ecd61d467"
+    },
+    "sc": {
+      "name": "金巴伦英文幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "f90587aaef9a"
+    }
+  },
+  "tt": {
+    "tc": {
+      "name": "崇真小學暨幼稚園（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "e6b4a75af7cd"
+    },
+    "sc": {
+      "name": "崇真小学暨幼稚园（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "612a1dcd1885"
+    }
+  },
+  "york": {
+    "tc": {
+      "name": "約克國際幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "e7ebc1ec2dcb"
+    },
+    "sc": {
+      "name": "约克国际幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "807037b31552"
+    }
+  },
+  "york-klt": {
+    "tc": {
+      "name": "約克英文小學暨幼稚園(九龍塘)",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "e75437caf3a2"
+    },
+    "sc": {
+      "name": "约克英文小学暨幼稚园(九龙塘)",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "aa8d17ff896f"
+    }
+  },
+  "pt": {
+    "tc": {
+      "name": "香港培道小學（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "94f0599728f0"
+    },
+    "sc": {
+      "name": "香港培道小学（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "b23acb427236"
+    }
+  },
+  "ihm": {
+    "tc": {
+      "name": "聖母無玷聖心幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "a13f3c1eec2c"
+    },
+    "sc": {
+      "name": "圣母无玷圣心幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "9266170d00e9"
+    }
+  },
+  "krs": {
+    "tc": {
+      "name": "九龍禮賢學校（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "23da4dd11b43"
+    },
+    "sc": {
+      "name": "九龙礼贤学校（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "d9dd38155e16"
+    }
+  },
+  "spc": {
+    "tc": {
+      "name": "聖保羅堂幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "48a496c60356"
+    },
+    "sc": {
+      "name": "圣保罗堂幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "4ae141d04a25"
+    }
+  },
+  "ccc": {
+    "tc": {
+      "name": "基督教中心幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "89ec1e0796f7"
+    },
+    "sc": {
+      "name": "基督教中心幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "cb24190c8f8e"
+    }
+  },
+  "canaan-klt": {
+    "tc": {
+      "name": "迦南幼稚園(九龍塘)",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "0621eaf4771a"
+    },
+    "sc": {
+      "name": "迦南幼稚园(九龙塘)",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "c0b366468a60"
+    }
+  },
+  "canaan-cd": {
+    "tc": {
+      "name": "迦南幼稚園(中環堅道)",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "94862a474a02"
+    },
+    "sc": {
+      "name": "迦南幼稚园(中环坚道)",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "9628523eb749"
+    }
+  },
+  "cpskg": {
+    "tc": {
+      "name": "啓思小學附屬幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "57b7124111d8"
+    },
+    "sc": {
+      "name": "启思小学附属幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "6247b212aea3"
+    }
+  },
+  "tutor-klt": {
+    "tc": {
+      "name": "多多國際幼稚園（九龍塘）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "fccb286a23d9"
+    },
+    "sc": {
+      "name": "多多国际幼稚园（九龙塘）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "6d0b00eebd3b"
+    }
+  },
+  "victoria": {
+    "tc": {
+      "name": "維多利亞幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A+",
+      "version": "de39eb1171d1"
+    },
+    "sc": {
+      "name": "维多利亚幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A+",
+      "version": "380ed3cba3bd"
+    }
+  },
+  "lh": {
+    "tc": {
+      "name": "學之園幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A+",
+      "version": "81d523ebf8a0"
+    },
+    "sc": {
+      "name": "学之园幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A+",
+      "version": "1c280b155c40"
+    }
+  },
+  "ycis": {
+    "tc": {
+      "name": "耀中國際幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A+",
+      "version": "44ec3ddcdaba"
+    },
+    "sc": {
+      "name": "耀中国际幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A+",
+      "version": "c63f41a7ed18"
+    }
+  },
+  "canaan": {
+    "tc": {
+      "name": "迦南幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "6b11b026cbd7"
+    },
+    "sc": {
+      "name": "迦南幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "36b07b37a994"
+    }
+  },
+  "creative": {
+    "tc": {
+      "name": "啓思幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "08f1fb6b1bf8"
+    },
+    "sc": {
+      "name": "启思幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "d329fb91c143"
+    }
+  },
+  "goodhealth": {
+    "tc": {
+      "name": "康傑幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "8c1e875038ec"
+    },
+    "sc": {
+      "name": "康杰幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "975db069eaa1"
+    }
+  },
+  "mingwai": {
+    "tc": {
+      "name": "明慧國際幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "d37aeb9305fd"
+    },
+    "sc": {
+      "name": "明慧国际幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "f02812223cae"
+    }
+  },
+  "think": {
+    "tc": {
+      "name": "朗思國際幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "c5a8dd7dbcee"
+    },
+    "sc": {
+      "name": "朗思国际幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "43e37d3e61ef"
+    }
+  },
+  "tutor": {
+    "tc": {
+      "name": "多多國際幼兒園暨幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "77408e8fa738"
+    },
+    "sc": {
+      "name": "多多国际幼儿园暨幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "1e28f1531f79"
+    }
+  },
+  "veo-op": {
+    "tc": {
+      "name": "維多利亞（海之戀）國際幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "1949d87dc4cf"
+    },
+    "sc": {
+      "name": "维多利亚（海之恋）国际幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "5a27ff0eab58"
+    }
+  },
+  "york-montessori-yl": {
+    "tc": {
+      "name": "約克蒙特梭利國際幼稚園（元朗）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "96c5360dffc6"
+    },
+    "sc": {
+      "name": "约克蒙特梭利国际幼稚园（元朗）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "e95743fa007f"
+    }
+  },
+  "topkids-yl": {
+    "tc": {
+      "name": "德怡國際幼稚園（元朗）",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "0ab0056746d1"
+    },
+    "sc": {
+      "name": "德怡国际幼稚园（元朗）",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "cc3774441bc0"
+    }
+  },
+  "catiline": {
+    "tc": {
+      "name": "嘉德麗中英文幼稚園",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "114f493c4724"
+    },
+    "sc": {
+      "name": "嘉德丽中英文幼稚园",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "f942c9dfe1da"
+    }
+  },
+  "kowloon-city-baptist-kg": {
+    "tc": {
+      "name": "九龍城浸信會幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "7a60d54a8c7d"
+    },
+    "sc": {
+      "name": "九龙城浸信会幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "b1c79212fedd"
+    }
+  },
+  "on-kei-nursery": {
+    "tc": {
+      "name": "基督教香港崇真會安基幼兒學校",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "406aa62bc4ac"
+    },
+    "sc": {
+      "name": "基督教香港崇真会安基幼儿学校",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "b4a91b02c25a"
+    }
+  },
+  "plk-tam-au-yeung-siu-fong": {
+    "tc": {
+      "name": "保良局譚歐陽少芳紀念幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "7dccd2b089e8"
+    },
+    "sc": {
+      "name": "保良局谭欧阳少芳纪念幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "c8e1c273ff9b"
+    }
+  },
+  "st-hilarys-kg": {
+    "tc": {
+      "name": "德萃幼稚園（馬鞍山及紅磡）",
+      "label": "幼稚園報告 · 品牌總覽 · B",
+      "version": "921963de7779"
+    },
+    "sc": {
+      "name": "德萃幼稚园（马鞍山及红磡）",
+      "label": "幼稚园报告 · 品牌总览 · B",
+      "version": "d76883103ca2"
+    }
+  },
+  "tak-sun-kg": {
+    "tc": {
+      "name": "德信幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "bc40f3b5f56c"
+    },
+    "sc": {
+      "name": "德信幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "5d80bb3c912d"
+    }
+  },
+  "salvation-army-chan-kwan-tung-kg": {
+    "tc": {
+      "name": "救世軍陳昆棟幼稚園",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "50ff8a96c4f1"
+    },
+    "sc": {
+      "name": "救世军陈昆栋幼稚园",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "cab624db176b"
+    }
+  },
+  "yot-chan-cheng-yuk-yee-kg": {
+    "tc": {
+      "name": "仁愛堂陳鄭玉而幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "a7807b0e5f40"
+    },
+    "sc": {
+      "name": "仁爱堂陈郑玉而幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "a29675806606"
+    }
+  },
+  "sacred-heart-canossian-kindergarten": {
+    "tc": {
+      "name": "嘉諾撒聖心幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "a815675a3dcf"
+    },
+    "sc": {
+      "name": "嘉诺撒圣心幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "37f2bc7e0db2"
+    }
+  },
+  "hong-kong-true-light-kindergarten": {
+    "tc": {
+      "name": "香港真光中學附屬小學暨幼稚園",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "23e61425a51c"
+    },
+    "sc": {
+      "name": "香港真光中学附属小学暨幼稚园",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "27fb60d06deb"
+    }
+  },
+  "kowloon-true-light-kindergarten": {
+    "tc": {
+      "name": "九龍真光中學（幼稚園部）",
+      "label": "幼稚園報告 · 平台評級 B",
+      "version": "ff59ce75b94b"
+    },
+    "sc": {
+      "name": "九龙真光中学（幼稚园部）",
+      "label": "幼稚园报告 · 平台评级 B",
+      "version": "7b899dfe2bfb"
+    }
+  },
+  "esf-kindergartens": {
+    "tc": {
+      "name": "英基幼稚園",
+      "label": "幼稚園報告 · 品牌總覽 · A+",
+      "version": "d61b58b350e6"
+    },
+    "sc": {
+      "name": "英基幼稚园",
+      "label": "幼稚园报告 · 品牌总览 · A+",
+      "version": "b04c8baab812"
+    }
+  },
+  "cis-reception": {
+    "tc": {
+      "name": "漢基國際學校 Reception",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "7adb131853d6"
+    },
+    "sc": {
+      "name": "汉基国际学校 Reception",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "04b6d9f507a6"
+    }
+  },
+  "sishk-preparatory-years": {
+    "tc": {
+      "name": "新加坡國際學校（Preparatory Years）",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "23f8ba7019f9"
+    },
+    "sc": {
+      "name": "新加坡国际学校（Preparatory Years）",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "f6430b1321c9"
+    }
+  },
+  "isf-preschool": {
+    "tc": {
+      "name": "弘立幼稚園",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "2cf1ef97e3ab"
+    },
+    "sc": {
+      "name": "弘立幼稚园",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "45d4c17f9d43"
+    }
+  },
+  "hkis-reception": {
+    "tc": {
+      "name": "香港國際學校（Reception）",
+      "label": "幼稚園報告 · 平台評級 A+",
+      "version": "a96f0bcfb718"
+    },
+    "sc": {
+      "name": "香港国际学校（Reception）",
+      "label": "幼稚园报告 · 平台评级 A+",
+      "version": "1a446e60a1af"
+    }
+  },
+  "harrow-early-years": {
+    "tc": {
+      "name": "哈羅香港國際學校幼教部",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "211dc06880a3"
+    },
+    "sc": {
+      "name": "哈罗香港国际学校幼教部",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "01edafe33ee9"
+    }
+  },
+  "ims-kindergarten": {
+    "tc": {
+      "name": "蒙特梭利國際學校幼教部",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "93c3041dd04b"
+    },
+    "sc": {
+      "name": "蒙特梭利国际学校幼教部",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "27e9972d8659"
+    }
+  },
+  "mosllps": {
+    "tc": {
+      "name": "馬鞍山靈糧小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "cbdf2ee5e7d3"
+    },
+    "sc": {
+      "name": "马鞍山灵粮小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "03b987ae8438"
+    }
+  },
+  "cmask": {
+    "tc": {
+      "name": "基督教宣道會宣基小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "605a2d1d7575"
+    },
+    "sc": {
+      "name": "基督教宣道会宣基小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8f8f19717d6a"
+    }
+  },
+  "skhmfps": {
+    "tc": {
+      "name": "聖公會主風小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "389ec78bcb18"
+    },
+    "sc": {
+      "name": "圣公会主风小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "be953e24f61a"
+    }
+  },
+  "lchhds": {
+    "tc": {
+      "name": "獅子會何德心小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "b5862b6579ab"
+    },
+    "sc": {
+      "name": "狮子会何德心小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "cb003e58b263"
+    }
+  },
+  "hkcwcyw": {
+    "tc": {
+      "name": "香港中國婦女會丘佐榮學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "21706e0113c5"
+    },
+    "sc": {
+      "name": "香港中国妇女会丘佐荣学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "82c3a5e25a9a"
+    }
+  },
+  "twghscws": {
+    "tc": {
+      "name": "東華三院蔡榮星小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "a6f129c40fd1"
+    },
+    "sc": {
+      "name": "东华三院蔡荣星小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "2ca7665e68b3"
+    }
+  },
+  "lkps": {
+    "tc": {
+      "name": "靈光小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "d7afdacda9fd"
+    },
+    "sc": {
+      "name": "灵光小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "bbfea5cfcdec"
+    }
+  },
+  "cccwhcsw": {
+    "tc": {
+      "name": "中華基督教會協和小學（長沙灣）",
+      "label": "小學報告 · 平台評級 B",
+      "version": "7cbb65704e27"
+    },
+    "sc": {
+      "name": "中华基督教会协和小学（长沙湾）",
+      "label": "小学报告 · 平台评级 B",
+      "version": "b7868e754a4a"
+    }
+  },
+  "cypy": {
+    "tc": {
+      "name": "潮陽百欣小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "7a1ba940fb76"
+    },
+    "sc": {
+      "name": "潮阳百欣小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "82d32bf98918"
+    }
+  },
+  "edujcps": {
+    "tc": {
+      "name": "香港教育大學賽馬會小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "f5dda326e544"
+    },
+    "sc": {
+      "name": "香港教育大学赛马会小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8b7537de9665"
+    }
+  },
+  "honwah": {
+    "tc": {
+      "name": "漢華中學（小學部）",
+      "label": "小學報告 · 平台評級 B",
+      "version": "ea3edfab5cc8"
+    },
+    "sc": {
+      "name": "汉华中学（小学部）",
+      "label": "小学报告 · 平台评级 B",
+      "version": "7c9b9536c236"
+    }
+  },
+  "plkcy": {
+    "tc": {
+      "name": "保良局陳溢小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "858100d4c9cd"
+    },
+    "sc": {
+      "name": "保良局陈溢小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "5c4b90f180cf"
+    }
+  },
+  "skhsc": {
+    "tc": {
+      "name": "聖公會聖匠小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "48b5fe08fe5c"
+    },
+    "sc": {
+      "name": "圣公会圣匠小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "40f0851d84c0"
+    }
+  },
+  "ttskg": {
+    "tc": {
+      "name": "崇真小學暨幼稚園（小學部）",
+      "label": "小學報告 · 平台評級 B",
+      "version": "edf57198204e"
+    },
+    "sc": {
+      "name": "崇真小学暨幼稚园（小学部）",
+      "label": "小学报告 · 平台评级 B",
+      "version": "bd40acded08b"
+    }
+  },
+  "hkbaptist": {
+    "tc": {
+      "name": "香港浸信會聯會小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "5a0ed9c536b8"
+    },
+    "sc": {
+      "name": "香港浸信会联会小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "63709d65a207"
+    }
+  },
+  "wflst": {
+    "tc": {
+      "name": "和富慈善基金李宗德小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "190296373588"
+    },
+    "sc": {
+      "name": "和富慈善基金李宗德小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "bd6e795f83a3"
+    }
+  },
+  "plkflpy": {
+    "tc": {
+      "name": "保良局西區婦女福利會馮李佩瑤小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "29d7c779bda8"
+    },
+    "sc": {
+      "name": "保良局西区妇女福利会冯李佩瑶小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "7a8b73c27d5b"
+    }
+  },
+  "fkgs": {
+    "tc": {
+      "name": "福榮街官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "95ab78b8b219"
+    },
+    "sc": {
+      "name": "福荣街官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8d381c72503a"
+    }
+  },
+  "kcskps": {
+    "tc": {
+      "name": "基督教聖約教會堅樂小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "9aaf2303d261"
+    },
+    "sc": {
+      "name": "基督教圣约教会坚乐小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "eac2cc295feb"
+    }
+  },
+  "tswcs": {
+    "tc": {
+      "name": "慈雲山天主教小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "0e2a57d450c7"
+    },
+    "sc": {
+      "name": "慈云山天主教小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "9741ecc2ac71"
+    }
+  },
+  "ycmc": {
+    "tc": {
+      "name": "聖公會阮鄭夢芹小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "a7c52d431eb6"
+    },
+    "sc": {
+      "name": "圣公会阮郑梦芹小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "06fbf9bae1fb"
+    }
+  },
+  "ycmcj": {
+    "tc": {
+      "name": "聖公會阮鄭夢芹銀禧小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "6e1e9638ad89"
+    },
+    "sc": {
+      "name": "圣公会阮郑梦芹银禧小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "b9decbb598db"
+    }
+  },
+  "skhttlsks": {
+    "tc": {
+      "name": "聖公會德田李兆強小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "75dba660b1e0"
+    },
+    "sc": {
+      "name": "圣公会德田李兆强小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "0a81a5cad969"
+    }
+  },
+  "tkocps": {
+    "tc": {
+      "name": "將軍澳天主教小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "cccb30370b7f"
+    },
+    "sc": {
+      "name": "将军澳天主教小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "6b3292eb6723"
+    }
+  },
+  "skhsas": {
+    "tc": {
+      "name": "聖公會聖安德烈小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "df61e6725394"
+    },
+    "sc": {
+      "name": "圣公会圣安德烈小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "64743ec0de8b"
+    }
+  },
+  "skhkfp": {
+    "tc": {
+      "name": "聖公會基福小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "39ab3541f49f"
+    },
+    "sc": {
+      "name": "圣公会基福小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "dd51854499e1"
+    }
+  },
+  "sts": {
+    "tc": {
+      "name": "聖安當小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "090754cd9f5f"
+    },
+    "sc": {
+      "name": "圣安当小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "4f7adafa5295"
+    }
+  },
+  "ltmps": {
+    "tc": {
+      "name": "藍田循道衛理小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "ed3ad94b8661"
+    },
+    "sc": {
+      "name": "蓝田循道卫理小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "913ec83caf4e"
+    }
+  },
+  "skhykkgps": {
+    "tc": {
+      "name": "聖公會油塘基顯小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "f05dc1383311"
+    },
+    "sc": {
+      "name": "圣公会油塘基显小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "31649f860b96"
+    }
+  },
+  "skhlsks": {
+    "tc": {
+      "name": "聖公會李兆強小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "a339805f226c"
+    },
+    "sc": {
+      "name": "圣公会李兆强小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "effa36aa0d59"
+    }
+  },
+  "plkshsn": {
+    "tc": {
+      "name": "保良局何壽南小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "1510c5aa6e61"
+    },
+    "sc": {
+      "name": "保良局何寿南小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "f758248f92bf"
+    }
+  },
+  "sylgps": {
+    "tc": {
+      "name": "南元朗官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "fa75f267f579"
+    },
+    "sc": {
+      "name": "南元朗官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "2eecafdc33be"
+    }
+  },
+  "ngwah": {
+    "tc": {
+      "name": "天主教伍華小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "05441888fd57"
+    },
+    "sc": {
+      "name": "天主教伍华小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "676191a38095"
+    }
+  },
+  "skhlmcmps": {
+    "tc": {
+      "name": "聖公會呂明才紀念小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "8e6962db6ce3"
+    },
+    "sc": {
+      "name": "圣公会吕明才纪念小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "b7fd99bc7122"
+    }
+  },
+  "cblmc": {
+    "tc": {
+      "name": "浸信宣道會呂明才小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "6060ae2780ca"
+    },
+    "sc": {
+      "name": "浸信宣道会吕明才小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "769aa7924266"
+    }
+  },
+  "cneclmc": {
+    "tc": {
+      "name": "中華傳道會呂明才小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "42a5476465bd"
+    },
+    "sc": {
+      "name": "中华传道会吕明才小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "b9aa92f47b64"
+    }
+  },
+  "canossahk": {
+    "tc": {
+      "name": "香港嘉諾撒學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "8e6aea22ea5b"
+    },
+    "sc": {
+      "name": "香港嘉诺撒学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8b60bcc26b4b"
+    }
+  },
+  "tsbcps": {
+    "tc": {
+      "name": "慈雲山聖文德天主教小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "931014e093d1"
+    },
+    "sc": {
+      "name": "慈云山圣文德天主教小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "37f770cf1a50"
+    }
+  },
+  "stts": {
+    "tc": {
+      "name": "沙田崇真學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "d00e65b5cca6"
+    },
+    "sc": {
+      "name": "沙田崇真学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "afaebcfe3abd"
+    }
+  },
+  "twgps": {
+    "tc": {
+      "name": "荃灣官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "76d7981574c4"
+    },
+    "sc": {
+      "name": "荃湾官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "58626d9c2334"
+    }
+  },
+  "stgps": {
+    "tc": {
+      "name": "沙田官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "3985beaa1293"
+    },
+    "sc": {
+      "name": "沙田官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "f5cd0becdcab"
+    }
+  },
+  "sfcs": {
+    "tc": {
+      "name": "嘉諾撒聖方濟各學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "967130510193"
+    },
+    "sc": {
+      "name": "嘉诺撒圣方济各学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "458ae9f12b58"
+    }
+  },
+  "sjacps": {
+    "tc": {
+      "name": "聖若瑟英文小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "e1e6efb013b7"
+    },
+    "sc": {
+      "name": "圣若瑟英文小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "48b1438a6b9a"
+    }
+  },
+  "pkps": {
+    "tc": {
+      "name": "培僑小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "d98a050f64ba"
+    },
+    "sc": {
+      "name": "培侨小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "f774c3e90d38"
+    }
+  },
+  "dgjs": {
+    "tc": {
+      "name": "拔萃女小學",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "4e1cbdeaa59d"
+    },
+    "sc": {
+      "name": "拔萃女小学",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "eaae06c39b84"
+    }
+  },
+  "dbs": {
+    "tc": {
+      "name": "拔萃男書院附屬小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "378709f592e6"
+    },
+    "sc": {
+      "name": "拔萃男书院附属小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "b81e73ffeb02"
+    }
+  },
+  "spccps": {
+    "tc": {
+      "name": "聖保羅男女中學附屬小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "702f74a11856"
+    },
+    "sc": {
+      "name": "圣保罗男女中学附属小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "95733ac34682"
+    }
+  },
+  "ywps": {
+    "tc": {
+      "name": "英華小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "5eb430355003"
+    },
+    "sc": {
+      "name": "英华小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "28812a9d3601"
+    }
+  },
+  "hkups": {
+    "tc": {
+      "name": "港大同學會小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "1c3721dd3b7b"
+    },
+    "sc": {
+      "name": "港大同学会小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "b9e5e6623f9e"
+    }
+  },
+  "pcps": {
+    "tc": {
+      "name": "香港培正小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "ee593ddb2050"
+    },
+    "sc": {
+      "name": "香港培正小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "c374dad35d60"
+    }
+  },
+  "mcs": {
+    "tc": {
+      "name": "瑪利諾修院學校(小學部)",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "c8cf2075a1d6"
+    },
+    "sc": {
+      "name": "玛利诺修院学校(小学部)",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "9e737e385452"
+    }
+  },
+  "lsps": {
+    "tc": {
+      "name": "喇沙小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "aa40f33005fa"
+    },
+    "sc": {
+      "name": "喇沙小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "3f95c66d66ca"
+    }
+  },
+  "spcs": {
+    "tc": {
+      "name": "聖保祿學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "3e324a9ff348"
+    },
+    "sc": {
+      "name": "圣保禄学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "56c111f040bb"
+    }
+  },
+  "hyps": {
+    "tc": {
+      "name": "協恩中學附屬小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "c5f8f58a8bc4"
+    },
+    "sc": {
+      "name": "协恩中学附属小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "2094655ffb61"
+    }
+  },
+  "ghps": {
+    "tc": {
+      "name": "德望小學暨幼稚園(小學部)",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "56a7e13cb956"
+    },
+    "sc": {
+      "name": "德望小学暨幼稚园(小学部)",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "574981196c4d"
+    }
+  },
+  "hacs": {
+    "tc": {
+      "name": "天神嘉諾撒學校",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "881db6f915f8"
+    },
+    "sc": {
+      "name": "天神嘉诺撒学校",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "e7be9cedef07"
+    }
+  },
+  "spcps": {
+    "tc": {
+      "name": "聖保羅書院小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "0dc4214d1add"
+    },
+    "sc": {
+      "name": "圣保罗书院小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "47837022dc41"
+    }
+  },
+  "shckps": {
+    "tc": {
+      "name": "嘉諾撒聖心學校私立部",
+      "label": "小學報告 · 平台評級 A",
+      "version": "5bbb3d96e2e6"
+    },
+    "sc": {
+      "name": "嘉诺撒圣心学校私立部",
+      "label": "小学报告 · 平台评级 A",
+      "version": "3b7ffdf6ce22"
+    }
+  },
+  "ssgps": {
+    "tc": {
+      "name": "聖士提反女子中學附屬小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "2c3c503b62a0"
+    },
+    "sc": {
+      "name": "圣士提反女子中学附属小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "583d790ddb08"
+    }
+  },
+  "mps": {
+    "tc": {
+      "name": "瑪利曼小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "36e072722d44"
+    },
+    "sc": {
+      "name": "玛利曼小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "f26326a198db"
+    }
+  },
+  "sjps": {
+    "tc": {
+      "name": "聖若瑟小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "9ec174e0b38f"
+    },
+    "sc": {
+      "name": "圣若瑟小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "8e6dc6345e37"
+    }
+  },
+  "smcs": {
+    "tc": {
+      "name": "嘉諾撒聖瑪利學校",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "a82eaf3b27b3"
+    },
+    "sc": {
+      "name": "嘉诺撒圣玛利学校",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "7fef3e6df8b3"
+    }
+  },
+  "pkcps": {
+    "tc": {
+      "name": "培僑書院（小學部）",
+      "label": "小學報告 · 平台評級 A",
+      "version": "a9c8df60edee"
+    },
+    "sc": {
+      "name": "培侨书院（小学部）",
+      "label": "小学报告 · 平台评级 A",
+      "version": "2339f7de4911"
+    }
+  },
+  "logos": {
+    "tc": {
+      "name": "香港華人基督教聯會真道書院",
+      "label": "小學報告 · 平台評級 A",
+      "version": "1af2fc6d6deb"
+    },
+    "sc": {
+      "name": "香港华人基督教联会真道书院",
+      "label": "小学报告 · 平台评级 A",
+      "version": "ff598e47129c"
+    }
+  },
+  "shck": {
+    "tc": {
+      "name": "嘉諾撒聖心學校",
+      "label": "小學報告 · 平台評級 A",
+      "version": "e39d7dab669e"
+    },
+    "sc": {
+      "name": "嘉诺撒圣心学校",
+      "label": "小学报告 · 平台评级 A",
+      "version": "79c2dceefd09"
+    }
+  },
+  "tsl": {
+    "tc": {
+      "name": "保良局陳守仁小學",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "46607c17d42a"
+    },
+    "sc": {
+      "name": "保良局陈守仁小学",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "c1e0877959ab"
+    }
+  },
+  "evangel": {
+    "tc": {
+      "name": "播道書院",
+      "label": "小學報告 · 平台評級 A",
+      "version": "6f5bde894388"
+    },
+    "sc": {
+      "name": "播道书院",
+      "label": "小学报告 · 平台评级 A",
+      "version": "f40fe61a74da"
+    }
+  },
+  "gt": {
+    "tc": {
+      "name": "優才（楊殷有娣）書院",
+      "label": "小學報告 · 平台評級 A",
+      "version": "caf57549e2bd"
+    },
+    "sc": {
+      "name": "优才（杨殷有娣）书院",
+      "label": "小学报告 · 平台评级 A",
+      "version": "23d299ea0615"
+    }
+  },
+  "munsangps": {
+    "tc": {
+      "name": "民生書院小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "7d92378f0711"
+    },
+    "sc": {
+      "name": "民生书院小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "55aeef744f7c"
+    }
+  },
+  "aps": {
+    "tc": {
+      "name": "九龍塘宣道小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "52027e2c4108"
+    },
+    "sc": {
+      "name": "九龙塘宣道小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "0e487a563f28"
+    }
+  },
+  "sfa": {
+    "tc": {
+      "name": "聖方濟各英文小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "c0db23b66ec5"
+    },
+    "sc": {
+      "name": "圣方济各英文小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "da3187172282"
+    }
+  },
+  "skhlmc": {
+    "tc": {
+      "name": "浸信會沙田圍呂明才小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "1f54bb877dfc"
+    },
+    "sc": {
+      "name": "浸信会沙田围吕明才小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "09481c83a752"
+    }
+  },
+  "fssas": {
+    "tc": {
+      "name": "福建中學附屬學校",
+      "label": "小學報告 · 平台評級 A",
+      "version": "8c67d9185f23"
+    },
+    "sc": {
+      "name": "福建中学附属学校",
+      "label": "小学报告 · 平台评级 A",
+      "version": "0a00928de1a9"
+    }
+  },
+  "scps": {
+    "tc": {
+      "name": "聖嘉勒小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "43a27b3d9274"
+    },
+    "sc": {
+      "name": "圣嘉勒小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "45fbe9303bdd"
+    }
+  },
+  "sscps": {
+    "tc": {
+      "name": "聖士提反書院附屬小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "4c7a42464d88"
+    },
+    "sc": {
+      "name": "圣士提反书院附属小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "a2933a233fb4"
+    }
+  },
+  "rcps": {
+    "tc": {
+      "name": "高主教書院小學部",
+      "label": "小學報告 · 平台評級 A",
+      "version": "09b19f32142d"
+    },
+    "sc": {
+      "name": "高主教书院小学部",
+      "label": "小学报告 · 平台评级 A",
+      "version": "b3478b5ed325"
+    }
+  },
+  "aogps": {
+    "tc": {
+      "name": "愛秩序灣官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "1191a39c8168"
+    },
+    "sc": {
+      "name": "爱秩序湾官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "777b57a02e56"
+    }
+  },
+  "brgps": {
+    "tc": {
+      "name": "般咸道官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "9075355b1053"
+    },
+    "sc": {
+      "name": "般咸道官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "240927b983ab"
+    }
+  },
+  "hfc": {
+    "tc": {
+      "name": "嘉諾撒聖家學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "d0f4705165fa"
+    },
+    "sc": {
+      "name": "嘉诺撒圣家学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "689aafa4ab9f"
+    }
+  },
+  "hfcklt": {
+    "tc": {
+      "name": "嘉諾撒聖家學校(九龍塘)",
+      "label": "小學報告 · 平台評級 B",
+      "version": "0549a7517f65"
+    },
+    "sc": {
+      "name": "嘉诺撒圣家学校(九龙塘)",
+      "label": "小学报告 · 平台评级 B",
+      "version": "d5e180b6c229"
+    }
+  },
+  "hrgp": {
+    "tc": {
+      "name": "軒尼詩道官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "6a4de14febeb"
+    },
+    "sc": {
+      "name": "轩尼诗道官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "b8ded8236365"
+    }
+  },
+  "hrgps": {
+    "tc": {
+      "name": "軒尼詩道官立小學(銅鑼灣)",
+      "label": "小學報告 · 平台評級 A",
+      "version": "21d6b9baffa8"
+    },
+    "sc": {
+      "name": "轩尼诗道官立小学(铜锣湾)",
+      "label": "小学报告 · 平台评级 A",
+      "version": "235a84f4a41f"
+    }
+  },
+  "icqm": {
+    "tc": {
+      "name": "國際基督教優質音樂中學暨小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "e2802863fa39"
+    },
+    "sc": {
+      "name": "国际基督教优质音乐中学暨小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "605d718fc2b0"
+    }
+  },
+  "kcps": {
+    "tc": {
+      "name": "蘇浙小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "13f8c9daad46"
+    },
+    "sc": {
+      "name": "苏浙小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "c38a09ae1941"
+    }
+  },
+  "ktgps": {
+    "tc": {
+      "name": "九龍塘官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "ed09fd80a8d3"
+    },
+    "sc": {
+      "name": "九龙塘官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "9a68e86dba96"
+    }
+  },
+  "ktl": {
+    "tc": {
+      "name": "九龍真光中學（小學部）",
+      "label": "小學報告 · 平台評級 B",
+      "version": "7bd92b6a726d"
+    },
+    "sc": {
+      "name": "九龙真光中学（小学部）",
+      "label": "小学报告 · 平台评级 B",
+      "version": "d742dd674c92"
+    }
+  },
+  "la": {
+    "tc": {
+      "name": "基督教香港信義會宏信書院",
+      "label": "小學報告 · 平台評級 B",
+      "version": "c077f32a3685"
+    },
+    "sc": {
+      "name": "基督教香港信义会宏信书院",
+      "label": "小学报告 · 平台评级 B",
+      "version": "9a9ef2574ffe"
+    }
+  },
+  "lht": {
+    "tc": {
+      "name": "靈糧堂秀德小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "5e2599e84075"
+    },
+    "sc": {
+      "name": "灵粮堂秀德小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "95e28ccad8f1"
+    }
+  },
+  "lmc": {
+    "tc": {
+      "name": "浸信會呂明才小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "3c545b1539fe"
+    },
+    "sc": {
+      "name": "浸信会吕明才小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "f8da240bc701"
+    }
+  },
+  "mtc": {
+    "tc": {
+      "name": "馬頭湧官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "e12162db5401"
+    },
+    "sc": {
+      "name": "马头涌官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "1335514b4801"
+    }
+  },
+  "mtcps": {
+    "tc": {
+      "name": "馬頭湧官立小學(紅磡灣)",
+      "label": "小學報告 · 平台評級 B",
+      "version": "50388a78ac6b"
+    },
+    "sc": {
+      "name": "马头涌官立小学(红磡湾)",
+      "label": "小学报告 · 平台评级 B",
+      "version": "2dc8de0bc1cd"
+    }
+  },
+  "plkcastar": {
+    "tc": {
+      "name": "保良局建造商會學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "094d18ebcd47"
+    },
+    "sc": {
+      "name": "保良局建造商会学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "3d54deb92801"
+    }
+  },
+  "plklht": {
+    "tc": {
+      "name": "保良局陸慶濤小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "47edaada4d21"
+    },
+    "sc": {
+      "name": "保良局陆庆涛小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "acb334da025b"
+    }
+  },
+  "py2": {
+    "tc": {
+      "name": "香港培道小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "2b76bbbd3b5e"
+    },
+    "sc": {
+      "name": "香港培道小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "acf49bebc3dd"
+    }
+  },
+  "skhcf": {
+    "tc": {
+      "name": "港九街坊婦女會孫方中小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "ab16e658053b"
+    },
+    "sc": {
+      "name": "港九街坊妇女会孙方中小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "c90b5ec4c413"
+    }
+  },
+  "skhhs": {
+    "tc": {
+      "name": "聖三一堂小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "c56ea54679ca"
+    },
+    "sc": {
+      "name": "圣三一堂小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "0b4633d9bd99"
+    }
+  },
+  "skhke": {
+    "tc": {
+      "name": "聖公會基恩小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "6d394309336f"
+    },
+    "sc": {
+      "name": "圣公会基恩小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "4d3d67d0d8a9"
+    }
+  },
+  "skhsm": {
+    "tc": {
+      "name": "聖公會聖彼得小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "e249219f6ee4"
+    },
+    "sc": {
+      "name": "圣公会圣彼得小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "3c0880b64efb"
+    }
+  },
+  "skhyl2": {
+    "tc": {
+      "name": "聖公會仁立紀念小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "9cd5b2957c86"
+    },
+    "sc": {
+      "name": "圣公会仁立纪念小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "c034bd27d68c"
+    }
+  },
+  "sppcs": {
+    "tc": {
+      "name": "聖保祿天主教小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "5c388bb84f54"
+    },
+    "sc": {
+      "name": "圣保禄天主教小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8891f191ec52"
+    }
+  },
+  "sppcs2": {
+    "tc": {
+      "name": "滬江小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "f44029b6c806"
+    },
+    "sc": {
+      "name": "沪江小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "64b48232cf73"
+    }
+  },
+  "tlps": {
+    "tc": {
+      "name": "香港真光中學附屬小學暨幼稚園",
+      "label": "小學報告 · 平台評級 B",
+      "version": "a646e3c39ccf"
+    },
+    "sc": {
+      "name": "香港真光中学附属小学暨幼稚园",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8f4272546ece"
+    }
+  },
+  "wyps": {
+    "tc": {
+      "name": "番禺會所華仁小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "2fefb7cd6e75"
+    },
+    "sc": {
+      "name": "番禺会所华仁小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "5f65d10f4286"
+    }
+  },
+  "ylaps": {
+    "tc": {
+      "name": "聖公會仁立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "10927fd24575"
+    },
+    "sc": {
+      "name": "圣公会仁立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "faa454dbc40e"
+    }
+  },
+  "srl": {
+    "tc": {
+      "name": "聖羅撒學校",
+      "label": "小學報告 · 平台評級 A",
+      "version": "2a0270a69613"
+    },
+    "sc": {
+      "name": "圣罗撒学校",
+      "label": "小学报告 · 平台评级 A",
+      "version": "f2557f30ee9a"
+    }
+  },
+  "ktbwcs": {
+    "tc": {
+      "name": "九龍塘天主教華德學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "cb19a7ee14f4"
+    },
+    "sc": {
+      "name": "九龙塘天主教华德学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "5def851c33bd"
+    }
+  },
+  "kau": {
+    "tc": {
+      "name": "救恩學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "0204819318ce"
+    },
+    "sc": {
+      "name": "救恩学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "92b067476ddf"
+    }
+  },
+  "sls": {
+    "tc": {
+      "name": "聖類斯中學(小學部)",
+      "label": "小學報告 · 平台評級 B",
+      "version": "872475aef268"
+    },
+    "sc": {
+      "name": "圣类斯中学(小学部)",
+      "label": "小学报告 · 平台评级 B",
+      "version": "eecfc0e1c038"
+    }
+  },
+  "kts": {
+    "tc": {
+      "name": "九龍塘學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "99d4c8bb5bad"
+    },
+    "sc": {
+      "name": "九龙塘学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "065f78062523"
+    }
+  },
+  "mc": {
+    "tc": {
+      "name": "循道學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "c31695514845"
+    },
+    "sc": {
+      "name": "循道学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "a41adccd508e"
+    }
+  },
+  "ycps": {
+    "tc": {
+      "name": "油蔴地天主教小學(海泓道)",
+      "label": "小學報告 · 平台評級 A",
+      "version": "9d84a8443e48"
+    },
+    "sc": {
+      "name": "油蔴地天主教小学(海泓道)",
+      "label": "小学报告 · 平台评级 A",
+      "version": "e96cc6720363"
+    }
+  },
+  "tpom": {
+    "tc": {
+      "name": "大埔舊墟公立學校",
+      "label": "小學報告 · 平台評級 B",
+      "version": "e7a4777116f8"
+    },
+    "sc": {
+      "name": "大埔旧墟公立学校",
+      "label": "小学报告 · 平台评级 B",
+      "version": "c32615cf31bf"
+    }
+  },
+  "tmrgps": {
+    "tc": {
+      "name": "塘尾道官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "e02177b0c130"
+    },
+    "sc": {
+      "name": "塘尾道官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "8179b17b3428"
+    }
+  },
+  "olps": {
+    "tc": {
+      "name": "聖母小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "0ba25ff4a0d7"
+    },
+    "sc": {
+      "name": "圣母小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "e8c5cc494261"
+    }
+  },
+  "jrgps": {
+    "tc": {
+      "name": "佐敦道官立小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "d1061e0078a5"
+    },
+    "sc": {
+      "name": "佐敦道官立小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "f082c2d4387f"
+    }
+  },
+  "aspcps": {
+    "tc": {
+      "name": "聖伯多祿天主教小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "f99f4d9cfe3a"
+    },
+    "sc": {
+      "name": "圣伯多禄天主教小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "9d0bd2afaaab"
+    }
+  },
+  "puikei": {
+    "tc": {
+      "name": "培基小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "eb6798bbb354"
+    },
+    "sc": {
+      "name": "培基小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "2cd869451469"
+    }
+  },
+  "wkf": {
+    "tc": {
+      "name": "王錦輝中小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "d526c1eb1b6c"
+    },
+    "sc": {
+      "name": "王锦辉中小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "f427dbacd4d1"
+    }
+  },
+  "cps": {
+    "tc": {
+      "name": "啓思小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "a80555dc939f"
+    },
+    "sc": {
+      "name": "启思小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "30b522467ac6"
+    }
+  },
+  "luaaps": {
+    "tc": {
+      "name": "嶺南大學香港同學會小學",
+      "label": "小學報告 · 平台評級 B",
+      "version": "529b4ebb84c5"
+    },
+    "sc": {
+      "name": "岭南大学香港同学会小学",
+      "label": "小学报告 · 平台评级 B",
+      "version": "79229e8788c8"
+    }
+  },
+  "hksdgps": {
+    "tc": {
+      "name": "香港南區官立小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "2b28d5775c5c"
+    },
+    "sc": {
+      "name": "香港南区官立小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "81bc5e035471"
+    }
+  },
+  "plk-choi-kai-yau-primary": {
+    "tc": {
+      "name": "保良局蔡繼有學校（小學階段）",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "67332168bd11"
+    },
+    "sc": {
+      "name": "保良局蔡继有学校（小学阶段）",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "610ef67d6687"
+    }
+  },
+  "isf-academy-primary": {
+    "tc": {
+      "name": "弘立書院小學部",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "e6c78222c5ba"
+    },
+    "sc": {
+      "name": "弘立书院小学部",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "7b7a27c826df"
+    }
+  },
+  "cis-primary": {
+    "tc": {
+      "name": "漢基國際學校小學部",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "70e5cf356e5c"
+    },
+    "sc": {
+      "name": "汉基国际学校小学部",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "aca2734ab6ac"
+    }
+  },
+  "hkis-primary": {
+    "tc": {
+      "name": "香港國際學校小學部",
+      "label": "小學報告 · 平台評級暫緩",
+      "version": "4c3cf5c07620"
+    },
+    "sc": {
+      "name": "香港国际学校小学部",
+      "label": "小学报告 · 平台评级暂缓",
+      "version": "dc2847649926"
+    }
+  },
+  "vsa-primary": {
+    "tc": {
+      "name": "滬江維多利亞學校（小學階段）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "a0ce85e7176a"
+    },
+    "sc": {
+      "name": "沪江维多利亚学校（小学阶段）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "e55441e3e84a"
+    }
+  },
+  "gsis-primary": {
+    "tc": {
+      "name": "德瑞國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "20342acce546"
+    },
+    "sc": {
+      "name": "德瑞国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "33d260ce513f"
+    }
+  },
+  "cdnis-primary": {
+    "tc": {
+      "name": "香港加拿大國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "c8995688aea9"
+    },
+    "sc": {
+      "name": "香港加拿大国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "8752c8bdfb22"
+    }
+  },
+  "harrow-primary": {
+    "tc": {
+      "name": "哈羅香港國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "2b98436dbf56"
+    },
+    "sc": {
+      "name": "哈罗香港国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "70ef56465ee8"
+    }
+  },
+  "sishk-primary": {
+    "tc": {
+      "name": "新加坡國際學校（香港）（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "ca0c60013ee5"
+    },
+    "sc": {
+      "name": "新加坡国际学校（香港）（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "48211ff10747"
+    }
+  },
+  "malvern-primary": {
+    "tc": {
+      "name": "香港墨爾文國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A",
+      "version": "ba5e3ac0a88f"
+    },
+    "sc": {
+      "name": "香港墨尔文国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A",
+      "version": "7e5542eeb047"
+    }
+  },
+  "stamford-primary": {
+    "tc": {
+      "name": "香港斯坦福美國學校（小學部）",
+      "label": "小學報告 · 平台評級 A",
+      "version": "66e2a8c5213b"
+    },
+    "sc": {
+      "name": "香港斯坦福美国学校（小学部）",
+      "label": "小学报告 · 平台评级 A",
+      "version": "9aa2565514cc"
+    }
+  },
+  "kellett-primary": {
+    "tc": {
+      "name": "啓歷學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "896614cd0852"
+    },
+    "sc": {
+      "name": "启历学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "e242a96176e3"
+    }
+  },
+  "esf-sjs-primary": {
+    "tc": {
+      "name": "英基沙田小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "7083e702dc3b"
+    },
+    "sc": {
+      "name": "英基沙田小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "3d4b58221254"
+    }
+  },
+  "esf-kjs-primary": {
+    "tc": {
+      "name": "英基九龍小學",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "18389af54750"
+    },
+    "sc": {
+      "name": "英基九龙小学",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "1b818cc8d994"
+    }
+  },
+  "aishk-primary": {
+    "tc": {
+      "name": "香港澳洲國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "fb62f1add757"
+    },
+    "sc": {
+      "name": "香港澳洲国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "655e698f8dfb"
+    }
+  },
+  "nais-primary": {
+    "tc": {
+      "name": "香港諾德安達國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A",
+      "version": "87a8f371eafa"
+    },
+    "sc": {
+      "name": "香港诺德安达国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A",
+      "version": "debbbb60f73e"
+    }
+  },
+  "fis-primary": {
+    "tc": {
+      "name": "香港法國國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A+",
+      "version": "f6d2e6361f38"
+    },
+    "sc": {
+      "name": "香港法国国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A+",
+      "version": "c978b76009cb"
+    }
+  },
+  "ycis-primary": {
+    "tc": {
+      "name": "香港耀中國際學校（小學部）",
+      "label": "小學報告 · 平台評級 A",
+      "version": "99b3d788b176"
+    },
+    "sc": {
+      "name": "香港耀中国际学校（小学部）",
+      "label": "小学报告 · 平台评级 A",
+      "version": "91b454954609"
+    }
+  },
+  "spcc-secondary": {
+    "tc": {
+      "name": "聖保羅男女中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "9ecdaef04f21"
+    },
+    "sc": {
+      "name": "圣保罗男女中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "3a98ca7905e5"
+    }
+  },
+  "dbs-secondary": {
+    "tc": {
+      "name": "拔萃男書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "ee64d72c0b90"
+    },
+    "sc": {
+      "name": "拔萃男书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "dc9049443c25"
+    }
+  },
+  "dgs-secondary": {
+    "tc": {
+      "name": "拔萃女書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "ac316e35e622"
+    },
+    "sc": {
+      "name": "拔萃女书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "3ea982ea2c46"
+    }
+  },
+  "la-salle-secondary": {
+    "tc": {
+      "name": "喇沙書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "00bb495fd386"
+    },
+    "sc": {
+      "name": "喇沙书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "3a01bd8c337e"
+    }
+  },
+  "queens-college-secondary": {
+    "tc": {
+      "name": "皇仁書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "3961213dddcd"
+    },
+    "sc": {
+      "name": "皇仁书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "7e28411af2c9"
+    }
+  },
+  "heep-yunn-secondary": {
+    "tc": {
+      "name": "協恩中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "43919df783da"
+    },
+    "sc": {
+      "name": "协恩中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "d0834e60f6da"
+    }
+  },
+  "hkuga-college-secondary": {
+    "tc": {
+      "name": "港大同學會書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "e40ec529685d"
+    },
+    "sc": {
+      "name": "港大同学会书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "d49f4448db77"
+    }
+  },
+  "cis-secondary": {
+    "tc": {
+      "name": "漢基國際學校中學部",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "27885c7c8158"
+    },
+    "sc": {
+      "name": "汉基国际学校中学部",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "ba7c4fe414be"
+    }
+  },
+  "harrow-secondary": {
+    "tc": {
+      "name": "哈羅香港國際學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "7bf02d9c286a"
+    },
+    "sc": {
+      "name": "哈罗香港国际学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "6f1694e1c40e"
+    }
+  },
+  "st-stephens-secondary": {
+    "tc": {
+      "name": "聖士提反書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "fcf7b703889a"
+    },
+    "sc": {
+      "name": "圣士提反书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "7922eef0f2b0"
+    }
+  },
+  "kings-college-secondary": {
+    "tc": {
+      "name": "英皇書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "632f4849d4e0"
+    },
+    "sc": {
+      "name": "英皇书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "9d4113f57cad"
+    }
+  },
+  "wah-yan-college-kowloon-secondary": {
+    "tc": {
+      "name": "華仁書院（九龍）",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "0e91b0779a84"
+    },
+    "sc": {
+      "name": "华仁书院（九龙）",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "dcd3961df976"
+    }
+  },
+  "pui-ching-middle-school-secondary": {
+    "tc": {
+      "name": "香港培正中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "0274fae86747"
+    },
+    "sc": {
+      "name": "香港培正中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "3d699d071dca"
+    }
+  },
+  "maryknoll-convent-school-secondary": {
+    "tc": {
+      "name": "瑪利諾修院學校（中學部）",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "0b5dd3e75325"
+    },
+    "sc": {
+      "name": "玛利诺修院学校（中学部）",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "51b4e62dff65"
+    }
+  },
+  "good-hope-secondary": {
+    "tc": {
+      "name": "德望學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "60228fe5240e"
+    },
+    "sc": {
+      "name": "德望学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "0bd1277e8813"
+    }
+  },
+  "st-pauls-college-secondary": {
+    "tc": {
+      "name": "聖保羅書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "ba08bbed6a85"
+    },
+    "sc": {
+      "name": "圣保罗书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "62f9f1339d28"
+    }
+  },
+  "ying-wa-college-secondary": {
+    "tc": {
+      "name": "英華書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "f2b1df556f6a"
+    },
+    "sc": {
+      "name": "英华书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "1fc415efa5ae"
+    }
+  },
+  "logos-academy-secondary": {
+    "tc": {
+      "name": "香港華人基督教聯會真道書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "2167a4a2d011"
+    },
+    "sc": {
+      "name": "香港华人基督教联会真道书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "a5bacce1073d"
+    }
+  },
+  "plk-ngan-po-ling-college-secondary": {
+    "tc": {
+      "name": "保良局顏寶鈴書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "a4da5f03930f"
+    },
+    "sc": {
+      "name": "保良局颜宝铃书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "5b24e34321df"
+    }
+  },
+  "gsis-secondary": {
+    "tc": {
+      "name": "德瑞國際學校（GSIS）",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "df454d6a8464"
+    },
+    "sc": {
+      "name": "德瑞国际学校（GSIS）",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "cda9242b51db"
+    }
+  },
+  "munsang-college-secondary": {
+    "tc": {
+      "name": "民生書院（中學部）",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "2b392626addb"
+    },
+    "sc": {
+      "name": "民生书院（中学部）",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "66e4ecd86ece"
+    }
+  },
+  "queen-elizabeth-school-secondary": {
+    "tc": {
+      "name": "伊利沙伯中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "261386c1e526"
+    },
+    "sc": {
+      "name": "伊利沙伯中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "a47268056a0f"
+    }
+  },
+  "belilios-public-school-secondary": {
+    "tc": {
+      "name": "庇理羅士女子中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "cc313874525c"
+    },
+    "sc": {
+      "name": "庇理罗士女子中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "4cd408c44969"
+    }
+  },
+  "sha-tin-government-secondary-school-secondary": {
+    "tc": {
+      "name": "沙田官立中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "9944df541637"
+    },
+    "sc": {
+      "name": "沙田官立中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "607d11d89207"
+    }
+  },
+  "fanling-kau-yan-college-secondary": {
+    "tc": {
+      "name": "粉嶺救恩書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "cd2074289d91"
+    },
+    "sc": {
+      "name": "粉岭救恩书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "8abc2e88726c"
+    }
+  },
+  "hkbuas-wong-kam-fai-secondary": {
+    "tc": {
+      "name": "香港浸會大學附屬學校王錦輝中小學（中學部）",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "c99b0e147e76"
+    },
+    "sc": {
+      "name": "香港浸会大学附属学校王锦辉中小学（中学部）",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "1714fed76b31"
+    }
+  },
+  "creative-secondary-school-secondary": {
+    "tc": {
+      "name": "啓思中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "a0f3d60e6db5"
+    },
+    "sc": {
+      "name": "启思中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "c87c5fab4599"
+    }
+  },
+  "hkma-david-li-kwok-po-secondary": {
+    "tc": {
+      "name": "香港管理專業協會李國寶中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "18063660ffca"
+    },
+    "sc": {
+      "name": "香港管理专业协会李国宝中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "25b2061a09f7"
+    }
+  },
+  "isf-academy-secondary": {
+    "tc": {
+      "name": "弘立書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "40b653e7cbbf"
+    },
+    "sc": {
+      "name": "弘立书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "27a4798893d3"
+    }
+  },
+  "cdnis-secondary": {
+    "tc": {
+      "name": "香港加拿大國際學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "7bdeb58b2a04"
+    },
+    "sc": {
+      "name": "香港加拿大国际学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "1bf87db9d6dc"
+    }
+  },
+  "shatin-tsung-tsin-secondary": {
+    "tc": {
+      "name": "沙田崇真中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "e97b3eae5d8c"
+    },
+    "sc": {
+      "name": "沙田崇真中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "ccb96b7fcb8e"
+    }
+  },
+  "tuen-mun-catholic-secondary": {
+    "tc": {
+      "name": "屯門天主教中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "2ea9dc132af0"
+    },
+    "sc": {
+      "name": "屯门天主教中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "c7a9fa1bac1a"
+    }
+  },
+  "yuen-long-merchants-association-secondary": {
+    "tc": {
+      "name": "元朗商會中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "b0aed231c50c"
+    },
+    "sc": {
+      "name": "元朗商会中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "6ba1d46e7976"
+    }
+  },
+  "st-peters-secondary": {
+    "tc": {
+      "name": "聖伯多祿中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "1f90842d14d1"
+    },
+    "sc": {
+      "name": "圣伯多禄中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "2251bfdf7729"
+    }
+  },
+  "carmel-alison-lam-foundation-secondary": {
+    "tc": {
+      "name": "迦密愛禮信中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "545e25353428"
+    },
+    "sc": {
+      "name": "迦密爱礼信中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "9cffb9885a05"
+    }
+  },
+  "st-pauls-convent-secondary": {
+    "tc": {
+      "name": "聖保祿學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "3baafcff8508"
+    },
+    "sc": {
+      "name": "圣保禄学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "1224ebc7db10"
+    }
+  },
+  "hkfyg-lee-shau-kee-secondary": {
+    "tc": {
+      "name": "香港青年協會李兆基書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "8f677cb288c3"
+    },
+    "sc": {
+      "name": "香港青年协会李兆基书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "5a4a6d1cba1c"
+    }
+  },
+  "stewards-pooi-kei-secondary": {
+    "tc": {
+      "name": "香港神托會培基書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "5ae33e322605"
+    },
+    "sc": {
+      "name": "香港神托会培基书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "e0aa510e341e"
+    }
+  },
+  "victoria-shanghai-academy-secondary": {
+    "tc": {
+      "name": "滬江維多利亞學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "94f3aa256e93"
+    },
+    "sc": {
+      "name": "沪江维多利亚学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "8e47502a66e4"
+    }
+  },
+  "french-international-school-secondary": {
+    "tc": {
+      "name": "香港法國國際學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "c22c1a4ea149"
+    },
+    "sc": {
+      "name": "香港法国国际学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "27016e35f975"
+    }
+  },
+  "aberdeen-technical-school-secondary": {
+    "tc": {
+      "name": "香港仔工業學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "02600925415f"
+    },
+    "sc": {
+      "name": "香港仔工业学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "aa1012fbe992"
+    }
+  },
+  "stfa-leung-kau-kui-secondary": {
+    "tc": {
+      "name": "順德聯誼總會梁銶琚中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "af60a6407f7e"
+    },
+    "sc": {
+      "name": "顺德联谊总会梁銶琚中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "59a42f1ca2a9"
+    }
+  },
+  "st-stephens-church-college-secondary": {
+    "tc": {
+      "name": "聖士提反堂中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "637afc712371"
+    },
+    "sc": {
+      "name": "圣士提反堂中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "eade104e00b3"
+    }
+  },
+  "ccc-ming-kei-college-secondary": {
+    "tc": {
+      "name": "中華基督教會銘基書院",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "c52810a95d19"
+    },
+    "sc": {
+      "name": "中华基督教会铭基书院",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "4464b6841fbd"
+    }
+  },
+  "plk-laws-foundation-college-secondary": {
+    "tc": {
+      "name": "保良局羅氏基金中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "7598af01d905"
+    },
+    "sc": {
+      "name": "保良局罗氏基金中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "92aa60f063e5"
+    }
+  },
+  "kellett-school-secondary": {
+    "tc": {
+      "name": "啓歷學校 Kellett School",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "1241e59beb74"
+    },
+    "sc": {
+      "name": "启历学校 Kellett School",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "2c11139d6bf4"
+    }
+  },
+  "malvern-college-hong-kong-secondary": {
+    "tc": {
+      "name": "香港墨爾文國際學校",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "182631e0bc66"
+    },
+    "sc": {
+      "name": "香港墨尔文国际学校",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "9eab9d4944d1"
+    }
+  },
+  "kgv-esf-secondary": {
+    "tc": {
+      "name": "英皇佐治五世學校 KGV",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "15eadf5ba7f5"
+    },
+    "sc": {
+      "name": "英皇佐治五世学校 KGV",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "97216f95ffe4"
+    }
+  },
+  "island-school-esf-secondary": {
+    "tc": {
+      "name": "英基港島中學",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "65f84a13ea4f"
+    },
+    "sc": {
+      "name": "英基港岛中学",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "01806fed01e8"
+    }
+  },
+  "australian-international-school-hong-kong-secondary": {
+    "tc": {
+      "name": "香港澳洲國際學校 AISHK",
+      "label": "中學報告 · 平台評級暫緩",
+      "version": "04b20462b402"
+    },
+    "sc": {
+      "name": "香港澳洲国际学校 AISHK",
+      "label": "中学报告 · 平台评级暂缓",
+      "version": "1534824e0288"
+    }
+  }
+}

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Localize from "@/components/Localize";
+import { reportCover } from "@/lib/report-cover";
 import reportMeta from "@/content/report-meta.json";
 import { matchesZh } from "@/lib/zh";
 import { L, localeHref, type Locale } from "@/lib/i18n";
@@ -11,7 +12,7 @@ import { collectionSchema } from "@/lib/collection-schema";
 import { serializeJsonLd } from "@/lib/structured-data";
 
 const META = reportMeta;
-const TIER_CFG = META.TIER_CFG as Record<string, { c: string; b: string }>;
+
 
 type Rep = { n: string; t: string; d: string; h: string; c: string; premium?: boolean };
 const ALL: Rep[] = [...META.PS_REPORTS, ...META.KG_REPORTS, ...META.SS_REPORTS];
@@ -29,11 +30,12 @@ export default function ReportsPage({ locale = "tc" }: { locale?: Locale }) {
     const src = tab === "ps" ? META.PS_REPORTS : tab === "kg" ? META.KG_REPORTS : META.SS_REPORTS;
     return src.filter((r: Rep) => {
       if (tier !== "全部" && (r.t || "暂无评级") !== tier) return false;
-      const hay = (r.n + r.d + r.h).toLowerCase();
+      const name = reportCover(r.c, locale)?.name ?? r.n;
+      const hay = (name + r.n + r.d + r.h).toLowerCase();
       const query = q.trim().toLowerCase();
       return /^[a-z0-9-]+$/.test(query) ? hay.includes(query) : matchesZh(q, hay);
     });
-  }, [tab, tier, q]);
+  }, [tab, tier, q, locale]);
   const pageCount = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
   const currentPage = Math.min(page, pageCount);
   const visibleList = list.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
@@ -157,53 +159,19 @@ export default function ReportsPage({ locale = "tc" }: { locale?: Locale }) {
 
         {/* 卡片网格：按页分批展示，筛选／搜索后回到第一批 */}
         {list.length === 0 && <p className="py-12 text-center text-[var(--p-secondary)]">没有匹配的报告</p>}
-        <ul className="m-0 flex flex-wrap p-0">
+        <ul id="report-cards" className="m-0 flex flex-wrap p-0">
           {visibleList.map((r: Rep) => {
-            const cfg = TIER_CFG[r.t] || TIER_CFG["暂无评级"];
-            const idx = ALL.findIndex((x) => x.c === r.c);
+            const cover = reportCover(r.c, locale);
+            if (!cover) throw new Error("Missing report cover: " + r.c);
             return (
               <li key={r.c} className="w-full list-none px-2 py-6 md:w-1/2 lg:w-1/3">
                 <article>
-                  <div className="mb-2 flex items-center justify-between font-mono transition-transform duration-100 hover:-translate-y-1">
-                    <p className="w-[4em] rounded-full border border-[var(--p-fg)] p-1 text-center text-sm uppercase">
-                      {String(idx + 1).padStart(2, "0")}
-                    </p>
-                    <p className="text-sm uppercase">{tab === "ss" ? L("中学报告", locale) : cfg.b}</p>
-                  </div>
                   <a href={localeHref(`/reports/${r.c}`, locale)} className="block cursor-pointer no-underline">
-                    <div
-                      className="relative aspect-square overflow-hidden"
-                      style={{ background: cfg.c }}
-                    >
-                      {tab === "ss" ? (
-                        <div className="absolute inset-0 flex flex-col justify-between overflow-hidden bg-[#234B4B] p-5 text-[#F4EFE3] sm:p-6">
-                          <span className="font-mono text-[10px] font-bold tracking-[.16em] sm:text-xs">SCHOOL REPORT · SECONDARY</span>
-                          <div className="min-h-0">
-                            <span className="mb-3 block h-1 w-12 bg-[#D9B36C]" aria-hidden="true" />
-                            <span className="line-clamp-5 break-words font-serif text-[clamp(20px,2.4vw,32px)] font-bold leading-tight tracking-tight">
-                              {L(r.n, locale)}
-                            </span>
-                          </div>
-                          <span className="border-t border-[#D9B36C] pt-3 font-mono text-[10px] font-bold tracking-wide sm:text-xs">
-                            {L("课程 · 招生 · 学费 · 升学", locale)}
-                          </span>
-                        </div>
-                      ) : (
-                        <img
-                          src={`/covers/${r.c}.svg`}
-                          alt={r.n}
-                          loading="lazy"
-                          onError={(e) => ((e.target as HTMLImageElement).style.display = "none")}
-                          className="absolute bottom-0 left-1/2 aspect-[6/7] w-[calc(100%-32px)] -translate-x-1/2 object-cover transition-transform duration-100 hover:scale-105"
-                        />
-                      )}
-                      <span className={`absolute top-2 rounded-full bg-[var(--p-fg)] px-2 py-1 font-mono text-xs uppercase text-[var(--p-bg)] ${tab === "ss" ? "right-2" : "left-2"}`}>
-                        全文公开
-                      </span>
-                    </div>
+                    <img src={cover.image} width={1200} height={630} alt={cover.label}
+                      loading="lazy" className="block h-auto w-full rounded-md" />
                     <div className="mt-3 font-sans">
                       <h3 className="mb-1 text-[clamp(20px,3vw,24px)] font-bold leading-[1.15] tracking-[-.5px] text-[var(--p-fg)]">
-                        {r.n}
+                        {cover.name}
                       </h3>
                       <p className="text-sm text-[var(--p-secondary)]">{r.d} · {r.h}</p>
                     </div>
@@ -219,7 +187,7 @@ export default function ReportsPage({ locale = "tc" }: { locale?: Locale }) {
             {([{ label: "幼稚園", reports: META.KG_REPORTS }, { label: "小學", reports: META.PS_REPORTS }, { label: "中學", reports: META.SS_REPORTS }]).map((group) => <section key={group.label}>
               <h2 className="mb-2 font-serif text-lg font-bold text-[var(--p-fg)]">{L(group.label, locale)} · {group.reports.length}</h2>
               <ul className="m-0 list-none space-y-1 p-0">
-                {group.reports.map((report) => <li key={report.c}><a href={localeHref(`/reports/${report.c}`, locale)} className="inline-flex min-h-11 items-center text-sm text-[var(--p-fg)] underline underline-offset-4">{L(report.n, locale)}</a></li>)}
+                {group.reports.map((report) => <li key={report.c}><a href={localeHref(`/reports/${report.c}`, locale)} className="inline-flex min-h-11 items-center text-sm text-[var(--p-fg)] underline underline-offset-4">{reportCover(report.c, locale)?.name ?? L(report.n, locale)}</a></li>)}
               </ul>
             </section>)}
           </div>
