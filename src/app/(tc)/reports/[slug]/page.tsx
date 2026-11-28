@@ -17,6 +17,7 @@ import {
 import { L, type Locale } from "@/lib/i18n";
 import { buildReportCommuteInfo } from "@/lib/report-commute";
 import { getReportSourceReferences } from "@/lib/report-sources";
+import { reportGradeScope } from "@/lib/public-school-report";
 import { reportSchoolProfiles } from "@/lib/report-school-profiles";
 import { serializeJsonLd } from "@/lib/structured-data";
 
@@ -200,6 +201,7 @@ export default async function ReportPage({
         related={relatedLocalized}
         locale={locale}
         schoolName={schoolName}
+        gradeScope={reportGradeScope(slug)}
         shortlistKind={shortlistKind}
         commuteInfo={commuteInfo}
         sourceReferences={sourceReferences}

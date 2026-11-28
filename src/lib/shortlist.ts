@@ -34,12 +34,16 @@ export function writeShortlist(entries: ShortlistEntry[]): void {
   window.dispatchEvent(new Event(SHORTLIST_CHANGE_EVENT));
 }
 
+export function matchesShortlistEntry(stored: ShortlistEntry, entry: Pick<ShortlistEntry, "kind" | "name" | "href">) {
+  return stored.kind === entry.kind && (stored.id === shortlistId(entry.kind, entry.name) || Boolean(entry.href && stored.href === entry.href));
+}
+
 export function toggleShortlist(entry: Omit<ShortlistEntry, "id" | "addedAt">): ShortlistEntry[] {
   const current = readShortlist();
   const id = shortlistId(entry.kind, entry.name);
-  const exists = current.some((item) => item.id === id);
+  const exists = current.some((item) => matchesShortlistEntry(item, entry));
   const next = exists
-    ? current.filter((item) => item.id !== id)
+    ? current.filter((item) => !matchesShortlistEntry(item, entry))
     : [{ ...entry, id, addedAt: Date.now() }, ...current];
   writeShortlist(next);
   return next;

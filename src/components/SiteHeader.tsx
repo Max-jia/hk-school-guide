@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { LOCALE_META, localeHref, otherLocale, type Locale } from "@/lib/locale";
 import headerCopy from "@/lib/site-header-copy.json";
 import { REPORT_COUNT } from "@/lib/report-count";
-import { useDirectoryQuery } from "@/lib/use-directory-query";
+import { useLocationSuffix } from "@/lib/use-directory-query";
 
 const NAV: { label: string; href: string; rot: string }[] = [
   { label: "开始规划", href: "/planning", rot: "rotate-1" },
@@ -44,7 +44,7 @@ function L(text: string, locale: Locale): string {
   return copy[locale];
 }
 
-export default function SiteHeader({ locale = "tc", compact = false }: { locale?: Locale; compact?: boolean }) {
+export default function SiteHeader({ locale = "tc", compact = false, home = false }: { locale?: Locale; compact?: boolean; home?: boolean }) {
   const [open, setOpen] = useState(false);
   const menuTriggerRef = useRef<HTMLButtonElement>(null);
   const menuPanelRef = useRef<HTMLDivElement>(null);
@@ -54,8 +54,8 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
   // 用真正的 <a> 而不是纯前端 toggle,Google 才抓得到简体版本。
   const basePath = pathname.replace(/^\/cn(?=\/|$)/, "") || "/";
   const target = otherLocale(locale);
-  const directoryQuery = useDirectoryQuery();
-  const switchHref = localeHref(basePath, target) + (basePath.startsWith("/schools/kindergarten/directory") ? directoryQuery : "");
+  const locationSuffix = useLocationSuffix();
+  const switchHref = localeHref(basePath, target) + locationSuffix;
 
   useEffect(() => {
     if (!open) return;
@@ -166,7 +166,7 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
             onClick={() => setOpen(true)}
             className="flex min-h-11 min-w-11 items-center justify-center transition-transform duration-100 hover:rotate-6 hover:scale-110"
           >
-            <Image src="/stickers/more@2x.png" alt="" width={454} height={240} sizes="(max-width: 767px) 56px, 102px" className="h-auto w-14 max-w-none md:w-[102px]" />
+            {home ? <span className="home-menu-symbol" aria-hidden="true"><i /><i /><i /></span> : <Image src="/stickers/more@2x.png" alt="" width={454} height={240} sizes="(max-width: 767px) 56px, 102px" className="h-auto w-14 max-w-none md:w-[102px]" />}
           </button>
         </nav>
       </div>

@@ -1,7 +1,8 @@
 "use client";
 
 import Localize from "@/components/Localize";
-import { type Locale } from "@/lib/i18n";
+import { schoolReportForRecord, schoolTierForRanking } from "@/lib/public-school-report";
+import { localeHref, type Locale } from "@/lib/i18n";
 
 import { useRef, useState } from "react";
 import SiteHeader from "@/components/SiteHeader";
@@ -59,22 +60,15 @@ type Kg = {
 };
 type Result = { school: School | Kg; score: number; fit: number; reasons: string[] };
 
-const SCHOOLS = schoolsJson as School[];
-const KGS = kgsJson as Kg[];
+const SCHOOLS = (schoolsJson as School[]).map(s => ({ ...s, tier: schoolTierForRanking(s, "primary") }));
+const KGS = (kgsJson as Kg[]).map(s => ({ ...s, tier: schoolTierForRanking(s, "kindergarten") }));
 const NETS = netsJson as Record<string, string>;
 const P1_NETS = p1NetsJson as { nets: { net: string; area_short: string }[] };
 const META = reportMeta as any;
 const TIER_CFG = META.TIER_CFG as Record<string, { c: string; b: string }>;
 
-/* 报告名 → code 映射（供结果卡片跳深度报告） */
-const PS_CODE: Record<string, string> = {};
-(META.PS_REPORTS as { n: string; c: string }[]).forEach((r) => (PS_CODE[r.n] = r.c));
-const KG_CODE: Record<string, string> = {};
-(META.KG_REPORTS as { n: string; c: string }[]).forEach((r) => (KG_CODE[r.n] = r.c));
-function reportCode(s: School | Kg, isKg: boolean): string | undefined {
-  const name = s.name_display || s.name_zh;
-  const map = isKg ? KG_CODE : PS_CODE;
-  return map[s.name_zh] || map[name];
+function reportCode(school: School | Kg, isKg: boolean) {
+  return schoolReportForRecord(school, isKg ? "kindergarten" : "primary")?.c;
 }
 
 /* ---------- 小学表单选项 ---------- */
@@ -557,7 +551,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
                       </ul>
                       {code && (
                         <a
-                          href={`/reports/${code}`}
+                          href={localeHref(`/reports/${code}`, locale)}
                           className="mt-3 inline-block rounded-[6px] border border-[var(--p-fg)] px-4 py-1.5 font-mono text-xs uppercase text-[var(--p-fg)] no-underline transition-colors hover:bg-[var(--p-fg)] hover:text-[var(--p-bg)]"
                         >
                           查看完整深度报告 →

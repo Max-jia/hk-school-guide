@@ -1,39 +1,38 @@
-import fs from "fs";
-import path from "path";
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Localize from "@/components/Localize";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import { DISTRICTS, districtMetadata } from "@/lib/districts";
+import { DIRECTORY_SCHOOLS } from "@/lib/school-directory-pilot";
+import { publicSchoolGrade, schoolReportForRecord } from "@/lib/public-school-report";
 import schools from "@/content/schools.json";
 import kindergartens from "@/content/kindergartens.json";
-import reportMeta from "@/content/report-meta.json";
+import styles from "./district.module.css";
 
-const SCHOOLS = schools as any[];
-const KGS = kindergartens as any[];
-const META = reportMeta as any;
-const TIER_CFG = META.TIER_CFG as Record<string, { c: string; b: string }>;
-
-const PS_CODE: Record<string, string> = {};
-(META.PS_REPORTS as { n: string; c: string }[]).forEach((r) => (PS_CODE[r.n] = r.c));
-const KG_CODE: Record<string, string> = {};
-(META.KG_REPORTS as { n: string; c: string }[]).forEach((r) => (KG_CODE[r.n] = r.c));
-
-function reportCode(nameZh: string | undefined, nameDisplay: string | undefined, isKg: boolean): string | undefined {
-  const map = isKg ? KG_CODE : PS_CODE;
-  return map[nameZh || ""] || map[nameDisplay || ""];
+type Stage = "primary" | "kindergarten";
+type School = {
+  school_no: number;
+  name_zh: string;
+  name_display?: string;
+  district_zh: string;
+  class_teacher_ratio?: string | null;
+  teacher_ratio?: string | null;
+  kg_type?: string | null;
+  address_zh?: string | null;
+  fees?: string | null;
+};
+const profiles = new Map<string, string>();
+for (const profile of DIRECTORY_SCHOOLS) {
+  const number = profile.schoolNumber?.match(/^\d{6}/)?.[0];
+  if (number) profiles.set(profile.stage + "/" + number, `/schools/${profile.stage}/${profile.slug}`);
 }
-
-function tierLabel(tier: string | undefined): string {
-  if (!tier) return "暂无评级";
-  const t = String(tier).toUpperCase();
-  if (t.startsWith("S")) return "S";
-  if (t.startsWith("A+")) return "A+";
-  if (t.startsWith("A")) return "A";
-  if (t.startsWith("B")) return "B";
-  return "暂无评级";
+function directoryEntry(school: School, stage: Stage) {
+  const number = String(school.school_no).slice(0, 6);
+  const report = schoolReportForRecord(school, stage);
+  return { school, number, stage, report, grade: publicSchoolGrade(report), profile: profiles.get(stage + "/" + number) };
 }
+type Entry = ReturnType<typeof directoryEntry>;
 
 export function generateStaticParams() {
   return DISTRICTS.map((d) => ({ slug: d.slug }));
@@ -44,51 +43,27 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return districtMetadata(slug, "tc");
 }
 
-function SchoolRow({ s, isKg, locale = "tc" }: { s: any; isKg: boolean; locale?: Locale }) {
-  const tier = tierLabel(s.tier);
-  const cfg = TIER_CFG[tier] || { c: "#9CA3AF", b: tier };
-  const code = reportCode(s.name_zh, s.name_display, isKg);
-  // 小学那栏是「班师比」（教师总人数 ÷ 班级数）；幼稚园那栏是《幼稚园概览》的「师生比例」。
-  // 两个指标不是一回事，字段也分开存，避免再被当成同一个东西。
-  const ratio = isKg ? s.teacher_ratio : s.class_teacher_ratio;
+function SchoolTable({ rows, locale, isKg }: { rows: Entry[]; locale: Locale; isKg: boolean }) {
+  const ratioLabel = isKg ? "师生比" : "班师比";
   return (
-    <Localize locale={locale}>
-    <tr className="border-t border-black/10 dark:border-white/10">
-      <td className="py-3 pr-3">
-        <div className="font-serif text-[15px] font-bold leading-snug text-[var(--p-fg)]">
-          {s.name_display || s.name_zh}
-        </div>
-        {isKg && s.kg_type && (
-          <div className="mt-0.5 font-mono text-[11px] uppercase text-[var(--p-secondary)]">{s.kg_type}</div>
-        )}
-      </td>
-      <td className="py-3 pr-3">
-        <span
-          className="inline-block rounded-full px-2 py-0.5 font-mono text-xs font-bold text-white"
-          style={{ background: cfg.c }}
-        >
-          {tier}
-        </span>
-      </td>
-      <td className="py-3 pr-3 font-mono text-xs text-[var(--p-secondary)]">{s.fees || "—"}</td>
-      <td className="py-3 pr-3 font-mono text-xs text-[var(--p-secondary)]">{ratio || "—"}</td>
-      <td className="py-3">
-        {code ? (
-          <a
-            href={`/reports/${code}`}
-            className="inline-block rounded-[6px] border border-[var(--p-fg)] px-3 py-1 font-mono text-xs uppercase text-[var(--p-fg)] no-underline transition-colors hover:bg-[var(--p-fg)] hover:text-[var(--p-bg)]"
-          >
-            深度报告 →
-          </a>
-        ) : (
-          <span className="font-mono text-xs text-[var(--p-secondary)]">—</span>
-        )}
-      </td>
-    </tr>
-    </Localize>
+    <Localize locale={locale}><table className={styles.table} aria-label={L(isKg ? "幼稚园" : "小学", locale)}>
+      <thead><tr>{["学校", "平台评级", "学费", ratioLabel, "报告"].map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
+      <tbody>{rows.map(({ school, stage, number, grade, report, profile }) => (
+        <tr key={school.school_no}>
+          <td className={styles.school}>
+            <a href={profile ? localeHref(profile, locale) : `#record-${stage}-${number}`}>{school.name_display || school.name_zh}</a>
+            {!profile && <small>旧登记记录</small>}
+            {profile && isKg && school.kg_type && <small>{school.kg_type}</small>}
+          </td>
+          <td data-label={L("平台评级", locale)}><span className={styles.grade}>{grade}</span></td>
+          <td data-label={L("学费", locale)}>{school.fees || "—"}</td>
+          <td data-label={L(ratioLabel, locale)}>{(isKg ? school.teacher_ratio : school.class_teacher_ratio) || "—"}</td>
+          <td data-label={L("报告", locale)}>{report ? <a href={localeHref(`/reports/${report.c}`, locale)}>{grade === "品牌总览" ? "看品牌报告" : grade === "历史档案" ? "看历史档案" : "深度报告"}</a> : "—"}</td>
+        </tr>
+      ))}</tbody>
+    </table></Localize>
   );
 }
-
 export default async function DistrictPage({
   params,
   locale = "tc",
@@ -107,10 +82,12 @@ export default async function DistrictPage({
       </main>
     );
   }
-  const ps = SCHOOLS.filter((s) => s.district_zh === d.zh);
-  const kg = KGS.filter((k) => k.district_zh === d.zh);
-  const psRated = ps.filter((s) => s.tier).length;
-  const kgRated = kg.filter((k) => k.tier).length;
+  const ps = schools.filter(s => s.district_zh === d.zh).map(s => directoryEntry(s, "primary"));
+  const kg = kindergartens.filter(s => s.district_zh === d.zh).map(s => directoryEntry(s, "kindergarten"));
+  const isRated = (row: Entry) => ["S", "A+", "A", "B"].includes(row.grade);
+  const psRated = ps.filter(isRated).length;
+  const kgRated = kg.filter(isRated).length;
+  const legacy = [...ps, ...kg].filter(row => !row.profile);
 
   return (
     <Localize locale={locale}>
@@ -136,46 +113,23 @@ export default async function DistrictPage({
         <h2 className="mt-8 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
           小学（{ps.length} 所）
         </h2>
-        <div className="mt-2 overflow-x-auto">
-          <table className="w-full min-w-[760px] border-collapse">
-            <thead>
-              <tr className="text-left font-mono text-xs uppercase text-[var(--p-secondary)]">
-                <th className="py-2 pr-3">学校</th>
-                <th className="py-2 pr-3">评级</th>
-                <th className="py-2 pr-3">学费</th>
-                <th className="py-2 pr-3">班师比</th>
-                <th className="py-2">报告</th>
-              </tr>
-            </thead>
-            <tbody>
-              {ps.map((s, i) => (
-                <SchoolRow key={i} s={s} isKg={false} locale={locale} />
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <SchoolTable rows={ps} locale={locale} isKg={false} />
 
         <h2 className="mt-12 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
           幼稚园（{kg.length} 所）
         </h2>
-        <div className="mt-2 overflow-x-auto">
-          <table className="w-full min-w-[760px] border-collapse">
-            <thead>
-              <tr className="text-left font-mono text-xs uppercase text-[var(--p-secondary)]">
-                <th className="py-2 pr-3">学校</th>
-                <th className="py-2 pr-3">评级</th>
-                <th className="py-2 pr-3">学费</th>
-                <th className="py-2 pr-3">师生比</th>
-                <th className="py-2">报告</th>
-              </tr>
-            </thead>
-            <tbody>
-              {kg.map((k, i) => (
-                <SchoolRow key={i} s={k} isKg={true} locale={locale} />
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <SchoolTable rows={kg} locale={locale} isKg />
+        {legacy.length > 0 && <section className={styles.legacy}>
+          <h2>旧登记记录</h2>
+          <p>以下记录来自本区旧资料表，现行学校名录未匹配到相同学段及编号。学费和班制按原资料表阅读，请另核当前安排。</p>
+          {legacy.map(({ school, number, stage }) => <article key={number + stage} id={`record-${stage}-${number}`}>
+            <h3>{school.name_display || school.name_zh}</h3>
+            <p>学校编号 {number} · {stage === "primary" ? "小学" : "幼稚园"} · {school.district_zh}</p>
+            {school.address_zh && <p>{school.address_zh}</p>}
+            {number === "571180" ? <p>教育局公布云景道校舍由 2026/27 学年起停办。 <a href="https://www.info.gov.hk/gia/general/202308/22/P2023082200219p.htm">查看合并公告</a></p> :
+              <a href="https://applications.edb.gov.hk/schoolsearch/schoolsearch.aspx">到教育局核对学校登记</a>}
+          </article>)}
+        </section>}
 
         <p className="mt-8 font-mono text-xs text-[var(--p-secondary)]">
           数据来源：教育局学校概览（KGP/PSP 2025）与公开资料 · 评级为本平台参考体系 · 不构成入学建议

@@ -17,6 +17,7 @@ export const EDITORIAL_REPORT_SLUGS = [
   "cdnis-primary",
   "harrow-primary",
   "vsa-primary",
+  "kowloon-ling-liang-church-kg",
   "plk-choi-kai-yau-primary",
   "isf-academy-primary",
   "cis-primary",
@@ -455,7 +456,7 @@ function renderEditorialChapters(html: string): string {
   return output;
 }
 
-function getReportFacts(body: string): { label: string; value: string }[] {
+function reportSummaryRows(body: string) {
   const tables = [...body.matchAll(/<table\b([^>]*)>/gi)];
   let rows: RegExpMatchArray[] = [];
 
@@ -478,8 +479,30 @@ function getReportFacts(body: string): { label: string; value: string }[] {
     const keyValueRows = [...contents.matchAll(/<tr\b[^>]*>\s*<th\b[^>]*>([\s\S]*?)<\/th>\s*<td\b[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/gi)];
     if (keyValueRows.length > rows.length) rows = keyValueRows;
   }
-  if (rows.length === 0) return [];
+  return rows;
+}
 
+export type ComparisonReportFacts = { fee?: string; language?: string; pathway?: string };
+export function comparisonReportFacts(body: string): ComparisonReportFacts {
+  const rows = reportSummaryRows(body).map(row => ({
+    label: cleanText(row[1]),
+    value: cleanText(row[2]).replace(/\s*(?:✅|✔️)\s*[\s\S]*$/, "").trim(),
+  }));
+  const find = (label: RegExp) => {
+    const row = rows.find(row => label.test(row.label) && row.value);
+    if (!row) return undefined;
+    // Some schools give the school year or class session only in the row label.
+    return /\d{4}|全日|半日|上午|下午|K1|PN/i.test(row.label) ? row.label + "：" + row.value : row.value;
+  };
+  return {
+    fee: find(/^(?:全年|年度|每年)?(?:學費|学费|收費|收费)/),
+    language: find(/^(?:教學語言|教学语言|授課語言|授课语言)/),
+    pathway: find(/^(?:升[中小](?:安排|路径|路徑|銜接|衔接|去向|机制|機制)?$|直屬中學|直属中学|聯繫中學|联系中学|一條龍中學|一条龙中学)/),
+  };
+}
+
+function getReportFacts(body: string): { label: string; value: string }[] {
+  const rows = reportSummaryRows(body);
   const wanted = [
     /地區|地区|校網|校网|地址|校址/,
     /類型|类型|性別|性别|辦學類別|办学类别/,
@@ -551,7 +574,7 @@ function getSecondaryHeroFacts(slug: string, hero: string, locale: Locale): { la
   ];
 }
 
-export function buildEditorialHeroHtml(hero: string, body: string, locale: Locale, free: boolean, slug = ""): string {
+export function editorialHeroParts(hero: string, body: string, locale: Locale, free: boolean, slug = "", gradeScope: "school" | "group" | "archive" = "school") {
   const tier = hero.match(/<div\b[^>]*class=(['"])[^'"]*\btier-mega\b[^'"]*\1[^>]*>([\s\S]*?)<\/div>/i)?.[2] ?? "";
   const originalTitle = hero.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "";
   const title = cleanText(originalTitle)
@@ -580,11 +603,17 @@ export function buildEditorialHeroHtml(hero: string, body: string, locale: Local
   }).join("");
   const secondaryFactClass = isSecondaryReport ? " fact-ribbon--secondary" : "";
   const factsRibbon = factMarkup ? `<div class="fact-ribbon fact-ribbon--${ribbonFacts.length}${secondaryFactClass}">${factMarkup}</div>` : "";
-  const archived = /历史档案|歷史檔案/.test(cleanText(tier));
-  const indexLabel = L(archived ? "报告状态" : "平台评级", locale);
+  const archived = gradeScope === "archive" || /历史档案|歷史檔案/.test(cleanText(tier));
+  const indexLabel = L(archived ? "报告状态" : gradeScope === "group" ? "品牌总览" : "平台评级", locale);
   const indexNumber = archived ? L("历史档案", locale) : isUnrated ? L("暂缓", locale) : tierGrade ?? "—";
 
-  return `<section class="shell hero"><div class="hero-grid${isSecondaryReport ? " hero-grid--secondary" : ""}"><div><div class="hero-kicker">${tier}${secondaryRatingStatus}${freeBadge}</div><h1 id="school-title">${titleMarkup}</h1><div class="english-name">${escapeHtml(englishName ?? "")}</div>${details.length ? `<p class="dek">${escapeHtml(details.join(" · "))}</p>` : ""}</div>${isSecondaryReport ? "" : `<aside class="hero-index${isUnrated ? " hero-index--unrated" : ""}" aria-label="${escapeHtml(indexLabel)}"><span class="hero-index-label">${escapeHtml(indexLabel)}</span><span class="hero-index-number">${escapeHtml(indexNumber)}</span></aside>`}</div>${factsRibbon}</section>`;
+  const heading = `<div class="hero-grid${isSecondaryReport ? " hero-grid--secondary" : ""}"><div><div class="hero-kicker">${gradeScope === "group" ? `<span>${L("品牌总览", locale)}</span>` : ""}${tier}${secondaryRatingStatus}${freeBadge}</div><h1 id="school-title">${titleMarkup}</h1><div class="english-name">${escapeHtml(englishName ?? "")}</div>${details.length ? `<p class="dek">${escapeHtml(details.join(" · "))}</p>` : ""}</div>${isSecondaryReport ? "" : `<aside class="hero-index${isUnrated ? " hero-index--unrated" : ""}" aria-label="${escapeHtml(indexLabel)}"><span class="hero-index-label">${escapeHtml(indexLabel)}</span><span class="hero-index-number">${escapeHtml(indexNumber)}</span></aside>`}</div>`;
+  return { heading, factsRibbon, hasFee: ribbonFacts.some((fact) => /学费|學費|费用|費用|收费|收費/.test(fact.label)) };
+}
+
+export function buildEditorialHeroHtml(hero: string, body: string, locale: Locale, free: boolean, slug = "") {
+  const { heading, factsRibbon } = editorialHeroParts(hero, body, locale, free, slug);
+  return `<section class="shell hero">${heading}${factsRibbon}</section>`;
 }
 
 export function reportChapterItems(html: string): { id: string; title: string }[] {

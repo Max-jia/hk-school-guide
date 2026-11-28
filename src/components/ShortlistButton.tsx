@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { L, type Locale } from "@/lib/i18n";
 import {
   readShortlist,
-  shortlistId,
+  matchesShortlistEntry,
   SHORTLIST_CHANGE_EVENT,
   toggleShortlist,
   type ShortlistKind,
@@ -23,11 +23,10 @@ export default function ShortlistButton({
   routes?: string[];
   locale?: Locale;
 }) {
-  const id = shortlistId(kind, name);
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
-    const sync = () => setSaved(readShortlist().some((entry) => entry.id === id));
+    const sync = () => setSaved(readShortlist().some((entry) => matchesShortlistEntry(entry, { name, kind, href })));
     sync();
     window.addEventListener(SHORTLIST_CHANGE_EVENT, sync);
     window.addEventListener("storage", sync);
@@ -35,7 +34,7 @@ export default function ShortlistButton({
       window.removeEventListener(SHORTLIST_CHANGE_EVENT, sync);
       window.removeEventListener("storage", sync);
     };
-  }, [id]);
+  }, [kind, name, href]);
 
   function toggle() {
     toggleShortlist({ name, kind, href, routes });

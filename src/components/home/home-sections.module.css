@@ -1,0 +1,22 @@
+.section,.footer {width:min(1248px,calc(100% - 64px));margin:0 auto 52px;color:var(--p-fg)}
+.heading {display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.heading h2 {font:650 clamp(24px,3vw,36px)/1.25 var(--p-serif);margin:0;scroll-margin-top:1rem}
+.heading a,.routes a,.footer a {font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.section ul {list-style:none;margin:0;padding:0;display:grid}
+.tools {grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--p-gray-300);border-radius:10px;overflow:hidden}
+.tools li+li {border-inline-start:1px solid var(--p-gray-300)}
+.tools a,.reports a,.reading a {display:block;height:100%;text-decoration:none;color:inherit}
+.tools a {padding:20px}
+.tools strong,.reports h3,.reading h3 {display:block;font:650 20px/1.45 var(--p-serif);margin:0}
+.tools span,.reports p,.reading p,.footer p {display:block;font-size:15px;line-height:1.55;color:var(--p-secondary);margin:5px 0 0}
+.tools a:hover strong,.reports a:hover h3,.reading a:hover h3 {text-decoration:underline;text-underline-offset:4px}
+.reports {grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.reports li {border-top:2px solid #779382}
+.reports a,.reading a {padding:16px 0}
+.reading {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.reading li {border-top:1px solid var(--p-gray-300)}
+.routes,.footer {display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 24px;border-top:1px solid var(--p-gray-300);padding-top:16px}
+.routes strong {font-size:14px}
+.footer {margin-bottom:22px}.footer p {margin:0;flex:1 1 300px}
+@media(max-width:859px){.section,.footer {width:calc(100% - 32px);margin-bottom:32px}.reports {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.section ul {grid-template-columns:1fr}.tools li+li{border-inline-start:0;border-top:1px solid var(--p-gray-300)}.tools a{padding:12px 16px}.reports a,.reading a{padding:12px 0}.reports li{border-top-width:1px}.heading{margin-bottom:12px}.footer p{flex-basis:100%}.routes{gap:10px 16px}}

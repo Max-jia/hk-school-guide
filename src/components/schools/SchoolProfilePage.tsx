@@ -1,3 +1,4 @@
+import ShortlistButton from "@/components/ShortlistButton";
 import type { Metadata } from "next";
 import type { Locale } from "@/lib/i18n";
 import { L, localeHref } from "@/lib/i18n";
@@ -114,6 +115,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
             {school.nameEn && <p className="mt-2 text-sm text-[var(--p-secondary)]">{school.nameEn}</p>}
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(summary, locale)}</p>
             <div className="mt-6 flex flex-wrap gap-3">
+              <ShortlistButton name={school.name} kind={stage} href={path} locale={locale} />
               {school.website && <a href={school.website} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-lg bg-[var(--p-fg)] px-4 py-2 text-sm font-bold text-[var(--p-bg)] no-underline">{L("學校官方網站", locale)} <span aria-hidden="true" className="ml-2">↗</span></a>}
               {reportSlugs.map((reportSlug) => <a key={reportSlug} href={localeHref(`/reports/${reportSlug}`, locale)} className="inline-flex min-h-11 items-center rounded-lg border border-[var(--p-fg)] px-4 py-2 text-sm font-bold text-[var(--p-fg)] no-underline hover:bg-black/5 dark:hover:bg-white/10">{L(reportSlugs.length > 1 ? `${reportIndex[reportSlug]?.name || reportSlug}深度報告` : "閱讀深度報告", locale)} →</a>)}
             </div>

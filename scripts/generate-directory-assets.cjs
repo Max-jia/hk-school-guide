@@ -18,10 +18,18 @@ const { stageDirectoryRows, kgDirectoryRows } = require("../src/lib/school-direc
 const publicDir = path.join(root, "public/directory-data");
 fs.mkdirSync(publicDir, { recursive: true });
 const manifest = {};
+const schoolReportIds = { primary: {}, kindergarten: {} };
 const unique = (values, locale = "zh-Hant") => [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, locale));
 for (const key of ["kindergarten", "primary-tc", "primary-sc", "secondary-tc", "secondary-sc"]) {
   const [stage, locale] = key.split("-");
   const rows = stage === "kindergarten" ? kgDirectoryRows() : stageDirectoryRows(stage, locale);
+  if (key === "kindergarten" || key === "primary-tc") {
+    for (const row of rows) {
+      const number = String(row.number || row.schoolNumber || "").slice(0, 6);
+      const reports = row.reports || row.reportSlugs;
+      if (/^\d{6}$/.test(number) && reports.length) schoolReportIds[stage][number] = reports;
+    }
+  }
   const json = JSON.stringify(rows);
   const hash = crypto.createHash("sha256").update(json).digest("hex").slice(0, 16);
   const file = `${key}.${hash}.json`;
@@ -36,6 +44,7 @@ for (const key of ["kindergarten", "primary-tc", "primary-sc", "secondary-tc", "
 }
 const generated = path.join(root, "src/content/generated");
 fs.mkdirSync(generated, { recursive: true });
+fs.writeFileSync(path.join(generated, "school-report-ids.json"), JSON.stringify(schoolReportIds, null, 2) + "\n");
 fs.writeFileSync(path.join(generated, "directory-assets.json"), JSON.stringify(manifest, null, 2) + "\n");
 // Navigation needs a count, not the full report archive in every client bundle.
 const reportMeta = JSON.parse(fs.readFileSync(path.join(root, "src/content/report-meta.json"), "utf8"));

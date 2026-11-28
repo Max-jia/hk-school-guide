@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import "tailwindcss" source("../");
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
@@ -1613,3 +1613,28 @@ table.factor-table th:nth-child(4), table.factor-table td:nth-child(4) { width: 
 .blog-article .school-net-table { max-width: 100%; }
 .blog-article .school-net-table table { min-width: 760px; width: 100%; table-layout: auto; }
 .blog-article .school-net-table td { overflow-wrap: anywhere; }
+
+/* Keep school decisions beside the report title, ahead of the long-form evidence. */
+.report-page--editorial .hero.report-parent-cover { padding-block: clamp(24px, 4vw, 52px) 12px; }
+.report-parent-cover .hero-index { min-height: 148px; }
+.report-cover-actions, .report-cover-jumps { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.report-cover-actions > a, .report-cover-actions > button, .report-cover-jumps a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+  gap: 8px; font: 650 14px/1.35 var(--p-sans); text-decoration: none;
+}
+.report-cover-actions > button { border-radius: 6px; background: #174e48; border: 1px solid #174e48; color: white; padding-inline: 16px; }
+.report-cover-actions > button[aria-pressed="true"] { background: #e5f2ed; color: #174e48; }
+.report-cover-actions > a { padding-inline: 12px; border: 1px solid var(--p-gray-300); border-radius: 6px; color: var(--p-fg); }
+.report-cover-jumps { margin-top: 12px; gap: 0 22px; border-top: 1px solid var(--editorial-line); }
+.report-cover-jumps a { color: var(--editorial-teal); }
+.report-cover-actions > a:hover, .report-cover-jumps a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.report-page--editorial .report-parent-cover .fact-ribbon { margin-top: 8px; }
+@media print { .report-cover-actions, .report-cover-jumps { display: none !important; } }
+.home-parent-edition > header { padding-block: 16px; border-bottom: 1px solid var(--p-gray-300); }
+.home-parent-edition > header > nav { display: none; }
+.home-parent-edition > header a { transform: none; }
+.home-parent-edition > header nav[aria-label] > a { box-shadow: none; border: 0; background: transparent; border-radius: 4px; }
+.home-parent-edition > header nav[aria-label] > a:hover { text-decoration: underline; }
+.home-menu-symbol { display: grid; gap: 4px; width: 21px; }
+.home-menu-symbol i { display: block; height: 2px; background: var(--p-fg); }
+@media (min-width: 768px) { .home-parent-edition > header { padding-block: 22px; } }

@@ -14,7 +14,7 @@ import type { ReportCommuteInfo } from "@/lib/report-commute";
 import type { ReportSourceReference } from "@/lib/report-sources";
 import type { ReportSchoolProfileLink } from "@/lib/report-school-profiles";
 import { L, localeHref, type Locale } from "@/lib/i18n";
-import { buildEditorialHeroHtml, enhanceReportHtml, enhanceReportTables, reportChapterItems, usesEditorialReportLayout } from "@/lib/report-html";
+import { editorialHeroParts, enhanceReportHtml, enhanceReportTables, reportChapterItems, usesEditorialReportLayout } from "@/lib/report-html";
 import { useReportTableOverflow } from "@/hooks/useReportTableOverflow";
 import { downloadReportPdf } from "@/lib/report-pdf";
 
@@ -29,6 +29,7 @@ export default function ReportViewer({
   locale = "tc",
   schoolName,
   shortlistKind,
+  gradeScope,
   commuteInfo,
   sourceReferences = [],
   schoolProfiles = [],
@@ -41,6 +42,7 @@ export default function ReportViewer({
   related?: { slug: string; title: string }[];
   locale?: Locale;
   schoolName: string;
+  gradeScope: "school" | "group" | "archive";
   shortlistKind: "primary" | "kindergarten" | "secondary";
   commuteInfo: ReportCommuteInfo;
   sourceReferences?: ReportSourceReference[];
@@ -92,9 +94,22 @@ export default function ReportViewer({
     return () => observer.disconnect();
   }, [editorialReport]);
 
-  const heroHtml = editorialReport
-    ? buildEditorialHeroHtml(hero, localizedBody, locale, true, slug)
-    : z(hero);
+  const cover = editorialReport ? editorialHeroParts(hero, localizedBody, locale, true, slug, gradeScope) : null;
+  const admission = chapterItems.find(({ title }) => /招生|入學|入学|入讀|入读|報名|报名|收生/.test(title));
+  const fee = chapterItems.find(({ title }) => /費用|费用|學費|学费|收費|收费/.test(title));
+  const progression = chapterItems.find(({ title }) => /升中|升小|升學|升学|畢業去向|毕业去向/.test(title));
+  const shortcuts = [
+    { id: admission?.id, label: "怎样申请" },
+    { id: fee?.id ?? (cover?.hasFee ? "report-key-facts" : undefined), label: "费用" },
+    { id: progression?.id, label: shortlistKind === "primary" ? "升中去向" : shortlistKind === "kindergarten" ? "升小去向" : "升学出口" },
+  ].filter((item, i, all) => item.id && all.findIndex((other) => other.id === item.id) === i);
+  const actions = (
+    <div className="report-cover-actions report-screen-only">
+      <ShortlistButton name={schoolName} kind={shortlistKind} href={`/reports/${slug}`} locale={locale} />
+      {shortlistKind !== "secondary" && gradeScope === "school" && <a href={localeHref(`/compare?stage=${shortlistKind}&schools=report:${encodeURIComponent(slug)}`, locale)}>{z("比较学校")} <span aria-hidden="true">↗</span></a>}
+      <a href={localeHref("/shortlist", locale)}>{z("我的候选")} <span aria-hidden="true">→</span></a>
+    </div>
+  );
 
   async function handleDownloadPdf() {
     if (pdfBusy) return;
@@ -154,7 +169,23 @@ export default function ReportViewer({
     <main className={`w-full report-document-page${editorialReport ? " report-page--editorial" : ""}${layoutSample ? " report-page--layout-sample" : ""}${spccLayoutSample ? " report-page--spcc-layout-sample" : ""}`} data-report-slug={slug}>
       <SiteHeader locale={locale} />
       {/* 所有报告章节均公开展示；付费标记只保留在历史数据中，不再作为访问限制。 */}
-      <div className="report-article" dangerouslySetInnerHTML={{ __html: heroHtml }} />
+      {cover ? (
+        <div className="report-article">
+          <section className="shell hero report-parent-cover">
+            <div dangerouslySetInnerHTML={{ __html: cover.heading }} />
+            {actions}
+            {shortcuts.length > 0 && <nav aria-label={z("择校重点")} className="report-cover-jumps report-screen-only">
+              {shortcuts.map(({ id, label }) => <a key={id} href={`#${id}`}>{z(label)} <span aria-hidden="true">↓</span></a>)}
+            </nav>}
+            {cover.factsRibbon && <div id="report-key-facts" dangerouslySetInnerHTML={{ __html: cover.factsRibbon }} />}
+          </section>
+        </div>
+      ) : (
+        <>
+          <div className="report-article" dangerouslySetInnerHTML={{ __html: z(hero) }} />
+          <div className="mx-auto max-w-[960px] px-4">{actions}</div>
+        </>
+      )}
         <div className={`report-page__content mx-auto max-w-[960px] px-4 pb-24${editorialReport ? " report-editorial__content" : ""}`}>
         {editorialDates && <p className="my-5 text-sm leading-7 text-[var(--p-secondary)]" data-report-editorial-dates="">
           {z("首次發布")}：{editorialDates.publishedAt ? <time dateTime={editorialDates.publishedAt}>{editorialDates.publishedAt}</time> : z("未確認")}

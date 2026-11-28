@@ -9,6 +9,7 @@ import reportMeta from "@/content/report-meta.json";
 import { toPng } from "html-to-image";
 import Localize from "@/components/Localize";
 import { L, type Locale } from "@/lib/i18n";
+import { schoolReportForRecord, schoolTierForRanking } from "@/lib/public-school-report";
 import { relativeBand } from "@/lib/sim-engine";
 
 type CompareSchool = {
@@ -34,20 +35,16 @@ type CompareSchool = {
 const META = reportMeta as any;
 const TIER_CFG = (META.TIER_CFG || {}) as Record<string, { c: string; b: string }>;
 
-// 學校名 → 深度報告代碼。
-// 2026-09 審計：兩校對比原本只給下載圖，沒有下一站。
-// report-meta 的 n 對應 schools.json 的 name_zh，但畫面上顯示的是 name_display
-// （可能帶「（深水埗）」這類尾巴），所以兩種寫法都要能查到。
-const PS_CODE: Record<string, string> = {};
-(META.PS_REPORTS as { n: string; c: string }[]).forEach((r) => (PS_CODE[r.n] = r.c));
-const CODE_BY_DISPLAY: Record<string, string> = {};
-for (const s of schoolsJson as { name_zh?: string; name_display?: string }[]) {
-  const code = s.name_zh ? PS_CODE[s.name_zh] : undefined;
-  if (code && s.name_display) CODE_BY_DISPLAY[s.name_display] = code;
+const reportCodesByName = new Map<string, string>();
+for (const school of schoolsJson) {
+  const report = schoolReportForRecord(school, "primary");
+  if (report) {
+    reportCodesByName.set(school.name_zh, report.c);
+    reportCodesByName.set(school.name_display, report.c);
+  }
 }
-function reportOf(name: string | undefined): string | undefined {
-  if (!name) return undefined;
-  return PS_CODE[name] || CODE_BY_DISPLAY[name];
+function reportOf(name?: string) {
+  return name ? reportCodesByName.get(name) : undefined;
 }
 
 const P1 = p1NetsJson as {
@@ -107,7 +104,7 @@ export default function SchoolCompare({
           language: sc.language || "",
           quota: sc.quota,
           inRoster: true,
-          tier: ext?.tier,
+          tier: ext && schoolTierForRanking(ext, "primary"),
           classTeacherRatio: ext?.class_teacher_ratio,
           schoolBus: ext?.school_bus,
           p12027: ext?.p1_2027,
@@ -130,7 +127,7 @@ export default function SchoolCompare({
         language: s.teaching_language || "",
         quota: null,
         inRoster: false,
-        tier: s.tier,
+        tier: schoolTierForRanking(s, "primary"),
         classTeacherRatio: s.class_teacher_ratio,
         schoolBus: s.school_bus,
         p12027: s.p1_2027,
