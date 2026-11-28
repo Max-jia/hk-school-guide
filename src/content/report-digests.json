@@ -107,8 +107,8 @@
         "score": 9.5
       },
       {
-        "label": "升小成绩",
-        "score": 9.8
+        "label": "升小数据透明度",
+        "score": 2
       },
       {
         "label": "英语语境",
@@ -126,16 +126,10 @@
     "positioning": "",
     "suitable": "✔ 学术早慧型 · ✔ 适应结构化学习 · ✔ 家庭可投入大量时间精力配合 · ✔ 目标直指神级直私小学 · ✘ 不适合追求自由快乐成长、反对早期学术训练的家庭",
     "pros": [
-      "升小成绩无可挑剔 ——「入到差不多等于半只脚入了神小」",
-      "校舍极有格调 ——「去过最有美感的学校」",
-      "老师专业有爱 ——「NET 及普通话老师都是 Native」",
-      "学生行为规范好 ——「小朋友教得好乖，识鞠躬、举手点名」"
+      "半日课程适合能安排接送、希望保留下午家庭时间的家庭。"
     ],
     "cons": [
-      "极难入 ——「街外人除非有知名度或识人，否则难有 interview」",
-      "隐性开支大 ——「课外资 + 功课辅导月均轻松过二万」",
-      "细 B 不友好 ——「细 B 会要求重读一年」",
-      "同学圈压力 ——「如果家境一般，孩子在同学中可能有落差感」"
+      "公开升小资料不足以计算某所小学的取录机会。"
     ]
   },
   "sppcs": {
@@ -353,24 +347,24 @@
     "title": "銅鑼灣維多利亞國際幼稚園 深度择校报告",
     "scores": [
       {
-        "label": "IB 课程成熟度",
-        "score": 9.5
+        "label": "课程特色",
+        "score": 8
       },
       {
-        "label": "英语语境",
-        "score": 9
+        "label": "师资空间",
+        "score": 6
       },
       {
-        "label": "升小通路",
-        "score": 8.8
+        "label": "升小支持",
+        "score": 8
       },
       {
-        "label": "师生关怀",
-        "score": 8.2
+        "label": "费用透明",
+        "score": 8
       },
       {
-        "label": "品牌声誉",
-        "score": 9.3
+        "label": "家庭适配",
+        "score": 6
       }
     ],
     "positioning": "",
@@ -969,12 +963,12 @@
         "score": 10
       },
       {
-        "label": "升小成绩",
-        "score": 9.8
+        "label": "升小数据透明度",
+        "score": 2
       },
       {
-        "label": "录取难度",
-        "score": 9.8
+        "label": "招生数据透明度",
+        "score": 2
       },
       {
         "label": "学术强度",
@@ -1079,8 +1073,8 @@
         "score": 7.5
       },
       {
-        "label": "升小成绩",
-        "score": 6.5
+        "label": "升小信息透明度",
+        "score": 2
       },
       {
         "label": "英语语境",
@@ -1208,8 +1202,8 @@
     "title": "宣道幼稚園 深度择校报告",
     "scores": [
       {
-        "label": "APS同校舍",
-        "score": 9
+        "label": "与APS同址",
+        "score": 5
       },
       {
         "label": "师生关怀",
@@ -1419,7 +1413,7 @@
         "score": 9
       },
       {
-        "label": "升中保障",
+        "label": "衔接资源",
         "score": 8.5
       },
       {
@@ -1427,7 +1421,7 @@
         "score": 9
       },
       {
-        "label": "ACK学术",
+        "label": "ACK适配",
         "score": 4
       },
       {
@@ -1459,7 +1453,7 @@
         "score": 9.5
       },
       {
-        "label": "升小成绩",
+        "label": "升小准备",
         "score": 9.2
       },
       {
@@ -2031,7 +2025,7 @@
         "score": 5.5
       },
       {
-        "label": "升小保障",
+        "label": "升小衔接",
         "score": 7.5
       },
       {
@@ -2286,24 +2280,24 @@
     "title": "基督教中心幼稚園 深度择校报告",
     "scores": [
       {
-        "label": "关爱度",
-        "score": 8.5
+        "label": "课程特色",
+        "score": 8
       },
       {
-        "label": "英语语境",
+        "label": "师资空间",
         "score": 6
       },
       {
-        "label": "学术强度",
-        "score": 4.5
+        "label": "升小支持",
+        "score": 6
       },
       {
-        "label": "升小竞争力",
-        "score": 5
+        "label": "费用透明",
+        "score": 8
       },
       {
-        "label": "性价比",
-        "score": 9
+        "label": "家庭适配",
+        "score": 8
       }
     ],
     "positioning": "",
@@ -2349,7 +2343,7 @@
         "score": 9
       },
       {
-        "label": "12校网",
+        "label": "地区配套",
         "score": 10
       },
       {
@@ -2815,28 +2809,7 @@
   "think": {
     "slug": "think",
     "title": "朗思國際幼稚園 深度择校报告",
-    "scores": [
-      {
-        "label": "英语语境",
-        "score": 8
-      },
-      {
-        "label": "师生关怀",
-        "score": 8.5
-      },
-      {
-        "label": "学术强度",
-        "score": 5
-      },
-      {
-        "label": "品牌稳定性",
-        "score": 3
-      },
-      {
-        "label": "性价比",
-        "score": 6.5
-      }
-    ],
+    "scores": [],
     "positioning": "",
     "suitable": "",
     "pros": [
@@ -3079,40 +3052,14 @@
   "smm": {
     "slug": "smm",
     "title": "天主教聖瑪加利大幼稚園 深度择校报告",
-    "scores": [
-      {
-        "label": "派位往绩",
-        "score": 9.5
-      },
-      {
-        "label": "性价比",
-        "score": 10
-      },
-      {
-        "label": "12校网",
-        "score": 10
-      },
-      {
-        "label": "学术深度",
-        "score": 5
-      },
-      {
-        "label": "升学保障",
-        "score": 2
-      }
-    ],
-    "positioning": "天主教圣玛加利大是全港 A+ 级券校中 「最低调的名校跳板」 ——作风极其低调，但派位往绩在全港券校中名列前茅。属于湾仔 12 校网，毕业生多升读圣保禄天主教小学、圣若瑟小学、玛利曼小学、华仁小学等港岛区顶级名校。在家长圈中被形容为「隐形名校收割机」——它不像宝山/基督堂那样高调，但毕业生进入名校的比例在本区中是顶尖的。星二代效应（李璨琛女儿等曾就读）也侧面验证了它的地位。  但必须说清楚： 它没有一条龙/直属小学 ——所有升小成果都是靠派位+叩门，12 校网的地利是核心优势，并非学校的独家能力。如果你不住在 12 校网，圣玛加利大的派位优势跟你关系不大。",
+    "scores": [],
+    "positioning": "报告从费用、游戏课程、语言安排、通勤和升小五方面作定性比较。幼稚园位于湾仔，家庭应按孩子住址核对小一校网。",
     "suitable": "",
     "pros": [
-      "派位往绩彪炳——毕业生常升读港岛顶级名校",
-      "免费券幼+12 校网——性价比天花板",
-      "作风低调但品质扎实——星二代家庭的选择验证",
-      "天主教品德教育"
+      "合资格家庭可考虑半日班，并另算放学后的照顾开支。"
     ],
     "cons": [
-      "无龙——派位靠校网，非学校独家",
-      "不住在 12 校网的价值有限",
-      "英文偏弱"
+      "现有资料不足以估算孩子入读指定小学的机会。"
     ]
   },
   "mps": {
@@ -3200,7 +3147,7 @@
     "title": "民生書院幼稚園 深度择校报告",
     "scores": [
       {
-        "label": "一条龙保障",
+        "label": "同系衔接保障",
         "score": 9.5
       },
       {
@@ -5336,6 +5283,396 @@
     ],
     "cons": [
       "近届逐校实际入读人数待核。"
+    ]
+  },
+  "st-johannes-college-kg": {
+    "slug": "st-johannes-college-kg",
+    "title": "聖若望英文書院（幼稚园部） 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 8
+      },
+      {
+        "label": "费用透明",
+        "score": 6
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "st-rose-of-lima-kg": {
+    "slug": "st-rose-of-lima-kg",
+    "title": "聖羅撒幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资空间",
+        "score": 8
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "catiline": {
+    "slug": "catiline",
+    "title": "嘉德麗中英文幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 4
+      },
+      {
+        "label": "升小支持",
+        "score": 4
+      },
+      {
+        "label": "费用透明",
+        "score": 6
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "kowloon-city-baptist-kg": {
+    "slug": "kowloon-city-baptist-kg",
+    "title": "九龍城浸信會幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 8
+      },
+      {
+        "label": "升小支持",
+        "score": 4
+      },
+      {
+        "label": "费用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭适配",
+        "score": 8
+      }
+    ]
+  },
+  "on-kei-nursery": {
+    "slug": "on-kei-nursery",
+    "title": "基督教香港崇真會安基幼兒學校 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 6
+      },
+      {
+        "label": "师资与空间",
+        "score": 6
+      },
+      {
+        "label": "照顾服务",
+        "score": 8
+      },
+      {
+        "label": "费用透明",
+        "score": 6
+      },
+      {
+        "label": "家庭适配",
+        "score": 8
+      }
+    ]
+  },
+  "plk-tam-au-yeung-siu-fong": {
+    "slug": "plk-tam-au-yeung-siu-fong",
+    "title": "保良局譚歐陽少芳紀念幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 8
+      },
+      {
+        "label": "升小信息",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭适配",
+        "score": 8
+      }
+    ]
+  },
+  "st-hilarys-kg": {
+    "slug": "st-hilarys-kg",
+    "title": "德萃幼稚園（馬鞍山及紅磡） 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 4
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "tak-sun-kg": {
+    "slug": "tak-sun-kg",
+    "title": "德信幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "salvation-army-chan-kwan-tung-kg": {
+    "slug": "salvation-army-chan-kwan-tung-kg",
+    "title": "救世軍陳昆棟幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 6
+      },
+      {
+        "label": "师资空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 4
+      },
+      {
+        "label": "费用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "yot-chan-cheng-yuk-yee-kg": {
+    "slug": "yot-chan-cheng-yuk-yee-kg",
+    "title": "仁愛堂陳鄭玉而幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 6
+      },
+      {
+        "label": "家庭适配",
+        "score": 8
+      }
+    ]
+  },
+  "sacred-heart-canossian-kindergarten": {
+    "slug": "sacred-heart-canossian-kindergarten",
+    "title": "嘉諾撒聖心幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程与探索",
+        "score": 9
+      },
+      {
+        "label": "师资与支援",
+        "score": 8
+      },
+      {
+        "label": "升小证据",
+        "score": 6
+      },
+      {
+        "label": "费用安排",
+        "score": 9
+      },
+      {
+        "label": "家庭适配",
+        "score": 7
+      }
+    ]
+  },
+  "hong-kong-true-light-kindergarten": {
+    "slug": "hong-kong-true-light-kindergarten",
+    "title": "香港真光中學附屬小學暨幼稚園 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 8
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 6
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
+    ]
+  },
+  "kowloon-true-light-kindergarten": {
+    "slug": "kowloon-true-light-kindergarten",
+    "title": "九龍真光中學（幼稚園部） 深度择校报告",
+    "positioning": "",
+    "suitable": "",
+    "pros": [],
+    "cons": [],
+    "scores": [
+      {
+        "label": "课程特色",
+        "score": 8
+      },
+      {
+        "label": "师资与空间",
+        "score": 6
+      },
+      {
+        "label": "升小支持",
+        "score": 6
+      },
+      {
+        "label": "费用透明",
+        "score": 4
+      },
+      {
+        "label": "家庭适配",
+        "score": 6
+      }
     ]
   }
 }
