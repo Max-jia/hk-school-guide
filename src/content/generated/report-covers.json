@@ -911,6 +911,66 @@
       "version": "da246310b2e6"
     }
   },
+  "llc-ma-on-shan": {
+    "tc": {
+      "name": "馬鞍山靈糧幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "ab3a34169cc5"
+    },
+    "sc": {
+      "name": "马鞍山灵粮幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "a6a9b77604de"
+    }
+  },
+  "llc-lam-tin": {
+    "tc": {
+      "name": "藍田靈糧幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "9ae404e4ba6b"
+    },
+    "sc": {
+      "name": "蓝田灵粮幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "e49160ab5c50"
+    }
+  },
+  "llc-diamond-hill": {
+    "tc": {
+      "name": "鑽石山靈糧幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "730ea5c80a2b"
+    },
+    "sc": {
+      "name": "钻石山灵粮幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "f324e6f943a7"
+    }
+  },
+  "llc-tsuen-wan": {
+    "tc": {
+      "name": "香港靈糧堂荃灣幼稚園",
+      "label": "幼稚園報告 · 平台評級 A",
+      "version": "47928b169b2e"
+    },
+    "sc": {
+      "name": "香港灵粮堂荃湾幼稚园",
+      "label": "幼稚园报告 · 平台评级 A",
+      "version": "586f785df5c8"
+    }
+  },
+  "llc-sau-tak": {
+    "tc": {
+      "name": "香港靈糧堂秀德幼稚園（含二校）",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "6bd7d33505d9"
+    },
+    "sc": {
+      "name": "香港灵粮堂秀德幼稚园（含二校）",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "a439f4d3b4c3"
+    }
+  },
   "mosllps": {
     "tc": {
       "name": "馬鞍山靈糧小學",

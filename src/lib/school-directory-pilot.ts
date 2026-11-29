@@ -5237,6 +5237,13 @@ for (const sample of PILOT_SCHOOLS) {
 // A profile can precede its deep report release; only link reports in the published catalogue.
 const publishedReports = new Set([...reportMeta.PS_REPORTS, ...reportMeta.KG_REPORTS, ...reportMeta.SS_REPORTS].map((report) => report.c));
 const reviewedKindergartenReportByNumber = new Map([
+  ["520071", "llc-ma-on-shan"],
+  ["524034", "llc-lam-tin"],
+  ["530379", "llc-diamond-hill"],
+  ["595969", "llc-tsuen-wan"],
+  // The schools publish combined primary destinations, so both link to the joint report.
+  ["596787", "llc-sau-tak"],
+  ["601861", "llc-sau-tak"],
   ["600601", "isf-preschool"],
   ["324779", "veo-cwb"],
   // The ESF report covers the 2027/28 K1 associated-school campuses.
