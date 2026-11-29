@@ -39567,9 +39567,9 @@
             "period": "《小學概覽 2025/26》上學年統計"
           },
           {
-            "sourceUrl": "https://www.chsc.hk/psp2026/",
-            "label": "直屬中學",
-            "value": "联系 嘉諾撒聖瑪利書院"
+            "sourceUrl": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=513",
+            "label": "一條龍中學",
+            "value": "嘉諾撒聖瑪利書院"
           }
         ]
       }
@@ -195618,9 +195618,9 @@
             "period": "《小學概覽 2025/26》上學年統計"
           },
           {
-            "sourceUrl": "https://www.chsc.hk/psp2026/",
+            "sourceUrl": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=79",
             "label": "直屬中學",
-            "value": "一条龙 香港培正中學"
+            "value": "香港培正中學"
           }
         ]
       }

@@ -490,6 +490,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     }
   ],
   "ywps": [
+    {"label": "英华书院2023/24学校报告", "url": "https://www.yingwa.edu.hk/listingscontent/c4f5800ea0f13f84819f324b87dc8b08.pdf", "scope": "DSE 124名考生、92.7%达校报列出的学位入学条件，英文科5级或以上49.2%。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
     {
       "label": "小学概览2026",
       "url": "https://www.chsc.hk/datagovhk/psp_2026_tc.csv",
@@ -4107,6 +4108,11 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     }
   ],
   "smcs": [
+    {"label": "圣玛利书院2023/24年报", "url": "https://www.smcc.hk/docs/School%20Annual%20Reports/School%20Annual%20Report%20202324.pdf", "scope": "印页46至47。2024毕业去向课程图列学位92%、副学位8%；图表未列人数。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "教育局一条龙名册", "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/applicable-to-primary-secondary/through-train/sch-list.html", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "government", "checkedOn": "2026-11-29"},
+    {"label": "教育局一条龙问答", "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/applicable-to-primary-secondary/through-train/faq-sch.html", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "government", "checkedOn": "2026-11-29"},
+    {"label": "圣玛利书院2024/25年报", "url": "https://www.smcc.hk/docs/School%20Annual%20Reports/School%20Annual%20Report%20202425.pdf", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "2026年毕业礼", "url": "https://www.smcc.hk/template?series=16", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
     {
       "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=513",
       "label": "圣玛利《小学概览2026》",
@@ -7598,6 +7604,10 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "fssas": [
+    {"label": "观塘福建中学2025年DSE", "url": "https://www.fms.edu.hk/en/award/outstanding-performance-2025-hkdse", "scope": "188名考生，78.7%达332A+22或以上。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "福附2024/25校务报告", "url": "https://www.fssas.edu.hk/attachment/upload/files/%E6%A0%A1%E5%9C%92%E8%B3%87%E8%A8%8A/%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A/2024%20-%202027%20%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A/2024-2025%E5%85%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28v2%29.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "教育局校外评核摘要", "url": "https://www.fssas.edu.hk/attachment/upload/files/%E6%A0%A1%E5%9C%92%E8%B3%87%E8%A8%8A/%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A/ESR%20Reports%20%28September%202022%29/esr_report_summary_and_edited_version.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "independent-inspection", "checkedOn": "2026-11-29"},
+    {"label": "福建中学2026 DSE原文", "url": "https://www.fms.edu.hk/en/award/outstanding-performance-2026-hkdse", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
   {
     "label": "教育局《小學概覽2026》：福建中學附屬學校",
     "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=3&sch_id=150",
@@ -7690,6 +7700,11 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "hacs": [
+    {"label": "圣玛利书院2023/24年报", "url": "https://www.smcc.hk/docs/School%20Annual%20Reports/School%20Annual%20Report%20202324.pdf", "scope": "印页46至47。2024毕业去向课程图列学位92%、副学位8%；图表未列人数。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "2024/25年报", "url": "https://www.hacs.edu.hk/sites/default/files/files/2024-2025_zhou_nian_xiao_wu_bao_gao_.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "圣玛利书院2024/25年报", "url": "https://www.smcc.hk/docs/School%20Annual%20Reports/School%20Annual%20Report%20202425.pdf", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "圣玛利书院《中学概览》", "url": "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=2&sch_id=153", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-profile", "checkedOn": "2026-11-29"},
+    {"label": "2026年毕业礼", "url": "https://www.smcc.hk/template?series=16", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
   {
     "label": "教育局《小學概覽2026》：天神嘉諾撒學校",
     "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=3&sch_id=106",
@@ -9348,6 +9363,11 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     { label: "同区比较：玛利诺神父教会学校（小学部）PSP2026", url: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=265", scope: "比较2026/27资助类型、校网、学费、教学语言及直属中学；资料由学校提供及核实。", sourceType: "school-profile", academicYear: "2026/27", checkedOn: "2026-10-18" },
   ],
   la: [
+    {"label": "宏信2024/25年报", "url": "https://www.luac.edu.hk/wp-content/uploads/2025/11/2024_2025%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8Aas-of-24-Nov-2025.pdf", "scope": "第5页及公开试附录：IB 25人、DSE 35人；IB均分35。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "六级探究单元表", "url": "https://docs.google.com/document/d/e/2PACX-1vTAN7sDAjMAdIUx7wPzO7rVJ91hl5Tjop7uUMJ1LyQvQC1sQlfgJKcMv7yifH9GipEtqRWf85jKdUI_/pub?urp=gmail_link", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "评估政策", "url": "https://www.luac.edu.hk/wp-content/uploads/2025/03/Assessment-Policy.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "宏信2025/26年报（第4、23–29页）", "url": "https://www.luac.edu.hk/wp-content/uploads/2026/11/2025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8AASR-1-Re.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "IB官方认证", "url": "https://ibo.org/school/006551/", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
     {
       label: "宏信書院官方網站：學校簡介",
       url: "https://www.luac.edu.hk/school-profile/",
@@ -10035,6 +10055,14 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     }
   ],
   "hkups": [
+    {"label": "港同书院2025年DSE公告", "url": "https://www.hkugac.edu.hk/explore/our-updates/what-s-on/2025-hkdse-results", "scope": "DSE达332A或以上93.4%。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "港同书院2026年DSE原表", "url": "https://www.hkugac.edu.hk/f/news/1194/4259/HKDSE_2026_v3.pdf", "scope": "DSE达332A或以上91.3%。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "港同书院2025年联招原表", "url": "https://www.hkugac.edu.hk/f/news/1038/3910/JUPAS_2025.pdf", "scope": "119名申请人，90人获教资会资助学士取录。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "港同书院2026年联招原表", "url": "https://www.hkugac.edu.hk/f/news/1200/4257/JUPAS_2026.pdf", "scope": "120名中六毕业生含两轨；104名联招申请人中70人获资助学士取录。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "小学2024/25年报", "url": "https://www.hkugaps.edu.hk/f/student_achievements_category/1166/plan_Annual_Report_2024-25_v2.pdf", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "2027/28书院对外招生FAQ", "url": "https://www.hkugac.edu.hk/engage/as-a-student/faq", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "书院国际课程", "url": "https://www.hkugac.edu.hk/tc/nurture/quest-for-truth/the-quest/my-alternative-curriculum", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "2026年JUPAS取录", "url": "https://www.hkugac.edu.hk/tc/explore/our-updates/what-s-on/jupas-offer-2026", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
     {
       "label": "2027/28次轮最新说明",
       "url": "https://www.hkugaps.edu.hk/en/page/detail/455",
@@ -10874,6 +10902,14 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     }
   ],
   "dgjs": [
+    {"label": "女书院2026公开试及大学取录", "url": "https://www.dgs.edu.hk/achievements", "scope": "2026年DSE 149名考生与944科次；A-Level 39名考生与152科次；大学取录按宗数。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女小学语文课程", "url": "https://www.dgjs.edu.hk/?page_id=95", "scope": "小一拼音、低小普通话小组、高小普教中班及小四小五全级英语戏剧。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女小学分级学习活动", "url": "https://www.dgjs.edu.hk/?cat=50", "scope": "2025/26小三编程和小六Code-to-Care，属校方活动纪录。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女小学校本课程", "url": "https://www.dgjs.edu.hk/?page_id=59", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女小学其他学习经历", "url": "https://www.dgjs.edu.hk/?cat=11", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "小五及小六社区实察", "url": "https://www.dgjs.edu.hk/?p=21634", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女书院课程", "url": "https://www.dgs.edu.hk/school-life/academic-curriculum", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "女书院2024/25校报", "url": "https://www.dgs.edu.hk/api/file?id=1760603059892", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
     {
       "label": "小学概览2026官方数据",
       "url": "https://www.chsc.hk/datagovhk/psp_2026_tc.csv",
@@ -17557,6 +17593,11 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   }
 ],
   "icqm": [
+    {"label": "音中2024文凭试及课程简介", "url": "https://www.icqm.edu.hk/admission/2425_syllbusandperformance_5.pdf", "scope": "2024年DSE逐科数据，未附各科人数与整届学士达标比例。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "音中2025文凭试及高中课表", "url": "https://www.icqm.edu.hk/admission/2627_syllbusandperformance.pdf", "scope": "2025逐科DSE、十至十二年级核心及三门选修、以及历届入读学系列举。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "校方课程及年级安排", "url": "https://www.icqm.edu.hk/included/category/vision/education/", "scope": "核对小学分级课程、实际课业及评估口径。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "2026/27小一须知", "url": "https://www.icqm.edu.hk/admission/2627_P1_Notice.pdf", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "school-official", "checkedOn": "2026-11-29"},
+    {"label": "考评局参试学校名单", "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Participating_School/2026_DSE_participating_school_list.pdf", "scope": "核对小六衔接及高中选读和升学数据，按该原件统计范围。", "sourceType": "exam-authority", "checkedOn": "2026-11-29"},
   {
     "label": "教育局《小學概覽2026》：國際基督教優質音樂中學暨小學",
     "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=454",
