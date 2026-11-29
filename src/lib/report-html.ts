@@ -1,4 +1,4 @@
-import { L, type Locale } from "@/lib/i18n";
+import { L, localeHref, type Locale } from "@/lib/i18n";
 import reportMeta from "@/content/report-meta.json";
 
 /** Every report JSON, including the archived direct route, is admitted after content-parity checks. */
@@ -726,5 +726,6 @@ export function enhanceReportHtml(html: string, locale: Locale, editorial = fals
   const compacted = compactReliabilityNotice(simplifiedRadar, locale);
   const tables = enhanceReportTables(compacted, locale, editorial);
   const chapters = editorial ? renderEditorialChapters(tables) : tables;
-  return annotateEvidenceMarkers(chapters, locale);
+  const localizedLinks = chapters.replace(/href="(\/blog\/[^"]+)"/g, (_, href: string) => `href="${localeHref(href, locale)}"`);
+  return annotateEvidenceMarkers(localizedLinks, locale);
 }

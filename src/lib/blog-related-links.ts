@@ -12,6 +12,7 @@ export type BlogRelatedConfig = {
 const guide = (slug: string, label: string, description: string): BlogRelatedLink => ({ label, href: `/blog/${slug}`, description });
 const topic = (slug: string, label: string, description: string): BlogRelatedLink => ({ label, href: `/blog/topics/${slug}`, description });
 const G = {
+  lingLiangCampuses: guide("ling-liang-campus-comparison", "灵粮堂各校舍比较", "按班制、学费与实际升小去向选校"),
   kCalendar: guide("hk-k1-results-calendar-2027-28", "K1放榜日历", "逐校核对查榜及留位日期"),
   kLhResult: guide("learning-habitat-k1-results-2027-28", "学之园K1查榜", "核对查询入口、截止时间和注册信"),
   kResultActions: guide("kg-interview-results-waitlist-registration", "候补与多校录取", "把回复期限和注册文件放在一起核对"),
@@ -183,7 +184,7 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "braemar-hill-kg-interview-guide": entry("kindergarten", "宝山 · 面试准备", [G.interview, G.k1], [report("braemar-hill"), G.stcat], "学校报告与其他面试经验"),
   "cannan-kowloon-tong-kg-interview-guide": entry("kindergarten", "迦南九龙塘 · 面试", [G.interview, G.k1], [report("canaan-klt"), G.stcat], "学校报告与其他面试经验"),
   "st-pauls-kg-interview-guide": entry("kindergarten", "圣保禄 · 面试准备", [G.interview, G.k1], [report("spk"), G.stcat], "学校报告与其他面试经验"),
-  "hong-kong-ling-liang-kg-interview-guide": entry("kindergarten", "灵粮堂 · 面试准备", [G.interview, G.k1], [report("llc"), G.stcat], "学校报告与其他面试经验"),
+  "hong-kong-ling-liang-kg-interview-guide": entry("kindergarten", "灵粮堂 · 面试准备", [G.interview, G.k1], [report("llc"), G.lingLiangCampuses], "学校报告与校舍比较"),
   "victoria-south-horizons-kg-interview-guide": entry("kindergarten", "维多利亚海怡 · 面试", [G.interview, G.k1], [G.stcat, G.kSelectTopic], "其他面试与选校资料"),
   "munsang-kg-interview-guide": entry("kindergarten", "民生 · 面试准备", [G.interview, G.k1], [report("munsang"), G.stcat], "学校报告与其他面试经验"),
   "yau-yat-chuen-interview-guide": entry("kindergarten", "又一村 · 面试准备", [G.interview, G.k1], [profile("yau-yat-chuen-school-kg", "又一村学校"), G.stcat], "学校资料与其他面试经验"),
@@ -230,7 +231,8 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "skh-kg": entry("kindergarten", "圣公会 · 申请与选择", [G.interview, G.sponsors], [report("skh"), G.kApplyTopic], "学校报告与申请专题"),
   "lh-kg": entry("kindergarten", "学之园 · 语言与费用", [G.english, G.aid], [report("lh-sf"), report("lh-hp")], "学之园两校区报告"),
   "spcps-primary": entry("primary", "圣保罗男女 · 小一申请", [G.p1, G.through], [report("spccps"), report("spcc-secondary")], "小学与对应中学报告"),
-  "ling-liang-kg-search-2026": entry("kindergarten", "灵粮堂 · 校区辨别", [G.open, G.english], [report("llc"), G.mos], "学校报告与地区比较"),
+  "ling-liang-kg-search-2026": entry("kindergarten", "灵粮堂 · 校区辨别", [G.open, G.english], [report("llc"), G.lingLiangCampuses], "学校报告与校舍比较"),
+  "ling-liang-campus-comparison": entry("kindergarten", "灵粮堂 · 班制与升小", [G.kHours, G.pn], [G.kResults, report("llc-sau-tak")], "升小数据与秀德两校"),
   "hk-school-agency-red-flags": entry("all", "择校服务 · 资料核查", [G.psp, G.audit], [G.pApplyTopic, G.kApplyTopic], "自己核对申请流程", [A.all, A.plan]),
   "hk-school-net-diy-analysis": entry("primary", "校网 · 家庭取舍", [G.nets, G.score], [G.psp, G.pNetTopic], "读懂学校与派位资料", [A.net, A.simulator]),
   "kg-open-day-guide-2026": entry("kindergarten", "访校 · 比较与申请", [G.english, G.kHours], [G.k1, G.kTypes], "访校前后继续阅读"),
