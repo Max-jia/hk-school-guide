@@ -5240,6 +5240,7 @@ const reviewedKindergartenReportByNumber = new Map([
   ["520071", "llc-ma-on-shan"],
   ["524034", "llc-lam-tin"],
   ["530379", "llc-diamond-hill"],
+  ["583340", "joyful-tsuen-king"],
   ["595969", "llc-tsuen-wan"],
   // The schools publish combined primary destinations, so both link to the joint report.
   ["596787", "llc-sau-tak"],

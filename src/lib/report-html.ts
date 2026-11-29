@@ -95,6 +95,7 @@ export const EDITORIAL_REPORT_SLUGS = [
   "llc-ma-on-shan",
   "llc-lam-tin",
   "llc-diamond-hill",
+  "joyful-tsuen-king",
   "llc-tsuen-wan",
   "llc-sau-tak",
   "lmc",
