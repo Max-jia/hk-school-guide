@@ -6974,7 +6974,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   {
     "label": "教育局《小學概覽2026》：保良局陸慶濤小學",
     "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=214",
-    "scope": "完整讀取：直資男女校、1988創校、寶林邨現址約4500平方米、一條龍羅氏基金中學；2025/26教師63人、師訓97%、碩博41%、十年以上年資63%；2026/27核准24班、雙班主任及小班；小一1測1考、小二至小六2測2考；一般35分鐘一節，每日9節，8:00–15:35。概覽學費$13,700與較新校方2026/27學費表$14,260有差，本文採後者。",
+    "scope": "完整讀取：直資男女校、1988創校、寶林邨現址約4500平方米、一條龍羅氏基金中學；2025/26教師63人、師訓97%、碩博41%、十年以上年資63%；2026/27核准24班、雙班主任及小班；小一1測1考、小二至小六2測2考；一般35分鐘一節，每日9節，8:00–15:35。概覽學費$13,700，較新的教育局收費證明書列2026年9月起$14,260。",
     "sourceType": "school-profile",
     "academicYear": "2026/27；教師為2025/26",
     "checkedOn": "2026-10-28"
@@ -7014,7 +7014,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   {
     "label": "陸慶濤小學：一條龍政策",
     "url": "https://www.plklht.edu.hk/article/405",
-    "scope": "完整讀取：校方明列不設呈分試、不參加教育局中學統一派位、100%小六畢業生直升羅氏基金，提供12年銜接課程。100%為校方路徑表述，沒有當屆實際畢業及註冊分母；報告改寫成可選擇直升，不用作實際升讀率。",
+    "scope": "完整讀取：校方明列不設呈分試、不參加教育局中學統一派位、100%小六畢業生直升羅氏基金，提供12年銜接課程。100%為校方路徑表述，實際升讀比例另按各學年校務報告年報。",
     "sourceType": "school-official",
     "academicYear": "校方現行政策頁",
     "checkedOn": "2026-10-28"
@@ -7034,7 +7034,27 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     "sourceType": "school-official",
     "academicYear": "官網現行文件；上傳2023年3月",
     "checkedOn": "2026-10-28"
-  }
+  },
+  { label: "陆庆涛2023/24学校报告", url: "https://www.plklht.edu.hk/upload/2024/11/f58e17fcd148242414a927b70f52c189.pdf", scope: "毕业去向表114人，96人续读罗氏；另列15人官津、3人直资。", academicYear: "2023/24", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "陆庆涛2024/25学校报告", url: "https://www.plklht.edu.hk/upload/2025/11/a822b9ff9b099a953cfefb65781bd9d4.pdf", scope: "第11页，毕业去向120人，99人续读罗氏；另列17人官津、3人直资、1人境外。", academicYear: "2024/25", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "陆庆涛2025/26学校报告", url: "https://www.plklht.edu.hk/upload/2026/11/e2d266f6fad89da449ccda64b7812415.pdf", scope: "第10页，毕业去向127人，95人续读罗氏；另列14人官津、17人直资、1人境外。第11页有升中及插班适应；第37页起列分级教学、英文阅读和数学评估及检讨。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "教育局收费证明书", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/115207.pdf", scope: "下载原件，第1页列2026-09-01起P1–P6每期1,426港元、10期、全年14,260港元。", academicYear: "2026/27", sourceType: "government", checkedOn: "2026-11-29" },
+  { label: "校方中文科", url: "https://www.plklht.edu.hk/article/36", scope: "小一绘本课程与跨级校本阅读、文学文化课程。", academicYear: "校方课程", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "校方科学阅读作品", url: "https://www.plklht.edu.hk/article/1091", scope: "2025/26按P1–P6展示的科学书签作品；阅读后写一至两项科学事实。属作品选例。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "校方STEAM课程与作品", url: "https://www.plklht.edu.hk/article/178", scope: "初小数学阅读活动与P3–P6正课、分年级课程和作品链接。", academicYear: "校方课程", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "小三 STEAM任务", url: "https://www.plklht.edu.hk/article/1389", scope: "当年级2025/26单元安排，与年报的实施及评估资料分开理解。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "小四 STEAM任务", url: "https://www.plklht.edu.hk/article/1390", scope: "当年级2025/26单元安排，与年报的实施及评估资料分开理解。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "小五 STEAM任务", url: "https://www.plklht.edu.hk/article/1391", scope: "当年级2025/26单元安排，与年报的实施及评估资料分开理解。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "小六 STEAM任务", url: "https://www.plklht.edu.hk/article/1392", scope: "当年级2025/26单元安排，与年报的实施及评估资料分开理解。", academicYear: "2025/26", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏2027/28中一FAQ", url: "https://www.plklfc.edu.hk/sites/default/files/download/Frequently%20Asked%20Questions%20%28FAQ%29%20about%20the%20S.1%20Admission_2728%20%281%29.pdf", scope: "第3问确认陆庆涛小六毕业生办妥中一注册后可直升。", academicYear: "2027/28", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏高中课程", url: "https://www.plklfc.edu.hk/en/senior-secondary-education", scope: "中四至中六文凭试核心及选修科；课程总表不能作当届个别选科保证。", academicYear: "现行高中课程", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏《中学概览》", url: "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=2&sch_id=14", scope: "高中修读2或3门选修（2X/3X）；拟开设组合以当届通知为准。", academicYear: "2025/26及2026/27拟开科", sourceType: "school-profile", checkedOn: "2026-11-29" },
+  { label: "罗氏2025 DSE成绩", url: "https://www.plklfc.edu.hk/en/node/1149", scope: "46名达校方高分标准；公开名单无法推算全届达学士门槛比例。", academicYear: "2025", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏2026 DSE成绩", url: "https://www.plklfc.edu.hk/en/hkdse-result-2026", scope: "校方列47名符合所列标准的高分生、111项5*或5**、一名考生七科5**；公开成绩页未列全届应考分母。", academicYear: "2026", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏2024/25学校报告", url: "https://www.plklfc.edu.hk/sites/default/files/download/2425%20School%20Report%20with%20Appendices.pdf", scope: "第13页列医科、法律、药剂等JUPAS取录例，及理大一名学校推荐直接录取个案。未列全级最终注册。", academicYear: "2024/25", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "罗氏校方收费", url: "https://www.plklfc.edu.hk/en/school-fees", scope: "校方表列本地中一至三19,800港元、中四至六24,000港元；未来收费按当届。", academicYear: "校方现有收费表", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "校方小一第二轮面试备忘", url: "https://www.plklht.edu.hk/article/1533", scope: "2026-11-26发通知，第二轮于12月5日举行。", academicYear: "2027/28小一", sourceType: "school-official", checkedOn: "2026-11-29" },
+  { label: "校方年中插班评估备忘", url: "https://www.plklht.edu.hk/article/1528", scope: "校方2026-11-18发布的2026/27年中评估通知。", academicYear: "2026/27年中", sourceType: "school-official", checkedOn: "2026-11-29" },
 ],
   "plkshsn": [
     {
