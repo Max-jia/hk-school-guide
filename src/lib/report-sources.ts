@@ -18258,8 +18258,20 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   "llc": [
     { label: "教育局《幼稚园概览2025/26》：香港靈糧堂幼稚園（133744）", url: "https://kgp2025.azurewebsites.net/edb/schoolinfo.php?schid=6669", scope: "核对铜锣湾注册学校身份、类别、2025/26教育计划参与、课程、2024年9月师生比例及班级人数快照；统计范围不包括2至3岁班，资料不代表其他灵粮堂校舍。", sourceType: "government", academicYear: "2025/26；人员数据为2024年9月", checkedOn: "2026-10-28" },
     { label: "香港靈糧堂：铜锣湾校舍资料", url: "https://response.lingliang.org.hk/campuses/causeway-bay", scope: "核对铜锣湾校舍地址、注册编号、班级安排及校方现行校园规模数据；页面数据与教育局2024年9月快照时间及统计范围不同，不混作同一口径。", sourceType: "school-official", academicYear: "校方现行网页资料", checkedOn: "2026-10-28" },
-    { label: "香港靈糧堂：2027/28招生安排", url: "https://response.lingliang.org.hk/zh-CN/admission", scope: "核对报名、会见、结果、注册及费用安排；会见日期为2026年11月20至21日，报名已截止；校方列出会见观察维度，不支持固定时长或分组人数传闻。", sourceType: "school-official", academicYear: "2027/28入学", checkedOn: "2026-10-28" },
-    { label: "教育王國：铜锣湾灵粮堂家长讨论（历史个案）", url: "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3809454", scope: "2019年前后家长比较铜锣湾灵粮堂与其他幼稚园的讨论，只作为历史个别意见；不能代表当前课程、招生难度或全体家庭体验。", sourceType: "parent-discussion", academicYear: "约2019年讨论", checkedOn: "2026-10-28" },
+    { label: "香港靈糧堂：2027/28招生安排", url: "https://response.lingliang.org.hk/zh-CN/admission", scope: "核对报名、会见、结果、注册及费用安排；会见日期为2026年11月20至21日，报名已截止；校方列师生及小组两部分，整个流程约一小时；未列分组人数。", sourceType: "school-official", academicYear: "2027/28入学", checkedOn: "2026-11-29" },
+    { label: "教育王國：铜锣湾灵粮堂家长讨论（历史个案）", url: "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3809454", scope: "2020年1月家长比较铜锣湾灵粮堂下午班与跑马地宝血上午班，只作为历史个别意见；不能代表当前课程、招生难度或全体家庭体验。", sourceType: "parent-discussion", academicYear: "2020年1月讨论", checkedOn: "2026-11-29" },
+    { label: "当届教育局概览", url: "https://kgp2026.kindergartenprofile.com/school/?schid=1337440001", scope: "校号、授课安排、人数、课程与支援", sourceType: "government", academicYear: "2026/27", checkedOn: "2026-11-29" },
+    { label: "教育局收费证明书", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/133744.pdf", scope: "资助后半日学费", sourceType: "government", academicYear: "现行证书", checkedOn: "2026-11-29" },
+    { label: "教育局视学报告", url: "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/HK_LingLiangCh.pdf", scope: "课堂例子及历史视学范围", sourceType: "government", academicYear: "2017年10月", checkedOn: "2026-11-29" },
+    { label: "铜锣湾校方招生", url: "https://response.lingliang.org.hk/admission", scope: "选择铜锣湾的会见、申请、补位与联络", sourceType: "school-official", academicYear: "2027/28", checkedOn: "2026-11-29" },
+    { label: "教育局K1收生安排", url: "https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html", scope: "电子注册、统一注册时间", sourceType: "government", academicYear: "2027/28", checkedOn: "2026-11-29" },
+    { label: "正校书簿杂费", url: "https://www.lingliang.org.hk:8443/uploads/2026_27_HK_CHT_f184b69b12.pdf", scope: "茶点、校服和教材参考报价", sourceType: "school-official", academicYear: "2026/27", checkedOn: "2026-11-29" },
+    { label: "正校入读小一表", url: "https://www.lingliang.org.hk:8443/uploads/HK_2025_2026_ba3d1cb1a9.pdf", scope: "177人、逐校合计156人及余项", sourceType: "school-official", academicYear: "2025/26", checkedOn: "2026-11-29" },
+    { label: "正校入读小一表", url: "https://www.lingliang.org.hk:8443/uploads/HK_2024_2025_v4_20250911_15074aea11.pdf", scope: "170人及逐校合计164人", sourceType: "school-official", academicYear: "2024/25", checkedOn: "2026-11-29" },
+    { label: "正校入读小一表", url: "https://www.lingliang.org.hk:8443/uploads/2023_2024_2a9529d9e7.pdf", scope: "161人及逐校合计146人", sourceType: "school-official", academicYear: "2023/24", checkedOn: "2026-11-29" },
+    { label: "教育王国：铜锣湾K2头发专题个案", url: "https://m.edu-kingdom.com/post.php?fid=6&page=15&tid=1119260", scope: "2007年网页转录明确自述铜锣湾K2的发言，其他分校及不明校舍发言未用于本校事实。", sourceType: "parent-discussion", academicYear: "2007年转录", checkedOn: "2026-11-29" },
+    { label: "教育王国：灵粮堂升小家长讨论", url: "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3044154", scope: "校版2016至2017年家长及亲友回覆，涉及讲座及适应体验，身份和当前代表性未核。", sourceType: "parent-discussion", academicYear: "2016–2017年", checkedOn: "2026-11-29" },
+    { label: "家长博客：铜锣湾面见回顾", url: "https://leilei.uginwong.com/2017/11/04/hong-kong-ling-liang-church-kindergarten-interview/", scope: "礼顿里校址与2017年11月4日面见访客经历，供核对家长观察。", sourceType: "parent-discussion", academicYear: "2017年", checkedOn: "2026-11-29" },
   ],
   "lmc": [
     {
