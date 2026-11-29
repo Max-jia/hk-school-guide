@@ -1,4 +1,3 @@
-import Image from "next/image";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import Link from "next/link";
@@ -72,30 +71,46 @@ export default function EducationPlanningPage({
   const schoolCandidates = candidateStage ? getPlanningSchoolCandidates(candidateStage) : undefined;
   const schoolFilterOptions = candidateStage ? getPlanningSchoolFilterOptions(candidateStage) : undefined;
 
+  const routeChoices = (
+    <section className="mt-12" aria-labelledby="planning-route-title">
+      <div className="border-t-2 border-[var(--p-fg)] pt-5">
+        <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--p-secondary)]">02 / {L("再看升学方向", locale)}</p>
+        <h2 id="planning-route-title" className="scroll-mt-20 mt-2 font-serif text-3xl font-bold text-[var(--p-fg)] md:text-4xl">
+          {L("DSE、IB、A-Level，先看哪一条？", locale)}
+        </h2>
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+          {ROUTES.map((route) => (
+            <Link
+              key={route.key}
+              href={planningHref(locale, { stage: selectedStage, route: route.key })}
+              scroll={false}
+              aria-current={selectedRoute === route.key ? "page" : undefined}
+              data-analytics-event="route_selected"
+              data-planning-route={route.key}
+              className={`group block border-2 border-[var(--p-fg)] p-5 no-underline transition-transform duration-100 hover:-translate-y-1 ${route.bg} ${selectedRoute === route.key ? "ring-4 ring-[var(--p-fg)] ring-offset-2" : ""}`}
+            >
+              <span className="font-mono text-sm font-bold text-[var(--p-gray-900)]">{route.label}</span>
+              <p className="mt-6 text-sm leading-relaxed text-[var(--p-gray-700)]">{L(route.description, locale)}</p>
+              <span className="mt-6 block font-mono text-xs font-bold text-[var(--p-gray-900)]">{L("看看这条路线", locale)} →</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+
   return (
     <>
       <SiteHeader locale={locale} />
       <PlanningAnalytics surface="planning" stage={selectedStage} route={selectedRoute} />
       <PlanningPreferencesProvider>
       <main id="planning-page" className="mx-auto w-full min-w-0 max-w-[1280px] overflow-x-clip px-4 pb-20">
-        <section className="relative isolate flex min-h-[clamp(560px,68svh,700px)] flex-col justify-end overflow-hidden border-y-2 border-[var(--p-fg)] px-5 py-12 md:px-10 md:py-16">
-          <div className="absolute inset-0 -z-10" aria-hidden="true">
-            <Image
-              src="/home/hong-kong-school-building.jpg"
-              alt=""
-              fill
-              priority
-              sizes="(max-width: 767px) 100vw, 1280px"
-              className="object-cover object-[68%_center]"
-            />
-            <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(250,248,241,0.9)_0%,rgba(250,248,241,0.78)_58%,rgba(250,248,241,0.52)_100%)] md:bg-[linear-gradient(90deg,rgba(250,248,241,0.9)_0%,rgba(250,248,241,0.7)_54%,rgba(250,248,241,0.2)_100%)]" />
-          </div>
-          <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--p-secondary)]">{L("升学规划", locale)}</p>
-          <h1 className="mt-4 max-w-[760px] font-serif text-[clamp(40px,7vw,76px)] font-bold leading-[0.98] tracking-[-1.5px] text-[var(--p-fg)]">
-            {L("先看方向，再选学校", locale)}
+        <section className="rounded-xl bg-[#eaf2ed] px-5 py-5 md:px-8 md:py-7">
+          <h1 className="max-w-[760px] font-serif text-[clamp(32px,5vw,52px)] font-bold leading-[0.98] tracking-[-1.5px] text-[var(--p-fg)]">
+            {L("按孩子的阶段规划升学", locale)}
           </h1>
-          <p className="mt-5 max-w-[680px] text-base leading-relaxed text-[var(--p-secondary)] md:text-lg">
-            {L("先选孩子现在的阶段，再看 DSE、IB 或 A-Level。接下来会按你的选择，列出相关学校、工具和资料。", locale)}
+          <p className="mt-3 max-w-[680px] text-base leading-relaxed text-[var(--p-secondary)] md:text-lg">
+            {L("选择孩子现在的阶段，查看当前要办的申请、选校和升学事项。", locale)}
           </p>
           {(stageInfo || routeInfo) && (
             <div className="mt-6 border-l-4 border-[var(--p-green)] bg-[var(--p-gray-50)] px-4 py-3 text-sm leading-relaxed text-[var(--p-gray-700)]">
@@ -106,6 +121,30 @@ export default function EducationPlanningPage({
                   : L(`当前先看 ${routeInfo?.label} 路线。`, locale)}
             </div>
           )}
+        </section>
+
+        <section className="mt-4 mb-5" aria-labelledby="planning-stage-title">
+          <div className="relative z-10 border-t-2 border-[var(--p-fg)] pt-5">
+            <h2 id="planning-stage-title" className="scroll-mt-20 mt-2 font-serif text-3xl font-bold text-[var(--p-fg)] md:text-4xl">
+              {L("先选孩子现在的阶段", locale)}
+            </h2>
+            <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
+              {STAGES.map((stage) => (
+                <Link
+                  key={stage.key}
+                  href={planningHref(locale, { stage: stage.key, route: selectedRoute })}
+                  scroll={false}
+                  aria-current={selectedStage === stage.key ? "page" : undefined}
+                  data-analytics-event="stage_selected"
+                  data-planning-stage={stage.key}
+                  className={`group rounded-lg border border-[var(--p-gray-300)] px-3 py-2 no-underline ${selectedStage === stage.key ? "bg-[var(--p-green)]" : "hover:bg-[var(--p-gray-50)]"}`}
+                >
+                  <span className="block font-serif text-xl font-bold text-[var(--p-fg)] group-hover:underline group-hover:decoration-2 group-hover:underline-offset-4">{L(stage.label, locale)}</span>
+                  <span className="mt-1 block text-xs leading-relaxed text-[var(--p-secondary)]">{L(stage.description, locale)}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
         </section>
 
         <nav aria-label={L("本页快速导航", locale)} className="sticky top-0 z-30 -mx-4 mb-8 border-y border-[var(--p-gray-300)] bg-[var(--p-card)] px-4 py-2 shadow-sm">
@@ -135,66 +174,9 @@ export default function EducationPlanningPage({
         <PlanningShortlistSummary locale={locale} />
         <PlanningProfileBar locale={locale} stage={selectedStage} route={selectedRoute} />
 
-        <section className="relative mt-12 overflow-hidden" aria-labelledby="planning-stage-title">
-          <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] md:block" aria-hidden="true">
-            <Image
-              src="/home/hk-campus-skyline.jpg"
-              alt=""
-              fill
-              sizes="46vw"
-              className="object-cover object-center opacity-30"
-            />
-            <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--p-bg)_0%,rgba(250,248,241,0.72)_44%,rgba(250,248,241,0.18)_100%)]" />
-          </div>
-          <div className="relative z-10 border-t-2 border-[var(--p-fg)] pt-5">
-            <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--p-secondary)]">01 / {L("先定孩子的阶段", locale)}</p>
-            <h2 id="planning-stage-title" className="scroll-mt-20 mt-2 font-serif text-3xl font-bold text-[var(--p-fg)] md:text-4xl">
-              {L("先选孩子现在的阶段", locale)}
-            </h2>
-            <div className="mt-6 grid gap-0 border-y-2 border-[var(--p-fg)] md:grid-cols-2">
-              {STAGES.map((stage) => (
-                <Link
-                  key={stage.key}
-                  href={planningHref(locale, { stage: stage.key, route: selectedRoute })}
-                  scroll={false}
-                  aria-current={selectedStage === stage.key ? "page" : undefined}
-                  data-analytics-event="stage_selected"
-                  data-planning-stage={stage.key}
-                  className={`group border-b border-[var(--p-gray-300)] px-1 py-5 no-underline last:border-b-0 md:px-4 md:odd:border-r md:[&:nth-last-child(-n+2)]:border-b-0 ${selectedStage === stage.key ? "bg-[var(--p-green)]" : "hover:bg-[var(--p-gray-50)]"}`}
-                >
-                  <span className="block font-serif text-2xl font-bold text-[var(--p-fg)] group-hover:underline group-hover:decoration-2 group-hover:underline-offset-4">{L(stage.label, locale)}</span>
-                  <span className="mt-2 block text-sm leading-relaxed text-[var(--p-secondary)]">{L(stage.description, locale)}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
 
-        <section className="mt-12" aria-labelledby="planning-route-title">
-          <div className="border-t-2 border-[var(--p-fg)] pt-5">
-            <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--p-secondary)]">02 / {L("再看升学方向", locale)}</p>
-            <h2 id="planning-route-title" className="scroll-mt-20 mt-2 font-serif text-3xl font-bold text-[var(--p-fg)] md:text-4xl">
-              {L("DSE、IB、A-Level，先看哪一条？", locale)}
-            </h2>
-            <div className="mt-6 grid gap-4 md:grid-cols-3">
-              {ROUTES.map((route) => (
-                <Link
-                  key={route.key}
-                  href={planningHref(locale, { stage: selectedStage, route: route.key })}
-                  scroll={false}
-                  aria-current={selectedRoute === route.key ? "page" : undefined}
-                  data-analytics-event="route_selected"
-                  data-planning-route={route.key}
-                  className={`group block border-2 border-[var(--p-fg)] p-5 no-underline transition-transform duration-100 hover:-translate-y-1 ${route.bg} ${selectedRoute === route.key ? "ring-4 ring-[var(--p-fg)] ring-offset-2" : ""}`}
-                >
-                  <span className="font-mono text-sm font-bold text-[var(--p-gray-900)]">{route.label}</span>
-                  <p className="mt-6 text-sm leading-relaxed text-[var(--p-gray-700)]">{L(route.description, locale)}</p>
-                  <span className="mt-6 block font-mono text-xs font-bold text-[var(--p-gray-900)]">{L("看看这条路线", locale)} →</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+
+        {selectedStage === "secondary" && routeChoices}
 
         <PlanningDecisionWorkspace locale={locale} stage={selectedStage} route={selectedRoute} schoolFilterOptions={schoolFilterOptions} />
 
@@ -212,6 +194,8 @@ export default function EducationPlanningPage({
         {selectedStage === "secondary" && (
           <PlanningSecondarySchoolSamples key={`${selectedStage}-${selectedRoute ?? "all"}`} locale={locale} stage={selectedStage} route={selectedRoute} />
         )}
+
+        {selectedStage !== "secondary" && routeChoices}
 
         <PlanningRouteMatrix locale={locale} stage={selectedStage} route={selectedRoute} />
 

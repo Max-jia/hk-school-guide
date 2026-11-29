@@ -113,21 +113,13 @@ export default function BlogListFilters({ locale }: { locale: Locale }) {
           <p className="mt-4 text-base leading-relaxed text-[var(--p-secondary)] md:text-lg">
             {copy["按幼稚园、小学、中学和家长眼前的问题找文章。先看申请、费用与学校比较，再核对文章注明的学年和资料来源。"]}
           </p>
+          <div className="mt-4">
+            <label htmlFor="blog-search" className="mb-2 block text-sm font-bold text-[var(--p-fg)]">{copy["按学校或关键词搜索"]}</label>
+            <input id="blog-search" type="search" value={query} onChange={(event) => searchArticles(event.target.value)}
+              placeholder={copy["例如：德望、K1 面试、学费"]}
+              className="w-full rounded-lg border border-[var(--p-gray-300)] bg-[var(--p-bg)] px-3 py-2.5 text-base text-[var(--p-fg)] outline-none focus:border-[var(--p-fg)] md:max-w-[520px]" />
+          </div>
         </header>
-
-        <BlogClusterCardsView {...clusterCards} />
-
-        {!hasFilter && (
-          <section className="mb-10" aria-labelledby="blog-featured-heading">
-            <div className="mb-4 flex items-baseline justify-between border-b border-[var(--p-gray-300)] pb-3">
-              <h2 id="blog-featured-heading" className="m-0 font-serif text-2xl font-bold text-[var(--p-fg)]">{copy["先看这几篇"]}</h2>
-              <span className="text-sm text-[var(--p-secondary)]">{copy["近期核对资料"]}</span>
-            </div>
-            <ul className="grid gap-3 p-0 md:grid-cols-3">
-              {featured.map((post) => <BlogCard key={post.slug} post={post} locale={locale} copy={copy} stageLabels={stageLabels} topicLabels={topicLabels} featured />)}
-            </ul>
-          </section>
-        )}
 
         <section aria-labelledby="blog-all-heading">
           <div className="mb-5 border-b border-[var(--p-gray-300)] pb-3">
@@ -157,12 +149,6 @@ export default function BlogListFilters({ locale }: { locale: Locale }) {
                 ))}
               </div>
             </div>
-            <div>
-              <label htmlFor="blog-search" className="mb-2 block text-sm font-bold text-[var(--p-fg)]">{copy["按学校或关键词搜索"]}</label>
-              <input id="blog-search" type="search" value={query} onChange={(event) => searchArticles(event.target.value)}
-                placeholder={copy["例如：德望、K1 面试、学费"]}
-                className="w-full rounded-lg border border-[var(--p-gray-300)] bg-[var(--p-bg)] px-3 py-2.5 text-base text-[var(--p-fg)] outline-none focus:border-[var(--p-fg)] md:max-w-[520px]" />
-            </div>
           </div>
 
           {query.trim() && index.status !== "ready" && <p role="status" className="text-sm text-[var(--p-secondary)]">
@@ -172,6 +158,20 @@ export default function BlogListFilters({ locale }: { locale: Locale }) {
             <p className="m-0">{copy["找到 {count} 篇文章"].replace("{count}", String(list.length))}</p>
             {hasFilter && <button type="button" onClick={() => { setStage("all"); setTopic("all"); searchArticles(""); }} className="font-bold text-[var(--p-fg)] underline underline-offset-4">{copy["清除筛选"]}</button>}
           </div>
+
+          {!hasFilter && <BlogClusterCardsView {...clusterCards} />}
+
+          {!hasFilter && (
+            <section className="mb-10" aria-labelledby="blog-featured-heading">
+              <div className="mb-4 flex items-baseline justify-between border-b border-[var(--p-gray-300)] pb-3">
+                <h2 id="blog-featured-heading" className="m-0 font-serif text-2xl font-bold text-[var(--p-fg)]">{copy["先看这几篇"]}</h2>
+                <span className="text-sm text-[var(--p-secondary)]">{copy["近期核对资料"]}</span>
+              </div>
+              <ul className="grid gap-3 p-0 md:grid-cols-3">
+                {featured.map((post) => <BlogCard key={post.slug} post={post} locale={locale} copy={copy} stageLabels={stageLabels} topicLabels={topicLabels} featured />)}
+              </ul>
+            </section>
+          )}
 
           {list.length === 0 && <p className="rounded-xl border border-[var(--p-gray-300)] p-8 text-center text-[var(--p-secondary)]">{copy["没有找到匹配的文章。试试学校简称，或清除一项筛选。"]}</p>}
           <div className="space-y-10">

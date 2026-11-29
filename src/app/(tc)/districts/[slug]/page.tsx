@@ -103,19 +103,21 @@ export default async function DistrictPage({
           </h1>
           <p className="mt-2 max-w-[680px] text-[var(--p-secondary)]">{d.blurb}</p>
           <div className="mt-5 flex flex-wrap gap-3 font-mono text-xs uppercase text-[var(--p-secondary)]">
-            <span className="rounded-full border border-[var(--p-fg)] px-3 py-1">小学 {ps.length} 所</span>
-            <span className="rounded-full border border-[var(--p-fg)] px-3 py-1">幼稚园 {kg.length} 所</span>
+            <a href="#district-primary" className="inline-flex min-h-10 items-center rounded-full border border-[var(--p-fg)] px-3 underline underline-offset-4">小学 {ps.length} 所 ↓</a>
+            <a href={localeHref(`/schools/primary/directory?district=${encodeURIComponent(d.zh)}`, locale)} className="inline-flex min-h-10 items-center px-2 underline underline-offset-4">筛选本区小学 →</a>
+            <a href="#district-kindergarten" className="inline-flex min-h-10 items-center rounded-full border border-[var(--p-fg)] px-3 underline underline-offset-4">幼稚园 {kg.length} 所 ↓</a>
+            <a href={localeHref(`/schools/kindergarten/directory?district=${encodeURIComponent(d.zh)}`, locale)} className="inline-flex min-h-10 items-center px-2 underline underline-offset-4">筛选本区幼稚园 →</a>
             <span className="rounded-full border border-[var(--p-fg)] px-3 py-1">已评级小学 {psRated}</span>
             <span className="rounded-full border border-[var(--p-fg)] px-3 py-1">已评级幼稚园 {kgRated}</span>
           </div>
         </div>
 
-        <h2 className="mt-8 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
+        <h2 id="district-primary" className="mt-8 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
           小学（{ps.length} 所）
         </h2>
         <SchoolTable rows={ps} locale={locale} isKg={false} />
 
-        <h2 className="mt-12 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
+        <h2 id="district-kindergarten" className="mt-12 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
           幼稚园（{kg.length} 所）
         </h2>
         <SchoolTable rows={kg} locale={locale} isKg />

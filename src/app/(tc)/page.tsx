@@ -23,7 +23,7 @@ export default function Home({ locale = "tc" }: { locale?: Locale }) {
     <Localize locale={locale}>
     <main className="home-parent-edition w-full">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(homeJsonLd) }} />
-      <SiteHeader locale={locale} home />
+      <SiteHeader locale={locale} />
       <PlanningAnalytics surface="home" />
 
       <PlanningHero locale={locale} />

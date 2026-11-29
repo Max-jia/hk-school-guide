@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { LOCALE_META, localeHref, otherLocale, type Locale } from "@/lib/locale";
 import headerCopy from "@/lib/site-header-copy.json";
@@ -9,27 +8,25 @@ import { REPORT_COUNT } from "@/lib/report-count";
 import { useLocationSuffix } from "@/lib/use-directory-query";
 
 const NAV: { label: string; href: string; rot: string }[] = [
-  { label: "开始规划", href: "/planning", rot: "rotate-1" },
-  { label: "深度报告", href: "/reports", rot: "-rotate-2" },
-  { label: "择校工具", href: "/tools", rot: "rotate-1" },
-  { label: "学校对比", href: "/compare", rot: "-rotate-1" },
-  { label: "我的候选", href: "/shortlist", rot: "rotate-2" },
+  { label: "找学校", href: "/schools", rot: "rotate-0" },
+  { label: "报名与升学", href: "/planning", rot: "rotate-0" },
+  { label: "我的候选", href: "/shortlist", rot: "rotate-0" },
 ];
 
 const STAGE_NAV: { label: string; href: string }[] = [
-  { label: "幼稚园", href: "/schools/kindergarten" },
-  { label: "小学", href: "/schools/primary" },
-  { label: "中学", href: "/schools/secondary" },
+  { label: "幼稚园", href: "/schools/kindergarten/directory" },
+  { label: "小学", href: "/schools/primary/directory" },
+  { label: "中学", href: "/schools/secondary/directory" },
 ];
 
 const MENU: { label: string; sub: string; href: string; rot: string }[] = [
-  { label: "首页", sub: "12 个精选故事", href: "/", rot: "-rotate-2" },
-  { label: "开始规划", sub: "按阶段与路线进入", href: "/planning", rot: "rotate-1" },
+  { label: "找学校", sub: "按学段查找学校", href: "/schools", rot: "rotate-0" },
+  { label: "报名与升学", sub: "按阶段与路线进入", href: "/planning", rot: "rotate-1" },
   { label: "深度报告", sub: "所学校 · 8 章讲透", href: "/reports", rot: "rotate-1" },
   { label: "分区盘点", sub: "18 区学校逐区看", href: "/districts", rot: "rotate-2" },
-  { label: "幼稚园", sub: "幼稚园学校资料与择校攻略", href: "/schools/kindergarten", rot: "-rotate-1" },
-  { label: "小学", sub: "小学学校资料与择校攻略", href: "/schools/primary", rot: "rotate-1" },
-  { label: "中学", sub: "本地中学资料与升学路径", href: "/schools/secondary", rot: "rotate-2" },
+  { label: "幼稚园", sub: "幼稚园学校资料与择校攻略", href: "/schools/kindergarten/directory", rot: "-rotate-1" },
+  { label: "小学", sub: "小学学校资料与择校攻略", href: "/schools/primary/directory", rot: "rotate-1" },
+  { label: "中学", sub: "本地中学资料与升学路径", href: "/schools/secondary/directory", rot: "rotate-2" },
   { label: "择校工具", sub: "输入条件 · 排出结果", href: "/tools", rot: "-rotate-1" },
   { label: "学校对比", sub: "两所学校并排比较", href: "/compare", rot: "rotate-2" },
   { label: "我的候选", sub: "收藏的学校清单", href: "/shortlist", rot: "rotate-1" },
@@ -44,7 +41,7 @@ function L(text: string, locale: Locale): string {
   return copy[locale];
 }
 
-export default function SiteHeader({ locale = "tc", compact = false, home = false }: { locale?: Locale; compact?: boolean; home?: boolean }) {
+export default function SiteHeader({ locale = "tc", compact = false }: { locale?: Locale; compact?: boolean }) {
   const [open, setOpen] = useState(false);
   const menuTriggerRef = useRef<HTMLButtonElement>(null);
   const menuPanelRef = useRef<HTMLDivElement>(null);
@@ -166,7 +163,7 @@ export default function SiteHeader({ locale = "tc", compact = false, home = fals
             onClick={() => setOpen(true)}
             className="flex min-h-11 min-w-11 items-center justify-center transition-transform duration-100 hover:rotate-6 hover:scale-110"
           >
-            {home ? <span className="home-menu-symbol" aria-hidden="true"><i /><i /><i /></span> : <Image src="/stickers/more@2x.png" alt="" width={454} height={240} sizes="(max-width: 767px) 56px, 102px" className="h-auto w-14 max-w-none md:w-[102px]" />}
+            <span className="home-menu-symbol" aria-hidden="true"><i /><i /><i /></span>
           </button>
         </nav>
       </div>

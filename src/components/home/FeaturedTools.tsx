@@ -2,9 +2,9 @@ import { L, localeHref, type Locale } from "@/lib/i18n";
 import styles from "./home-sections.module.css";
 
 const tools = [
-  ["比较心仪学校", "把学费、教学语言和升学衔接放在一起看。", "/compare"],
-  ["小一自行分配", "按孩子的计分、性别和校网筛选学校。", "/tools/p1-discretionary"],
-  ["小一统一派位", "试排甲部、乙部志愿，再调整学校次序。", "/tools/p1-simulator"],
+  ["幼稚園報名與面試", "查看面試當天的流程和準備清單。", "/blog/kg-interview-day-checklist"],
+  ["小一派位", "查自行分配計分，再用模擬器試排統一派位志願。", "/planning?stage=primary-one"],
+  ["中學選校與升學路線", "比較 DSE、IB、A-Level 和學校開辦的課程。", "/planning?stage=secondary"],
 ] as const;
 
 export default function FeaturedTools({ locale = "tc" }: { locale?: Locale }) {
