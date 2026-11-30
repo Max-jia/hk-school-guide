@@ -408,7 +408,7 @@ const KGP_CANNAN_TW = "https://kgp2026.kindergartenprofile.com/school/?schid=516
 const CANNAN_KG = "https://www.cannan.edu.hk/kindergarten";
 const KGP_TRUE_LIGHT_KG = "https://kgp2026.kindergartenprofile.com/school/?schid=1320470001";
 const TRUE_LIGHT_FEES = "https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf";
-const TRUE_LIGHT_KG_SITE = "https://www.tlmshkps.edu.hk/kindergarten";
+const TRUE_LIGHT_KG_SITE = "https://www.tlhkps.edu.hk/kindergarten/tc/";
 const KGP_FUN_CREATIVE_KT = "https://kgp2026.kindergartenprofile.com/school/?schid=3230550001";
 const FUN_CREATIVE_CURRICULUM = "https://www.funcreative.edu.hk/en/our-school/curriculum/";
 const FUN_CREATIVE_FEES = "https://www.funcreative.edu.hk/學與教/學校收費/學校收費/";
@@ -2909,7 +2909,8 @@ export const PILOT_SCHOOLS: PilotSchool[] = [
     tuition: "2026/27 上午及下午幼兒班、低班及高班：每月 HK$4,960，全年 10 期，合計 HK$49,600",
     language: "《幼稚園概覽 2026/27》列粵語；校方資料提中、英文學習，未公布語言課時比例",
     gradeSpan: "K1–K3；上午及下午班",
-    website: "http://www.tlmshkps.edu.hk/kindergarten",
+    website: TRUE_LIGHT_KG_SITE,
+    reportSlug: "hong-kong-true-light-kindergarten",
     dataYear: "教育局位置及註冊資料截至 2026-10；《幼稚園概覽》2026/27；收費證明生效 2026-09-01",
     sourceNote: "校號 132047、校址 0001 對應大坑道小學及幼稚園部。教育局收費證明列 2026/27 幼稚園每期學費 HK$4,960、10 期，全年 HK$49,600；幼稚園與同一辦學團體小學有關聯，但不等同保證升讀。",
     replaceDirectoryDetails: true,
@@ -2923,10 +2924,10 @@ export const PILOT_SCHOOLS: PilotSchool[] = [
       { title: "真光教育與幼小關係", featured: true, note: "幼稚園課程按校方及教育局資料；同團體小學關係不代表升小保證。", details: [
         { label: "基督化全人教育", value: "校方以「爾乃世之光」為教育精神，強調全人發展、品格、服務和創意。對認同基督教辦學的家庭，這提供了清晰的價值方向；報名前可了解宗教活動如何融入幼稚園日常，以及家校如何溝通不同信仰背景。", sourceUrl: TRUE_LIGHT_KG_SITE },
         { label: "幼稚園與小學在同一校園體系", value: "幼稚園部與香港真光中學附屬小學同屬一個辦學體系，孩子有機會接觸熟悉的校園文化及升小資訊；但小學自行收生，並非教育局一條龍，家長仍須按小學公布的收生準則另行申請。", sourceUrl: "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=420" },
-        { label: "教學與評估", value: "校方概覽資料描述以兒童為中心，透過討論、分享、觀察和探索安排學習，並以日常表現作持續評估。這類安排較適合重視多元學習經驗的家庭；可向校方索取最新課程簡介，了解語言及升小準備如何逐級安排。", sourceUrl: KGP_TRUE_LIGHT_KG },
+        { label: "粵語主課，配英語和普通話專科", value: "校方幼稚園簡介列明教學語言，未列各語言課時。各級實地活動例子見深度報告。", sourceUrl: "https://www.tlhkps.edu.hk/kindergarten/tc/content.php?wid=2" },
       ] },
       { title: "班制與實際費用", details: [
-        { label: "班制與概覽比例", value: "教育局概覽校址 0001 列上午及下午班，授課語言粵語，師生比例 1:8.4。比例是概覽統計，不等同每班人數或個別幼兒可獲得的固定照顧時數。", period: "2026/27；比例按概覽統計年度", sourceUrl: KGP_TRUE_LIGHT_KG },
+        { label: "班制與概覽比例", value: "教育局概覽校址0001列上午和下午班，粵語授課。2025年9月的比例分別為1:8.1、1:8.0，是時段統計。", period: "2026/27概覽；師生統計為2025年9月", sourceUrl: KGP_TRUE_LIGHT_KG },
         { label: "2026/27 正式學費", value: "教育局收費證明列幼兒班、低班及高班上午與下午每月學費 HK$4,960，各繳 10 期，全年 HK$49,600。除證明書列明費用外，如有其他獲批收費，應以校方及教育局最新資料核實。", period: "生效日期：2026-09-01", sourceUrl: TRUE_LIGHT_FEES },
       ] },
     ],
@@ -5237,6 +5238,8 @@ for (const sample of PILOT_SCHOOLS) {
 // A profile can precede its deep report release; only link reports in the published catalogue.
 const publishedReports = new Set([...reportMeta.PS_REPORTS, ...reportMeta.KG_REPORTS, ...reportMeta.SS_REPORTS].map((report) => report.c));
 const reviewedKindergartenReportByNumber = new Map([
+  ["132047", "hong-kong-true-light-kindergarten"],
+  ["607150", "kowloon-true-light-kindergarten"],
   ["520071", "llc-ma-on-shan"],
   ["524034", "llc-lam-tin"],
   ["530379", "llc-diamond-hill"],

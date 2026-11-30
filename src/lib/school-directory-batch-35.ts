@@ -53,13 +53,14 @@ export const KINDERGARTEN_BATCH_35: PilotSchool[] = [
     { label: "申請時先核對目標校舍和批次", value: "官方首頁列有2027/28新生申請入口及流程公告。集團設多個校舍，家長應以九龍塘登記校址確認可申請班級、面見場地及交通安排，不把其他分校的資料合併作為本校承諾。", period: "2027/28招生入口；查閱於2026-10", sourceUrl: "https://www.cannan.edu.hk/" },
   ] }]),
 
-  profile("132047", "教育局位置及註冊資料：2026-09/10；概覽：2026/27；官方網站查閱：2026-10", "香港真光中學附屬小學暨幼稚園以獨立幼稚園校號及大坑道校址列示。校方網站目前無法穩定讀取；本頁只用教育局幼稚園概覽中的校方自述整理課程，不將同名中學或小學資料當成幼稚園部的現行安排。", "http://www.tlmshkps.edu.hk/kindergarten", [
-    { label: "教育局《幼稚園概覽2026/27》：校址0001", scope: "教育局概覽中的學校自述、課程規劃、教學模式和評估；原文屬校方申報資料。", url: "https://kgp2026.kindergartenprofile.com/school/?schid=1320470001" },
-    { label: "香港真光中學附屬小學暨幼稚園：幼稚園部網站", scope: "校方幼稚園部資訊入口；本輪讀取受限，未用其未能核對的內容補充細節。", url: "http://www.tlmshkps.edu.hk/kindergarten" },
-  ], [{ title: "幼稚園部課程與家長核對事項", featured: true, note: "課程描述來自教育局概覽中的校方自述；校方網站本輪讀取受限，未核實最新作息和招生細節。", details: [
-    { label: "校方自述以兒童發展和探索為本", value: "2026/27教育局概覽所載校方資料，描述課程按幼兒身心發展設計，並以全班、小組和個別活動進行討論、分享、觀察及探索。這反映學校申報的課程方向，不能單靠文字判斷實際課堂比例；家長可在參觀時觀察幼兒是否有表達和自主探索機會。", period: "教育局概覽2026/27；校方自述", sourceUrl: "https://kgp2026.kindergartenprofile.com/school/?schid=1320470001" },
-    { label: "持續評估重日常表現", value: "概覽列出以幼兒日常表現和發展作持續評估。家庭可詢問學校如何向家長回饋語言、社交和自理進度，以及在孩子需要支援時如何溝通；本頁不把評估描述推論為學業排名或升小結果。", period: "教育局概覽2026/27；校方自述", sourceUrl: "https://kgp2026.kindergartenprofile.com/school/?schid=1320470001" },
-    { label: "幼稚園、小學和中學部須分開看待", value: "校名包含附屬小學及中學，但這不構成自動升讀或保證取錄。若家庭把銜接真光小學列為目標，應另行查核小學部當屆收生政策；本輪未能從幼稚園部可讀資料確認現行優先或銜接條件。", sourceUrl: "http://www.tlmshkps.edu.hk/kindergarten" },
+  profile("132047", "《幼稚園概覽》2026/27；校方2027/28幼兒班和小一招生簡章", "本頁指大坑道50號校舍。2027/28 K1約144位，11月已面見，校方列12月4日及28日分兩輪以電郵公布結果。", "https://www.tlhkps.edu.hk/kindergarten/tc/", [
+    { label: "教育局收費證明書：大坑真光幼稚園", scope: "2026/27各級上下午班每期HK$4,960，10期。", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf" },
+    { label: "大坑真光：2027/28 K1招生簡章", scope: "年齡、名額、個別粵語面見、兩輪放榜日期。", url: "https://www.tlhkps.edu.hk/kindergarten/tc/content.php?wid=6" },
+    { label: "大坑真光小學：2027/28小一章則", scope: "大坑及堅道在讀生專屬排程、面試及留位條件。", url: "https://tlhkps.edu.hk/tc/content.php?wid=17" },
+  ], [{ title: "課程、收費和升小步驟", featured: true, details: [
+    { label: "粵語主課，英普由專科老師教授", value: "校方簡介列明粵語為主要語言，英語及普通話由專科老師教授。校方未公布逐級的課時表。", sourceUrl: "https://www.tlhkps.edu.hk/kindergarten/tc/content.php?wid=2" },
+    { label: "2026/27上下午班全年HK$49,600", value: "教育局費證列K1至K3同價，每期HK$4,960，合共10期。", sourceUrl: "https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf" },
+    { label: "升小要報名、通過兩道評核", value: "高班學生須報名、通過幼稚園校本評核，再通過真光小學面試。大坑及堅道同列指定小一申請組別。", sourceUrl: "https://www.tlhkps.edu.hk/kindergarten/tc/content.php?wid=14" },
   ] }]),
 
   profile("524360", "教育局位置及註冊資料：2026-09/10；概覽：2026/27；校方課程頁查閱：2026-10", "殷翠幼稚園以校號524360及元朗大棠道校址列示。校方課程和班級頁提供教學及班制資料，但招生頁仍展示2026/27日期；該周期已過，不能把舊面見和優先準則當作下一屆現行安排。", "https://www.jadekg.edu.hk/", [

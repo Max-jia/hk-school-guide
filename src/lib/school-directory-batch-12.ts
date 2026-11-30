@@ -44,8 +44,8 @@ export const KINDERGARTEN_BATCH_12: PilotSchool[] = [
     district: "九龍城區", address: "九龍紅磡黃埔花園第七期地下", telephone: "27558800", schoolNumber: "607150", registryKey: "kindergarten/607150",
     schoolType: "基督教私立幼稚園", gender: "男女校", religion: "基督教", gradeSpan: "幼兒班、低班及高班；上午及下午班",
     website: "https://www.ktlks.edu.hk/", dataYear: "教育局概覽：2026/27；校方學費與招生資料：2026/27–2027/28",
-    sourceNote: "本頁指黃埔花園幼稚園部（校址0002），並連結既有深度報告。校方公布主題課程、探索體驗、中英閱讀朗讀及小學部聯繫；校方稱小學部先取錄該屆至少四成高班學生，其餘仍按校方安排，並非畢業生保證升讀。",
-    reportSlug: "kowloon-true-light-kg", relatedReportSlugs: ["kowloon-true-light-kg"], appendDirectoryDetails: true,
+    sourceNote: "本頁指黃埔花園幼稚園部（校址0002）。中英文校網分別寫小學部先取錄該屆高班至少四成、最多四成；申請前須核對當屆比例和資格。",
+    reportSlug: "kowloon-true-light-kindergarten", relatedReportSlugs: ["kowloon-true-light-kindergarten"], appendDirectoryDetails: true,
     sources: [
       { label: "教育局《幼稚園概覽 2026/27》", scope: "學校編號607150、紅磡校址0002的班制、語言、師生比例及費用。", url: "https://kgp2026.kindergartenprofile.com/school/?schid=6071500002" },
       { label: "教育局《學校位置及資料》", scope: "紅磡幼稚園部校址、分區、授課時段及電話。", url: "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.csv" },
@@ -55,7 +55,7 @@ export const KINDERGARTEN_BATCH_12: PilotSchool[] = [
     detailSections: [{ title: "真光課程與小學部銜接", featured: true, note: "升學聯繫屬校方公布安排，不是每名幼兒的錄取保證。", details: [
       { label: "主題探索配合體驗和價值教育", value: "校方以主題綜合學習配合探索活動，舉例包括逛花市、訪田園和小型耕作，並設宗教德育課。家長可問各級活動如何安排，以及孩子能否把經驗轉化為表達和作品。", sourceUrl: "https://www.ktlks.edu.hk/curriculum-tc/" },
       { label: "中英閱讀朗讀是課程重點", value: "校方表示每個主題以圖書引入，並安排中英文閱讀與朗讀培育，另有外籍英語教師及粵語班主任。資料未列各語言課時比例，重視英語沉浸的家庭應核對日常課堂實際用語。", sourceUrl: "https://www.ktlks.edu.hk/about-true-light/" },
-      { label: "小學部優先安排有名額和甄選條件", value: "校方公布小學部先取錄該年高班至少四成學生，其後遇面試同分者優先考慮幼稚園部學生；同時說明學位有限，優先考慮不等於獲取錄。應向小學部確認最新資格和名額口徑。", sourceUrl: "https://www.ktlks.edu.hk/about-true-light/" },
+      { label: "中英文的升小比例措辭有差異", value: "中文頁列至少四成，英文頁列最多四成。兩頁均有提優先安排，比例方向和當屆適用條件仍須向小學部確認。", sourceUrl: "https://www.ktlks.edu.hk/about-true-light/" },
     ] }],
   },
   {

@@ -234,7 +234,8 @@ export const EDITORIAL_REPORT_SLUGS = [
   "york-montessori-yl",
   "ywps",
   "hk-true-light-caine-kg",
-  "kowloon-true-light-kg",
+  "hong-kong-true-light-kindergarten",
+  "kowloon-true-light-kindergarten",
 ] as const;
 
 const SECONDARY_REPORT_SLUGS = new Set(reportMeta.SS_REPORTS.map((report) => report.c));

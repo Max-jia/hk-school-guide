@@ -113,9 +113,9 @@ export const KINDERGARTEN_BATCH_42: PilotSchool[] = [
     { label: "九龍真光中學（幼稚園部）：校址及聯絡", scope: "黃埔花園第七期登記校址、電話及小學部聯繫資訊。", url: "https://www.ktlks.edu.hk/contact-us/" },
   ], [{ title: "真光小學銜接與主題體驗課程", featured: true, note: "聯繫小學提供升學銜接資訊，但仍須按招生章程和小學規則理解；校方列出的「至少四成」不是每名K3學生的保證學位。", details: [
     { label: "2027/28招生章程列K1至K3及面試日程", value: "校方章程列明2027年9月開辦幼兒班、低班及高班，面試日期為2026年11月7日，結果於11月18日或之前通知。這是特定入學年度安排；家長應直接按校方公告完成報名和註冊。", period: "2027/28入學；公告日期2026年", sourceUrl: "https://www.ktlks.edu.hk/" },
-    { label: "校方公布小學部優先考慮幼稚園畢業生", value: "校方章程稱小學部先取錄該年高班至少四成學生，其後遇面試同分時優先考慮幼稚園部學生。這描述校方公布的銜接規則，不代表每名幼稚園生自動獲位；家長應確認具體資格、申請程序及當年小學學額。", sourceUrl: "https://www.ktlks.edu.hk/" },
+    { label: "小學銜接比例須核對中英文原文", value: "校方中文頁寫至少四成，英文頁寫最多四成；同分優先安排也載於校方資料。家長應向小學部確認當屆適用比例、分母和資格。", sourceUrl: "https://www.ktlks.edu.hk/about-true-light/" },
     { label: "課程以主題探索、閱讀及品格培育組合", value: "校方列主題課程、探索與體驗、個人化中英文閱讀、體能音樂及基督教品格教育。對重視校本價值和活動學習的家庭，值得在參觀時看孩子如何操作材料、表達想法，以及閱讀計劃如何配合不同程度。", sourceUrl: "https://www.ktlks.edu.hk/curriculum-tc/" },
-    { label: "校方列2026/27每月學費港幣6,865元，收11期", value: "此為校方公布的2026/27年度金額，公告註明仍以教育局正式批核數目為準。申請時須確認當屆核准收費及其他校本費用，不把舊年度費用當作下一屆價格。", period: "2026/27學年；校方公布，待教育局批核", sourceUrl: "https://www.ktlks.edu.hk/" },
+    { label: "教育局費證列2026/27年費HK$75,515", value: "K1至K3上下午班均為每期HK$6,865、11期。下一學年收費和用品另按當屆文件。", period: "2026/27學年；教育局收費證明書", sourceUrl: "https://applications.edb.gov.hk/schoolsearch/schoolfee/607150.pdf" },
   ] }]),
 
   profile("590029", "按教育局校號590029及愉景灣海澄湖畔路92號校址識別。校方網站說明法語學習及法國課程取向；教育局2026/27概覽按該址列英語授課與師生比例，應理解為兩種不同來源描述，不推定法英實際課時。", "https://ecole-discovery.com/kindergarten", [
