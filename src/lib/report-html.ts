@@ -126,6 +126,7 @@ export const EDITORIAL_REPORT_SLUGS = [
   "plkcy",
   "plkflpy",
   "plklht",
+  "plk-lam-man-chan",
   "plkshsn",
   "plk-tam-au-yeung-siu-fong",
   "pt",

@@ -2099,6 +2099,18 @@
       "version": "c04afdf7c401"
     }
   },
+  "plk-lam-man-chan": {
+    "tc": {
+      "name": "保良局林文燦英文小學",
+      "label": "小學報告 · 平台評級 A",
+      "version": "e7368fc9b754"
+    },
+    "sc": {
+      "name": "保良局林文灿英文小学",
+      "label": "小学报告 · 平台评级 A",
+      "version": "d571381bfd85"
+    }
+  },
   "py2": {
     "tc": {
       "name": "香港培道小學",

@@ -9,6 +9,30 @@ export type ReportSourceReference = {
 
 /** Explicit, reviewed source links for reports. Keep this separate from report copy. */
 const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
+  "plk-lam-man-chan": [
+    {"label": "校方各班課表", "url": "https://plklmceps.edu.hk/class-timetable/", "scope": "小一A、小五A和小六A班2026/27英文課分項，按實際課表所列班別及期間引用。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "家校會《小學概覽2026》", "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=116", "scope": "辦學類別、校址、無一條龍／直屬／聯繫中學、普教中、分組、班級及學生支援。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "教育局收費證明書", "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/571504.pdf", "scope": "2026年9月1日起兩校址本地生每期HK$1,608、非本地生每期HK$9,662.30，均為十期。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "林文燦小一招生", "url": "https://plklmceps.edu.hk/admission/primary-one-admission/", "scope": "當屆第一階段指引、時間表和結果入口。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "第一階段報名指引原件", "url": "https://plklmceps.edu.hk/wp-content/uploads/2026/08/Primary-One-Admission-Schedule-2027-28_%E9%A0%81%E9%9D%A2_1.jpg", "scope": "網上申請或預填後到農圃道遞交。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "第一階段時間表原件", "url": "https://plklmceps.edu.hk/wp-content/uploads/2026/08/Primary-One-Admission-Schedule-2027-28_%E9%A0%81%E9%9D%A2_2.jpg", "scope": "兩輪面試、第二輪約800人、家長面談、放榜及註冊、候補有效期及第二階段。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "2026/27第二學期插班通告", "url": "https://plklmceps.edu.hk/admission/transfer-students-admission/", "scope": "小一至小五、預約、筆試、獲邀面試、入學日及下輪公布月份。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "校方2024–26升中總表", "url": "https://plklmceps.edu.hk/sspa/", "scope": "2026年7月15日更新，七頁原件。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2025/26"},
+    {"label": "升中原表第1頁", "url": "https://plklmceps.edu.hk/wp-content/uploads/2026/07/2024-2026-Result-Ver5.0_P1.jpg", "scope": "131人、126人及校方標示的比率。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2025/26"},
+    {"label": "校方2024/25周年報告", "url": "https://plklmceps.edu.hk/wp-content/uploads/2025/11/2024-2025-%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf", "scope": "第14至15頁小六畢業人數、合計口徑及目的校，第3至12頁各項教研和支援。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2024/25"},
+    {"label": "校方2023/24學校報告", "url": "https://plklmceps.edu.hk/wp-content/uploads/2024/11/12.-2023-2024-%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf", "scope": "該屆升中往績及當年課程檢討。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2023/24"},
+    {"label": "2026/27校曆原件", "url": "https://plklmceps.edu.hk/wp-content/uploads/2026/09/LMC2627_Student-Calendar_with-NE-day-added.pdf", "scope": "逐級評估、呈分時間、升中銜接及次輪暫列面試日。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "校方中文科", "url": "https://plklmceps.edu.hk/chinese/", "scope": "全年繪本、每週閱讀、高小三本主題作品及課後支援。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "校方科學科", "url": "https://plklmceps.edu.hk/science-education/", "scope": "小一至小六六個具名STEAM項目。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "校方資訊科技科", "url": "https://plklmceps.edu.hk/information-technology/", "scope": "各年級編程或人工智能學習內容。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "非華語中文學與教成效報告", "url": "https://plklmceps.edu.hk/wp-content/uploads/2025/11/2024-2025-%E5%8A%A0%E5%BC%B7%E6%94%AF%E6%8F%B4%E9%9D%9E%E8%8F%AF%E8%AA%9E%E5%AD%B8%E7%94%9F%E7%9A%84%E4%B8%AD%E6%96%87%E5%AD%B8%E8%88%87%E6%95%99%E5%A0%B1%E5%91%8A.pdf", "scope": "已執行的中文支援及檢討。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2024/25"},
+    {"label": "教育局2027年度小一入學安排", "url": "https://www.info.gov.hk/gia/general/202608/28/P2026082800313p.htm", "scope": "接受直資小一學位後的統籌限制及統派申請期限。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "顏寶鈴書院IBDP成績", "url": "https://www.npl.edu.hk/en/site/view?name=News+%26+Events", "scope": "2026年選讀IB考生的成績。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2025/26"},
+    {"label": "顏寶鈴書院高中IB招生", "url": "https://www.npl.edu.hk/en/site/view?name=F.4-F.5+IB+Admission", "scope": "中四BYP、中五IBDP申請月份及細則待公布。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "拔萃女書院2026公開試成績", "url": "https://www.dgs.edu.hk/achievements/results-of-public-examinations", "scope": "149名HKDSE考生、944個科次及科次分布。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2025/26"},
+    {"label": "啟思中學校方課程原件", "url": "https://www.css.edu.hk/_files/ugd/611a22_7b72b24cade04b59b4f0c441db3b088a.pdf", "scope": "初中MYP、HKDSE與高中IBDP安排。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "教育局：陸慶濤小學收費證明書", "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/115207.pdf", "scope": "2026/27小一至小六核准年費HK$14,260。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+  ],
   "kowloon-true-light-kindergarten": [
     {"label": "九龍真光：教育局幼稚園概覽", "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6071500002", "scope": "校址0002、2025年9月師資、設施、班次、每週個別閱讀和高班模擬小學課。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
     {"label": "九龍真光：教育局收費證明書", "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/607150.pdf", "scope": "半日班各級各時段每期HK$6,865，11期。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},

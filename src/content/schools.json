@@ -11914,7 +11914,7 @@
   "finance_type": "直资",
   "gender": "男女校",
   "religion_zh": "不適用",
-  "fees": "\"$14140 (分10期繳交)\"",
+  "fees": "2026/27本地生 HK$16,080／年（10期）",
   "teaching_language": "英文",
   "school_net": "不限校网",
   "through_train": null,
@@ -11922,7 +11922,7 @@
   "sessions": [
    "全日"
   ],
-  "tier": null,
+  "tier": "A",
   "p1_2027": false,
   "simp": "保良局林文灿英文小学",
   "class_teacher_ratio": "1:2.5"

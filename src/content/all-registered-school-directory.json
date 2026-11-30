@@ -86685,17 +86685,24 @@
     "districts": [
       "九龍城區"
     ],
-    "address": "2 個登記校址（詳見下方）",
+    "address": "小一至小三：土瓜灣農圃道2號；小四至小六：土瓜灣上鄉道24號",
     "schoolNumber": "571504",
     "registrationStatus": "註冊",
     "schoolType": "直接資助計劃小學",
     "gender": "男女校",
     "gradeSpan": "小一至小六；以校方實際設置為準",
-    "website": "http://www.plklmceps.edu.hk",
+    "website": "https://plklmceps.edu.hk/",
     "dataYear": "教育局學校位置資料截至 2026-09-30（更新 2026-10-05）；小學概覽 2026（按校址列示）",
-    "sourceNote": "學校編號 571504 按教育局定義識別學校，校址編號另列。位置資料截至 2026-09-30；非政府學校註冊狀態以 2026-10-23 每日更新資料配對，政府學校不在該註冊檔內。學費、班制、語言和課程只按有來源且能配對的校址／年度列出；缺項不作推算。同一學校編號下有多個登記校址，校址間的課程、收費或班制可能不同。",
-    "relatedReportSlugs": [],
+    "sourceNote": "兩個校址屬同一所學校，按年級分配。學費以教育局2026/27收費證明書為準。小一由學校自行招生。",
+    "relatedReportSlugs": [
+      "plk-lam-man-chan"
+    ],
     "sources": [
+      {
+        "label": "教育局收費證明書",
+        "scope": "2026/27本地生和非本地生兩種核准收費。",
+        "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/571504.pdf"
+      },
       {
         "label": "教育局《學校位置及資料》",
         "scope": "學校編號、校址編號、校名、類別、分區、地址、電話、性別、授課時間、宗教及網址；數據截至 2026-09-30，頁面更新 2026-10-05。",
@@ -86747,35 +86754,40 @@
         ]
       },
       {
-        "title": "小學概覽｜校址 0002",
-        "note": "校網、語言、費用及校車按家校會《小學概覽 2026》資料列示；每班平均教師人數按《小學概覽 2025/26》的上學年教師總人數除以上學年總班數，並非師生比例。當屆安排須再看校方公告。",
+        "title": "教學與收費",
+        "note": "學費採教育局收費證明書。班制及校車參照《小學概覽2026》，授課語言同時對照校方插班通告。",
         "details": [
           {
-            "sourceUrl": "https://www.chsc.hk/psp2026/",
-            "label": "小一校網與班制",
-            "value": "不限校网 校網；全日"
+            "label": "招生與班制",
+            "value": "本地直資、全日、男女校；小一直接報校，校網不適用。",
+            "sourceUrl": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=116"
           },
           {
-            "sourceUrl": "https://www.chsc.hk/psp2026/",
             "label": "教學語言",
-            "value": "英文"
+            "value": "除中文科外以英語授課；華語及非華語學生的中文科均以普通話授課",
+            "sourceUrl": "https://plklmceps.edu.hk/admission/transfer-students-admission/"
           },
           {
-            "sourceUrl": "https://www.chsc.hk/psp2026/",
-            "label": "學費與校車",
-            "value": "\"$14140 (分10期繳交)\"；校車：有"
+            "label": "學費",
+            "value": "2026/27 本地生每年 HK$16,080；非本地生每年 HK$96,623（各10期）",
+            "period": "2026/27，2026年9月1日起",
+            "sourceUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/571504.pdf"
           },
           {
-            "sourceUrl": "https://www.chsc.hk/psp2025/",
-            "label": "每班平均教師人數",
-            "value": "約 2.5 名教師／班（全校教師總人數 ÷ 上學年總班數）",
-            "period": "《小學概覽 2025/26》上學年統計"
+            "label": "校車",
+            "value": "《小學概覽2026》列有校車。",
+            "sourceUrl": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=116"
           }
         ]
       }
     ],
     "registryKey": "primary/571504",
-    "registryLocations": 2
+    "registryLocations": 2,
+    "reportSlug": "plk-lam-man-chan",
+    "reviewedAt": "2026-11-30",
+    "tuition": "2026/27 本地生每年 HK$16,080；非本地生每年 HK$96,623（各10期）",
+    "language": "除中文科外以英語授課；華語及非華語學生的中文科均以普通話授課",
+    "sponsoringBody": "保良局"
   },
   {
     "stage": "primary",

@@ -241,6 +241,7 @@ export function reportTitle(d: ReportData, locale: Locale): string {
   if (d.slug === "pkps") return L("培僑小學深度報告｜16校網、教學特色與升中規劃｜港學薈", locale);
   if (d.slug === "ywps") return L("英華小學深度報告｜男校、普教中與英華書院銜接｜港學薈", locale);
   if (d.slug === "plklht") return L("保良局陸慶濤小學深度報告｜學費、一條龍升中與遷校｜港學薈", locale);
+  if (d.slug === "plk-lam-man-chan") return L("保良局林文燦英文小學｜小一入學、插班及升中去向｜港學薈", locale);
   if (d.slug === "wyps") return L("番禺會所華仁小學深度報告｜14校網、香港華仁書院與升中｜港學薈", locale);
   if (d.slug === "pt") return L("香港培道小學（幼稚園部）深度報告｜免費計劃、升小銜接｜港學薈", locale);
   if (d.slug === "cps") return L("啟思小學深度報告｜IB PYP、學費核對與升中選擇｜港學薈", locale);
