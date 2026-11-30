@@ -7324,55 +7324,34 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     },
   ],
   "pb": [
-  {
-    "label": "教育局《幼稚園概覽2026/27》：寶血幼稚園（跑馬地）",
-    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1330190001",
-    "scope": "按校號133019及校址0001核對跑馬地地址、非牟利、2026/27半日免費學費；2025年9月教師20人、師生比例上午1:13.6／下午1:4.8，幼兒服務列沒有提供2–3歲服務。現行原件未列完整語言課時，不用舊目錄的1:13.8取代現行資料。",
-    "sourceType": "school-profile",
-    "academicYear": "2026/27；師資及在讀人數為2025年9月快照",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "寶血幼稚園：課程特色",
-    "url": "https://www.pbk.edu.hk/curriculum/curriculum.html",
-    "scope": "校方課程自述；只按校方公布介紹教學理念，不延伸成家長口碑或升小成效證據。",
-    "sourceType": "school-official",
-    "academicYear": "校方現行網頁",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "寶血幼稚園：2024/25學校報告及2025/26發展計劃",
-    "url": "https://pbk.edu.hk/site/publicinfo/report/%E5%AF%B6%E8%A1%80%E5%B9%BC%E7%A8%9A%E5%9C%92_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A24-25%E5%8F%8A%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%8325-26.pdf",
-    "scope": "只用於呈現2024/25學年內的特定支援與活動記錄；不當作2026/27每年必然延續的服務承諾。",
-    "sourceType": "school-official",
-    "academicYear": "2024/25報告；2025/26計劃",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "寶血幼稚園：2024/25升讀小一概況",
-    "url": "https://info.pbk.edu.hk/primary1.php",
-    "scope": "校方145份問卷、120人參加派位、14人自行投考；寶血小學35人（自行19、統一7、叩門9），並列其他實際去向。問卷數不是全屆畢業生分母，叩門人數不證明優先取錄或成功率。",
-    "sourceType": "school-official",
-    "academicYear": "2024/25",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "寶血幼稚園：普通話科",
-    "url": "https://pbk.edu.hk/curriculum/mandarin.html",
-    "scope": "普通話作初步接觸及聽說興趣培養，設遊戲、兒歌及活動；頁面未標完整時數及適用學年，不能把獨立科目延伸為普通話主導或英普沉浸課程。",
-    "sourceType": "school-official",
-    "academicYear": "校方現行網頁；未列完整年度課時",
-    "checkedOn": "2026-10-28"
-  },
-  {
-    "label": "教育局：2027年度小一入學資料單張",
-    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-    "scope": "小一學校網按兒童居住地址填報；幼稚園所在地及就讀學籍不會賦予12校網乙部資格。宗教分須符合辦學團體定義，並非讀同團體幼稚園便可取得。",
-    "sourceType": "government",
-    "academicYear": "2027年度",
-    "checkedOn": "2026-10-28"
-  }
-],
+    {"label": "教育局《幼稚園概覽》2026/27", "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1330190001", "scope": "註冊實體、班制、收費、師資、在讀人數、教學及學生支援。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "教育局學校註冊資料", "url": "https://applications.edb.gov.hk/schoolsearch/schoolinfo.aspx?langno=2&scrn=133019000111", "scope": "跑馬地冬青道9號及聯絡電話。", "sourceType": "government", "checkedOn": "2026-11-30"},
+    {"label": "教育局收費證明書", "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133019.pdf", "scope": "自2024年9月起列明半日K1至K3資助後免學費；2026/27金額同《概覽》。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "校方2024/25學校報告及2025/26發展計劃", "url": "https://pbk.edu.hk/site/publicinfo/report/%E5%AF%B6%E8%A1%80%E5%B9%BC%E7%A8%9A%E5%9C%92_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A24-25%E5%8F%8A%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%8325-26.pdf", "scope": "分級活動、小一銜接、自由遊戲及學習評估。活動紀錄與翌年計劃按章分開。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2024/25、2025/26"},
+    {"label": "教育局2019年跑馬地寶血質素評核", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/PreciousBlood.pdf", "scope": "歷史觀課結果及日程、K3課業建議。", "sourceType": "independent-inspection", "checkedOn": "2026-11-30", "academicYear": "2019"},
+    {"label": "校方普通話科", "url": "https://pbk.edu.hk/curriculum/mandarin.html", "scope": "普通話活動與聽說目標，未列全校完整課時。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "校方升讀小一統計", "url": "https://info.pbk.edu.hk/primary1.php", "scope": "最新可核頁為2024/25，問卷145份、派位120人、報讀直私14人及目的校分項。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2024/25"},
+    {"label": "寶血小學小一入學資訊", "url": "https://www.preciousbloodhv.edu.hk/%E5%B0%8F%E4%B8%80%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A", "scope": "小一銜接課程的活動及自理訓練。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "寶血小學辦學宗旨", "url": "https://www.preciousbloodhv.edu.hk/%E8%BE%A6%E5%AD%B8%E5%AE%97%E6%97%A8", "scope": "天主教及寶血女修會辦學背景。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "寶血小學2024/25校務報告", "url": "https://www.preciousbloodhv.edu.hk/sites/default/files/download/2024-25%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf", "scope": "該校是政府津貼小學，由寶血女修會辦學。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2024/25"},
+    {"label": "教育局2027/28小一學校名冊", "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf", "scope": "跑馬地寶血小學列12校網。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "教育局小一入學統籌辦法", "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/", "scope": "自行分配、統一派位、乙部校網及直資取錄條件。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027年度"},
+    {"label": "跑馬地寶血幼稚園官網", "url": "https://www.pbk.edu.hk/", "scope": "核對校方招生入口及聯絡方式。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "校方2026/27招生章程", "url": "https://info.pbk.edu.hk/enroll.php", "scope": "僅作往屆報名、接見、面見形式和結果的參考。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "教育局2027/28入學年齡及註冊證", "url": "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2025-2026/20260828.html", "scope": "K1出生上限及電子申請安排。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "教育局2027/28 K1收生通函", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf", "scope": "計劃幼稚園的結果通知、電子註冊及統一註冊日期。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "教育局2027/28幼稚園教育計劃名單", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/free-quality-kg-edu/2027-28_Scheme_List.pdf", "scope": "截至2026年11月26日，可更新版本未見跑馬地寶血。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2027/28"},
+    {"label": "教育局灣仔區K1–K3空缺原表", "url": "https://www.edb.gov.hk/attachment/en/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/Vacancy%20Info_Districts/TC/Wan%20Chai_K1-K3%20Vacancy.pdf", "scope": "2026年11月3日更新，冬青道校舍K1、K2、K3均列有空缺，未拆班別。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "校方校車覆蓋及收費", "url": "https://info.pbk.edu.hk/schoolbusmap.php", "scope": "校車安排參考，當屆路線及報價需另核。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "校方保姆車服務", "url": "https://info.pbk.edu.hk/nannybus.php", "scope": "保姆車資料入口。", "sourceType": "school-official", "checkedOn": "2026-11-30"},
+    {"label": "《教育Guides》2023年副校長訪談", "url": "https://edu-guides.com/2023/09/30/%E7%AC%AC68%E6%9C%9F%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B%EF%BC%9A2024-25-k1%E6%94%B6%E7%94%9F%E6%8F%AD%E6%88%B0%E5%B9%94/amp/", "scope": "親子遊戲、談話、閱讀的過往例子。", "sourceType": "media-report", "checkedOn": "2026-11-30", "academicYear": "2024/25招生"},
+    {"label": "教育王國跑馬地寶血家長舊帖", "url": "https://www.edu-kingdom.com/forum.php?archiver=1&mod=viewthread&page=82&tid=1112551", "scope": "2007年家長自述及時段討論，僅作走訪線索。", "sourceType": "parent-discussion", "checkedOn": "2026-11-30", "academicYear": "2007"},
+    {"label": "校方2024年7月校刊第65期", "url": "https://newsletter.pbk.edu.hk/pdf/PBK_Newsletter_065.pdf", "scope": "校方刊登家長及義工個案，屬經選取的經驗。", "sourceType": "school-official", "checkedOn": "2026-11-30", "academicYear": "2023/24"},
+    {"label": "聖瑪加利大2026/27概覽", "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3253680001", "scope": "半日班、資助後學費及混齡活動。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "呂郭碧鳳2026/27概覽", "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3249220001", "scope": "半日／全日班、方案教學與小一模擬活動。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "呂郭碧鳳收費證明書", "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324922.pdf", "scope": "2026/27全日K1至K3每期HK$2,500，十期。", "sourceType": "government", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+    {"label": "銅鑼灣靈糧堂2026/27概覽", "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1337440001", "scope": "半日班、資助後學費、高廣度與方案教學。", "sourceType": "school-profile", "checkedOn": "2026-11-30", "academicYear": "2026/27"},
+  ],
   "mc": [
     {
       label: "教育局《小學概覽2026》：循道學校",
