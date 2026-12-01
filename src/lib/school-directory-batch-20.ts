@@ -58,7 +58,7 @@ export const KINDERGARTEN_BATCH_20: PilotSchool[] = [
     { label: "舊學校報告提供活動例子，不代表現行頻率", value: "2023/24學校報告列有親子英語遊戲、戶外探索和家長培訓等活動。這些資料可作為過往校園實踐的例子；目前是否續辦、由哪些年級參加及頻率，須以最新校訊或向校方查詢為準。", period: "2023/24學校報告", sourceUrl: "https://www.llhhk.edu.hk/wp-content/uploads/2024/11/23-24%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf" },
   ] }]),
 
-  profile("325988", "教育局概覽：2026/27；校方課程、支援及收生頁查核：2026-10", "辦學理念、課程和支援按保良局李徐松聲紀念幼稚園官方頁面記錄；校園面積及課室數是設施資料，不代表新生學位數。", [
+  { ...profile("325988", "教育局概覽及收費證：2026/27；校方招生：2027/28", "辦學理念、課程和支援按保良局李徐松聲紀念幼稚園官方頁面記錄；校園面積及課室數是設施資料，不代表新生學位數。", [
     { label: "教育局《學校位置及資料》", scope: "學校編號325988、校址0001、紅磡家維邨地址及學校身份。", url: EDB_LOCATION },
     { label: "教育局《幼稚園概覽 2026/27》：保良局李徐松聲紀念幼稚園", scope: "本校址當屆概覽資料。", url: "https://kgp2026.kindergartenprofile.com/school/?schid=3259880001" },
     { label: "保良局李徐松聲紀念幼稚園：學校簡介及課程特色", scope: "創校年份、辦學宗旨、兒童主導活動和戶外學習。", url: "https://www.plkkgs.edu.hk/plkltcsmkg/hk/about/10" },
@@ -66,8 +66,12 @@ export const KINDERGARTEN_BATCH_20: PilotSchool[] = [
   ], [{ title: "兒童主導與社區體驗", featured: true, note: "校園設備和課程描述來自校方；未把校方目標轉寫成學生表現保證。", details: [
     { label: "透過有意義的遊戲和活動學習", value: "校方稱課程按幼兒身心發展設計，讓孩子透過活動探索、討論和解決問題，並安排戶外參觀及社區活動。家長可進一步了解各級活動如何從體驗延伸到語言、數學或生活概念。", sourceUrl: "https://www.plkkgs.edu.hk/plkltcsmkg/hk/about/10" },
     { label: "非華語幼兒支援按班本需要調適", value: "學校支援頁稱由非華語支援老師與教師定期交流幼兒學習情況，並按班本需要調整課程和教學步伐。家庭可在面談時確認支援語言、安排頻率和家校溝通方式。", sourceUrl: "https://www.plkkgs.edu.hk/plkltcsmkg/hk/info/43" },
-    { label: "2027/28收生頁已公布下一屆申請入口", value: "校方網站列有2027/28 K1申請須知和表格入口；申請日期、面見及註冊細節應以該頁最新版本為準。校舍面積或課室數不能換算為K1實際學額，家庭仍須向校方查詢班別和時段空缺。", sourceUrl: "https://www.plkkgs.edu.hk/plkltcsmkg/hk/custom/custom_page/39" },
+    { label: "2027/28收生頁已公布下一屆申請入口", value: "校方列2026年12月5日或之前通知結果，2027年1月7至9日按指定時間註冊。班別按取錄通知核對。", sourceUrl: "https://www.plkkgs.edu.hk/plkltcsmkg/hk/custom/custom_page/111" },
   ] }]),
+    tuition: "2026/27資助後半日免學費；全日學費HK$12,060，膳食HK$3,820",
+    gradeSpan: "K1–K3；上午、下午及全日志願，開班以當屆為準",
+    reportSlug: "plk-li-tsui-chung-sing-kg",
+  },
 
   profile("615080", "教育局概覽：2026/27；校方課程及支援頁查核：2026-10", "趣沂幼稚園的免費半日及低收費全日安排、課程和支援按校方網站自述呈現；未把校方所述質素目標當成外部評價。", [
     { label: "教育局《學校位置及資料》", scope: "學校編號615080、校址0001、東涌滿東邨地址及學校身份。", url: EDB_LOCATION },
