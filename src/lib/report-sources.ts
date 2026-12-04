@@ -18538,6 +18538,15 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     { label: "家长博客：铜锣湾面见回顾", url: "https://leilei.uginwong.com/2017/11/04/hong-kong-ling-liang-church-kindergarten-interview/", scope: "礼顿里校址与2017年11月4日面见访客经历，供核对家长观察。", sourceType: "parent-discussion", academicYear: "2017年", checkedOn: "2026-11-29" },
   ],
   "lmc": [
+    {"label": "校方2023/24周年报告，印页21", "url": "https://www.blmcps.edu.hk/download/pdf?file_id=75", "scope": "全级113人及各校取录人数，学校报告印页21。", "sourceType": "school-official", "academicYear": "2023/24", "checkedOn": "2026-12-04"},
+    {"label": "校方2025/26小六取录表", "url": "https://www.blmcps.edu.hk/index.php?category_id=81&route=information", "scope": "全级120人，分列本区及外区英文中学取录。", "sourceType": "school-official", "academicYear": "2025/26", "checkedOn": "2026-12-04"},
+    {"label": "教育局2025/2027升中问答", "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQs.html", "scope": "联系学额、资格及派位次序。", "sourceType": "government", "academicYear": "2025/2027", "checkedOn": "2026-12-04"},
+    {"label": "教育局沙田中一校网表，2025/26入学", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/SSL_NT7_2025.pdf", "scope": "448号吕中在沙田校网的统派乙部预计非保留位及联系位。", "sourceType": "government", "academicYear": "2025/26", "checkedOn": "2026-12-04"},
+    {"label": "吕明才中学课程及选科表", "url": "https://www.blmcss.edu.hk/main/en/site/view?name=Subject+Combination", "scope": "初中教学语言、高中DSE科目及数学延伸单元。", "sourceType": "school-official", "checkedOn": "2026-12-04"},
+    {"label": "教育局2027年度自行名册，印页35", "url": "https://www.edb.gov.hk/attachment/sc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf#page=41", "scope": "91网510734号的自行分配学额50席。", "sourceType": "government", "academicYear": "2027/28", "checkedOn": "2026-12-04"},
+    {"label": "吕小2027年度自行申请须知", "url": "https://www.blmcps.edu.hk/image/catalog/home/Advancement_and_student_information/Primary_One_Admission_Information/PP1_notice_2728.pdf.pdf", "scope": "计分、同分中央抽签、宗教证明及无需面见。", "sourceType": "school-official", "academicYear": "2027/28", "checkedOn": "2026-12-04"},
+    {"label": "教育局2026年度91网统一派位选校原表", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/NET91.pdf", "scope": "往届9112号学校暂定统一派位40席，甲乙部合计。", "sourceType": "government", "academicYear": "2026/27", "checkedOn": "2026-12-04"},
+    {"label": "教育局小一派位机制及选校规则", "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Annual%20Report.pdf#page=10", "scope": "自行必收及计分类、统一派位甲乙部规则。", "sourceType": "government", "academicYear": "2025年度报告", "checkedOn": "2026-12-04"},
     {
       "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=304",
       "label": "家校会《小学概览2026》",
