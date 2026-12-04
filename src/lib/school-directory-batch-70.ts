@@ -5,20 +5,20 @@ const kgp = (id: string) => `https://kgp2026.kindergartenprofile.com/school/?sch
 const grades = "PN／2至3歲服務及K1至K3；當屆班別及名額另確認";
 
 export const KINDERGARTEN_BATCH_70: PilotSchool[] = [
-  profile({
+  { ...profile({
     schoolNumber: "622389", locationId: "0001", website: "https://www.puikiukg.edu.hk/", telephone: "37973599（校方網站）；35909990（概覽）", schoolType: "私立獨立幼稚園", principal: "葉淑娟", establishedYear: "2023", gradeSpan: grades,
     language: "本校申報國際PN及英普／英粵班，採全語文與校本英文；各級組別及時數另確認",
     ratio: "上午1:9.8；下午1:5.4", ratioIncludesPn: true, teacherCount: 9, classroomCount: 7, spaces: "有室內遊戲場地、音樂室及圖書館；戶外場地原表寫沒有資料。",
     pn: "2025年9月提供2至3歲服務，收錄8人，半日全年73,200元，全日為「-」；當屆PN費率及供應另核對。",
-    feeSummary: "K1至K3半日全年68,200至71,500元；全日102,300元，均11期",
-    fees: "2026/27 K1至K3上午下午全年68,200至71,500元、11期；全日102,300元、11期。區間未清楚對應語言組別，不自行拆價；PN及雜費另計。",
+    feeSummary: "K1至K3半日全年68,200至71,500元；全日學費102,300元及膳食9,900元，均11期",
+    fees: "2026/27 K1至K3上午下午全年68,200至71,500元、11期；全日學費102,300元、膳食9,900元，均11期。收費證列英粵半日68,200元及英普半日71,500元。PN及用品另計。",
     sourceNote: "本頁為碧濤花園第二期、安景街23號、校號622389；官網另有富豪花園校舍，不混用。概覽電話35909990與官網碧濤37973599不同，並列來源，聯絡時按碧濤校舍確認。首頁已列2027/28 PN至K1申請，仍須確認空缺。",
-    sources: [{ label: "培僑：碧濤聯絡及招生入口", scope: "碧濤安景街23號、37973599、2027/28申請入口及機構理念；與富豪花園分開。", url: "https://www.puikiukg.edu.hk/" }],
+    sources: [{ label: "教育局：碧濤花園收費證", scope: "2026年9月生效，K1至K3半日學費、全日學費及膳食。", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/622389.pdf" }, { label: "培僑：碧濤聯絡及招生入口", scope: "碧濤安景街23號、37973599、2027/28申請入口及機構理念；與富豪花園分開。", url: "https://www.puikiukg.edu.hk/" }],
     features: { title: "課程特色｜英普英粵與專題", featured: true, details: [
       { label: "語言組合按孩子的中文背景選", value: "本校概覽列國際PN及英普、英粵班，結合全語文、專題研習和校本英文，透過主題參觀與真實生活探索學習。家庭可先確認所選年級的語音及教師配置，再比較將來本地或國際小學的需要；雙語名稱不代表兩種語言等量。", period: "2026/27概覽校方申報", sourceUrl: kgp("6223890001") },
       { label: "升小支援不等於同名學校直升", value: "校方列新生適應、家長講座、小學參觀及小一模擬，以持續觀察及主題檔案記錄發展。希望走培僑路線的家庭，應向目標小學核對當屆申請與評核；本校公開資料沒有列出每位孩子獲保留小學學位的制度。", period: "2026/27概覽校方申報", sourceUrl: kgp("6223890001") },
     ] },
-  }),
+  }), relatedReportSlugs: ["pui-kiu-international-kindergarten"] },
   profile({
     schoolNumber: "215767", locationId: "0001", website: "https://www.magartedu.com/", telephone: "27869152", schoolType: "私立獨立幼稚園", principal: "柯欣彤", establishedYear: "2018", gradeSpan: grades,
     language: "機構列英語、普通話及粵語三語環境；康怡各班主課分工及時間另確認",

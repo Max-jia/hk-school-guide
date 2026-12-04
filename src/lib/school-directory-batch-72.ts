@@ -96,21 +96,21 @@ export const KINDERGARTEN_BATCH_72: PilotSchool[] = [
       { label: "歷史課程與身份保留", value: "學校2013年8月由香港漢文師範同學會與國民學校相關會所聯合主辦；原有兩文三語、多元活動及家校合作方向。保留校號、長洲地址及過往理念供辨認，不沿用舊學費、教師名單或兒童服務作現行擇校比較。", period: "停辦前官網介紹", sourceUrl: "https://kmvn.edu.hk/zh/" },
     ] }],
   }),
-  profile({
+  { ...profile({
     schoolNumber: "613916", locationId: "0001", website: "https://www.puikiukg.edu.hk/", telephone: "35902121", schoolType: "私立獨立幼稚園", principal: "葉淑娟", establishedYear: "2019", gradeSpan: grades,
     language: "概覽列英普／英粵班及校本英文課程；各班主課語音與逐級時數另確認",
     ratio: "上午1:10.9；下午1:8.2", ratioIncludesPn: true, teacherCount: 9, classroomCount: 6,
     spaces: "有室內遊戲場地、音樂室及圖書館；沒有戶外遊戲場地。",
     pn: "2025年9月提供2至3歲服務，收錄25人，半日全年73,200元，全日為「-」；沒有幼兒中心資助、暫託或延長服務。當屆PN費率另核對。",
     feeSummary: "K1至K3半日全年68,200至71,500元／11期；全日未列",
-    fees: "2026/27 K1至K3上午、下午每級列全年68,200至71,500元、11期；全日為「-」。區間須按所選課程核對，不自行對應英普或英粵班，PN及用品另計。",
-    sourceNote: "只對應大涌橋路52號富豪花園商場2期1樓、校號613916；不是培僑柏傲莊校號622389。官網有兩個聯絡號碼，主表採本校概覽35902121；班型與費用區間須向富豪花園校舍確認。",
-    sources: [],
+    fees: "2026/27 K1至K3上午、下午每級列全年68,200至71,500元、11期；全日為「-」。收費證列英粵HK$68,200、英普HK$71,500。PN及用品另計。",
+    sourceNote: "只對應大涌橋路52號富豪花園商場2期1樓、校號613916；另一碧濤花園校舍校號622389。官網有兩個聯絡號碼，主表採本校概覽35902121；班型以取錄通知為準。",
+    sources: [{ label: "教育局：富豪花園收費證", scope: "2026年9月生效，K1至K3英粵及英普半日費率。", url: "https://applications.edb.gov.hk/schoolsearch/schoolfee/613916.pdf" }],
     features: { title: "課程特色｜英普／英粵與主題探索", featured: true, details: [
       { label: "按班型確認語言環境", value: "本校概覽列PN國際課程、英普／英粵班、全語文教學、方案活動及校本英文課程。家長應按所選班型了解中文語音與英語活動，而不是把所有孩子視為同一套語言配比；原表未列各語言分鐘數。", period: "2026/27概覽校方申報", sourceUrl: kgp("613916") },
       { label: "探索與升小適應分開看", value: "主題配合戶外參觀，持續觀察及成長檔案記錄學習；另列新生適應、升小講座、參觀小學與模擬課程。這些是學習及過渡安排，不構成升讀培僑小學的學額保障。需要全日照顧的家庭也要留意本校沒有列全日班及延長服務。", period: "2026/27概覽校方申報", sourceUrl: kgp("613916") },
     ] },
-  }),
+  }), relatedReportSlugs: ["pui-kiu-international-kindergarten"] },
   profile({
     schoolNumber: "231266", locationId: "0001", website: "https://www.catiline.edu.hk/", telephone: "26463988", schoolType: "私立獨立幼稚園", principal: "周燕珍", establishedYear: "1988", gradeSpan: grades,
     language: "沙田官網列半日班每天約50分鐘英語及約50分鐘普通話；其餘主課語音與全日安排另確認",

@@ -121,6 +121,7 @@ export const EDITORIAL_REPORT_SLUGS = [
   "pc",
   "pcps",
   "pkcps",
+  "pui-kiu-international-kindergarten",
   "pkps",
   "plkcastar",
   "plkcy",

@@ -10,7 +10,7 @@ const ids: Record<Stage, Record<string, string[]>> = schoolReportIds;
 
 // These reports explicitly describe multiple campuses or the whole organisation.
 // A group grade is not an individual campus grade.
-const groupOverviews = new Set(["victoria", "esf-kindergartens", "tutor", "ycis", "st-hilarys-kg", "llc-sau-tak"]);
+const groupOverviews = new Set(["victoria", "esf-kindergartens", "tutor", "ycis", "st-hilarys-kg", "llc-sau-tak", "pui-kiu-international-kindergarten"]);
 export function reportGradeScope(slug: string): "school" | "group" | "archive" {
   const tier = bySlug.get(slug)?.t;
   if (tier === "archive") return "archive";

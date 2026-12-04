@@ -1,4 +1,40 @@
 {
+  "pui-kiu-international-kindergarten": {
+    "slug": "pui-kiu-international-kindergarten",
+    "title": "培僑國際幼稚園暨幼兒園深度擇校報告",
+    "scores": [
+      {
+        "label": "課程特色",
+        "score": 8
+      },
+      {
+        "label": "師資空間",
+        "score": 8
+      },
+      {
+        "label": "升小支持",
+        "score": 8
+      },
+      {
+        "label": "費用透明",
+        "score": 8
+      },
+      {
+        "label": "家庭適配",
+        "score": 8
+      }
+    ],
+    "positioning": "沙田私立雙語幼稚園，涵蓋富豪花園及碧濤花園兩校舍。",
+    "suitable": "重視英粵或英普選擇、通勤沙田，並願意另外安排小一申請的家庭。",
+    "pros": [
+      "兩校舍均有半日選擇。碧濤K1至K3全日學費加膳食每年HK$112,200（2026/27）。",
+      "兩屆校方升小圖均披露50%獲培僑書院取錄。"
+    ],
+    "cons": [
+      "升小圖無人數分母，亦未按校舍分列。",
+      "報名前須查所選語言班次、空缺及2027/28費率。"
+    ]
+  },
   "plk-li-tsui-chung-sing-kg": {
     "slug": "plk-li-tsui-chung-sing-kg",
     "title": "保良局李徐松聲紀念幼稚園 深度擇校報告",
