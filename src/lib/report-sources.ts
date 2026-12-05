@@ -18538,6 +18538,11 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     { label: "家长博客：铜锣湾面见回顾", url: "https://leilei.uginwong.com/2017/11/04/hong-kong-ling-liang-church-kindergarten-interview/", scope: "礼顿里校址与2017年11月4日面见访客经历，供核对家长观察。", sourceType: "parent-discussion", academicYear: "2017年", checkedOn: "2026-11-29" },
   ],
   "lmc": [
+    {"label": "小红书原帖检索｜浸信会吕明才小学- waiting list", "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B8%E4%BF%A1%E4%BC%9A%E5%90%95%E6%98%8E%E6%89%8D%E5%B0%8F%E5%AD%A6-%20waiting%20list", "scope": "报考家长自述。孩子回忆英文图表题，进入校方面谈及候补。原帖可按标题在小红书搜索。", "sourceType": "parent-discussion", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜Byebye浸信會呂明才小學", "url": "https://www.xiaohongshu.com/search_result?keyword=Byebye%E6%B5%B8%E4%BF%A1%E6%9C%83%E5%91%82%E6%98%8E%E6%89%8D%E5%B0%8F%E5%AD%B8", "scope": "获派家庭自述。结合父母日程，最后留在原有私校。原帖可按标题在小红书搜索。", "sourceType": "parent-discussion", "checkedOn": "2026-12-05"},
+    {"label": "教育王国｜2018年小三插班自述", "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3432167#pid46916574", "scope": "家长回顾孩子过去的插班、候补及补录经历，实际报考届别未明。", "sourceType": "parent-discussion", "checkedOn": "2026-12-05"},
+    {"label": "教育王国｜2016年小一家长自述", "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3383235#pid43896726", "scope": "同一账号两条回复合并，记录小一适应、家长陪做和中文书写。", "sourceType": "parent-discussion", "checkedOn": "2026-12-05"},
+    {"label": "教育王国｜2017年小四家长自述", "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3548156#pid45651240", "scope": "同一账号数条回复合并，记录小四在校做功课及回家剩余课业。", "sourceType": "parent-discussion", "checkedOn": "2026-12-05"},
     {"label": "校方2023/24周年报告，印页21", "url": "https://www.blmcps.edu.hk/download/pdf?file_id=75", "scope": "全级113人及各校取录人数，学校报告印页21。", "sourceType": "school-official", "academicYear": "2023/24", "checkedOn": "2026-12-04"},
     {"label": "校方2025/26小六取录表", "url": "https://www.blmcps.edu.hk/index.php?category_id=81&route=information", "scope": "全级120人，分列本区及外区英文中学取录。", "sourceType": "school-official", "academicYear": "2025/26", "checkedOn": "2026-12-04"},
     {"label": "教育局2025/2027升中问答", "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQs.html", "scope": "联系学额、资格及派位次序。", "sourceType": "government", "academicYear": "2025/2027", "checkedOn": "2026-12-04"},
