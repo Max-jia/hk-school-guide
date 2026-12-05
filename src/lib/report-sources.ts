@@ -2998,86 +2998,92 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     }
   ],
   "ssgc": [
-    {
-      "label": "教育局《幼稚园概览2026/27》：圣士提反女幼",
-      "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1328960001",
-      "scope": "全文及原始HTML；学校132896/校址0001，非牟利、男女、1906、柏道33号，校长郑俨娥/校监管浩鸣；2025年9月教学人员15、学位14、幼教证书或以上15、AM/PM均1:6；在读K1上午30/下午30，K2上午60，K3下午60，总容额180/3课室。没有PN、全日班或延长服务。2025/26用品价格与2026/27报名40/注册970分开，时段比例不能推一对一分钟。",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27；师资在读为2025年9月"
-    },
-    {
-      "label": "教育局现行收费证明书：圣士提反女幼",
-      "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132896.pdf",
-      "scope": "两页全文，校名校址相符；扣减政府资助后AM K1/K2及PM K1/K3免费，十期，列2018-09-01生效。不能把证书旧生效日写成2026新批，也不能把免费推成校服、用品全包。",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "现行证书；2018-09-01生效"
-    },
-    {
-      "label": "校方：2027/28幼稚园入学申请须知",
-      "url": "https://ssgckg.edu.hk/wp-content/uploads/2026/08/二零二七年度幼稚園入學申請須知.pdf",
-      "scope": "全文三页，第二、三页另下载渲染目读。K1招60/总容额180，K2/K3按空缺；中文为主，各级英普活动。2026-10-01至15只网申，K1/2/3分别2024/23/22出生，40报名；10-27前通知，K1见11-05/06/07、K2/3十一月中；一名家庭成员陪同小组粤语，合资格网申均获面见，翻译可查询。姊在附小优先、其余参考所列小一互斥计分，仍按面见取录；附小按教育局小一机制，未必全升。K1结果12-04至11、K2/3为12-11，2027-01-07至09注册/970；候补名单写不存在的9月31日，须确认不传播为有效日。",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28；2026-09-01署日"
-    },
-    {
-      "label": "校方：招生入口及当届申请日期",
-      "url": "https://ssgckg.edu.hk/admissions/",
-      "scope": "全文；页首2027/28申请为2026-10-01至15，上午K1/K2、下午K1/K3；下方流程图仍夹2022/23与2023注册日期，不能据页标题把旧流程当当届，具体面见结果以当届PDF交叉。",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "页首2027/28；下方旧流程混年须排除"
-    },
-    {
-      "label": "校方：课程、儿童支援与家校合作",
-      "url": "https://ssgckg.edu.hk/objectives/",
-      "scope": "全文；主题艺术教育、观察作品及总结评估、新生适应、小一模拟/附小参观、中学生跨级共读、非华语中文支援及家校联络；未列母语教师人数、每日英普课时或K1不执笔的明确承诺。",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "现行页面；含2024/25活动"
-    },
-    {
-      "label": "教育局：2023质素评核报告",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/StStephenGirls.pdf",
-      "scope": "全文；评核2023-01-09/10/12并通过，肯定儿童投入、自理互助与价值教育；同时要求修正高班衔接语数部分过深课业、调整自选活动编排。历史观察，不当2026现况保证，不能只取正面段落。",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2023年1月评核"
-    },
-    {
-      "label": "家校会《小学概览2026》：附属小学身份与关系",
-      "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=11",
-      "scope": "全文；附小为柏道33号资助全日女校、11小一网；直属圣士提反女子中学，无一条龙／联系栏位；中小幼定期交流不等幼稚园保证录取。",
-      "sourceType": "school-profile",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2026/27"
-    },
-    {
-      "label": "附属小学：2027/28自行申请须知",
-      "url": "https://www.ssgps.edu.hk/page/670/",
-      "scope": "全文；纸本2026-09-21至25/9-12及14-16、电子09-17至25、11-23结果；宗教分仅接受圣公会教会领洗纸，外文需有效中英翻译。没有支持只接受本幼候补或幼稚园生全数升读的规定。",
-      "sourceType": "school-official",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28；2026-09-08"
-    },
-    {
-      "label": "教育局：2027小一入学资料单张",
-      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
-      "scope": "完整四页；必收与计分类别、五选一／二选一互斥、普通自行不可面试笔试、统一派位按住址校网／选择／随机编号，宗教及校友分不适用统一阶段；当届日期、注册及直资与私立的不同处理。",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2027/28"
-    },
-    {
-      "label": "教育局：2025/2027升中常见问题",
-      "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_EN.pdf",
-      "scope": "完整FAQ；联系25%／直属85%以扣除留班及自行学额后的余额为分母；一般Net Band1/2、乙部首选，超额按组别及随机编号，获准跨网失去保留资格。私立与非参加派位直资不能混写，后者须签承诺及交学生资料表。",
-      "sourceType": "government",
-      "checkedOn": "2026-10-28",
-      "academicYear": "2025/2027升中周期，2026年9月"
-    }
+    {"label": "家校会《小学概览2025》附小PDF备查", "url": "https://preview.chsc.hk/pdf/psp2025/11_2.pdf#page=1", "scope": "可下载的历年官方原件。核实附小为资助全日女校及直属中学关系；2026年版网络资料另列。", "sourceType": "school-profile", "academicYear": "2025/26", "checkedOn": "2026-12-05"},
+    {"label": "星岛亲子王｜2023年校长谈面试形式", "url": "https://www.stheadline.com/ohpama/3276035", "scope": "校长在当年受访提到通过游戏、音乐律动让幼儿与家长参与。属于历史口径。", "sourceType": "media-report", "academicYear": "2023年", "checkedOn": "2026-12-05"},
+    {"label": "校方2027/28招生须知", "url": "https://ssgckg.edu.hk/wp-content/uploads/2026/08/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E5%B9%B4%E5%BA%A6%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf", "scope": "三页招生须知，涵盖出生年份、面见语言与日期、取录优先条件、结果、统一注册及候补。", "sourceType": "school-official", "academicYear": "2027/28", "checkedOn": "2026-12-05"},
+    {"label": "校方招生页及网上申请入口", "url": "https://ssgckg.edu.hk/admissions/", "scope": "当届申请期、上午及下午班、校方K1流程图；下方仍保留2022年申请和2023年注册旧文字。", "sourceType": "school-official", "academicYear": "2027/28", "checkedOn": "2026-12-05"},
+    {"label": "校方网上报名系统", "url": "https://eadmission.eclasscloud.hk/?af=ssgc", "scope": "当届申请入口显示报名已结束。K1结果以校方电邮发放。", "sourceType": "school-official", "academicYear": "2027/28", "checkedOn": "2026-12-05"},
+    {"label": "校方2025/26学校报告", "url": "https://ssgckg.edu.hk/wp-content/uploads/2026/11/25-26-%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf", "scope": "核读学校年报印页1、12至14、24。课程实例、家长反馈、小一模拟及为高班男生安排参观圣保罗书院小学。", "sourceType": "school-official", "academicYear": "2025/26", "checkedOn": "2026-12-05"},
+    {"label": "校方2026/27升小图表", "url": "https://ssgckg.edu.hk/wp-content/uploads/2026/09/26-27-P1-result-chart-1-scaled.png", "scope": "截至2026年8月31日，74.5%附小、14.5%其他官立或资助、11.0%直资或私立；原图未列独立国际小学类别，没有标注人数和统计分母。", "sourceType": "school-official", "academicYear": "2026/27小一", "checkedOn": "2026-12-05"},
+    {"label": "教育局2027/28 K1收生及电子注册证安排", "url": "https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html", "scope": "统一注册及更换幼稚园的电子注册程序。", "sourceType": "government", "academicYear": "2027/28", "checkedOn": "2026-12-05"},
+    {"label": "校方学校概况", "url": "https://ssgckg.edu.hk/schoolprofile/", "scope": "校方说明聘有以英语或普通话为母语的教师，未列每日语言课时。", "sourceType": "school-official", "academicYear": "现行网页", "checkedOn": "2026-12-05"},
+    {"label": "家长博客｜2016年面试记录", "url": "https://gnatees.blogspot.com/2016/11/blog-post_20.html", "scope": "家长自述带孩子参加同校面见，经历讲故事、动作及物件操作；属旧例。", "sourceType": "parent-discussion", "academicYear": "2016-11", "checkedOn": "2026-12-05"},
+    {"label": "教育王国｜2019年面见改期讨论", "url": "https://www.edu-kingdom.com/forum.php?mod=viewthread&tid=3800737#pid48241108", "scope": "原帖作者自述在当年交通受影响时查询改期。仅引发帖者自己的接洽过程。", "sourceType": "parent-discussion", "academicYear": "2019-11-13", "checkedOn": "2026-12-05"},
+    {"label": "星岛日报｜2016年在读家庭受访", "url": "https://hk.news.yahoo.com/%E7%BE%85%E7%94%9F-%E5%8D%8A%E5%80%8B%E6%80%AA%E7%8D%B8%E5%AE%B6%E9%95%B7-%E6%88%B4%E5%A4%AA-%E4%B8%8D%E6%BA%96%E5%82%99%E4%B8%8D%E8%A1%8C-221112397.html", "scope": "一位在读生家长谈心仪附小，同时报名其他直资及私小。", "sourceType": "media-report", "academicYear": "2016-09", "checkedOn": "2026-12-05"},
+    {"label": "救恩幼稚园部官方升小问答", "url": "https://www.kauyan.edu.hk/kindergarten/admissions/faq/", "scope": "私立小学部独立安排申请及面试。", "sourceType": "school-official", "academicYear": "现行网页", "checkedOn": "2026-12-05"},
+    {"label": "救恩幼稚园部官方学费", "url": "https://kauyan.edu.hk/kindergarten/aboutschool/school_info/", "scope": "2026/27幼稚园全年学费10,930港元，分十期。", "sourceType": "school-official", "academicYear": "2026/27", "checkedOn": "2026-12-05"},
+    {"label": "圣保罗堂幼稚园官方升小资讯", "url": "https://www.stpaulchurchkg.edu.hk/index.php/section/page/1106", "scope": "公开升小支援及相关资讯入口。", "sourceType": "school-official", "academicYear": "现行网页", "checkedOn": "2026-12-05"},
+    {"label": "圣嘉勒2027/28 K1招生原页", "url": "https://kg.scps.edu.hk/tc/content.php?wid=45", "scope": "校方当届K1对象为女童，核报名与录取安排。", "sourceType": "school-official", "academicYear": "2027/28", "checkedOn": "2026-12-05"},
+    {"label": "圣嘉勒校方学校报告", "url": "https://kg.scps.edu.hk/attachment/upload/files/pdf2627/2025-2026%20%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf", "scope": "校方小学衔接及幼稚园课程。", "sourceType": "school-official", "academicYear": "2025/26", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜圣士提反女子中学附属幼稚园面试结束✔️", "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A3%AB%E6%8F%90%E5%8F%8D%E5%A5%B3%E5%AD%90%E4%B8%AD%E5%AD%A6%E9%99%84%E5%B1%9E%E5%B9%BC%E7%A8%9A%E5%9B%AD%E9%9D%A2%E8%AF%95%E7%BB%93%E6%9D%9F%E2%9C%94%EF%B8%8F", "scope": "一位家长自述以粤语与老师沟通；与12月4日备选贴为同一账号。", "sourceType": "parent-discussion", "academicYear": "2026-11-05", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜香港面试|圣士提反女子中学附属幼稚园K1", "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A6%99%E6%B8%AF%E9%9D%A2%E8%AF%95%7C%E5%9C%A3%E5%A3%AB%E6%8F%90%E5%8F%8D%E5%A5%B3%E5%AD%90%E4%B8%AD%E5%AD%A6%E9%99%84%E5%B1%9E%E5%B9%BC%E7%A8%9A%E5%9B%ADK1", "scope": "一位家长说明由父亲陪同、到场分批，并记录孩子当日状态。", "sourceType": "parent-discussion", "academicYear": "2026-11-06", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜🇭🇰圣士提反女子中学附属幼稚园K1面试实况", "url": "https://www.xiaohongshu.com/search_result?keyword=%F0%9F%87%AD%F0%9F%87%B0%E5%9C%A3%E5%A3%AB%E6%8F%90%E5%8F%8D%E5%A5%B3%E5%AD%90%E4%B8%AD%E5%AD%A6%E9%99%84%E5%B1%9E%E5%B9%BC%E7%A8%9A%E5%9B%ADK1%E9%9D%A2%E8%AF%95%E5%AE%9E%E5%86%B5", "scope": "一位家长记录分批、其家庭到离校约半小时，现场曾以普通话协助沟通。", "sourceType": "parent-discussion", "academicYear": "2026-11-06", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜香港幼稚园面试-圣提女，宝血等", "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A6%99%E6%B8%AF%E5%B9%BC%E7%A8%9A%E5%9B%AD%E9%9D%A2%E8%AF%95-%E5%9C%A3%E6%8F%90%E5%A5%B3%EF%BC%8C%E5%AE%9D%E8%A1%80%E7%AD%89", "scope": "一位家长回顾11月5日热身与随后个别互动，及上坡通勤。", "sourceType": "parent-discussion", "academicYear": "2026-11-11", "checkedOn": "2026-12-05"},
+    {"label": "小红书原帖检索｜圣士提反女子中学幼稚园备选生", "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A3%AB%E6%8F%90%E5%8F%8D%E5%A5%B3%E5%AD%90%E4%B8%AD%E5%AD%A6%E5%B9%BC%E7%A8%9A%E5%9B%AD%E5%A4%87%E9%80%89%E7%94%9F", "scope": "同一位11月5日面见家长于12月4日更新候补结果。", "sourceType": "parent-discussion", "academicYear": "2026-12-04", "checkedOn": "2026-12-05"},
+  {
+    "label": "教育局《幼稚园概览2026/27》：圣士提反女幼",
+    "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1328960001",
+    "scope": "全文及原始HTML；学校132896/校址0001，非牟利、男女、1906、柏道33号，校长郑俨娥/校监管浩鸣；2025年9月教学人员15、学位14、幼教证书或以上15、AM/PM均1:6；在读K1上午30/下午30，K2上午60，K3下午60，总容额180/3课室。没有PN、全日班或延长服务。2025/26用品价格与2026/27报名40/注册970分开，时段比例不能推一对一分钟。",
+    "sourceType": "school-profile",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2026/27；师资在读为2025年9月"
+  },
+  {
+    "label": "教育局现行收费证明书：圣士提反女幼",
+    "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132896.pdf",
+    "scope": "两页全文，校名校址相符；扣减政府资助后AM K1/K2及PM K1/K3免费，十期，列2018-09-01生效。不能把证书旧生效日写成2026新批，也不能把免费推成校服、用品全包。",
+    "sourceType": "government",
+    "checkedOn": "2026-10-28",
+    "academicYear": "现行证书；2018-09-01生效"
+  },
+  {
+    "label": "校方：课程、儿童支援与家校合作",
+    "url": "https://ssgckg.edu.hk/objectives/",
+    "scope": "全文；主题艺术教育、观察作品及总结评估、新生适应、小一模拟/附小参观、中学生跨级共读、非华语中文支援及家校联络；未列母语教师人数、每日英普课时或K1不执笔的明确承诺。",
+    "sourceType": "school-official",
+    "checkedOn": "2026-10-28",
+    "academicYear": "现行页面；含2024/25活动"
+  },
+  {
+    "label": "教育局：2023质素评核报告",
+    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/quality-assurance-framework/qr/qr-report/StStephenGirls.pdf",
+    "scope": "全文；评核2023-01-09/10/12并通过，肯定儿童投入、自理互助与价值教育；同时要求修正高班衔接语数部分过深课业、调整自选活动编排。历史观察，不当2026现况保证，不能只取正面段落。",
+    "sourceType": "government",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2023年1月评核"
+  },
+  {
+    "label": "家校会《小学概览2026》：附属小学身份与关系",
+    "url": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=11",
+    "scope": "全文；附小为柏道33号资助全日女校、11小一网；直属圣士提反女子中学，无一条龙／联系栏位；中小幼定期交流不等幼稚园保证录取。",
+    "sourceType": "school-profile",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2026/27"
+  },
+  {
+    "label": "附属小学：2027/28自行申请须知",
+    "url": "https://www.ssgps.edu.hk/page/670/",
+    "scope": "全文；纸本2026-09-21至25/9-12及14-16、电子09-17至25、11-23结果；宗教分仅接受圣公会教会领洗纸，外文需有效中英翻译。没有支持只接受本幼候补或幼稚园生全数升读的规定。",
+    "sourceType": "school-official",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2027/28；2026-09-08"
+  },
+  {
+    "label": "教育局：2027小一入学资料单张",
+    "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf",
+    "scope": "完整四页；必收与计分类别、五选一／二选一互斥、普通自行不可面试笔试、统一派位按住址校网／选择／随机编号，宗教及校友分不适用统一阶段；当届日期、注册及直资与私立的不同处理。",
+    "sourceType": "government",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2027/28"
+  },
+  {
+    "label": "教育局：2025/2027升中常见问题",
+    "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2027_Sept_General_EN.pdf",
+    "scope": "完整FAQ；联系25%／直属85%以扣除留班及自行学额后的余额为分母；一般Net Band1/2、乙部首选，超额按组别及随机编号，获准跨网失去保留资格。私立与非参加派位直资不能混写，后者须签承诺及交学生资料表。",
+    "sourceType": "government",
+    "checkedOn": "2026-10-28",
+    "academicYear": "2025/2027升中周期，2026年9月"
+  }
   ],
   "stgps": [
     {
