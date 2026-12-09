@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { primaryNetArticles } from "@/lib/blog-clusters";
 import P1SchoolNet from "@/components/P1SchoolNet";
 import { L, languageAlternates, type Locale } from "@/lib/i18n";
 
@@ -17,5 +18,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {
-  return <P1SchoolNet locale={locale} />;
+  return <P1SchoolNet locale={locale} articles={primaryNetArticles} />;
 }

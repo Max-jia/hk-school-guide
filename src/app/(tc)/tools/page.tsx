@@ -261,6 +261,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
           </p>
         </div>
 
+        <a className="mb-6 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={locale === "sc" ? "/cn/tools/kg-subsidy-calculator" : "/tools/kg-subsidy-calculator"}>2026/27 幼稚園學費減免計算機 · 試算 K1 或全日 N 班每月自付額</a>
         <a
           href="/tools/p1-discretionary"
           className="mb-6 flex flex-wrap items-center gap-3 rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 no-underline transition-colors hover:bg-[var(--p-gray-300)]"

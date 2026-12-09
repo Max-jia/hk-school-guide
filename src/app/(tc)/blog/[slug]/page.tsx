@@ -18,6 +18,7 @@ import { blogStage, blogTopic, BLOG_STAGE_LABELS, BLOG_TOPIC_LABELS } from "@/li
 import { blogClustersForArticle, clusterArticles, clusterCoreArticle } from "@/lib/blog-clusters";
 import { serializeJsonLd } from "@/lib/structured-data";
 import { blogRelatedLinks } from "@/lib/blog-related-links";
+import KindergartenFeeLookup from "@/components/blog/KindergartenFeeLookup";
 import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 import BlogRelatedLinksAnalytics from "@/components/blog/BlogRelatedLinksAnalytics";
 import relatedStyles from "@/components/blog/BlogRelatedLinks.module.css";
@@ -124,6 +125,7 @@ export default async function BlogPostPage({
                     {L(BLOG_STAGE_LABELS[stage], locale)} · {L(BLOG_TOPIC_LABELS[topic], locale)}
                   </p>
                   <h1>{L(post.title, locale)}</h1>
+                  {post.schoolReport && <a className="mb-2 inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={localeHref(`/reports/${post.schoolReport.slug}`, locale)}>{L(post.schoolReport.label, locale)} →</a>}
                   <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-[var(--p-secondary)]">
                     <span>{L("编辑：港学荟", locale)}</span>
                     {publishedAt && <span>{L("发布", locale)} <time dateTime={publishedAt}>{readableDate(publishedAt)}</time></span>}
@@ -139,6 +141,7 @@ export default async function BlogPostPage({
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}
                 <div className="pt-6" dangerouslySetInnerHTML={{ __html: blogBodyContent(L(post.body, locale), locale) }} />
+                {slug === "hong-kong-kindergarten-fees-2026-27" && <KindergartenFeeLookup locale={locale} />}
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="bottom" />}
                 {!series && !hasBodyRelatedLinks && <section className="mt-14 border-t border-[var(--p-gray-300)] pt-7" aria-labelledby="blog-related-heading">
                   <h2 id="blog-related-heading" className="!mt-0 !border-0 !pt-0">{L("继续阅读", locale)}</h2>

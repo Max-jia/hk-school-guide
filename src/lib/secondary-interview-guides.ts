@@ -1,0 +1,23 @@
+// Keys are report slugs, or registered directory slugs for schools without a report.
+export const secondaryInterviewGuides: Readonly<Record<string, string>> = {
+  "queens-college-secondary": "queens-college-s1-interview-2027",
+  "dbs-secondary": "dbs-s1-interview-2027",
+  "dgs-secondary": "dgs-s1-interview-2027",
+  "spcc-secondary": "spcc-s1-interview-2027",
+  "la-salle-secondary": "la-salle-s1-interview-2027",
+  "maryknoll-convent-school-secondary": "maryknoll-convent-school-s1-interview-2027",
+  "heep-yunn-secondary": "heep-yunn-s1-interview-2027",
+  "kings-college-secondary": "kings-college-s1-interview-2027",
+  "st-joseph-s-college-510459": "st-joseph-s-college-s1-interview-2027",
+  "ying-wa-college-secondary": "ying-wa-college-s1-interview-2027",
+  "st-pauls-convent-secondary": "st-pauls-convent-s1-interview-2027",
+  "munsang-college-secondary": "munsang-college-s1-interview-2027",
+  "pui-ching-middle-school-secondary": "pui-ching-middle-school-s1-interview-2027",
+  "hkuga-college-secondary": "hkuga-college-s1-interview-2027",
+  "evangel-college-567337": "evangel-college-s1-interview-2027",
+  "g-t-ellen-yeung-college-543292": "g-t-ellen-yeung-college-s1-interview-2027",
+  "hkbuas-wong-kam-fai-secondary": "hkbuas-wong-kam-fai-s1-interview-2027",
+  "good-hope-secondary": "good-hope-s1-interview-2027",
+  "true-light-girls-college-170631": "true-light-girls-college-s1-interview-2027",
+  "shatin-pui-ying-college-230839": "shatin-pui-ying-college-s1-interview-2027",
+};

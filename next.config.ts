@@ -24,6 +24,11 @@ const skhylRedirects = [
 ];
 
 const legacyRedirects = [
+  ...["", "/cn"].flatMap(prefix =>
+    ["primary-net-40-analysis", "primary-net-40-analysis.html", "primary-net-40-analysis-tc.html"].map(old => ({
+      source: `${prefix}/blog/${old}`, destination: `${prefix}/blog/net40-ranking`, statusCode: 301,
+    }))
+  ),
   // The registered-school slug was replaced by the reviewed profile; preserve indexed URLs.
   ...[
     ["primary/puikei", "primary/stewards-pooi-kei-primary-school"],

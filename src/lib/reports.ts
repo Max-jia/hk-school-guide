@@ -22,6 +22,7 @@ const SECONDARY_REPORT_SLUGS = new Set(reportMeta.SS_REPORTS.map((report) => rep
 export type ReportData = {
   slug: string;
   title: string;
+  searchTitle?: string;
   /** Reviewed plain-text summary; rendered consistently in both locales and share metadata. */
   description?: string;
   hero: string;
@@ -103,38 +104,14 @@ export function makeReportDescription(d: ReportData, locale: Locale): string {
   if (d.slug === "hkbaptist") {
     return L("香港浸信會聯會小學位於荃灣62小一校網。報告整理小班及數學分組、小一收生和升中選校，分清小一校網與中學派位網。", locale);
   }
-  if (d.slug === "victoria") {
-    return L("維多利亞幼稚園品牌報告：比較八個校區、課程及升小路徑。校方四屆692人獲滬江維多利亞學校錄取；這是累計offer人數，並非單屆錄取率。", locale);
-  }
-  if (d.slug === "canaan") {
-    return L("迦南幼稚園品牌報告：比較分校、課程與入讀安排，解讀升小去向及資料限制；未有已核實的全品牌升小分母，不推算直私錄取率。", locale);
-  }
-  if (d.slug === "cckg") {
-    return L("基督堂幼稚園 CCKG深度择校报告：只设K2、K3，不设K1。解读英语教学、K2申请准备、升小去向与家庭适配；学校历史结果不等于个别孩子的录取机会。", locale);
-  }
   if (d.slug === "plkcastar") {
     return L("HKCA PLK（保良局建造商會學校）深度報告：核對 IB PYP 課程、英語教學、收生及升學路徑，說明學校沒有直屬中學，並整理適合家庭與需要考慮的課程銜接。", locale);
-  }
-  if (d.slug === "rcps") {
-    return L("高主教書院小學部（RCPS）深度報告：整理學費、課程、小一收生及升中去向，解釋與高主教書院的直屬關係及其適用條件；直屬不等於一條龍或保證升讀。", locale);
-  }
-  if (d.slug === "spcs") {
-    return L("聖保祿學校（小學部）深度報告：核對2026/27學費 HK$55,000、英文教學、小一收生，以及校方所稱的小學至中學銜接安排；實際升中條件需向校方確認。", locale);
-  }
-  if (d.slug === "hkups") {
-    return L("港大同學會小學深度報告：核對2026/27學費 HK$41,630、小一收生安排、教學特色，以及升讀港大同學會書院的路徑與條件。", locale);
-  }
-  if (d.slug === "tlps") {
-    return L("香港真光中學附屬小學暨幼稚園深度報告：整理教學語言、學費、小一收生與已公布升中去向，並說明公開比例的分母限制和家庭適配。", locale);
   }
   if (d.slug === "gt") {
     return L("優才（楊殷有娣）書院深度報告：聚焦資優教育、旺角與將軍澳校舍安排，以及中學 DSE／IB 路線；另整理小一收生與家庭選校要點。", locale);
   }
   if (d.slug === "sscps") {
     return L("聖士提反書院附屬小學深度報告：校方說明六年級學生須在校寄宿一年；另看小一收生、課程與升讀聖士提反書院的安排，评估寄宿对孩子和家庭日常的影响。", locale);
-  }
-  if (d.slug === "ssgps") {
-    return L("聖士提反女子中學附屬小學位於11校網；一至三年級中文以粵語教學，四至六年級普教中，其他科目以粵語為主。報告整理小一收生、升讀聯繫中學的條件與家庭適配。", locale);
   }
   if (d.slug === "veo-op") {
     return L("維多利亞（海之戀）國際幼稚園2026/27半日學費：K1 HK$117,370、K2 HK$106,390、K3 HK$109,360。另看IB PYP、三語課程、PN與升小安排；VEO整體升小數據不等於本校錄取率。", locale);
@@ -147,12 +124,6 @@ export function makeReportDescription(d: ReportData, locale: Locale): string {
   }
   if (d.slug === "fssas") {
     return L("福建中學附屬學校是直資小學，不參加小一入學統籌辦法；校方公布2027/28分階段申請，升讀福建中學須達校方要求。報告整理課程、收費與家庭適配。", locale);
-  }
-  if (d.slug === "lsps") {
-    return L("喇沙小學是九龍城41校網資助男校，直屬喇沙書院；報告分析小一自行分配與統一派位、課程及升中條件。直屬學額安排不等於每名學生保證升讀。", locale);
-  }
-  if (d.slug === "tt") {
-    return L("崇真小學暨幼稚園幼稚園部設ACK本地課程與EPK英普課程，全年學費相差HK$49,620。報告比較課程、家庭投入與升小資料；校方未公開可核驗的分班升小率，不作推算。", locale);
   }
   if (d.slug === "evangel") {
     return L("播道書院2026/27小學全年學費為HK$26,000；了解英語為主的教學安排、小一校本收生及原校升中條件。報告說明一條龍制度的適用邊界，不把歷年升學資料當作個人結果。", locale);
@@ -178,9 +149,6 @@ export function makeReportDescription(d: ReportData, locale: Locale): string {
   if (d.slug === "tutor") {
     return L("多多幼稚園四個校區的註冊範圍、開班年級、收費及師生比各有差異；校方公布英語與普通話各佔一半的沉浸式教學。報告按校區比較PN與K班服務、費用及升小安排，不把個別校區數據套用全品牌。", locale);
   }
-  if (d.slug === "stcat") {
-    return L("國際英文幼稚園九龍塘校舍設英粵及英普班，2026/27學費按年級而異；紅磡幼兒服務屬另一登記校址，須分開核對。報告比較班型、升小準備與家庭取捨，不把學校名氣當作升小保障。", locale);
-  }
   if (d.slug === "sjps") {
     return L("聖若瑟小學是灣仔12校網資助男校，以英文為主要教學語言，並與聖若瑟書院有直屬關係。報告拆解保留學額規則、校舍安排和升中風險；一般情況下，85%是中學扣除自行分配及重讀學位後的保留比例，不是小學畢業生升讀比例。", locale);
   }
@@ -199,41 +167,29 @@ export function makeReportDescription(d: ReportData, locale: Locale): string {
       : "授课语言、课程特点、学费、小一入学与升中通路";
   const scope = `${reportScope(d)}深度择校报告`;
   const description = isKindergarten
-    ? `${scope}：解读${focus}，比较孩子适配、家庭投入与选校关注点。收费及收生安排按正文所列年度核对。`
+    ? `${scope}：解读${focus}，比较孩子适配、家庭投入与选校关注点。`
     : isSecondary
-      ? `${scope}：解读${focus}，比较课程路线、家庭投入与选校关注点。收费及申请条件按正文所列年度核对。`
-      : `${scope}：解读${focus}，比较孩子适配、家庭投入与升学取舍。收费及收生安排按正文所列年度核对。`;
+      ? `${scope}：解读${focus}，比较课程路线、家庭投入与选校关注点。`
+      : `${scope}：解读${focus}，比较孩子适配、家庭投入与升学取舍。`;
   return L(description, locale).trim();
 }
 
 /** 标题突出学校名和家长常查主题，避免标题堆叠长标签或暗示未核实的评级。 */
 export function reportTitle(d: ReportData, locale: Locale): string {
+  if (d.searchTitle) return L(`${d.searchTitle}｜港學薈`, locale);
   if (d.slug === "hkbaptist") return L("香港浸信會聯會小學｜62校網、小一收生與升中｜港學薈", locale);
-  if (d.slug === "victoria") return L("維多利亞幼稚園｜八校區、課程及升小去向｜港學薈", locale);
-  if (d.slug === "canaan") return L("迦南幼稚園深度报告｜分校比較、升小去向與入學｜港學薈", locale);
-  if (d.slug === "spk") return L("聖保祿幼稚園（SPK）｜K1 報名、放榜通知及女生能否直升小學｜港學薈", locale);
-  if (d.slug === "spcs") return L("聖保祿學校（小學部）深度报告｜2026/27學費、小一入學與升中｜港學薈", locale);
-  if (d.slug === "mcs") return L("瑪利諾修院學校（小學部）｜41校網小一派位、直屬升中條件｜港學薈", locale);
   if (d.slug === "plkcastar") return L("HKCA PLK 保良局建造商會學校｜課程、收生與升學｜港學薈", locale);
-  if (d.slug === "rcps") return L("高主教書院小學部 RCPS｜收生、升中去向與學費｜港學薈", locale);
-  if (d.slug === "dgjs") return L("拔萃女小學 DGJS｜小一申請、面見放榜及升讀拔萃女書院｜港學薈", locale);
-  if (d.slug === "hkups") return L("港大同學會小學深度报告｜學費、小一收生與升中｜港學薈", locale);
   if (d.slug === "spccps") return L("聖保羅男女中學附屬小學深度報告｜小一收生、課程與升中｜港學薈", locale);
-  if (d.slug === "tlps") return L("香港真光中學附屬小學暨幼稚園深度報告｜小一入學與升中｜港學薈", locale);
   if (d.slug === "dbs") return L("拔萃男書院附屬小學：小一收生、升中與 Banding｜港學薈", locale);
   if (d.slug === "gt") return L("優才書院深度报告｜資優教育、收生與 DSE／IB｜港學薈", locale);
   if (d.slug === "sscps") return L("聖士提反書院附屬小學深度報告｜小六一年寄宿、小一入學與升中｜港學薈", locale);
-  if (d.slug === "ssgps") return L("聖士提反女子中學附屬小學深度報告｜11校網、普教中與升中｜港學薈", locale);
   if (d.slug === "veo-op") return L("維多利亞（海之戀）國際幼稚園｜2026/27學費、IB課程與升小｜港學薈", locale);
   if (d.slug === "canaan-klt") return L("迦南幼稚園（九龍塘）深度報告｜課程、班制與升小｜港學薈", locale);
   if (d.slug === "lh-sf") return L("學之園凱帆薈幼稚園深度報告｜2026/27學費、英粵與英普｜港學薈", locale);
   if (d.slug === "fssas") return L("福建中學附屬學校深度報告｜2027/28小一收生與升中｜港學薈", locale);
-  if (d.slug === "lsps") return L("喇沙小學深度報告｜41校網、男校與小一入學｜港學薈", locale);
-  if (d.slug === "tt") return L("崇真小學暨幼稚園（幼稚園部）深度報告｜課程與學費比較｜港學薈", locale);
   if (d.slug === "evangel") return L("播道書院深度報告｜小一收生、英語教學與一條龍升中｜港學薈", locale);
   if (d.slug === "pkcps") return L("培僑書院深度報告｜2026/27學費、英普教學與升中｜港學薈", locale);
   if (d.slug === "pkps") return L("培僑小學深度報告｜16校網、教學特色與升中規劃｜港學薈", locale);
-  if (d.slug === "ywps") return L("英華小學深度報告｜男校、普教中與英華書院銜接｜港學薈", locale);
   if (d.slug === "plklht") return L("保良局陸慶濤小學深度報告｜學費、一條龍升中與遷校｜港學薈", locale);
   if (d.slug === "plk-lam-man-chan") return L("保良局林文燦英文小學｜小一入學、插班及升中去向｜港學薈", locale);
   if (d.slug === "wyps") return L("番禺會所華仁小學深度報告｜14校網、香港華仁書院與升中｜港學薈", locale);
@@ -241,12 +197,10 @@ export function reportTitle(d: ReportData, locale: Locale): string {
   if (d.slug === "cps") return L("啟思小學深度報告｜IB PYP、學費核對與升中選擇｜港學薈", locale);
   if (d.slug === "plkflpy") return L("馮李佩瑤小學深度報告｜71校網、聯繫中學與升中｜港學薈", locale);
   if (d.slug === "tutor") return L("多多幼稚園深度報告｜四校區、英普課程與升小｜港學薈", locale);
-  if (d.slug === "stcat") return L("國際英文幼稚園深度報告｜英粵英普班、學費與升小｜港學薈", locale);
   if (d.slug === "sjps") return L("聖若瑟小學深度報告｜12校網、英文教學與升中｜港學薈", locale);
   if (d.slug === "krs") return L("九龍禮賢學校幼稚園部深度報告｜學費、雙語班與升小｜港學薈", locale);
   if (d.slug === "tpom") return L("大埔舊墟公立學校（安祥路）深度報告｜84校網、普教中與升中｜港學薈", locale);
   if (d.slug === "tsl") return L("保良局陳守仁小學深度報告｜學費、語言課程與升中｜港學薈", locale);
-  if (d.slug === "cckg") return L("基督堂幼稚園 CCKG深度报告｜K2申请、英语教学与升小｜港学荟", locale);
   const isKg = isKindergartenReport(d);
   const isSecondary = SECONDARY_REPORT_SLUGS.has(d.slug) || d.slug.endsWith("-secondary");
   const focus = isKg

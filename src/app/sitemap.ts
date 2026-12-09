@@ -8,6 +8,7 @@ import { LOCALES, localeHref, languageAlternates } from "@/lib/i18n";
 import { BLOG_CLUSTERS } from "@/lib/blog-clusters";
 import { DIRECTORY_SCHOOLS, SCHOOL_STAGES } from "@/lib/school-directory-pilot";
 import { directoryStaticPages } from "@/lib/school-directory-pages";
+import { directoryAlternates, directoryIndexable } from "@/lib/directory-search-policy";
 import { directoryPagePath } from "@/lib/school-directory-pagination";
 import { loadReport, reportRevisionDate } from "@/lib/reports";
 
@@ -31,19 +32,18 @@ function reportSitemap(): MetadataRoute.Sitemap {
     });
 }
 
-/**
- * 每条路径同时输出繁體(根)与简体(/cn)两个 URL,并互相声明 hreflang。
- * 简体版本不是机器镜像:两个 URL 都进 sitemap,Google 才知道两条都能被抓取。
- */
 function withLocales(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = [];
+  const profiles = new Set(DIRECTORY_SCHOOLS.map(school => `/schools/${school.stage}/${school.slug}`));
   for (const e of entries) {
     const path = e.url.replace(SITE_URL, "") || "/";
     // sitemap 里的 hreflang 必须是绝对 URL,相对路径会被 Google 忽略
-    const rel = languageAlternates(path);
+    const key = profiles.has(path) ? path.slice("/schools/".length) : undefined;
+    const rel = key ? directoryAlternates(key) : languageAlternates(path);
     const languages: Record<string, string> = {};
     for (const [lang, href] of Object.entries(rel)) languages[lang] = `${SITE_URL}${href}`;
     for (const locale of LOCALES) {
+      if (key && !directoryIndexable(key, locale)) continue;
       out.push({
         ...e,
         url: `${SITE_URL}${localeHref(path, locale)}`,
@@ -88,6 +88,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/tools`,
       changeFrequency: "monthly",
       priority: 0.6,
+    },
+    {
+      url: `${SITE_URL}/tools/kg-subsidy-calculator`,
+      changeFrequency: "yearly",
+      priority: 0.7,
     },
     {
       url: `${SITE_URL}/tools/p1-self-check`,

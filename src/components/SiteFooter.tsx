@@ -1,24 +1,18 @@
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import blogMeta from "@/content/blog-meta.json";
 
-const ABOUT_LINKS: { label: string; href: string }[] = [
-  { label: "全部报告", href: "/reports" },
-  { label: "择校工具", href: "/tools" },
-  { label: "面试题库", href: "/questions" },
-  { label: "热文", href: "/blog" },
-  { label: "资料来源与评估方法", href: "/about/data-methodology" },
-  { label: "40 校网选校参考", href: "/blog/net40-ranking" },
+const ADMISSION_LINKS = [
+  { label: "小一校网逐网分析", href: "/blog/topics/school-net-primary" },
+  { label: "2027/28 小一派位指南", href: "/blog/hk-p1-admission-guide-2027" },
+  { label: "2027/28 中一自行分配指南", href: "/blog/secondary-discretionary-guide" },
+  { label: "幼稚园面试攻略", href: "/blog/topics/kindergarten-interviews" },
 ];
 
-const FOLLOW_LINKS: { label: string; href: string }[] = [
-  { label: "圣保禄学校（小学部）", href: "/reports/spcs" },
-  { label: "拔萃男书院附属小学", href: "/reports/dbs" },
-  { label: "玛利诺修院学校（小学部）", href: "/reports/mcs" },
-  { label: "喇沙小学", href: "/reports/lsps" },
-  { label: "40 校网", href: "/blog/net40-ranking" },
-  { label: "计分制", href: "/blog/p1-scoring-guide" },
-  { label: "叩门信", href: "/blog/knocking-letter-guide" },
-  { label: "高才通", href: "/blog/talent-scheme-school-guide" },
+const PLANNING_LINKS = [
+  { label: "2026/27 香港学校学费总览", href: "/blog/topics/school-fees-2026-27" },
+  { label: "小一志愿结构模拟器", href: "/tools/p1-simulator" },
+  { label: "全港36个小一校网查询", href: "/tools/p1-school-net" },
+  { label: "学校深度报告索引", href: "/reports" },
 ];
 
 export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
@@ -110,9 +104,9 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
           {/* 双列贴纸链接 */}
           <div className="flex w-full gap-8 md:w-1/3">
             <div className="w-1/2">
-              <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("内容", locale)}</h4>
+              <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("入学指南", locale)}</h4>
               <ul className="m-0 mt-2 list-none p-0">
-                {ABOUT_LINKS.map((l) => (
+                {ADMISSION_LINKS.map((l) => (
                   <li key={l.href} className="mb-1.5">
                     <a
                       href={localeHref(l.href, locale)}
@@ -125,9 +119,9 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
               </ul>
             </div>
             <div className="w-1/2">
-              <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("延伸阅读", locale)}</h4>
+              <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("选校与预算", locale)}</h4>
               <ul className="m-0 mt-2 list-none p-0">
-                {FOLLOW_LINKS.map((l) => (
+                {PLANNING_LINKS.map((l) => (
                   <li key={l.href} className="mb-1.5">
                     <a
                       href={localeHref(l.href, locale)}
@@ -148,7 +142,8 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
             {L("港学荟", locale)}
           </span>
           <p className="text-center text-sm text-[var(--p-secondary)]">
-            {L("评级与数据为参考（非官方）· 数据来源：香港教育局 CHSC", locale)}
+            {L("评级与数据为参考（非官方）· 数据来源：香港教育局 CHSC", locale)}{" · "}
+            <a className="underline" href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评估方法", locale)}</a>
           </p>
         </div>
       </div>

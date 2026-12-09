@@ -1,5 +1,6 @@
 "use client";
 
+import { secondaryInterviewGuides } from "@/lib/secondary-interview-guides";
 import SchoolDecisionSummary from "@/components/schools/SchoolDecisionSummary";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -104,6 +105,7 @@ export default function ReportViewer({
     { id: fee?.id ?? (cover?.hasFee ? "report-key-facts" : undefined), label: "费用" },
     { id: progression?.id, label: shortlistKind === "primary" ? "升中去向" : shortlistKind === "kindergarten" ? "升小去向" : "升学出口" },
   ].filter((item, i, all) => item.id && all.findIndex((other) => other.id === item.id) === i);
+  const interviewGuide = secondaryInterviewGuides[slug];
   const actions = (
     <div className="report-cover-actions report-screen-only">
       <ShortlistButton name={schoolName} kind={shortlistKind} href={`/reports/${slug}`} locale={locale} />
@@ -159,6 +161,10 @@ export default function ReportViewer({
           locale={locale}
         />
       </div>
+      {shortlistKind === "primary" && <nav aria-label={z("小一派位工具")} className="mb-5 flex flex-wrap gap-x-5">
+        <a className="inline-flex min-h-11 items-center underline" href={localeHref("/tools/p1-school-net", locale)}>{z("查官津小一校网名单")}</a>
+        <a className="inline-flex min-h-11 items-center underline" href={localeHref("/tools/p1-simulator", locale)}>{z("试排甲、乙部志愿")}</a>
+      </nav>}
       <ReportVerificationPanel body={localizedBody} kind={shortlistKind} locale={locale} />
       <ReportActionTimeline body={localizedBody} locale={locale} />
       <ReportParentQuestions schoolName={schoolName} locale={locale} />
@@ -189,6 +195,9 @@ export default function ReportViewer({
         </>
       )}
         <div className={`report-page__content mx-auto max-w-[960px] px-4 pb-24${editorialReport ? " report-editorial__content" : ""}`}>
+        {interviewGuide && <a className="my-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={localeHref(`/blog/${interviewGuide}`, locale)}>
+          {z(schoolName + " 2027/28中一收生準則與面試安排")} →
+        </a>}
         {editorialDates && <p className="my-5 text-sm leading-7 text-[var(--p-secondary)]" data-report-editorial-dates="">
           {z("首次發布")}：{editorialDates.publishedAt ? <time dateTime={editorialDates.publishedAt}>{editorialDates.publishedAt}</time> : z("未確認")}
           {editorialDates.updatedAt && <> · {z("內容修訂")}：<time dateTime={editorialDates.updatedAt}>{editorialDates.updatedAt}</time></>}

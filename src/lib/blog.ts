@@ -35,6 +35,7 @@ export type BlogPost = {
   title: string;
   body: string;
   premium: boolean;
+  schoolReport?: { slug: string; label: string };
   faq?: { question: string; answer: string }[];
 };
 

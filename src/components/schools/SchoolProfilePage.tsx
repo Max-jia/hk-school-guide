@@ -10,6 +10,8 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Localize from "@/components/Localize";
 import { createPageMetadata } from "@/lib/page-metadata";
+import { directorySearchCopy, profileGuides, profileReading, profileReports } from "@/lib/directory-search";
+import { directoryAlternates, directoryIndexable } from "@/lib/directory-search-policy";
 import { registeredPhone, schoolProfileSummary } from "@/lib/school-profile-summary";
 import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 
@@ -31,18 +33,10 @@ function labelFor(key: string, locale: Locale, stage: SchoolStage) {
 export function schoolProfileMetadata(stage: string, slug: string, locale: Locale): Metadata {
   const school = getPilotSchool(stage, slug);
   if (!school) return { title: L("找不到學校資料", locale), robots: { index: false, follow: false } };
-  const net = school.stage === "primary" && (school.registryLocations || 1) === 1
-    ? school.schoolNet?.match(/^(\d{1,2})(?:\s*校[網网])?$/)?.[1]
-    : undefined;
-  // Use only complete, known directory categories; never infer a funding type.
-  const type = /^(?:官立小學|資助小學|資助全日制小學|直接資助計劃小學|私立小學|英基學校協會（小學）|國際學校（小學）|官立中學|資助中學|按位津貼中學|直接資助計劃中學|直資中學|直資全日制中學|私立中學|私立中學（日校 \/ 夜校）|英基學校協會（中學）|國際學校（中學）|資助特殊學校)$/.test(school.schoolType || "") ? school.schoolType : undefined;
-  const focus = net ? `${net}校網・小學資料` : type ? `${type}資料` : `${SCHOOL_STAGES[school.stage].label}資料`;
-  const title = school.stage === "kindergarten"
-    ? `${school.name}｜${school.district}・${SCHOOL_STAGES[school.stage].label}資料`
-    : `${school.name}｜${school.district}・${focus}`;
-  const description = schoolProfileSummary(school);
-  const path = `/schools/${stage}/${slug}`;
-  return createPageMetadata({ title: school.profileTitle || title, description, path, locale });
+  const key = `${stage}/${slug}`;
+  const path = `/schools/${key}`;
+  const metadata = createPageMetadata({ ...directorySearchCopy(school), path, locale, indexable: directoryIndexable(key, locale) });
+  return { ...metadata, alternates: { canonical: localeHref(path, locale), languages: directoryAlternates(key) } };
 }
 
 export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stage: SchoolStage; slug: string; locale?: Locale }) {
@@ -53,7 +47,10 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
   const decision = schoolDecisionForProfile(path);
   const registryPhone = stage === "kindergarten" ? undefined : registeredPhone(school);
   const phone = school.telephone || (registryPhone ? `${registryPhone.value}（登記資料截至 ${registryPhone.date}）` : undefined);
-  const reportSlugs = school.relatedReportSlugs?.length ? [...new Set(school.relatedReportSlugs)] : school.reportSlug ? [school.reportSlug] : [];
+  const reportSlugs = profileReports(school);
+  const peerReports = reportSlugs.length ? [] : profileReading(school);
+  const guides = stage === "kindergarten" && reportSlugs.length ? [] : profileGuides(school);
+  const search = directorySearchCopy(school);
   const detailLabel = stage !== "kindergarten" ? "教學與學校特色" : "課程與學校特色";
   const sectionPriority = (section: NonNullable<typeof school.detailSections>[number]) => {
     if (section.featured || (stage !== "kindergarten" && /理念|課程特色|教學特色|辦學方向|學習特色/.test(section.title))) return 0;
@@ -92,7 +89,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
   };
   const profileSchema = jsonLdGraph(locale, [
     schoolEntity,
-    { ...webPageJsonLd({ path, title: school.profileTitle || school.name, description: summary, locale, mainEntity: { "@id": schoolEntityId } }), citation: [...new Set(school.sources.map((source) => source.url))] },
+    { ...webPageJsonLd({ path, title: search.title, description: search.description, locale, mainEntity: { "@id": schoolEntityId } }), citation: [...new Set(school.sources.map((source) => source.url))] },
     breadcrumbJsonLd(path, [{ name: "首頁", path: "/" }, { name: SCHOOL_STAGES[stage].label, path: `/schools/${stage}` }, { name: "學校名錄", path: `/schools/${stage}/directory` }, { name: school.name, path }], locale),
   ]);
 
@@ -114,13 +111,17 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
               <span className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(school.district, locale)}</span>
               {(school.schoolCategories || [school.schoolType]).map((category) => <span key={category} className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(category, locale)}</span>)}
             </div>
-            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}{school.shortName && `（${school.shortName}）`}</h1>
+            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}{!reportSlugs.length && school.shortName && `（${school.shortName}）`}</h1>
+            {reportSlugs.length > 0 && <aside className="mt-3 rounded-xl bg-[#155a4f] px-4 py-2 text-white" aria-label={L("相關深度報告", locale)}>
+              <p className="my-1 text-sm">{L(stage === "kindergarten" ? "想看學費、面見安排和升小去向？" : stage === "primary" ? "想看小一收生、學費和升中去向？" : "想看中一收生、高中課程和畢業去向？", locale)}</p>
+              {reportSlugs.map(id => <a key={id} href={localeHref(`/reports/${id}`, locale)} className="flex min-h-11 items-center font-bold text-white underline underline-offset-4">{L(`閱讀《${reportIndex[id].name}》深度報告`, locale)} →</a>)}
+            </aside>}
             {school.nameEn && <p className="mt-2 text-sm text-[var(--p-secondary)]">{school.nameEn}</p>}
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(decision?.campus || summary, locale)}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <ShortlistButton name={school.name} kind={stage} href={path} locale={locale} />
               {school.website && <a href={school.website} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold text-[var(--p-fg)] underline underline-offset-4">{L("學校官方網站", locale)} <span aria-hidden="true" className="ml-2">↗</span></a>}
-              {reportSlugs.map((reportSlug) => <a key={reportSlug} href={localeHref(`/reports/${reportSlug}`, locale)} className="order-first inline-flex min-h-11 items-center rounded-lg border border-[#155a4f] bg-[#155a4f] px-4 py-2 text-sm font-bold text-white no-underline hover:bg-[#20493f]">{L(reportSlugs.length > 1 ? `${reportIndex[reportSlug]?.name || reportSlug}深度報告` : "閱讀深度報告", locale)} →</a>)}
+
             </div>
             {decision && <SchoolDecisionSummary slug={decision.report} locale={locale} />}
           </header>
@@ -207,6 +208,13 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
             <p className="mt-4 text-xs text-[var(--p-secondary)]">{L("資料整理日期", locale)}：{school.reviewedAt || "2026-10-23"}。{L("招生、學費及課程內容可能更新，請點開來源核對當屆版本。", locale)}</p>
           </section>
 
+          {guides.length > 0 && <section className="mt-8" aria-labelledby="profile-reading">
+            <h2 id="profile-reading" className="font-serif text-xl font-bold">{L("同區選校與升學指南", locale)}</h2>
+            <ul className="mt-2 list-none p-0">
+              {guides.map(guide => <li key={guide.href}><a className="inline-flex min-h-11 items-center underline" href={localeHref(guide.href, locale)}>{L(guide.title, locale)}</a></li>)}
+              {peerReports.map(r => <li key={r.slug}><a className="inline-flex min-h-11 items-center underline" href={localeHref(`/reports/${r.slug}`, locale)}>{L(r.name + "深度報告", locale)}</a></li>)}
+            </ul>
+          </section>}
           <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-5 dark:border-white/10">
             <a href={localeHref(`/schools/${stage}/directory`, locale)} className="min-h-11 inline-flex items-center text-sm font-bold text-[var(--p-fg)] no-underline hover:underline">← {L("返回學校名錄", locale)}</a>
             {!reportSlugs.length && <span className="text-sm text-[var(--p-secondary)]">{L("目前尚無本站深度報告；可先用官方資料與校方聯絡頁核對。", locale)}</span>}

@@ -12094,6 +12094,14 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
   ],
   "queens-college-secondary": [
     {
+      label: "皇仁書院：2027年9月中一入學文件及表格",
+      url: "https://www.qc.edu.hk/en/site/view?name=S1+Admission+2027",
+      scope: "校方中英文申請辦法及表格。核對54個自行學位、兩階段評分、文件、面試通知及註冊日期。",
+      sourceType: "school-official",
+      academicYear: "2027/28",
+      checkedOn: "2026-12-09",
+    },
+    {
       label: "中學概覽 2025/26：英皇書院",
       url: "https://www.chsc.hk/ssp2025/sch_detail.php?lang_id=3&sch_id=419",
       scope: "第七章同派位制度男校比較；核對英皇為中西區官立男校及 2025/26 課程資料。",
@@ -12127,7 +12135,7 @@ const REPORT_SOURCES: Record<string, ReportSourceReference[]> = {
     {
       label: "教育局：2025/2027 年度中學學位分配辦法",
       url: "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/",
-      scope: "核對 2027 年參加 SSPA 學校的共同 DP 申請期 1 月 4 至 18 日、成功 DP 通知日 3 月 31 日、派位結果日 7 月 6 日及註冊日 7 月 8 至 9 日。皇仁校本招生頁於 2026-10-18 仍顯示 2026 入學輪次；2027/28 學額及評核另待公布。",
+      scope: "核對 2027 年參加 SSPA 學校的共同 DP 申請期 1 月 4 至 18 日、成功 DP 通知日 3 月 31 日、派位結果日 7 月 6 日及註冊日 7 月 8 至 9 日。皇仁校本學額及評核另見當屆招生專頁。",
       sourceType: "government",
       academicYear: "2025/2027 SSPA；2027/28 入學",
       checkedOn: "2026-10-18",

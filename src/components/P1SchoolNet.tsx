@@ -1,9 +1,9 @@
 "use client";
 
 import Localize from "@/components/Localize";
-import { L, type Locale } from "@/lib/i18n";
+import { L, localeHref, type Locale } from "@/lib/i18n";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import DataVersionBadge from "@/components/DataVersionBadge";
@@ -48,11 +48,17 @@ function reportOf(name: string): string | undefined {
   return PS_CODE[name];
 }
 
-export default function P1SchoolNet({ locale = "tc" }: { locale?: Locale }) {
-  const [net, setNet] = useState(P1.nets[0].net);
+function onNetChange(notify: () => void) {
+  window.addEventListener("hashchange", notify);
+  return () => window.removeEventListener("hashchange", notify);
+}
+
+export default function P1SchoolNet({ locale = "tc", articles }: { locale?: Locale; articles: Record<string, string> }) {
+  const requestedNet = useSyncExternalStore(onNetChange, () => window.location.hash.match(/^#net-(\d{2})$/)?.[1] || "", () => "");
   const [q, setQ] = useState("");
 
-  const current = P1.nets.find((n) => n.net === net) || P1.nets[0];
+  const current = P1.nets.find((n) => n.net === requestedNet) || P1.nets[0];
+  const net = current.net;
   const list = useMemo(() => {
     if (!q.trim()) return current.schools;
     const chars = q.trim().toLowerCase().split("");
@@ -87,7 +93,8 @@ export default function P1SchoolNet({ locale = "tc" }: { locale?: Locale }) {
           {P1.nets.map((n) => (
             <button
               key={n.net}
-              onClick={() => setNet(n.net)}
+              onClick={() => { window.location.hash = `net-${n.net}`; }}
+              aria-pressed={net === n.net}
               className={`rounded-full border px-3 py-1.5 font-mono text-sm transition-colors ${
                 net === n.net
                   ? "border-[var(--p-fg)] bg-[var(--p-fg)] text-[var(--p-bg)]"
@@ -118,6 +125,9 @@ export default function P1SchoolNet({ locale = "tc" }: { locale?: Locale }) {
           </div>
           <p className="mt-2 text-sm leading-relaxed text-[var(--p-secondary)]">{current.area}</p>
 
+          {articles[net] && <a className="inline-flex min-h-11 items-center underline" href={localeHref(`/blog/${articles[net]}`, locale)}>
+            {L(`查看${net}校网往届乙部志愿结果与选校例子`, locale)}
+          </a>}
           <ul className="m-0 mt-4 list-none p-0">
             {list.map((s, i) => {
               const code = reportOf(s.name);
@@ -137,7 +147,7 @@ export default function P1SchoolNet({ locale = "tc" }: { locale?: Locale }) {
                       )}
                       {code && (
                         <a
-                          href={`/reports/${code}`}
+                          href={localeHref(`/reports/${code}`, locale)}
                           className="rounded-full border border-[var(--p-hl-border)] px-2 py-0.5 font-mono text-xs text-[var(--p-hl-border)] no-underline hover:bg-[var(--p-hl-border)] hover:text-[var(--p-bg)]"
                         >
                           深度报告 →
@@ -207,7 +217,7 @@ export default function P1SchoolNet({ locale = "tc" }: { locale?: Locale }) {
           </p>
           <p className="mt-2">
             交表前想先算计分、过一遍清单？→{" "}
-            <a className="underline" href="/tools/p1-self-check">小一派位交表自查工具</a>
+            <a className="underline" href={localeHref("/tools/p1-self-check", locale)}>小一派位交表自查工具</a>
           </p>
         </div>
       </div>

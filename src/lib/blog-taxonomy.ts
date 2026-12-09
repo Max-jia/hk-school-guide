@@ -1,3 +1,5 @@
+import { schoolComparisonStages } from "./school-comparison-series";
+import { secondaryInterviewGuides } from "@/lib/secondary-interview-guides";
 import { coreGuideForArticle } from "./core-guides";
 
 export type BlogStage = "kg" | "primary" | "secondary" | "both" | "new-arrivals";
@@ -6,6 +8,8 @@ export type BlogTopic = "admissions" | "fees" | "schools" | "comparison" | "prac
 // Editorial classification is explicit so a school name or a translated title
 // cannot silently put an article in the wrong parent-facing filter.
 const STAGES: Record<string, BlogStage> = {
+  ...schoolComparisonStages,
+  ...Object.fromEntries(Object.values(secondaryInterviewGuides).map(slug => [slug, "secondary" as const])),
   "k1-late-application-2027-28": "kg",
   "p1-missed-application-deadline-2027": "primary",
   "pn-to-k1-same-campus-2027-28": "kg",
@@ -36,7 +40,6 @@ const STAGES: Record<string, BlogStage> = {
   "primary-net-91-analysis": "primary",
   "primary-net-89-analysis": "primary",
   "primary-net-41-analysis": "primary",
-  "primary-net-40-analysis": "primary",
   "primary-net-35-analysis": "primary",
   "primary-net-34-analysis": "primary",
   "primary-net-32-analysis": "primary",
@@ -144,6 +147,7 @@ const STAGES: Record<string, BlogStage> = {
   "kg-english-guide": "kg",
   "eduhk-jcps-guide": "primary",
   "good-hope-primary-guide": "primary",
+  "hong-kong-kindergarten-fees-2026-27": "kg",
   "kg-subsidy-guide": "kg",
   "rainstorm-class-guide": "both",
   "st-margaret-kg": "kg",
@@ -155,6 +159,8 @@ const STAGES: Record<string, BlogStage> = {
   "zenith-kg": "kg",
   "cheungchau-kg": "kg",
   "hyps-primary": "primary",
+  "hong-kong-international-school-fees-2026-27": "both",
+  "hong-kong-primary-school-fees-2026-27": "primary",
   "dgs-primary": "primary",
   "lht-primary": "primary",
   "delia-primary": "primary",
@@ -174,6 +180,8 @@ const STAGES: Record<string, BlogStage> = {
 };
 
 const TOPICS: Partial<Record<string, BlogTopic>> = {
+  ...Object.fromEntries(Object.keys(schoolComparisonStages).map(slug => [slug, "comparison" as const])),
+  ...Object.fromEntries(Object.values(secondaryInterviewGuides).map(slug => [slug, "admissions" as const])),
   "k1-late-application-2027-28": "admissions",
   "p1-missed-application-deadline-2027": "admissions",
   "pn-to-k1-same-campus-2027-28": "admissions",
@@ -204,7 +212,6 @@ const TOPICS: Partial<Record<string, BlogTopic>> = {
   "primary-net-91-analysis": "comparison",
   "primary-net-89-analysis": "comparison",
   "primary-net-41-analysis": "comparison",
-  "primary-net-40-analysis": "comparison",
   "primary-net-35-analysis": "comparison",
   "primary-net-34-analysis": "comparison",
   "primary-net-32-analysis": "comparison",
@@ -293,6 +300,9 @@ const TOPICS: Partial<Record<string, BlogTopic>> = {
   "kg-interview-day-checklist": "admissions",
   "kg-interview-child-silent": "admissions",
   "spcps-primary": "admissions",
+  "hong-kong-international-school-fees-2026-27": "fees",
+  "hong-kong-primary-school-fees-2026-27": "fees",
+  "hong-kong-kindergarten-fees-2026-27": "fees",
   "kg-subsidy-guide": "fees",
   "good-hope-primary-guide": "fees",
   "lh-kg": "fees",

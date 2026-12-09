@@ -37,6 +37,14 @@ export default function BlogClusterPage({ cluster, locale }: { cluster: BlogClus
           </p>
         </header>
 
+        {cluster.slug === "school-fees-2026-27" && <section className="mt-8" aria-labelledby="fee-examples">
+          <h2 id="fee-examples" className="font-serif text-2xl font-bold">{L("三所学校的全年学费怎样算", locale)}</h2>
+          <ul className="space-y-3 pl-5">
+            <li>{L("幼稚园看校舍和班别。学之园凯帆荟半日粤英班每期7,500港元，收12期，全年90,000港元。同校半日普英班全年93,600港元。", locale)} <a className="underline" href="https://applications.edb.gov.hk/schoolsearch/schoolfee/561207.pdf">{L("教育局收费证明书", locale)}</a></li>
+            <li>{L("小学看缴费期数。拔萃女小学全年94,000港元，分10期。做六年预算时，把以后每年的加费和交通开支另列。", locale)} <a className="underline" href="https://www.dgjs.edu.hk/?page_id=39">{L("拔萃女小学收费及减免", locale)}</a></li>
+            <li>{L("中学要分课程。保良局颜宝铃书院初中及DSE路线全年35,900港元，IBDP两个学年各98,400港元。按这一学年的收费比较，两条路线每年相差62,500港元。", locale)} <a className="underline" href="https://www.npl.edu.hk/en/site/view?name=Scheme">{L("颜宝铃书院收费表", locale)}</a></li>
+          </ul>
+        </section>}
         {isSeries && (
           <section className="mt-8" aria-labelledby="series-directory-heading">
             <h2 id="series-directory-heading" className="font-serif text-2xl font-bold">{L("按目录阅读", locale)}</h2>

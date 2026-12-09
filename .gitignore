@@ -57,6 +57,9 @@ GEMINI.md
 video-sample/
 Performance-on-Search-*/
 *.csv
+!/public/school-fees-data/hong-kong-primary-school-fees-2026-27-??.csv
+!/public/school-fees-data/hong-kong-international-school-fees-2026-27-??.csv
+!/public/school-fees-data/kg-2026-27-??-??.csv
 *.log
 .DS_Store
 Thumbs.db

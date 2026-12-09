@@ -42,6 +42,21 @@ export function registeredPhone(school: PilotSchool): { value: string; date: str
   return undefined;
 }
 
+export function reviewedAnnualFee(school: PilotSchool): string | undefined {
+  if (school.stage !== "kindergarten" || (school.registryLocations || 1) > 1) return;
+  const reviewed = kindergartenReviewedFields(school.schoolNumber?.match(/^\d{6}/)?.[0] || "");
+  if (reviewed?.closed) return;
+  const fee = reviewed?.fee;
+  if (fee?.sourceUrl && fee.period && /\d{4}\/\d{2}/.test(fee.period)
+    && !/部分校址/.test(fee.period) && shortKnown(fee.text, 48)
+    && !/費表與[^。]*未能完整對應/.test(fee.detail)
+    && /[$＄]/.test(fee.text) && /／年|\/年|全年|每年/.test(fee.text)) {
+    const afterSubsidy = /扣[減除]政府資助後|扣資助後/.test(fee.detail);
+    const basis = afterSubsidy && !/扣.*資助後/.test(fee.period) ? "；扣資助後" : "";
+    return `${fee.period}${basis} ${fee.text}`;
+  }
+}
+
 /** One factual summary is used by the visible introduction, metadata and schema.
  * Full fields and source notes retain uncertainty; no annualisation or new facts.
  */
@@ -111,15 +126,8 @@ export function schoolProfileSummary(school: PilotSchool): string {
       // Keep the intake/edition distinction for a published language stream.
       if (text && language.period) add(`語言安排：${text}（${language.period}）`);
     }
-    const fee = reviewed?.fee;
-    if (fee?.sourceUrl && fee.period && /\d{4}\/\d{2}/.test(fee.period)
-      && !/部分校址/.test(fee.period) && shortKnown(fee.text, 48)
-      && !/費表與[^。]*未能完整對應/.test(fee.detail)
-      && /[$＄]/.test(fee.text) && /／年|\/年|全年|每年/.test(fee.text)) {
-      const afterSubsidy = /扣[減除]政府資助後|扣資助後/.test(fee.detail);
-      const basis = afterSubsidy && !/扣.*資助後/.test(fee.period) ? "；扣資助後" : "";
-      add(`全年學費：${fee.text}（${fee.period}${basis}；按年級及班別）`);
-    }
+    const fee = reviewedAnnualFee(school);
+    if (fee) add(`全年學費：${fee}；按年級及班別`);
   } else {
     const net = school.schoolNet?.match(/^(\d{1,2})(?:\s*校[網网])?$/)?.[1];
     if (school.stage === "primary" && net) add(`小一校網：${net}`);

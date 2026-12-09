@@ -1,3 +1,5 @@
+import { schoolComparisonStages } from "./school-comparison-series";
+import { secondaryInterviewGuides } from "@/lib/secondary-interview-guides";
 import blogMeta from "@/content/blog-meta.json";
 import type { BlogMetaEntry } from "@/lib/blog";
 
@@ -28,7 +30,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
       "primary-net-32-analysis",
       "primary-net-34-analysis",
       "primary-net-35-analysis",
-      "primary-net-40-analysis",
+      "net40-ranking",
       "primary-net-41-analysis",
       "primary-net-43-analysis",
       "primary-net-62-analysis",
@@ -65,7 +67,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
           "primary-net-32-analysis",
           "primary-net-34-analysis",
           "primary-net-35-analysis",
-          "primary-net-40-analysis",
+          "net40-ranking",
           "primary-net-41-analysis",
           "primary-net-43-analysis",
           "primary-net-62-analysis",
@@ -113,7 +115,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
       "primary-net-32-analysis",
       "primary-net-34-analysis",
       "primary-net-35-analysis",
-      "primary-net-40-analysis",
+      "net40-ranking",
       "primary-net-41-analysis",
       "primary-net-43-analysis",
       "primary-net-62-analysis",
@@ -394,7 +396,25 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     description: "区分幼稚园教育计划、学费减免、就学开支津贴与幼儿中心支援，再把校方收费、杂费与家庭现金流逐项核对。N班能否获得支援，要看服务及家庭资格。",
     intent: "需要估算幼稚园实际支出，或想了解资助资格与申请时间的家庭",
     coreSlug: "kg-subsidy-guide",
-    articleSlugs: ["kg-subsidy-guide", "kg-school-hours-care-guide", "n-class-guide", "lh-kg", "wellcome-kg", "funful-kg", "zenith-kg", "mulberry-kg"],
+    articleSlugs: ["kg-subsidy-guide", "hong-kong-kindergarten-fees-2026-27", "kg-school-hours-care-guide", "n-class-guide", "lh-kg", "wellcome-kg", "funful-kg", "zenith-kg", "mulberry-kg"],
+  },
+  {
+    slug: "popular-school-comparisons",
+    kind: "series",
+    title: "香港熱門學校比較：幼稚園、小學與高中課程",
+    description: "11篇幼稚園比較、8篇小學比較及1篇高中課程比較。按校舍、班別與學年對照學費，了解升學條款，再決定哪所適合孩子。",
+    intent: "手上有兩所候選學校，想比較學費、教學與升學去向的家庭",
+    coreSlug: "veo-vs-causeway-bay-victoria",
+    articleSlugs: Object.keys(schoolComparisonStages),
+  },
+  {
+    slug: "secondary-school-interviews-2027",
+    kind: "series",
+    title: "2027/28香港中一面試指南：20所中學逐校查",
+    description: "查每校交表日期、誰獲邀面試、面試語言及取錄準則。官津自行分配與直資校本申請按各校日程整理，每篇附校方原件。",
+    intent: "正在揀自行志願、報直資或已收到面試通知的家庭",
+    coreSlug: "queens-college-s1-interview-2027",
+    articleSlugs: Object.values(secondaryInterviewGuides),
   },
   {
     slug: "secondary-admission",
@@ -402,7 +422,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     description: "从2027/28升中总流程，进入自行两校、统一派位、直资offer与叩门插班。分别核对文件、时限及后备安排，校本日期和空缺以当届公告为准。",
     intent: "正在准备升中申请、比较offer，或需要叩门与转校安排的家庭",
     coreSlug: "secondary-admission-guide",
-    articleSlugs: ["secondary-admission-guide", "secondary-discretionary-guide", "hk-s1-discretionary-new-arrivals-2027", "secondary-central-allocation-guide", "secondary-dss-offer-guide", "secondary-transfer-guide", "secondary-new-arrival-guide", "through-train-guide"],
+    articleSlugs: ["secondary-admission-guide", "secondary-discretionary-guide", "queens-college-s1-interview-2027", "hk-s1-discretionary-new-arrivals-2027", "secondary-central-allocation-guide", "secondary-dss-offer-guide", "secondary-transfer-guide", "secondary-new-arrival-guide", "through-train-guide"],
   },
   {
     slug: "secondary-selection",
@@ -419,6 +439,14 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     intent: "想比较高中路线、审读学校成绩，或准备中三选科的家庭",
     coreSlug: "secondary-curriculum-pathways-guide",
     articleSlugs: ["secondary-curriculum-pathways-guide", "secondary-results-guide", "secondary-subject-choice-guide", "secondary-language-guide", "secondary-transfer-guide", "secondary-school-cost-guide"],
+  },
+  {
+    slug: "school-fees-2026-27",
+    title: "2026/27香港学校学费总览",
+    description: "按幼稚园、小学和中学查学费。用同一学年的学校收费表比较全年金额，再单列膳费、交通和可申请的减免。",
+    intent: "已列出心仪学校、准备比较一年实际开支的家庭",
+    coreSlug: "hong-kong-primary-school-fees-2026-27",
+    articleSlugs: ["hong-kong-primary-school-fees-2026-27", "hong-kong-international-school-fees-2026-27", "hong-kong-kindergarten-fees-2026-27", "kg-subsidy-guide", "dgs-primary", "secondary-school-cost-guide"],
   },
 ];
 
@@ -441,3 +469,12 @@ export function clusterArticles(cluster: BlogCluster): BlogMetaEntry[] {
 export function clusterCoreArticle(cluster: BlogCluster): BlogMetaEntry | undefined {
   return META.find((entry) => entry.slug === cluster.coreSlug);
 }
+
+/** Only the published primary guides appear here, including the retained 40-net URL. */
+export const primaryNetArticles: Record<string, string> = Object.fromEntries(
+  (getBlogCluster("school-net-primary")?.articleSlugs ?? []).map(slug => {
+    const number = slug === "net40-ranking" ? "40" : slug.match(/^primary-net-(\d+)-analysis$/)?.[1];
+    if (!number) throw new Error(`Unrecognised primary net article: ${slug}`);
+    return [number, slug];
+  })
+);

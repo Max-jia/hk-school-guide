@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import "../../globals.css";
 import { L, LOCALE_META, languageAlternates } from "@/lib/i18n";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
@@ -7,6 +6,7 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 // 简体版本根 layout(/cn 前缀)。
 // route group (sc) 不参与 URL,所以这一棵对应 /cn/**。
 export const metadata: Metadata = {
+  other: { "google-adsense-account": "ca-pub-7649257223930816" },
   metadataBase: new URL("https://hkschool.guide"),
   title: {
     default: L("香港幼稚园、小学、中学资料与择校指南｜港学荟", "sc"),
@@ -49,12 +49,6 @@ export default function ScRootLayout({
     <html lang={LOCALE_META.sc.htmlLang} className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         <GoogleAnalytics />
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7649257223930816"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
         {children}
       </body>
     </html>
