@@ -1,6 +1,30 @@
 [
   {
     "cat": "guide",
+    "slug": "p1-central-allocation-form-2027",
+    "date": "12月9日",
+    "tag": "小一統派",
+    "cover": "/covers/blog_p1-central-allocation-form-2027.svg",
+    "title": "2027 小一統一派位怎樣填甲乙部？41、12校網前三志願示範",
+    "tease": "1月18至24日電子選校，紙本只限23、24日。用九龍塘及灣仔的學校試排前三志願，分清乙部往績、單校機會及1月22日補申請期限。",
+    "verifiedAt": "2026-12-09",
+    "scTitle": "2027 香港小一统一派位怎么填？甲乙部规则和41、12校网志愿示例",
+    "scTease": "电子选校为1月18至24日，纸本为23、24日。用41网和12网的实际学校排前三志愿，读懂乙部获派数据，区分补申请和交选校表的期限。"
+  },
+  {
+    "cat": "guide",
+    "slug": "hong-kong-school-transfer-calendar-2027",
+    "date": "12月9日",
+    "tag": "插班申請",
+    "cover": "/covers/blog_hong-kong-school-transfer-calendar-2027.svg",
+    "title": "香港中小學插班時間表｜2026/27 學期中、2027 年 9 月入學與叩門信",
+    "tease": "長沙灣天主教小學分三輪收表，東華三院李嘉誠中學分兩期。按入學月份查六校公告，再分清小一叩門、在讀轉校與K1候補該怎樣聯絡。",
+    "verifiedAt": "2026-12-09",
+    "scTitle": "香港中小学插班时间表｜2026/27 学期中、2027 年 9 月入学与叩门信",
+    "scTease": "按入学月份查六所中小学的插班公告，包括长天小三轮报名、李嘉诚中学两期申请。另附小一叩门、在读转校和K1候补三类短信用法。"
+  },
+  {
+    "cat": "guide",
     "slug": "queens-vs-kings-college-s1",
     "date": "12月9日",
     "tag": "中學比較",

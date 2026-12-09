@@ -16,6 +16,7 @@ export default function ToolGuide({ slug, locale }: { slug: ToolSlug; locale: Lo
   return <div className="mx-auto max-w-3xl pb-8">
     <section className="space-y-3 px-4"><h2 className="font-serif text-2xl font-bold">{L(guide.title + "使用指南", locale)}</h2>
       {guide.paragraphs.map(text => <p key={text} className="leading-7">{L(text, locale)}</p>)}
+      {slug === "p1-simulator" && <p><a className="underline" href={localeHref("/blog/p1-central-allocation-form-2027", locale)}>{L("看41及12校網的甲乙部填表示範", locale)}</a></p>}
     </section>
     <ParentFaq items={guide.faq.map(([question, answer]) => ({ question, answer }))} path={path} locale={locale}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(graph) }}/>

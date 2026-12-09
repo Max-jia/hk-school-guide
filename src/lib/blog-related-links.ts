@@ -112,6 +112,11 @@ function entry(stage: BlogRelatedConfig["stage"], focus: string, guides: BlogRel
 // One reviewed selection per article; deliberately no same-stage first-N fallback.
 // New articles must be added here and pass scripts/validate-blog-related-links.mjs.
 export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
+  "p1-central-allocation-form-2027": entry("primary", "甲乙部填表", [G.p1, G.knock], [
+    guide("primary-net-41-analysis", "41網乙部往績", "九龍塘家庭怎樣排志願"),
+    guide("primary-net-12-analysis", "12網乙部往績", "灣仔家庭怎樣排志願"),
+  ], "兩個示範校網", [A.net, A.simulator]),
+  "hong-kong-school-transfer-calendar-2027": entry("all", "分年級查插班", [G.pTransfer, G.sTransfer], [G.knock, G.kWait], "叩門與候補", [A.all, A.shortlist]),
   "veo-vs-causeway-bay-victoria": entry("kindergarten", "兩校選擇", [G.vsSeries, G.kResults], [report("victoria"), report("veo-cwb")], "文中學校與指南"),
   "tsung-tsin-ack-vs-epk": entry("kindergarten", "兩校選擇", [G.vsSeries, G.kResults], [report("tt")], "文中學校與指南"),
   "good-health-vs-learning-habitat-tsing-yi": entry("kindergarten", "兩校選擇", [G.vsSeries, G.kResults], [guide("good-health-tsing-yi-south-kg-interview-guide", "康傑中英文幼稚園（青衣南）面试攻略：报名、面见时间和准备", "校網或招生詳情"), report("lh")], "文中學校與指南"),
