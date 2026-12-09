@@ -88,6 +88,33 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
       return detail;
     }) })) };
   }
+  if (school.stage === "primary" && school.schoolNumber === "511692") {
+    const schoolProfile = "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=117";
+    const shaTinProfile = "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=304";
+    const allocation = "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261120.html";
+    const schoolIntro = "https://www.lmc.edu.hk/sites/default/files/download/3f04_zhang_bei_ru_40zhou_nian_xiao_qing_-wo_ai_lu_ming_cai_.pdf";
+    school = {
+      ...school,
+      shortName: "CBLMC",
+      profileTitle: "浸信宣道會呂明才小學 CBLMC｜九龍灣46校網、地址及小一入學",
+      profileIntro: "CBLMC 是九龍灣彩霞道78號的浸信宣道會呂明才小學，屬46校網，男女兼收，小一參加教育局派位。若你找的是沙田第一城得榮街2號，那所是91網的浸信會呂明才小學。",
+      website: "https://www.lmc.edu.hk/",
+      sources: [...school.sources,
+        { label: "校方學校簡介", scope: "英文簡稱 CBLMC 及校址", url: schoolIntro },
+        { label: "沙田第一城學校《小學概覽》", scope: "核對相近校名、地址及校網", url: shaTinProfile },
+        { label: "教育局2027年度小一統一派位", scope: "已申請家庭的選校方式及日期", url: allocation },
+      ],
+      detailSections: [{
+        title: "小一選校時，先對校名和地址",
+        featured: true,
+        details: [
+          { label: "九龍灣 · 46網", value: "選校表上找「浸信宣道會呂明才小學」，地址是彩霞道78號。學校是資助全日男女校。", sourceUrl: schoolProfile },
+          { label: "沙田第一城 · 91網", value: "得榮街2號那所名為「浸信會呂明才小學」。兩校分屬不同校網，查交通和填志願時要對清全名。", sourceUrl: shaTinProfile },
+          { label: "2027年小一選校", period: "2027/28小一", value: "已申請而未獲自行分配學位，或只參加統一派位的家庭，可於2027年1月18至24日在教育局電子平台選校，或於1月23、24日到指定中心辦理。", sourceUrl: allocation },
+        ],
+      }, ...(school.detailSections || [])],
+    };
+  }
   if (school.stage === "primary" && school.schoolType === "資助特殊學校") {
     const referral = "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Annual%20Report.pdf";
     school = {

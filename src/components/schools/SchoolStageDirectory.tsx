@@ -17,6 +17,7 @@ export type SchoolStageDirectoryRow = {
   slug: string;
   name: string;
   nameEn: string;
+  shortName?: string;
   district: string;
   districts: string[];
   address: string;
@@ -48,7 +49,7 @@ const normalized = (value: string) => value.normalize("NFKC").toLocaleLowerCase(
 function matchesDirectorySchool(school: SchoolStageDirectoryRow, filters: SchoolStageDirectoryFilters): boolean {
   const schoolDistricts = school.districts.length ? school.districts : [school.district];
   const needle = normalized(L(filters.q, "sc"));
-  const searchFields = [school.name, school.nameEn, school.district, ...schoolDistricts, school.schoolNumber, school.address, ...(school.stage === "primary" ? [school.schoolNet] : [])];
+  const searchFields = [school.name, school.nameEn, school.shortName, school.district, ...schoolDistricts, school.schoolNumber, school.address, ...(school.stage === "primary" ? [school.schoolNet] : [])];
   const haystack = normalized(L(searchFields.filter(Boolean).join(" "), "sc"));
   return (!needle || haystack.includes(needle)) &&
     (!filters.districts.length || filters.districts.some((district) => schoolDistricts.includes(district))) &&

@@ -112,12 +112,6 @@ export function makeReportDescription(d: ReportData, locale: Locale): string {
   if (d.slug === "cckg") {
     return L("基督堂幼稚園 CCKG深度择校报告：只设K2、K3，不设K1。解读英语教学、K2申请准备、升小去向与家庭适配；学校历史结果不等于个别孩子的录取机会。", locale);
   }
-  if (d.slug === "spk") {
-    return L("聖保祿幼稚園（SPK）位於灣仔區銅鑼灣禮頓道140B號。查看2026/27學費HK$34,050、半日制、K1至K3及不設PN；報告亦說明升讀小學的公開資料與仍須向校方確認的條件。", locale);
-  }
-  if (d.slug === "mcs") {
-    return L("瑪利諾修院學校小學部（Maryknoll Convent School Primary Section，MCS）深度報告：整理小一收生、學費、教學語言及直屬中學安排，並說明直屬保留學額的適用條件；保留比例不等於實際升讀率。", locale);
-  }
   if (d.slug === "plkcastar") {
     return L("HKCA PLK（保良局建造商會學校）深度報告：核對 IB PYP 課程、英語教學、收生及升學路徑，說明學校沒有直屬中學，並整理適合家庭與需要考慮的課程銜接。", locale);
   }
@@ -217,12 +211,12 @@ export function reportTitle(d: ReportData, locale: Locale): string {
   if (d.slug === "hkbaptist") return L("香港浸信會聯會小學｜62校網、小一收生與升中｜港學薈", locale);
   if (d.slug === "victoria") return L("維多利亞幼稚園｜八校區、課程及升小去向｜港學薈", locale);
   if (d.slug === "canaan") return L("迦南幼稚園深度报告｜分校比較、升小去向與入學｜港學薈", locale);
-  if (d.slug === "spk") return L("SPK在哪一區？聖保祿幼稚園銅鑼灣校址、學費與升小｜港學薈", locale);
+  if (d.slug === "spk") return L("聖保祿幼稚園（SPK）｜K1 報名、放榜通知及女生能否直升小學｜港學薈", locale);
   if (d.slug === "spcs") return L("聖保祿學校（小學部）深度报告｜2026/27學費、小一入學與升中｜港學薈", locale);
-  if (d.slug === "mcs") return L("Maryknoll Convent School（MCS）｜瑪利諾修院學校小學部收生與升中｜港學薈", locale);
+  if (d.slug === "mcs") return L("瑪利諾修院學校（小學部）｜41校網小一派位、直屬升中條件｜港學薈", locale);
   if (d.slug === "plkcastar") return L("HKCA PLK 保良局建造商會學校｜課程、收生與升學｜港學薈", locale);
   if (d.slug === "rcps") return L("高主教書院小學部 RCPS｜收生、升中去向與學費｜港學薈", locale);
-  if (d.slug === "dgjs") return L("拔萃女小學 DGJS 深度报告｜学费、小一入学与升中｜港学荟", locale);
+  if (d.slug === "dgjs") return L("拔萃女小學 DGJS｜小一申請、面見放榜及升讀拔萃女書院｜港學薈", locale);
   if (d.slug === "hkups") return L("港大同學會小學深度报告｜學費、小一收生與升中｜港學薈", locale);
   if (d.slug === "spccps") return L("聖保羅男女中學附屬小學深度報告｜小一收生、課程與升中｜港學薈", locale);
   if (d.slug === "tlps") return L("香港真光中學附屬小學暨幼稚園深度報告｜小一入學與升中｜港學薈", locale);

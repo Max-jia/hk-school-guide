@@ -46,6 +46,7 @@ export function registeredPhone(school: PilotSchool): { value: string; date: str
  * Full fields and source notes retain uncertainty; no annualisation or new facts.
  */
 export function schoolProfileSummary(school: PilotSchool): string {
+  if (school.profileIntro) return school.profileIntro;
   const district = shortKnown(school.district, 70);
   const nature = shortKnown(school.schoolType, 40);
   const sentences = [`${school.name}${district ? `位於${district}` : ""}${nature ? `，屬${nature}` : ""}。`];

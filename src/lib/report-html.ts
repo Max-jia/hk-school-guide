@@ -606,7 +606,8 @@ export function editorialHeroParts(hero: string, body: string, locale: Locale, f
   const secondaryRatingStatus = isSecondaryReport
     ? `<span class="hero-rating-status" aria-label="${escapeHtml(L("平台综合评级暂缓；坊间学术定位另行标示，不代表教育局评级或学校质量结论", locale))}">${escapeHtml(L("平台评级：暂缓", locale))}</span>`
     : "";
-  const titleMarkup = escapeHtml(title).replace(
+  const pageHeading = hero.match(/<h1\b[^>]*\bdata-page-heading=(['"])(.*?)\1/i)?.[2];
+  const titleMarkup = escapeHtml(pageHeading ? L(pageHeading, locale) : title).replace(
     /^(.*?)(官立小學|官立小学)$/,
     (_match, prefix: string, suffix: string) => `${prefix}<br>${suffix}`
   );

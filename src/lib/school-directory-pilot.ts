@@ -131,6 +131,9 @@ export type SchoolDetailSection = {
 };
 
 export type PilotSchool = {
+  shortName?: string;
+  profileTitle?: string;
+  profileIntro?: string;
   familyGuide?: { slug: string; title: string };
   stage: SchoolStage;
   slug: string;

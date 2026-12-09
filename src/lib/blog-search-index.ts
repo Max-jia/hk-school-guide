@@ -5,7 +5,7 @@ import { blogStage, blogTopic, BLOG_STAGE_LABELS, BLOG_TOPIC_LABELS } from "./bl
 
 export type BlogSearchRow = { slug: string; searchText: string; searchTitle: string };
 const SEARCH_HINTS: Record<string, string> = {
-  "stcat-interview": "st cat stcat 聖嘉勒 九龍塘 九龙塘",
+  "stcat-interview": "st cat stcat st catherine st catherines 九龍塘",
   "good-hope-primary-guide": "ghps good hope 牛池灣 牛池湾 黃大仙 黄大仙",
   "hkuga-primary": "hkuga 港同 柴灣 柴湾 東區 东区",
   "school-net-41-vs-12": "九龍塘 九龙塘 九龍城 九龙城 灣仔 湾仔 跑馬地 跑马地",

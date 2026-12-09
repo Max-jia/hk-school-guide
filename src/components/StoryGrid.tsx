@@ -10,6 +10,7 @@ type Story = {
   tease: string;
   href: string;
   filter: string;
+  officialLink?: { href: string; label: string };
 };
 
 function allocationChoiceSummary(net: number): string {
@@ -49,7 +50,7 @@ const STORIES: Story[] = [
   },
   {
     title: "玛利诺修院学校（小学部）",
-    tease: "41校网资助女校，直属玛利诺修院学校中学部。升中时须核当届资格与学额。",
+    tease: "住41网或跨网怎样选玛利诺？读到小六，哪些学生可以争取中学部保留位？",
     href: "/reports/mcs",
     filter: "报告",
   },
@@ -66,21 +67,22 @@ const STORIES: Story[] = [
     filter: "报告",
   },
   {
+    title: "2027/28 K1 放榜日历",
+    tease: "9所幼稚园在哪里查结果？按学校查日期，再看获录、候补和暂未获学位各要怎么做。",
+    href: "/blog/hk-k1-results-calendar-2027-28",
+    filter: "热文",
+  },
+  {
+    title: "学之园 K1 查榜入口",
+    tease: "2026年12月15日上午9时开放，18日下午1时关闭。获录家庭另收通知，留位期限看注册信。",
+    href: "/blog/learning-habitat-k1-results-2027-28",
+    officialLink: { href: "https://www.learninghabitat.org/zh-hk/admission/online-application", label: "直接到学之园官网查榜" },
+    filter: "热文",
+  },
+  {
     title: "深水埗40网，小学怎样选？",
     tease: "先看20所官津小学，再比较升中联系和另行报名的直资学校。",
     href: "/blog/net40-ranking",
-    filter: "热文",
-  },
-  {
-    title: "自行分配学位计分制，逐项拆解",
-    tease: "首名子女 5 分、宗教 5 分、校友 10 分……一张表看懂怎么计分。",
-    href: "/blog/p1-scoring-guide",
-    filter: "热文",
-  },
-  {
-    title: "叩门信怎么写",
-    tease: "说明孩子的具体情况、入读意愿和需要补交的资料，申请前核学校收表安排。",
-    href: "/blog/knocking-letter-guide",
     filter: "热文",
   },
   {
@@ -125,8 +127,9 @@ export default function StoryGrid({ locale = "tc" }: { locale?: Locale }) {
         <h2 id="featured-reading">{t("家长常读文章")}</h2>
         <a href={localeHref("/blog", locale)}>{t(`全部 ${blogMeta.length} 篇文章`)} →</a>
       </div>
-      <ul className={styles.reading}>{BLOGS.map(s => <li key={s.href}>
+      <ul className={styles.reading}>{BLOGS.map(s => <li key={s.href} className={s.officialLink ? styles.withOfficialLink : undefined}>
         <a href={localeHref(s.href, locale)}><h3>{t(s.title)}</h3><p>{t(s.tease)}</p></a>
+        {s.officialLink && <a className={styles.officialLink} href={s.officialLink.href}>{t(s.officialLink.label)} ↗</a>}
       </li>)}</ul>
       <nav className={styles.routes} aria-label={t("高中课程路线")}>
         <strong>{t("了解高中课程")}</strong>

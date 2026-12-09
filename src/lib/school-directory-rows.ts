@@ -10,6 +10,7 @@ export function stageDirectoryRows(stage: SchoolStage, locale: Locale): SchoolSt
     slug: school.slug,
     name: school.name,
     nameEn: school.nameEn,
+    ...(school.shortName ? { shortName: school.shortName } : {}),
     district: school.district,
     districts: school.districts || [],
     address: school.address,

@@ -42,7 +42,7 @@ export function schoolProfileMetadata(stage: string, slug: string, locale: Local
     : `${school.name}｜${school.district}・${focus}`;
   const description = schoolProfileSummary(school);
   const path = `/schools/${stage}/${slug}`;
-  return createPageMetadata({ title, description, path, locale });
+  return createPageMetadata({ title: school.profileTitle || title, description, path, locale });
 }
 
 export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stage: SchoolStage; slug: string; locale?: Locale }) {
@@ -79,7 +79,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
     "@type": "School",
     "@id": schoolEntityId,
     name: L(school.name, locale),
-    alternateName: school.nameEn,
+    alternateName: school.shortName ? [school.nameEn, school.shortName] : school.nameEn,
     url: school.website || `${SITE_URL}${path}`,
     identifier: edbNumber ? { "@type": "PropertyValue", propertyID: "香港教育局學校編號", value: edbNumber } : undefined,
     telephone: school.telephone,
@@ -92,7 +92,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
   };
   const profileSchema = jsonLdGraph(locale, [
     schoolEntity,
-    { ...webPageJsonLd({ path, title: school.name, description: summary, locale, mainEntity: { "@id": schoolEntityId } }), citation: [...new Set(school.sources.map((source) => source.url))] },
+    { ...webPageJsonLd({ path, title: school.profileTitle || school.name, description: summary, locale, mainEntity: { "@id": schoolEntityId } }), citation: [...new Set(school.sources.map((source) => source.url))] },
     breadcrumbJsonLd(path, [{ name: "首頁", path: "/" }, { name: SCHOOL_STAGES[stage].label, path: `/schools/${stage}` }, { name: "學校名錄", path: `/schools/${stage}/directory` }, { name: school.name, path }], locale),
   ]);
 
@@ -114,7 +114,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
               <span className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(school.district, locale)}</span>
               {(school.schoolCategories || [school.schoolType]).map((category) => <span key={category} className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(category, locale)}</span>)}
             </div>
-            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}</h1>
+            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}{school.shortName && `（${school.shortName}）`}</h1>
             {school.nameEn && <p className="mt-2 text-sm text-[var(--p-secondary)]">{school.nameEn}</p>}
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(decision?.campus || summary, locale)}</p>
             <div className="mt-6 flex flex-wrap gap-3">
