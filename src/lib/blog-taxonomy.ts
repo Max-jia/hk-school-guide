@@ -9,6 +9,7 @@ export type BlogTopic = "admissions" | "fees" | "schools" | "comparison" | "prac
 // cannot silently put an article in the wrong parent-facing filter.
 const STAGES: Record<string, BlogStage> = {
   ...schoolComparisonStages,
+  "secondary-curriculum-pathways-guide": "secondary",
   ...Object.fromEntries(Object.values(secondaryInterviewGuides).map(slug => [slug, "secondary" as const])),
   "k1-late-application-2027-28": "kg",
   "p1-missed-application-deadline-2027": "primary",

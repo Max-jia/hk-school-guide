@@ -1,5 +1,8 @@
 "use client";
 
+import { collectionSchema } from "@/lib/collection-schema";
+import { serializeJsonLd } from "@/lib/structured-data";
+import ToolGuide from "@/components/ToolGuide";
 import Localize from "@/components/Localize";
 import { schoolReportForRecord, schoolTierForRanking } from "@/lib/public-school-report";
 import { localeHref, type Locale } from "@/lib/i18n";
@@ -241,6 +244,10 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
     <Localize locale={locale}>
     <main className="w-full">
       <SiteHeader locale={locale} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionSchema({
+        path: "/tools", title: "香港選校與派位工具", locale, breadcrumbs: [{name: "選校工具", path: "/tools"}],
+        items: [["小一交表自查","p1-self-check"],["自行分配投表","p1-discretionary"],["小一校網查詢","p1-school-net"],["小一統派模擬","p1-simulator"],["幼稚園學費減免","kg-subsidy-calculator"]].map(([name, slug]) => ({name,path:"/tools/"+slug}))
+      })) }} />
       <div className="mx-auto max-w-[980px] px-4 pb-24">
         <div className="py-8">
           <p className="font-mono text-sm uppercase text-[var(--p-secondary)]">Tools · 择校工具</p>
@@ -248,7 +255,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
             找出最适合孩子的学校
           </h1>
           <p className="mt-2 max-w-[560px] text-[var(--p-secondary)]">
-            输入校网、预算、孩子性格等条件，引擎按「实力 45% + 适配 55%」全港排名。数据来自教育局公开资料。
+            小学先选校网，幼稚园先选地区和班制，再输入预算和家庭偏好。匹配结果供你筛选候选学校。要核对入学资格、试排志愿或估算学费减免，可直接打开下面的工具。
           </p>
           <p className="mt-4 max-w-[760px] text-sm leading-relaxed text-[var(--p-secondary)]">
             工具数据来自教育局学校概览与公开资料，支持按校网、类型、性别、班师比（小学）／师生比（幼稚园）、学费等条件筛选，
@@ -263,7 +270,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
 
         <a className="mb-6 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={locale === "sc" ? "/cn/tools/kg-subsidy-calculator" : "/tools/kg-subsidy-calculator"}>2026/27 幼稚園學費減免計算機 · 試算 K1 或全日 N 班每月自付額</a>
         <a
-          href="/tools/p1-discretionary"
+          href={localeHref("/tools/p1-discretionary",locale)}
           className="mb-6 flex flex-wrap items-center gap-3 rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 no-underline transition-colors hover:bg-[var(--p-gray-300)]"
         >
           <span className="rounded-full bg-[var(--p-fg)] px-2.5 py-1 font-mono text-xs font-bold text-[var(--p-bg)]">NEW</span>
@@ -271,14 +278,14 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
           <span className="text-sm text-[var(--p-secondary)]">计分防算错＋甲类必录取预检＋候选校对比＋投表决策报告 →</span>
         </a>
         <a
-          href="/tools/p1-simulator"
+          href={localeHref("/tools/p1-simulator",locale)}
           className="mb-6 flex flex-wrap items-center gap-3 rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-hl-yellow-bg)] px-5 py-4 no-underline transition-colors hover:bg-[var(--p-hl-yellow-border)]"
         >
           <span className="font-serif text-lg font-bold text-[var(--p-fg)]">统一派位选校表决策台 · 阶段二（模拟器）</span>
           <span className="text-sm text-[var(--p-secondary)]">甲部＋乙部志愿结构体检＋滑档线＋三套预案＋完整体检报告 →</span>
         </a>
         <a
-          href="/tools/p1-self-check"
+          href={localeHref("/tools/p1-self-check",locale)}
           className="mb-6 flex flex-wrap items-center gap-3 rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 no-underline transition-colors hover:bg-[var(--p-gray-300)]"
         >
           <span className="rounded-full bg-[var(--p-fg)] px-2.5 py-1 font-mono text-xs font-bold text-[var(--p-bg)]">工具</span>
@@ -286,7 +293,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
           <span className="text-sm text-[var(--p-secondary)]">计分计算器 ＋ 5条清单 ＋ 结果卡 →</span>
         </a>
         <a
-          href="/tools/p1-school-net"
+          href={localeHref("/tools/p1-school-net",locale)}
           className="mb-6 flex flex-wrap items-center gap-3 rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 no-underline transition-colors hover:bg-[var(--p-gray-300)]"
         >
           <span className="rounded-full bg-[var(--p-fg)] px-2.5 py-1 font-mono text-xs font-bold text-[var(--p-bg)]">数据</span>
@@ -566,6 +573,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
           )}
         </div>
       </div>
+      <ToolGuide slug="school-match" locale={locale} />
       <SiteFooter locale={locale} />
     </main>
     </Localize>

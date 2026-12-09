@@ -1,3 +1,5 @@
+import { collectionSchema } from "@/lib/collection-schema";
+import { serializeJsonLd } from "@/lib/structured-data";
 import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
@@ -23,6 +25,7 @@ export default function DistrictsPage({ locale = "tc" }: { locale?: Locale }) {
     <Localize locale={locale}>
     <main className="w-full">
       <SiteHeader locale={locale} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(collectionSchema({path:"/districts",title:"香港18區小學與幼稚園",locale,breadcrumbs:[{name:"分區盤點",path:"/districts"}],items:DISTRICTS.map(d=>({name:d.zh,path:"/districts/"+d.slug}))}))}} />
       <div className="mx-auto max-w-[1280px] px-4 pb-24">
         <div className="py-8">
           <p className="font-mono text-sm uppercase text-[var(--p-secondary)]">Districts · 分区盘点</p>
@@ -30,7 +33,7 @@ export default function DistrictsPage({ locale = "tc" }: { locale?: Locale }) {
             香港 18 区小学与幼稚园盘点
           </h1>
           <p className="mt-2 max-w-[620px] text-[var(--p-secondary)]">
-            从「我住哪区」出发选校：每区列出小学与幼稚园清单、平台评级、学费与班师比（小学）／师生比（幼稚园）。
+            选一个地区，先看当地有哪些小一校网、属于哪个升中网，再查区内小学和幼稚园的办学类别、收费及学校报告。
           </p>
           <p className="mt-4 max-w-[760px] text-sm leading-relaxed text-[var(--p-secondary)]">
             数据来自教育局学校概览（KGP/PSP 2025）与公开资料，评级为本平台参考体系，

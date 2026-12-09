@@ -25,7 +25,7 @@ const MAX_CANDIDATES = 5;
 
 type Candidate = { name: string; sib: boolean; parent: boolean };
 
-export default function P1Discretionary({ locale = "tc" }: { locale?: Locale }) {
+export default function P1Discretionary({ guide, locale = "tc" }: { guide?: React.ReactNode; locale?: Locale }) {
   const [rel, setRel] = useState("");
   const [org, setOrg] = useState("");
   const [candidates, setCandidates] = useState<Candidate[]>([{ name: "", sib: false, parent: false }]);
@@ -327,6 +327,7 @@ export default function P1Discretionary({ locale = "tc" }: { locale?: Locale }) 
           )}
         </section>
       </div>
+      {guide}
       <SiteFooter locale={locale} />
     </main>
     </Localize>

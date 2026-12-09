@@ -18,5 +18,5 @@ export const schoolComparisonStages = {
   "sacred-heart-private-vs-aided-primary": "primary",
   "maryknoll-vs-st-marys-primary": "primary",
   "luk-hing-too-vs-wong-kam-fai-primary": "primary",
-  "secondary-curriculum-pathways-guide": "secondary",
+  "queens-vs-kings-college-s1": "secondary",
 } as const;

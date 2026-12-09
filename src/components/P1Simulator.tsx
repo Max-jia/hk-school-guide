@@ -77,7 +77,7 @@ const PLANS_KEY = "p1sim_plans";
 const PLAN_SLOTS = ["方案 A", "方案 B", "方案 C"];
 const ALL_NETS = "全部校网";
 
-export default function P1Simulator({ locale = "tc" }: { locale?: Locale }) {
+export default function P1Simulator({ guide, locale = "tc" }: { guide?: React.ReactNode; locale?: Locale }) {
   const [net, setNet] = useState(INIT_NET);
   const [rel, setRel] = useState("");
   const [org, setOrg] = useState("");
@@ -1264,6 +1264,7 @@ export default function P1Simulator({ locale = "tc" }: { locale?: Locale }) {
           </p>
         </div>
       </div>
+      {guide}
       <SiteFooter locale={locale} />
     </main>
     </Localize>

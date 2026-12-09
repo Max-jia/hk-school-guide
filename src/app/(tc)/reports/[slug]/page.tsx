@@ -1,3 +1,5 @@
+import ParentFaq from "@/components/ParentFaq";
+import { reportQuestions } from "@/lib/reading-questions";
 import fs from "fs";
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
@@ -194,6 +196,7 @@ export default async function ReportPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
       <ReportViewer
+        faq={<ParentFaq items={reportQuestions(d.body + "\n" + d.premiumHtml)} locale={locale} path={"/reports/" + slug}/>}
         slug={slug}
         hero={L(d.hero, locale)}
         body={L(d.body, locale)}

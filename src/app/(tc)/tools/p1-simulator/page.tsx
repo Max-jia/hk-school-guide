@@ -1,3 +1,4 @@
+import ToolGuide from "@/components/ToolGuide";
 import type { Metadata } from "next";
 import P1Simulator from "@/components/P1Simulator";
 import { L, languageAlternates, type Locale } from "@/lib/i18n";
@@ -17,5 +18,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {
-  return <P1Simulator locale={locale} />;
+  return <P1Simulator guide={<ToolGuide slug="p1-simulator" locale={locale} />} locale={locale} />;
 }

@@ -1,3 +1,4 @@
+import ToolGuide from "@/components/ToolGuide";
 import type { Metadata } from "next";
 import P1SelfCheck from "@/components/P1SelfCheck";
 import { L, languageAlternates, type Locale } from "@/lib/i18n";
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {
-  return <P1SelfCheck locale={locale} />;
+  return <P1SelfCheck guide={<ToolGuide slug="p1-self-check" locale={locale} />} locale={locale} />;
 }

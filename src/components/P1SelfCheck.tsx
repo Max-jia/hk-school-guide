@@ -37,7 +37,7 @@ function bandOf(score: number) {
   return { t: "仅适龄分", d: "自行阶段基本陪跑，全力准备统一派位＋叩门预案。别焦虑，也别被中介 PUA。" };
 }
 
-export default function P1SelfCheck({ locale = "tc" }: { locale?: Locale }) {
+export default function P1SelfCheck({ guide, locale = "tc" }: { guide?: React.ReactNode; locale?: Locale }) {
   const [a, setA] = useState("");
   const [b, setB] = useState("");
   const [checks, setChecks] = useState<boolean[]>(Array(CHECKS.length).fill(false));
@@ -366,6 +366,7 @@ export default function P1SelfCheck({ locale = "tc" }: { locale?: Locale }) {
           </p>
         </div>
       </div>
+      {guide}
       <SiteFooter locale={locale} />
     </main>
     </Localize>

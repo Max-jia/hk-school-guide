@@ -1,3 +1,4 @@
+import ToolGuide from "@/components/ToolGuide";
 import type { Metadata } from "next";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import P1SchoolNet from "@/components/P1SchoolNet";
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {
-  return <P1SchoolNet locale={locale} articles={primaryNetArticles} />;
+  return <P1SchoolNet guide={<ToolGuide slug="p1-school-net" locale={locale} />} locale={locale} articles={primaryNetArticles} />;
 }

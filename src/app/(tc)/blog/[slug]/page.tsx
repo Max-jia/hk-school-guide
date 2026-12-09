@@ -1,3 +1,6 @@
+import ParentFaq from "@/components/ParentFaq";
+import { blogQuestions, questionsInBody } from "@/lib/reading-questions";
+import { schoolComparisonStages } from "@/lib/school-comparison-series";
 import type { Metadata } from "next";
 import BlogSeriesNavigation from "@/components/BlogSeriesNavigation";
 import SiteHeader from "@/components/SiteHeader";
@@ -59,6 +62,8 @@ export default async function BlogPostPage({
       </main>
     );
   }
+  const faq = blogQuestions(post, Object.hasOwn(schoolComparisonStages, slug));
+  const existing = questionsInBody(post.body,faq).map(q => L(q.question,locale));
   const jsonLd = blogPostJsonLd(post, locale);
   const meta = getBlogMeta(slug);
   const publishedAt = blogPublishedAt(meta);
@@ -141,6 +146,7 @@ export default async function BlogPostPage({
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}
                 <div className="pt-6" dangerouslySetInnerHTML={{ __html: blogBodyContent(L(post.body, locale), locale) }} />
+                <ParentFaq items={faq} locale={locale} path={"/blog/" + slug} alreadyVisible={existing} />
                 {slug === "hong-kong-kindergarten-fees-2026-27" && <KindergartenFeeLookup locale={locale} />}
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="bottom" />}
                 {!series && !hasBodyRelatedLinks && <section className="mt-14 border-t border-[var(--p-gray-300)] pt-7" aria-labelledby="blog-related-heading">

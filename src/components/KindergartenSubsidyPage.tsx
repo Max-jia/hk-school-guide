@@ -1,3 +1,4 @@
+import ToolGuide from "./ToolGuide";
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -22,5 +23,6 @@ export default function KindergartenSubsidyPage({ locale }: { locale: Locale }) 
     <p>{t("半日 K1 全年最多按 11,750 元計，全日按 30,540 元計；全日膳費每月最多計 639 元。即使獲全額減免，超過上限的部分仍由家庭負擔。2至3歲全日 N 班按月計，學費連膳費上限 8,385 元。")}</p>
     <p>{t("幼稚園就學開支津貼每學年只發一次。正在領取綜援的學童，一般應透過社署申領就學津貼。")}</p>
     <p className="flex flex-wrap gap-4 underline">{[["amount","學資處減免金額"],["assessment","入息審查"],["eligibility","身份及社會需要"],["details","適用課程"]].map(([link,label])=><a key={link} href={official+link+".php"}>{t(label)}</a>)}</p>
+    <ToolGuide slug="kg-subsidy-calculator" locale={locale}/>
   </main><SiteFooter locale={locale}/></>;
 }

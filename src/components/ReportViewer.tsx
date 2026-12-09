@@ -35,6 +35,7 @@ export default function ReportViewer({
   commuteInfo,
   sourceReferences = [],
   schoolProfiles = [],
+  faq,
   editorialDates,
 }: {
   slug: string;
@@ -49,6 +50,7 @@ export default function ReportViewer({
   commuteInfo: ReportCommuteInfo;
   sourceReferences?: ReportSourceReference[];
   schoolProfiles?: ReportSchoolProfileLink[];
+  faq?: React.ReactNode;
   editorialDates?: { publishedAt?: string; updatedAt?: string };
 }) {
   const z = (s: string) => L(s, locale);
@@ -323,6 +325,7 @@ export default function ReportViewer({
           </section>
         )}
       </div>
+      {faq}
       <SiteFooter locale={locale} />
     </main>
   );

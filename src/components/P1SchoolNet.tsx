@@ -53,7 +53,7 @@ function onNetChange(notify: () => void) {
   return () => window.removeEventListener("hashchange", notify);
 }
 
-export default function P1SchoolNet({ locale = "tc", articles }: { locale?: Locale; articles: Record<string, string> }) {
+export default function P1SchoolNet({ guide, locale = "tc", articles }: { guide?: React.ReactNode; locale?: Locale; articles: Record<string, string> }) {
   const requestedNet = useSyncExternalStore(onNetChange, () => window.location.hash.match(/^#net-(\d{2})$/)?.[1] || "", () => "");
   const [q, setQ] = useState("");
 
@@ -221,6 +221,7 @@ export default function P1SchoolNet({ locale = "tc", articles }: { locale?: Loca
           </p>
         </div>
       </div>
+      {guide}
       <SiteFooter locale={locale} />
     </main>
     </Localize>

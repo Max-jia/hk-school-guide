@@ -1,3 +1,4 @@
+import ToolGuide from "@/components/ToolGuide";
 import type { Metadata } from "next";
 import P1Discretionary from "@/components/P1Discretionary";
 import { L, languageAlternates, type Locale } from "@/lib/i18n";
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {
-  return <P1Discretionary locale={locale} />;
+  return <P1Discretionary guide={<ToolGuide slug="p1-discretionary" locale={locale} />} locale={locale} />;
 }

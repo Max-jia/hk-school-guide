@@ -1,3 +1,4 @@
+import DistrictSchoolNets from "@/components/DistrictSchoolNets";
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -102,6 +103,7 @@ export default async function DistrictPage({
             {d.zh}小学与幼稚园盘点
           </h1>
           <p className="mt-2 max-w-[680px] text-[var(--p-secondary)]">{d.blurb}</p>
+          <DistrictSchoolNets district={d} locale={locale} />
           <div className="mt-5 flex flex-wrap gap-3 font-mono text-xs uppercase text-[var(--p-secondary)]">
             <a href="#district-primary" className="inline-flex min-h-10 items-center rounded-full border border-[var(--p-fg)] px-3 underline underline-offset-4">小学 {ps.length} 所 ↓</a>
             <a href={localeHref(`/schools/primary/directory?district=${encodeURIComponent(d.zh)}`, locale)} className="inline-flex min-h-10 items-center px-2 underline underline-offset-4">筛选本区小学 →</a>

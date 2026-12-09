@@ -1,0 +1,23 @@
+import ParentFaq from "./ParentFaq";
+import { L, localeHref, type Locale } from "@/lib/i18n";
+import { toolGuides, type ToolSlug } from "@/lib/tool-guides";
+import { breadcrumbJsonLd, serializeJsonLd } from "@/lib/structured-data";
+import { SITE_URL } from "@/lib/seo";
+
+export default function ToolGuide({ slug, locale }: { slug: ToolSlug; locale: Locale }) {
+  const guide = toolGuides[slug];
+  const path = slug === "school-match" ? "/tools" : "/tools/" + slug;
+  const url = SITE_URL + localeHref(path, locale);
+  const graph = { "@context": "https://schema.org", "@graph": [
+    { "@type": "WebApplication", "@id": url + "#application", url, name: L(guide.title, locale),
+      applicationCategory: "EducationalApplication", operatingSystem: "Web", inLanguage: locale === "tc" ? "zh-Hant-HK" : "zh-Hans" },
+    ...(slug === "school-match" ? [] : [breadcrumbJsonLd(path, [{ name: "選校工具", path: "/tools" }, { name: guide.title, path }], locale)])
+  ] };
+  return <div className="mx-auto max-w-3xl pb-8">
+    <section className="space-y-3 px-4"><h2 className="font-serif text-2xl font-bold">{L(guide.title + "使用指南", locale)}</h2>
+      {guide.paragraphs.map(text => <p key={text} className="leading-7">{L(text, locale)}</p>)}
+    </section>
+    <ParentFaq items={guide.faq.map(([question, answer]) => ({ question, answer }))} path={path} locale={locale}/>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(graph) }}/>
+  </div>;
+}

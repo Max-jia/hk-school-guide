@@ -255,6 +255,10 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "secondary-central-allocation-guide": entry("secondary", "统一派位 · 志愿次序", [G.sOverview, G.sBand], [G.through, G.sTransfer], "关系学额与派位后行动"),
   "secondary-school-cost-guide": entry("secondary", "家庭预算 · 费用支援", [G.sCurriculum, G.offer], [G.sNew, G.sSelectTopic], "资格与选校继续阅读"),
   "secondary-results-guide": entry("secondary", "成绩与去向 · 统计口径", [G.sBand, G.sCurriculum], [G.sSubject, G.sCurriculumTopic], "从成绩读法到选科"),
+  "queens-vs-kings-college-s1": entry("secondary", "中一自行 · 皇仁與英皇", [
+    guide("queens-college-s1-interview-2027", "皇仁面試與交表", "先看書面入圍，再看個別面試"),
+    guide("kings-college-s1-interview-2027", "英皇面試與交表", "核對活動、服務和查名單日期")
+  ], [report("queens-college-secondary"), report("kings-college-secondary")], "比較兩校的高中課程"),
   "secondary-curriculum-pathways-guide": entry("secondary", "课程路线 · 中文与转轨", [G.sResults, G.sLanguage], [G.sSubject, G.sCost], "选科与家庭预算"),
   "secondary-transfer-guide": entry("secondary", "叩门插班 · 年级衔接", [G.sLanguage, G.sCurriculum], [G.sSubject, G.sNew], "高中与来港资格核对", [A.secondary, A.shortlist]),
   "secondary-subject-choice-guide": entry("secondary", "中三选科 · 大学先修", [G.sCurriculum, G.sResults], [G.sLanguage, G.sTransfer], "语言与跨校衔接"),
