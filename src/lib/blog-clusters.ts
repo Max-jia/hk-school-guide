@@ -458,8 +458,8 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   {
     slug: "secondary-school-interviews-2027",
     kind: "series",
-    title: "2027/28香港中一面試指南：20所中學逐校查",
-    description: "查每校交表日期、誰獲邀面試、面試語言及取錄準則。官津自行分配與直資校本申請按各校日程整理，每篇附校方原件。",
+    title: "2027/28香港中一面試指南：40所中學逐校查",
+    description: "查每校交表日期、誰獲邀面試、面試語言及取錄準則。官津自行分配與直資校本申請按各校日程整理，每篇附官方資料及當屆證實的內容。",
     intent: "正在揀自行志願、報直資或已收到面試通知的家庭",
     coreSlug: "queens-college-s1-interview-2027",
     articleSlugs: Object.values(secondaryInterviewGuides),

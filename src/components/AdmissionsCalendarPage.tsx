@@ -25,7 +25,7 @@ const related = [
   ["hk-k1-results-calendar-2027-28", "K1放榜及留位日曆"],
   ["p1-central-allocation-form-2027", "小一統派選校及交表日期"],
   ["hong-kong-school-transfer-calendar-2027", "中小學插班及求位信"],
-  ["topics/secondary-school-interviews-2027", "20所中學面試指南"],
+  ["topics/secondary-school-interviews-2027", "40所中學面試指南"],
 ];
 function dateLabel(value: string) {
   return value.replace(/^(\d{4})-(\d\d)-(\d\d)/, (_, y, m, d) => y + "年" + Number(m) + "月" + Number(d) + "日").replace("T", " ");
