@@ -73,6 +73,14 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [...skhylRedirects, ...legacyRedirects];
   },
+  async rewrites() {
+    const key = process.env.INDEXNOW_KEY;
+    if (!key) return [];
+    if (!/^[A-Za-z0-9-]{8,128}$/.test(key)) {
+      throw new Error("Invalid INDEXNOW_KEY");
+    }
+    return [{ source: `/${key}.txt`, destination: `/indexnow-verification/${key}.txt` }];
+  },
   // 这两个 API 在运行时用 fs 读 src/content/ 下的数据文件。
   // Next 的产物追踪（@vercel/nft）对动态拼接的路径不保证能追到，
   // 不显式 include 的话，线上 serverless 函数里会缺文件、接口 500。

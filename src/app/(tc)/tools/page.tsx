@@ -246,7 +246,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
       <SiteHeader locale={locale} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionSchema({
         path: "/tools", title: "香港選校與派位工具", locale, breadcrumbs: [{name: "選校工具", path: "/tools"}],
-        items: [["小一交表自查","p1-self-check"],["自行分配投表","p1-discretionary"],["小一校網查詢","p1-school-net"],["小一統派模擬","p1-simulator"],["幼稚園學費減免","kg-subsidy-calculator"]].map(([name, slug]) => ({name,path:"/tools/"+slug}))
+        items: [["入學報名截止日曆","admissions-calendar-2027"],["小一交表自查","p1-self-check"],["自行分配投表","p1-discretionary"],["小一校網查詢","p1-school-net"],["小一統派模擬","p1-simulator"],["幼稚園學費減免","kg-subsidy-calculator"]].map(([name, slug]) => ({name,path:"/tools/"+slug}))
       })) }} />
       <div className="mx-auto max-w-[980px] px-4 pb-24">
         <div className="py-8">
@@ -268,6 +268,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
           </p>
         </div>
 
+        <a className="mb-4 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={localeHref("/tools/admissions-calendar-2027",locale)}>2027 入學報名截止日曆 · 按學段查收表期限</a>
         <a className="mb-6 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={locale === "sc" ? "/cn/tools/kg-subsidy-calculator" : "/tools/kg-subsidy-calculator"}>2026/27 幼稚園學費減免計算機 · 試算 K1 或全日 N 班每月自付額</a>
         <a
           href={localeHref("/tools/p1-discretionary",locale)}

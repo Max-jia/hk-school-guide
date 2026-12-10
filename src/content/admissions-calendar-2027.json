@@ -1,0 +1,252 @@
+[
+  {
+    "stage": "pn",
+    "intake": "next",
+    "school": "香港民生幼稚園暨國際幼兒園",
+    "level": "學前班 PN",
+    "start": "",
+    "end": "2026-12-12",
+    "source": "https://www.mansangkg.edu.hk/admissions?lang=cht",
+    "method": "在校方招生頁選學前班，再按校舍交表。接受2024年8月至2025年12月出生的孩子。"
+  },
+  {
+    "stage": "pn",
+    "intake": "next",
+    "school": "維多利亞教育機構（VEO）",
+    "level": "小組班 PN",
+    "start": "2026-09-14T10:00",
+    "end": "2026-12-14T17:00",
+    "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
+    "method": "經校方網站網上申請。各校舍接受的出生月份不同，選好校舍再核對年齡表。"
+  },
+  {
+    "stage": "pn",
+    "intake": "next",
+    "school": "天主教聖保祿幼兒園（大埔）",
+    "level": "全日 N1",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "source": "https://www.spcn.edu.hk/application",
+    "method": "網上交表及上載文件。接受2024年10月至2025年9月出生的孩子，入學前須足兩歲。"
+  },
+  {
+    "stage": "pn",
+    "intake": "next",
+    "school": "聖保祿幼兒園（銅鑼灣）",
+    "level": "N1",
+    "start": "2027-03-01",
+    "end": "2027-03-05",
+    "source": "https://www.spn.edu.hk/prospectus",
+    "method": "到校網登記及上載文件。校方按2027年9月30日核對年齡，報名先後不影響取錄。"
+  },
+  {
+    "stage": "k1",
+    "intake": "next",
+    "school": "天主教聖保祿幼兒園（大埔）",
+    "level": "全日 N2（幼兒班年齡）",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "source": "https://www.spcn.edu.hk/application",
+    "method": "選校方表格的N2班，網上申請及上載文件。這一級接受2023年10月至2024年9月出生的孩子。"
+  },
+  {
+    "stage": "k1",
+    "intake": "next",
+    "school": "維多利亞教育機構（VEO）",
+    "level": "K1 首輪",
+    "start": "2026-09-07T10:00",
+    "end": "2026-10-26T17:00",
+    "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
+    "method": "首輪經校網交表。錯過首輪可查同頁的2027/28 K1插班申請。"
+  },
+  {
+    "stage": "k1",
+    "intake": "next",
+    "school": "維多利亞教育機構（VEO）",
+    "level": "K1 首輪後申請",
+    "start": "",
+    "end": "",
+    "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
+    "method": "校方提供網上插班申請，2027年1月初開始處理；所選校舍有空缺才聯絡。"
+  },
+  {
+    "stage": "k1",
+    "intake": "next",
+    "school": "保良局譚歐陽少芳紀念幼稚園",
+    "level": "K1 第三輪",
+    "start": "",
+    "end": "",
+    "source": "https://www.plkkgs.edu.hk/plktaysfmkg/hk/news/article/144",
+    "method": "11月26日通告邀請家長經網上系統交表。2027年1月16日是面試日；通告沒有列第三輪截止日，先查看系統是否仍收表。"
+  },
+  {
+    "stage": "p1",
+    "intake": "next",
+    "school": "福建中學附屬學校",
+    "level": "直資小一第二階段",
+    "start": "2026-10-10",
+    "end": "2027-01-21",
+    "source": "https://www.fssas.edu.hk/tc/content.php?wid=239",
+    "method": "尚未報名的家庭可經學校的第二階段小一入學系統交表。請選小一新生入口。"
+  },
+  {
+    "stage": "p1",
+    "intake": "next",
+    "school": "教育局小一入學統籌辦法",
+    "level": "小一補交入學申請",
+    "start": "",
+    "end": "2027-01-22",
+    "source": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
+    "method": "從未遞交小一入學申請的家庭，可經小一入學電子平台或以紙本向教育局補交。之後仍須辦理統派選校。"
+  },
+  {
+    "stage": "p1",
+    "intake": "next",
+    "school": "九龍塘宣道小學",
+    "level": "私立小一新生",
+    "start": "2026-09-01T09:00",
+    "end": "2026-09-15T23:59",
+    "source": "https://www.apskt.edu.hk/application.php",
+    "method": "經校本收生平台交表及上載文件。校方另列的12月4日是註冊日。"
+  },
+  {
+    "stage": "p1",
+    "intake": "next",
+    "school": "香港浸會大學附屬學校王錦輝中小學",
+    "level": "一年級新生",
+    "start": "2026-06-06T08:00",
+    "end": "2026-07-21T12:00",
+    "source": "https://www.hkbuas.edu.hk/zh_HK/admissions/admissions/g1-admission",
+    "method": "經校本網上系統交表及上載文件。七年級另有收表期限。"
+  },
+  {
+    "stage": "s1",
+    "intake": "next",
+    "school": "港大同學會書院",
+    "level": "直資中一新生",
+    "start": "2026-11-13T10:00",
+    "end": "2026-12-14T23:59",
+    "source": "https://www.hkugac.edu.hk/tc/engage/as-a-student/application-guidelines",
+    "method": "經學校網上系統申請。孩子若同時準備官津中一自行，要另辦教育局手續。"
+  },
+  {
+    "stage": "s1",
+    "intake": "next",
+    "school": "香港浸會大學附屬學校王錦輝中小學",
+    "level": "七年級新生",
+    "start": "2026-11-14T12:00",
+    "end": "2026-12-09T12:00",
+    "source": "https://www.hkbuas.edu.hk/zh_HK/admissions/admissions/g7-admission",
+    "method": "在校本平台交表及上載文件。12月中旬的查詢安排只供已報名家庭核對面試。"
+  },
+  {
+    "stage": "s1",
+    "intake": "next",
+    "school": "參加派位中學",
+    "level": "中一自行分配學位",
+    "start": "2027-01-04",
+    "end": "2027-01-18",
+    "source": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DP_Notes_SSPA2027_TC.pdf",
+    "method": "經中一派位電子平台或以紙本向中學申請，最多兩所。紙本交表須留意個別學校的辦公時間。"
+  },
+  {
+    "stage": "s1",
+    "intake": "next",
+    "school": "皇仁書院",
+    "level": "中一自行分配學位",
+    "start": "2027-01-04",
+    "end": "2027-01-18",
+    "source": "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+    "method": "親身交表或經中一派位電子平台遞交，須附校本申請表及指定文件。12月1日開始派表，1月4日才開始收表。"
+  },
+  {
+    "stage": "pt",
+    "intake": "mid",
+    "school": "長沙灣天主教小學",
+    "level": "小一至小五插班・2027年2月入學",
+    "start": "2026-11-23",
+    "end": "2026-12-11T16:00",
+    "source": "https://www.cswcps.edu.hk/sites/default/files/files/2627_cha_ban_sheng_shen_qing_xu_zhi_di_yi_jie_duan_v2.pdf",
+    "method": "可親交、電郵或郵寄。校方要求截止日下午4時前遞交，非申請期內交表不獲處理。"
+  },
+  {
+    "stage": "pt",
+    "intake": "next",
+    "school": "長沙灣天主教小學",
+    "level": "升小二至小五・第二輪",
+    "start": "2027-05-01",
+    "end": "2027-05-31T16:00",
+    "source": "https://www.cswcps.edu.hk/sites/default/files/files/2627_cha_ban_sheng_shen_qing_xu_zhi_di_yi_jie_duan_v2.pdf",
+    "method": "可親交、電郵或郵寄，按升讀的年級申請。第二輪不接受留級申請。"
+  },
+  {
+    "stage": "pt",
+    "intake": "next",
+    "school": "長沙灣天主教小學",
+    "level": "升小二至小五・第三輪",
+    "start": "2027-07-02",
+    "end": "2027-08-16T16:00",
+    "source": "https://www.cswcps.edu.hk/sites/default/files/files/2627_cha_ban_sheng_shen_qing_xu_zhi_di_yi_jie_duan_v2.pdf",
+    "method": "可親交、電郵或郵寄。校方按各級空缺收生，申請前先核對該級是否有位。"
+  },
+  {
+    "stage": "st",
+    "intake": "mid",
+    "school": "佛教覺光法師中學",
+    "level": "中一至中四學期中插班",
+    "start": "2026-10-20",
+    "end": "2027-01-29",
+    "source": "https://www.bkkss.edu.hk/datastore/upload/pdf/applications/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5%E5%8F%8A%E8%A1%A8%E6%A0%BC%28%E5%AD%B8%E6%9C%9F%E4%B8%AD%EF%BC%89.pdf",
+    "method": "備妥表格及最近兩年成績表，親身交校務處。合適者獲電話通知筆試及面試。"
+  },
+  {
+    "stage": "st",
+    "intake": "mid",
+    "school": "東華三院李嘉誠中學",
+    "level": "中二至中五・2027年2月入學",
+    "start": "2026-09-01",
+    "end": "2026-11-13",
+    "source": "https://www.twghlkss.edu.hk/zh/admission/s-2-s-5-transfer-admission/",
+    "method": "到校務處交表及最近兩年成績表。錯過這輪可另查9月入學的第二期。"
+  },
+  {
+    "stage": "st",
+    "intake": "next",
+    "school": "東華三院李嘉誠中學",
+    "level": "中二至中五・2027年9月入學",
+    "start": "2027-03-02",
+    "end": "2027-05-31",
+    "source": "https://www.twghlkss.edu.hk/zh/admission/s-2-s-5-transfer-admission/",
+    "method": "到校務處交表，另備最近兩年成績表；其他學業或活動證明最多五項。"
+  },
+  {
+    "stage": "k1",
+    "intake": "next",
+    "school": "香港民生幼稚園暨國際幼兒園",
+    "level": "幼兒班 K1",
+    "start": "",
+    "end": "2026-10-31",
+    "source": "https://www.mansangkg.edu.hk/admissions?lang=cht",
+    "method": "按校方招生頁選K1。學前班PN另於12月12日截表；已過K1常規期限的家庭，可查同頁的插班申請方式。"
+  },
+  {
+    "stage": "pt",
+    "intake": "mid",
+    "school": "福建中學附屬學校",
+    "level": "小一至小五下學期插班",
+    "start": "2026-11-02",
+    "end": "2026-12-02",
+    "source": "https://www.fssas.edu.hk/tc/content.php?wid=227",
+    "method": "在辦公時間親身交回申請表及文件。12月12日是獲邀學生的筆試日期，當天不收新申請。"
+  },
+  {
+    "stage": "s1",
+    "intake": "next",
+    "school": "賽馬會體藝中學",
+    "level": "中一校本入學申請",
+    "start": "2027-01-04",
+    "end": "2027-01-20",
+    "source": "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261203.html",
+    "method": "直接向體藝遞交申請。教育局列明，家長除了可向兩所參加派位的中學申請，亦可向體藝申請；體藝遲兩日截止。"
+  }
+]

@@ -89,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    { url: `${SITE_URL}/tools/admissions-calendar-2027`, changeFrequency: "weekly", priority: 0.7 },
     {
       url: `${SITE_URL}/tools/kg-subsidy-calculator`,
       changeFrequency: "yearly",
