@@ -1,0 +1,1568 @@
+{
+  "checkedOn": "2026-12-10",
+  "officialOriginals": [
+    {
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Annual%20Report.pdf",
+      "sha256": "f9592d7ed821fe5fa70c798d6fd93ab11d1955b16968cfffd2b7a5f2291d61d4"
+    },
+    {
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "sha256": "d66de0e8f0799758085075a4044ef2df6d58718c79e1c929439e55a956d28182"
+    },
+    {
+      "url": "https://web.archive.org/web/20260317105544id_/https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/SchoolLists.pdf",
+      "sha256": "fc34cdef64c937cdc97df5d9a235ef164dbe64e07eb7b4d75822fbe0bf8a3d93",
+      "designation": "2026暫定統一派位選校名單，教育局原件存檔"
+    }
+  ],
+  "nets": [
+    {
+      "net": "14",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 387,
+        "fourthOrLater": 67,
+        "eleventhOrLater": 13,
+        "denominator": 454
+      },
+      "rosterPdfPages": [
+        9
+      ],
+      "discretionaryQuotaTotal": 551,
+      "schoolNumbers": [
+        "136204",
+        "510157",
+        "510750",
+        "510920",
+        "511250",
+        "511358",
+        "513610",
+        "513822",
+        "514446",
+        "579556"
+      ],
+      "editorialTopic": "男孩若把番禺會所華仁小學列第一，第二志願怎樣排？",
+      "listedSchoolCount": 10,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 652,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "1401",
+            "school": "北角官立小學",
+            "provisionalPlaces": 72,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1402",
+            "school": "香港嘉諾撒學校",
+            "provisionalPlaces": 70,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1403",
+            "school": "北角衞理小學",
+            "provisionalPlaces": 42,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1404",
+            "school": "基學校（港島）",
+            "provisionalPlaces": 66,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1405",
+            "school": "太古小學",
+            "provisionalPlaces": 58,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1406",
+            "school": "滬江小學",
+            "provisionalPlaces": 37,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1407",
+            "school": "聖公會聖米迦勒小學",
+            "provisionalPlaces": 73,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1408",
+            "school": "佛教中華康山學校",
+            "provisionalPlaces": 75,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1409",
+            "school": "北角循道學校",
+            "provisionalPlaces": 50,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1410",
+            "school": "丹拿山循道學校",
+            "provisionalPlaces": 62,
+            "pdfPage": 5
+          },
+          {
+            "choiceCode": "1411",
+            "school": "番禺會所華仁小學",
+            "provisionalPlaces": 47,
+            "pdfPage": 5
+          }
+        ]
+      }
+    },
+    {
+      "net": "16",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 382,
+        "fourthOrLater": 47,
+        "eleventhOrLater": 15,
+        "denominator": 429
+      },
+      "rosterPdfPages": [
+        10
+      ],
+      "discretionaryQuotaTotal": 590,
+      "schoolNumbers": [
+        "150436",
+        "510858",
+        "513709",
+        "513857",
+        "514497",
+        "514551",
+        "515248",
+        "534196",
+        "535613",
+        "543306",
+        "554618"
+      ],
+      "editorialTopic": "基灣兩校怎樣分？",
+      "listedSchoolCount": 11,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 874,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "1601",
+            "school": "基督教香港信義會信愛學校",
+            "provisionalPlaces": 85,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1602",
+            "school": "聖公會柴灣聖米迦勒小學",
+            "provisionalPlaces": 44,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1603",
+            "school": "天主教明德學校",
+            "provisionalPlaces": 70,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1604",
+            "school": "慈幼學校",
+            "provisionalPlaces": 59,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1605",
+            "school": "筲箕灣崇真學校",
+            "provisionalPlaces": 50,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1606",
+            "school": "香港中國婦女會丘佐榮學校",
+            "provisionalPlaces": 58,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1607",
+            "school": "愛秩序灣官立小學",
+            "provisionalPlaces": 71,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1608",
+            "school": "培僑小學",
+            "provisionalPlaces": 70,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1609",
+            "school": "中華基督教會基灣小學（愛蝶灣）",
+            "provisionalPlaces": 44,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1610",
+            "school": "中華基督教會基灣小學",
+            "provisionalPlaces": 47,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1611",
+            "school": "筲箕灣官立小學",
+            "provisionalPlaces": 98,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1612",
+            "school": "勵志會梁李秀娛紀念小學",
+            "provisionalPlaces": 86,
+            "pdfPage": 6
+          },
+          {
+            "choiceCode": "1613",
+            "school": "救世軍韋理夫人紀念學校",
+            "provisionalPlaces": 92,
+            "pdfPage": 6
+          }
+        ]
+      }
+    },
+    {
+      "net": "18",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 212,
+        "fourthOrLater": 39,
+        "eleventhOrLater": 7,
+        "denominator": 251
+      },
+      "rosterPdfPages": [
+        11
+      ],
+      "discretionaryQuotaTotal": 451,
+      "schoolNumbers": [
+        "511137",
+        "512036",
+        "513385",
+        "513431",
+        "514233",
+        "530000",
+        "535591",
+        "536989",
+        "560529"
+      ],
+      "editorialTopic": "住在海怡與田灣，後備校會排一樣嗎？",
+      "listedSchoolCount": 9,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 610,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "1801",
+            "school": "鴨脷洲街坊學校",
+            "provisionalPlaces": 81,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1802",
+            "school": "東華三院鶴山學校",
+            "provisionalPlaces": 81,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1803",
+            "school": "嘉諾撒培德學校",
+            "provisionalPlaces": 35,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1804",
+            "school": "聖公會田灣始南小學",
+            "provisionalPlaces": 63,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1805",
+            "school": "聖公會置富始南小學",
+            "provisionalPlaces": 88,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1806",
+            "school": "海怡寶血小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1807",
+            "school": "香港南區官立小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1808",
+            "school": "聖伯多祿天主教小學",
+            "provisionalPlaces": 72,
+            "pdfPage": 7
+          },
+          {
+            "choiceCode": "1809",
+            "school": "香港仔聖伯多祿天主教小學",
+            "provisionalPlaces": 90,
+            "pdfPage": 7
+          }
+        ]
+      }
+    },
+    {
+      "net": "45",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 360,
+        "fourthOrLater": 67,
+        "eleventhOrLater": 6,
+        "denominator": 427
+      },
+      "rosterPdfPages": [
+        21
+      ],
+      "discretionaryQuotaTotal": 691,
+      "schoolNumbers": [
+        "511579",
+        "512125",
+        "512370",
+        "512389",
+        "514004",
+        "518484",
+        "518492",
+        "535788",
+        "543241",
+        "543250",
+        "543268",
+        "550418"
+      ],
+      "editorialTopic": "聖文德有兩所，填表前對哪個編號？",
+      "listedSchoolCount": 12,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 789,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "4501",
+            "school": "中華基督教會基華小學",
+            "provisionalPlaces": 57,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4502",
+            "school": "彩雲聖若瑟小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4503",
+            "school": "真鐸學校",
+            "provisionalPlaces": 36,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4504",
+            "school": "中華基督教會基慈小學",
+            "provisionalPlaces": 78,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4505",
+            "school": "伊斯蘭鮑伯濤紀念小學",
+            "provisionalPlaces": 75,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4506",
+            "school": "嗇色園主辦可立小學",
+            "provisionalPlaces": 49,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4507",
+            "school": "聖文德天主教小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4508",
+            "school": "慈雲山聖文德天主教小學",
+            "provisionalPlaces": 98,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4509",
+            "school": "保良局錦泰小學",
+            "provisionalPlaces": 57,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4510",
+            "school": "聖博德天主教小學（蒲崗村道）",
+            "provisionalPlaces": 62,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4511",
+            "school": "慈雲山天主教小學",
+            "provisionalPlaces": 93,
+            "pdfPage": 17
+          },
+          {
+            "choiceCode": "4512",
+            "school": "嘉諾撒小學（新蒲崗）",
+            "provisionalPlaces": 72,
+            "pdfPage": 17
+          }
+        ]
+      }
+    },
+    {
+      "net": "46",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 268,
+        "fourthOrLater": 54,
+        "eleventhOrLater": 6,
+        "denominator": 322
+      },
+      "rosterPdfPages": [
+        22
+      ],
+      "discretionaryQuotaTotal": 528,
+      "schoolNumbers": [
+        "511242",
+        "511366",
+        "511692",
+        "513164",
+        "514519",
+        "543187",
+        "550248",
+        "550396",
+        "575615"
+      ],
+      "editorialTopic": "九龍灣住址怎樣排後備校？",
+      "listedSchoolCount": 9,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 602,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "4601",
+            "school": "佛教慈敬學校",
+            "provisionalPlaces": 50,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4602",
+            "school": "迦密梁省德學校",
+            "provisionalPlaces": 76,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4603",
+            "school": "佐敦谷聖若瑟天主教小學",
+            "provisionalPlaces": 47,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4604",
+            "school": "浸信宣道會呂明才小學",
+            "provisionalPlaces": 60,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4605",
+            "school": "坪石天主教小學",
+            "provisionalPlaces": 84,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4606",
+            "school": "天主教柏德學校",
+            "provisionalPlaces": 79,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4607",
+            "school": "聖公會九龍灣基樂小學",
+            "provisionalPlaces": 82,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4608",
+            "school": "九龍灣聖若翰天主教小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 18
+          },
+          {
+            "choiceCode": "4609",
+            "school": "香港道教聯合會雲泉學校",
+            "provisionalPlaces": 62,
+            "pdfPage": 18
+          }
+        ]
+      }
+    },
+    {
+      "net": "48",
+      "historicalPdfPage": 33,
+      "historicalCounts": {
+        "firstThree": 677,
+        "fourthOrLater": 179,
+        "eleventhOrLater": 20,
+        "denominator": 856
+      },
+      "rosterPdfPages": [
+        23,
+        24
+      ],
+      "discretionaryQuotaTotal": 1330,
+      "schoolNumbers": [
+        "510530",
+        "510564",
+        "512303",
+        "512729",
+        "512770",
+        "513466",
+        "513474",
+        "513598",
+        "513768",
+        "513962",
+        "514080",
+        "518425",
+        "518433",
+        "518441",
+        "519596",
+        "535648",
+        "535664",
+        "535800",
+        "540242",
+        "550400",
+        "560430",
+        "560448",
+        "572373"
+      ],
+      "editorialTopic": "23校怎樣縮成一張填表清單？",
+      "listedSchoolCount": 23,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 1453,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "4801",
+            "school": "觀塘官立小學（秀明道）",
+            "provisionalPlaces": 58,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4802",
+            "school": "觀塘官立小學",
+            "provisionalPlaces": 82,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4803",
+            "school": "聖公會李兆強小學",
+            "provisionalPlaces": 48,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4804",
+            "school": "聖公會德田李兆強小學",
+            "provisionalPlaces": 51,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4805",
+            "school": "閩僑小學",
+            "provisionalPlaces": 49,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4806",
+            "school": "聖若翰天主教小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4807",
+            "school": "樂善堂楊仲明學校",
+            "provisionalPlaces": 59,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4808",
+            "school": "聖公會基樂小學",
+            "provisionalPlaces": 71,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4809",
+            "school": "聖公會基顯小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4810",
+            "school": "中華基督教會基法小學（油塘）",
+            "provisionalPlaces": 70,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4811",
+            "school": "聖公會油塘基顯小學",
+            "provisionalPlaces": 75,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4812",
+            "school": "藍田循道衛理小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4813",
+            "school": "香港道教聯合會圓玄學院陳呂重德紀念學校",
+            "provisionalPlaces": 66,
+            "pdfPage": 19
+          },
+          {
+            "choiceCode": "4814",
+            "school": "聖愛德華天主教小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4815",
+            "school": "樂華天主教小學",
+            "provisionalPlaces": 50,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4816",
+            "school": "基督教聖約教會堅樂小學",
+            "provisionalPlaces": 73,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4817",
+            "school": "秀明小學",
+            "provisionalPlaces": 61,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4818",
+            "school": "路德會聖馬太學校（秀茂坪）",
+            "provisionalPlaces": 46,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4819",
+            "school": "秀茂坪天主教小學",
+            "provisionalPlaces": 107,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4820",
+            "school": "中華基督教會基法小學",
+            "provisionalPlaces": 25,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4821",
+            "school": "聖安當小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4822",
+            "school": "天主教佑華小學",
+            "provisionalPlaces": 78,
+            "pdfPage": 20
+          },
+          {
+            "choiceCode": "4823",
+            "school": "聖公會聖約翰曾肇添小學",
+            "provisionalPlaces": 98,
+            "pdfPage": 20
+          }
+        ]
+      }
+    },
+    {
+      "net": "73",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 259,
+        "fourthOrLater": 93,
+        "eleventhOrLater": 9,
+        "denominator": 352
+      },
+      "rosterPdfPages": [
+        33
+      ],
+      "discretionaryQuotaTotal": 464,
+      "schoolNumbers": [
+        "114685",
+        "115223",
+        "115274",
+        "115347",
+        "115495",
+        "510955",
+        "515051",
+        "572357",
+        "572403"
+      ],
+      "editorialTopic": "兩所朗屏邨小學怎樣比較？",
+      "listedSchoolCount": 9,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 432,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "7301",
+            "school": "元朗朗屏邨東莞學校",
+            "provisionalPlaces": 50,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7302",
+            "school": "博愛醫院歷屆總理聯誼會梁省德學校",
+            "provisionalPlaces": 47,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7303",
+            "school": "光明學校",
+            "provisionalPlaces": 40,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7304",
+            "school": "聖公會靈愛小學",
+            "provisionalPlaces": 23,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7305",
+            "school": "元朗商會小學",
+            "provisionalPlaces": 43,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7306",
+            "school": "元朗公立中學校友會小學",
+            "provisionalPlaces": 41,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7307",
+            "school": "元朗朗屏邨惠州學校",
+            "provisionalPlaces": 71,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7308",
+            "school": "佛教陳榮根紀念學校",
+            "provisionalPlaces": 63,
+            "pdfPage": 29
+          },
+          {
+            "choiceCode": "7309",
+            "school": "南元朗官立小學",
+            "provisionalPlaces": 54,
+            "pdfPage": 29
+          }
+        ]
+      }
+    },
+    {
+      "net": "74",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 396,
+        "fourthOrLater": 234,
+        "eleventhOrLater": 105,
+        "denominator": 630
+      },
+      "rosterPdfPages": [
+        34
+      ],
+      "discretionaryQuotaTotal": 472,
+      "schoolNumbers": [
+        "112666",
+        "114847",
+        "115533",
+        "150770",
+        "510360",
+        "511609",
+        "511625",
+        "512249",
+        "513148",
+        "514683",
+        "540226",
+        "554685"
+      ],
+      "editorialTopic": "先排市中心，還是把錦田附近的學校往前放？",
+      "listedSchoolCount": 12,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 439,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "7401",
+            "school": "鐘聲學校",
+            "provisionalPlaces": 70,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7402",
+            "school": "錦田公立蒙養學校",
+            "provisionalPlaces": 8,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7403",
+            "school": "光明英來學校",
+            "provisionalPlaces": 39,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7404",
+            "school": "中華基督教會元朗真光小學",
+            "provisionalPlaces": 30,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7405",
+            "school": "八鄉中心小學",
+            "provisionalPlaces": 37,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7406",
+            "school": "惇裕學校",
+            "provisionalPlaces": 43,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7407",
+            "school": "港澳信義會黃陳淑英紀念學校",
+            "provisionalPlaces": 23,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7408",
+            "school": "通德學校",
+            "provisionalPlaces": 9,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7409",
+            "school": "基督教宣道會徐澤林紀念小學",
+            "provisionalPlaces": 56,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7410",
+            "school": "聖公會聖約瑟小學",
+            "provisionalPlaces": 24,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7411",
+            "school": "元朗官立小學",
+            "provisionalPlaces": 61,
+            "pdfPage": 30
+          },
+          {
+            "choiceCode": "7412",
+            "school": "佛教榮茵學校",
+            "provisionalPlaces": 39,
+            "pdfPage": 30
+          }
+        ]
+      }
+    },
+    {
+      "net": "80",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 330,
+        "fourthOrLater": 27,
+        "eleventhOrLater": 3,
+        "denominator": 357
+      },
+      "rosterPdfPages": [
+        35
+      ],
+      "discretionaryQuotaTotal": 728,
+      "schoolNumbers": [
+        "113000",
+        "114405",
+        "114804",
+        "114979",
+        "115266",
+        "115398",
+        "115525",
+        "115681",
+        "512257",
+        "515086",
+        "550450",
+        "554596",
+        "566462",
+        "578320"
+      ],
+      "editorialTopic": "古洞一帶家庭應按哪個校址計路程？",
+      "listedSchoolCount": 14,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 679,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "8001",
+            "school": "鳳溪第一小學",
+            "provisionalPlaces": 40,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8002",
+            "school": "鳳溪創新小學",
+            "provisionalPlaces": 42,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8003",
+            "school": "香海正覺蓮社佛教陳式宏學校",
+            "provisionalPlaces": 39,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8004",
+            "school": "香海正覺蓮社佛教正慧小學",
+            "provisionalPlaces": 51,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8005",
+            "school": "石湖墟公立學校",
+            "provisionalPlaces": 42,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8006",
+            "school": "上水惠州公立學校",
+            "provisionalPlaces": 53,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8007",
+            "school": "育賢學校",
+            "provisionalPlaces": 9,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8008",
+            "school": "金錢村何東學校",
+            "provisionalPlaces": 43,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8009",
+            "school": "東莞學校",
+            "provisionalPlaces": 40,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8010",
+            "school": "聖公會榮真小學",
+            "provisionalPlaces": 42,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8011",
+            "school": "曾梅千禧學校",
+            "provisionalPlaces": 53,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8012",
+            "school": "李志達紀念學校",
+            "provisionalPlaces": 53,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8013",
+            "school": "東華三院港九電器商聯會小學",
+            "provisionalPlaces": 108,
+            "pdfPage": 33
+          },
+          {
+            "choiceCode": "8014",
+            "school": "東華三院馬錦燦紀念小學",
+            "provisionalPlaces": 64,
+            "pdfPage": 33
+          }
+        ]
+      }
+    },
+    {
+      "net": "81",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 380,
+        "fourthOrLater": 158,
+        "eleventhOrLater": 42,
+        "denominator": 538
+      },
+      "rosterPdfPages": [
+        36
+      ],
+      "discretionaryQuotaTotal": 667,
+      "schoolNumbers": [
+        "112992",
+        "113409",
+        "115169",
+        "115339",
+        "115592",
+        "510785",
+        "511749",
+        "514365",
+        "529540",
+        "535680",
+        "539953",
+        "617407",
+        "618128"
+      ],
+      "editorialTopic": "皇后山與粉嶺市中心的選校順序怎樣分？",
+      "listedSchoolCount": 13,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 812,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "8101",
+            "school": "香海正覺蓮社佛教正覺蓮社學校",
+            "provisionalPlaces": 64,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8102",
+            "school": "粉嶺公立學校",
+            "provisionalPlaces": 31,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8103",
+            "school": "粉嶺官立小學",
+            "provisionalPlaces": 113,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8104",
+            "school": "上水宣道小學",
+            "provisionalPlaces": 32,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8105",
+            "school": "寶血會培靈學校",
+            "provisionalPlaces": 51,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8106",
+            "school": "方樹福堂基金方樹泉小學",
+            "provisionalPlaces": 111,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8107",
+            "school": "鳳溪廖潤琛紀念學校",
+            "provisionalPlaces": 75,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8108",
+            "school": "打鼓嶺嶺英公立學校",
+            "provisionalPlaces": 39,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8109",
+            "school": "五旬節靳茂生小學",
+            "provisionalPlaces": 43,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8110",
+            "school": "五旬節于良發小學",
+            "provisionalPlaces": 53,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8111",
+            "school": "聖公會嘉福榮真小學",
+            "provisionalPlaces": 46,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8112",
+            "school": "基督教粉嶺神召會小學",
+            "provisionalPlaces": 44,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8113",
+            "school": "東華三院曾憲備小學",
+            "provisionalPlaces": 55,
+            "pdfPage": 34
+          },
+          {
+            "choiceCode": "8114",
+            "school": "救世軍中原慈善基金皇后山學校",
+            "provisionalPlaces": 55,
+            "pdfPage": 34
+          }
+        ]
+      }
+    },
+    {
+      "net": "83",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 5,
+        "fourthOrLater": 0,
+        "eleventhOrLater": 0,
+        "denominator": 5
+      },
+      "rosterPdfPages": [
+        37
+      ],
+      "discretionaryQuotaTotal": 50,
+      "schoolNumbers": [
+        "112836",
+        "115460"
+      ],
+      "editorialTopic": "有兩個校舍的學校，報名前先問哪一句？",
+      "listedSchoolCount": 2,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 74,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "8301",
+            "school": "福德學社小學",
+            "provisionalPlaces": 40,
+            "pdfPage": 35
+          },
+          {
+            "choiceCode": "8302",
+            "school": "沙頭角中心小學",
+            "provisionalPlaces": 34,
+            "pdfPage": 35
+          }
+        ]
+      }
+    },
+    {
+      "net": "95",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 721,
+        "fourthOrLater": 344,
+        "eleventhOrLater": 124,
+        "denominator": 1065
+      },
+      "rosterPdfPages": [
+        42,
+        43
+      ],
+      "discretionaryQuotaTotal": 1297,
+      "schoolNumbers": [
+        "115479",
+        "115630",
+        "510696",
+        "510742",
+        "516864",
+        "516880",
+        "516996",
+        "518468",
+        "518476",
+        "518506",
+        "522040",
+        "522163",
+        "522171",
+        "524581",
+        "524824",
+        "528986",
+        "529249",
+        "529257",
+        "538809",
+        "554600",
+        "556483"
+      ],
+      "editorialTopic": "日出康城到西貢市中心，兩邊學校都要填嗎？",
+      "listedSchoolCount": 21,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 1809,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "9501",
+            "school": "西貢崇真天主教學校（小學部）",
+            "provisionalPlaces": 48,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9502",
+            "school": "將軍澳官立小學",
+            "provisionalPlaces": 113,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9503",
+            "school": "香海正覺蓮社佛教黃藻森學校",
+            "provisionalPlaces": 91,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9504",
+            "school": "西貢中心李少欽紀念學校",
+            "provisionalPlaces": 84,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9505",
+            "school": "仁濟醫院陳耀星小學",
+            "provisionalPlaces": 105,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9506",
+            "school": "東華三院王余家潔紀念小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9507",
+            "school": "保良局馮晴紀念小學",
+            "provisionalPlaces": 59,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9508",
+            "school": "順德聯誼總會梁潔華小學",
+            "provisionalPlaces": 66,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9509",
+            "school": "基督教神召會梁省德小學",
+            "provisionalPlaces": 90,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9510",
+            "school": "基督教宣道會宣基小學",
+            "provisionalPlaces": 59,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9511",
+            "school": "博愛醫院陳國威小學",
+            "provisionalPlaces": 103,
+            "pdfPage": 40
+          },
+          {
+            "choiceCode": "9512",
+            "school": "佛教志蓮小學",
+            "provisionalPlaces": 102,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9513",
+            "school": "保良局黃永樹小學",
+            "provisionalPlaces": 57,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9514",
+            "school": "景林天主教小學",
+            "provisionalPlaces": 100,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9515",
+            "school": "將軍澳天主教小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9516",
+            "school": "仁愛堂田家炳小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9517",
+            "school": "港澳信義會小學",
+            "provisionalPlaces": 68,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9518",
+            "school": "港澳信義會明道小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9519",
+            "school": "樂善堂劉德學校",
+            "provisionalPlaces": 79,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9520",
+            "school": "天主教聖安德肋小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9521",
+            "school": "將軍澳循道衛理小學",
+            "provisionalPlaces": 71,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9522",
+            "school": "聖公會將軍澳基德小學",
+            "provisionalPlaces": 125,
+            "pdfPage": 41
+          },
+          {
+            "choiceCode": "9523",
+            "school": "安博官立小學",
+            "provisionalPlaces": 79,
+            "pdfPage": 41
+          }
+        ]
+      }
+    },
+    {
+      "net": "96",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 5,
+        "fourthOrLater": 1,
+        "eleventhOrLater": 1,
+        "denominator": 6
+      },
+      "rosterPdfPages": [
+        44
+      ],
+      "discretionaryQuotaTotal": 13,
+      "schoolNumbers": [
+        "513105"
+      ],
+      "editorialTopic": "名冊只有一所學校，還要怎樣準備志願？",
+      "listedSchoolCount": 1,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 12,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "9601",
+            "school": "南丫北段公立小學",
+            "provisionalPlaces": 12,
+            "pdfPage": 42
+          }
+        ]
+      }
+    },
+    {
+      "net": "97",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 7,
+        "fourthOrLater": 1,
+        "eleventhOrLater": 1,
+        "denominator": 8
+      },
+      "rosterPdfPages": [
+        45
+      ],
+      "discretionaryQuotaTotal": 63,
+      "schoolNumbers": [
+        "150550",
+        "512559"
+      ],
+      "editorialTopic": "長洲兩所學校，哪一所應排前面？",
+      "listedSchoolCount": 2,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 91,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "9701",
+            "school": "中華基督教會長洲堂錦江小學",
+            "provisionalPlaces": 12,
+            "pdfPage": 43
+          },
+          {
+            "choiceCode": "9702",
+            "school": "國民學校",
+            "provisionalPlaces": 47,
+            "pdfPage": 43
+          },
+          {
+            "choiceCode": "9703",
+            "school": "長洲聖心學校",
+            "provisionalPlaces": 32,
+            "pdfPage": 43
+          }
+        ]
+      }
+    },
+    {
+      "net": "98",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 252,
+        "fourthOrLater": 16,
+        "eleventhOrLater": 3,
+        "denominator": 268
+      },
+      "rosterPdfPages": [
+        46
+      ],
+      "discretionaryQuotaTotal": 480,
+      "schoolNumbers": [
+        "510149",
+        "511315",
+        "514411",
+        "522023",
+        "522066",
+        "522074",
+        "530026",
+        "535672",
+        "535753",
+        "536547"
+      ],
+      "editorialTopic": "住東涌，梅窩和大澳也該放進乙部嗎？",
+      "listedSchoolCount": 10,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 531,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "9801",
+            "school": "梅窩學校",
+            "provisionalPlaces": 12,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9802",
+            "school": "中華基督教會大澳小學",
+            "provisionalPlaces": 23,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9803",
+            "school": "青松侯寶垣小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9804",
+            "school": "寶安商會溫浩根小學",
+            "provisionalPlaces": 62,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9805",
+            "school": "靈糧堂秀德小學",
+            "provisionalPlaces": 59,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9806",
+            "school": "杯澳公立學校",
+            "provisionalPlaces": 11,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9807",
+            "school": "香港教育工作者聯會黃楚標學校",
+            "provisionalPlaces": 83,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9808",
+            "school": "救世軍林拔中紀念學校",
+            "provisionalPlaces": 55,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9809",
+            "school": "東涌天主教學校",
+            "provisionalPlaces": 81,
+            "pdfPage": 44
+          },
+          {
+            "choiceCode": "9810",
+            "school": "嗇色園主辦可譽中學暨可譽小學",
+            "provisionalPlaces": 83,
+            "pdfPage": 44
+          }
+        ]
+      }
+    },
+    {
+      "net": "99",
+      "historicalPdfPage": 34,
+      "historicalCounts": {
+        "firstThree": 36,
+        "fourthOrLater": 5,
+        "eleventhOrLater": 5,
+        "denominator": 41
+      },
+      "rosterPdfPages": [
+        47
+      ],
+      "discretionaryQuotaTotal": 51,
+      "schoolNumbers": [
+        "113433",
+        "115819"
+      ],
+      "editorialTopic": "同一個網的兩所學校，在哪一邊放學？",
+      "listedSchoolCount": 2,
+      "historical2026ProvisionalCentralAllocation": {
+        "sum": 52,
+        "scope": "暫定統一派位總數，包含甲部及乙部，為歷史名單數值",
+        "rows": [
+          {
+            "choiceCode": "9901",
+            "school": "聖家學校",
+            "provisionalPlaces": 17,
+            "pdfPage": 45
+          },
+          {
+            "choiceCode": "9902",
+            "school": "聖公會偉倫小學",
+            "provisionalPlaces": 35,
+            "pdfPage": 45
+          }
+        ]
+      }
+    }
+  ]
+}
