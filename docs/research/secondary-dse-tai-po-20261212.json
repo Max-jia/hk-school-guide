@@ -1,0 +1,186 @@
+{
+  "verifiedAt": "2026-12-12",
+  "overviewEdition": "2026/2027",
+  "plannedSchoolYear": "2027/28",
+  "districtSource": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=14&frmMode=pagebreak&lang_id=2&li_id=2",
+  "educationBureauDistrict": "https://www.edb.gov.hk/en/student-parents/sch-info/sch-search/schlist-by-district/school-list-tp.html",
+  "examinationAuthority": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+  "schools": [
+    {
+      "name": "迦密柏雨中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=145",
+      "schoolTypeAndLocation": "資助男女校 · 大元邨",
+      "sources": [
+        {
+          "url": "https://www.cpu.edu.hk/uploads/files/reports2026-2027/003_2025-2026%20School%20Report.pdf#page=12",
+          "label": "2025/26年報DSE及聯招"
+        },
+        {
+          "url": "https://www.cpu.edu.hk/uploads/files/reports2026-2027/003_2025-2026%20School%20Report.pdf#page=3",
+          "label": "班級人數"
+        }
+      ],
+      "examResult": "2026年中文、英文3級或以上分別為93%及95%，數學2級或以上100%，公民與社會發展科達標99%。合計達332A2的比例未核得。",
+      "denominator": "年報列中六在讀140人，成績和聯招段未另列應考人數、單科分母或取錄統計人數。",
+      "destinations": "年報列2026屆86%畢業生經聯招獲學位取錄。當屆最終入讀的院校和人數分項未核得。",
+      "medium2027_28": {
+        "english": "數學、資訊及通訊科技、歷史、地理、公民、經濟與社會。中一至中二綜合科學，中三為物理、化學、生物。",
+        "chineseAndGroups": "中國語文、中史、普通話、聖經、音樂、體育、視藝、設計與科技。"
+      }
+    },
+    {
+      "name": "聖公會莫壽增會督中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=291",
+      "schoolTypeAndLocation": "資助男女校 · 運頭角里",
+      "sources": [
+        {
+          "url": "https://www.mst.edu.hk/attachment/upload/files/2627_Reports/Doc_02_Annual%20School%20Report%202025-26.pdf#page=21",
+          "label": "2025/26年報成績及取錄"
+        },
+        {
+          "url": "https://www.mst.edu.hk/en/news_detail.php?cid=3&id=813&wid=",
+          "label": "2026年放榜公佈"
+        }
+      ],
+      "examResult": "2026年整體5級或以上31.4%、4級或以上69.5%。中文3級或以上98/105人（93.3%），數學必修2級或以上103/103人。年報英文3級或以上同時寫95/105人和91.4%。按人數重算約90.5%，哪項有誤待校方確認。",
+      "denominator": "中文及英文各列105人，數學列103人。全屆DSE應考人數及總科次未列。102人是聯招申請人。",
+      "destinations": "2026年80/102名聯招申請人獲學士取錄（78.4%）。年報另報兩宗學校推薦直接錄取，分別為理大物理治療與科大計算機科學及工程。全屆最終入讀分項未核得。",
+      "medium2027_28": {
+        "english": "數學、歷史、地理、普通電腦、音樂、家政、科學、中三基本商業。",
+        "chineseAndGroups": "中國語文、中史、普通話、公民、經濟與社會、宗教、體育、視藝。"
+      }
+    },
+    {
+      "name": "恩主教書院",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=82",
+      "schoolTypeAndLocation": "資助男女校 · 培賢里",
+      "sources": [
+        {
+          "url": "https://www.valtorta.edu.hk/download/document/455290f00f8348b28bfe8282cc3ef0bf.pdf#page=21",
+          "label": "2025/26年報成績及取錄"
+        },
+        {
+          "url": "https://www.valtorta.edu.hk/download/document/455290f00f8348b28bfe8282cc3ef0bf.pdf#page=8",
+          "label": "班級人數"
+        }
+      ],
+      "examResult": "2026年79.8%符合本地學士一般入學要求。數學必修5級或以上23.68%，資訊及通訊科技及生物4級或以上分別為83.3%、77.8%。",
+      "denominator": "年報另列中六在讀115人。成績段未列應考人數、單科分母或學士一般要求的完整科目組合。",
+      "destinations": "校方列2026屆77.4%取得本地學位學額。校方用取錄口徑，同屆各院校與副學位的最終入讀未核得。",
+      "medium2027_28": {
+        "english": "數學、地理、歷史、電腦、音樂、視藝、科技與生活、商業。中一至中二科學，中三物理、化學、生物。",
+        "chineseAndGroups": "中國語文、中史、體育、普通話、倫理與宗教、公民、經濟與社會。"
+      }
+    },
+    {
+      "name": "王肇枝中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=347",
+      "schoolTypeAndLocation": "資助男女校 · 廣福道",
+      "sources": [
+        {
+          "url": "https://wscss.edu.hk/96docs/plans-n-reports/ar2526-1-report.pdf#page=27",
+          "label": "2025/26年報DSE原表"
+        },
+        {
+          "url": "https://wscss.edu.hk/96docs/plans-n-reports/ar2425-1-report.pdf#page=16",
+          "label": "2024/25年報實際去向"
+        }
+      ],
+      "examResult": "2026屆83/110人達332A2（75.5%），108/110人達校方所列副學位門檻（98.2%）。17科共596科次，320科次達4級或以上（53.7%）。",
+      "denominator": "110名中六生應考並報聯招。各科合計用596科次。2025年入讀表按111名畢業生。",
+      "destinations": "較近能核到完整去向的是2025屆，67/111人讀本地學士、7人讀香港以外學士（含內地）、31人讀本地副學位。2026年報列達標人數，當屆實際去向未核得。",
+      "medium2027_28": {
+        "english": "數學、綜合科學、歷史、地理、電腦、家政、設計與科技。公民、經濟與社會中三用英文。",
+        "chineseAndGroups": "公民、經濟與社會中一至中二列中文。中史、音樂、體育、普通話、聖經及視藝列中文。日語列於班組／校本課程欄。"
+      }
+    },
+    {
+      "name": "南亞路德會沐恩中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=232",
+      "schoolTypeAndLocation": "資助男女校 · 大元邨",
+      "sources": [
+        {
+          "url": "http://www.ilc.edu.hk/document/SR/ILC_SR2526.pdf#page=14",
+          "label": "2025/26年報公開試"
+        },
+        {
+          "url": "http://www.ilc.edu.hk/document/SR/ILC_SR2526.pdf#page=17",
+          "label": "歷年畢業去向圖"
+        }
+      ],
+      "examResult": "2026年70.9%達核心332A，這項統計只計四個核心科。英文3級或以上88.35%，數學必修4級或以上61.17%。",
+      "denominator": "年報公開試文字及升學圖未列應考人數和精確畢業生分母。選修科和核心合計門檻未核得。",
+      "destinations": "2025/26年報的去向圖最晚標2025年，圖上本地全日制學士約五成、副學位約四成。圖上未印精確人數。2026實際入讀未核得。",
+      "medium2027_28": {
+        "english": "數學、科學、歷史、地理、視藝、音樂。中一至中二電腦、家政、設計與科技，中三綜合科技及基本商業。",
+        "chineseAndGroups": "中國語文、中史、公民、經濟與社會、普通話、基督教倫理與體育。"
+      }
+    },
+    {
+      "name": "救恩書院",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=168",
+      "schoolTypeAndLocation": "資助男女校 · 富善邨",
+      "sources": [
+        {
+          "url": "https://www.kyc.edu.hk/attachment/publication/1796106506iuir7.pdf#page=5",
+          "label": "2025/26年報公開試與聯招"
+        },
+        {
+          "url": "https://www.kyc.edu.hk/attachment/publication/1796106506iuir7.pdf#page=3",
+          "label": "班級人數"
+        }
+      ],
+      "examResult": "2025/26年報指，多數學科合格率約九成，符合資助學位及本地副學士、高級文憑要求的比例均高於全港。未列本校確切達標率或全港對照口徑。",
+      "denominator": "年報列中六在讀101人。公開試及聯招段未列全屆應考人數、總科次及聯招分母。",
+      "destinations": "年報指當屆近五成學生獲聯招學位取錄。2026屆本地學士、副學位及港外實際入讀人數未核得。",
+      "medium2027_28": {
+        "english": "英國語文、科學、地理列英文。數學、普通電腦、設計與科技、家政按班組，並設英語延展。",
+        "chineseAndGroups": "中國語文、普通話、歷史、中史、倫理／宗教教育、視藝、音樂、體育及公民、經濟與社會列中文。"
+      }
+    },
+    {
+      "name": "新界鄉議局大埔區中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=404",
+      "schoolTypeAndLocation": "官立男女校 · 大元邨",
+      "sources": [
+        {
+          "url": "https://www.nthyktpdss.edu.hk/attachment/upload/files/%E9%99%844%20-%202025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A_draft_v8%28revised_11.11.2026%29.pdf#page=12",
+          "label": "2025/26年報DSE與出路"
+        },
+        {
+          "url": "https://www.nthyktpdss.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A%20%282024-2025%29%288%29.pdf#page=12",
+          "label": "2024/25年報出路"
+        }
+      ],
+      "examResult": "2026年報指化學、地理、物理和中史2級或以上比例比上屆提高，中、數、地理、歷史、視藝均有人考到5級或以上。未列全屆332A2或單科比例。",
+      "denominator": "2025/26去向表有93名畢業生。同期DSE應考人數和科次未另列。",
+      "destinations": "2026屆11/93人升讀本地或內地學士（11.8%）、13人讀高級文憑或副學士、54人讀基礎或職專文憑、4人到其他學校重讀。2025屆本地或內地學士為15/81人（18.5%）。",
+      "medium2027_28": {
+        "english": "英國語文用英文。數學、科學、地理、歷史等有英語延展活動。",
+        "chineseAndGroups": "數學、科學、地理、歷史及公民、經濟與社會等列中文。多門科目另有英語延展。"
+      }
+    },
+    {
+      "name": "靈糧堂劉梅軒中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=195",
+      "schoolTypeAndLocation": "資助男女校 · 雍宜路",
+      "sources": [
+        {
+          "url": "https://www.llcmhlau.edu.hk/tc/notice/School-Plan/26-27/25-26%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=22",
+          "label": "2025/26年報升學輔導"
+        },
+        {
+          "url": "https://www.llcmhlau.edu.hk/tc/notice/S1/SchoolProspectus_25-26.pdf#page=17",
+          "label": "2025/26概覽歷年入讀個例"
+        }
+      ],
+      "examResult": "2025/26年報載中六備試支援和學生表現。2026全屆DSE等級、332A2比例和單科成績未核得。",
+      "denominator": "公開資料未列2026應考人數、升學統計人數或往屆去向例子的所屬屆別。",
+      "destinations": "2025/26概覽列往屆實際修讀例子，包括港大歷史、理大民航工程及東華學院醫療化驗。個例未標畢業年份，2026屆分項去向未核得。",
+      "medium2027_28": {
+        "english": "英國語文用英文。數學、電腦、科學、歷史、地理等有英語延展。",
+        "chineseAndGroups": "數學、電腦、中一至中二綜合科學、中三物理、化學、生物，以及歷史和地理等列中文。"
+      }
+    }
+  ]
+}

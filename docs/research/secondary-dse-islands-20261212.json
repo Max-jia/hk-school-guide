@@ -1,0 +1,226 @@
+{
+  "verifiedAt": "2026-12-12",
+  "overviewEdition": "2026/2027",
+  "plannedSchoolYear": "2027/28",
+  "districtSource": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=3&frmMode=pagebreak&lang_id=2&li_id=2",
+  "educationBureauDistrict": "https://www.edb.gov.hk/en/student-parents/sch-info/sch-search/schlist-by-district/school-list-i.html",
+  "catchmentChanges": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Notes_application_form.pdf#page=10",
+  "approvedMerger": "https://www.edb.gov.hk/attachment/tc/sch-admin/admin/about-sch/vacancy/Vacancy%28Website%29_tc_WCH.pdf#page=1",
+  "examinationAuthority": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Participating_School/2026_DSE_participating_school_list.pdf",
+  "schools": [
+    {
+      "name": "保良局馬錦明夫人章馥仙中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=15",
+      "schoolTypeAndLocation": "資助 · 東涌富東邨",
+      "sources": [
+        {
+          "url": "https://www.plkcfs.edu.hk/uploads/files/2025-26%20Annual%20School%20Report%20%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=15",
+          "label": "2025/26年報"
+        },
+        {
+          "url": "https://www.plkcfs.edu.hk/en/news/view?id=904",
+          "label": "2026放榜公告"
+        }
+      ],
+      "examResult": "2026年報列91.3%達到校方合列的本地學位／副學位及相關公務員職位門檻。放榜公告列中、英、數及生物、化學等選修有考生取得5級或以上。",
+      "denominator": "校方未列91.3%的精確分母、學士門檻分項及各科應考人數。",
+      "destinations": "年報指2026屆幾乎全數繼續專上學習，未列具體人數。本地學士、副學位及港外入讀分項未核得。",
+      "medium2027_28": {
+        "english": "英國語文、數學、科學。",
+        "chineseAndGroups": "電腦、地理及歷史在中一、中二按班組安排。中國歷史和公民、經濟與社會列中文。"
+      }
+    },
+    {
+      "name": "香港教育工作者聯會黃楚標中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=374",
+      "schoolTypeAndLocation": "資助 · 東涌富東邨",
+      "sources": [
+        {
+          "url": "https://www.wcbss.edu.hk/upload/2026/11/3231a65b50012a6104fa71e124879fbb.pdf#page=13",
+          "label": "2025/26年報成績與出路"
+        },
+        {
+          "url": "https://wcbss.edu.hk/article/1234?m=&s=",
+          "label": "2026放榜公告"
+        }
+      ],
+      "examResult": "2026年11科有考生達5級或以上。生物及化學合格率均為100%。全屆332A2比例未核得。",
+      "denominator": "2026出路調查75人。DSE總應考人數、生物及化學的單科分母未列。",
+      "destinations": "2026屆74/75人繼續升學（98.7%），其中38人選本地升學、34人入讀內地院校，含清華、復旦、暨南、華僑及深圳大學。校方另提台灣及海外升學，未逐地列人數。本地學士及副學位未拆分。",
+      "medium2027_28": {
+        "english": "英國語文。數學及科學另按班組。",
+        "chineseAndGroups": "地理、歷史列中文並有英語延展。中史、公民、經濟與社會和人工智能列中文。"
+      }
+    },
+    {
+      "name": "東涌天主教學校",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=80",
+      "schoolTypeAndLocation": "資助 · 東涌逸東（二）邨",
+      "sources": [
+        {
+          "url": "https://secondary.tccs.edu.hk/sites/default/files/download/2025-2026_%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A-2.pdf#page=14",
+          "label": "2025/26年報公開試"
+        },
+        {
+          "url": "https://secondary.tccs.edu.hk/sites/default/files/download/2025-2026_%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A-2.pdf#page=4",
+          "label": "年報在讀人數"
+        }
+      ],
+      "examResult": "2026年報明列歷史科合格率100%，生物與視覺藝術的合格率亦高於全港平均。整屆332A2未核得。",
+      "denominator": "年報列中六在讀117人，公開試段未另列應考、單科及聯招申請人數。",
+      "destinations": "年報列10人獲聯招取錄，列出的入讀例子有中大理論物理精研、理大土木工程及計算機與數學科學、浸大創新醫療及社會健康。全屆學士、副學位及港外入讀人數未核得。",
+      "medium2027_28": {
+        "english": "英國語文。",
+        "chineseAndGroups": "中一至中二數學及科學按班組，中三同樣按班組安排數學及分科科學。歷史、地理等以中文授課，設英語延展。"
+      }
+    },
+    {
+      "name": "嗇色園主辦可譽中學暨可譽小學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=261",
+      "schoolTypeAndLocation": "資助 · 東涌健東路",
+      "sources": [
+        {
+          "url": "https://ss.hoyu.edu.hk/wp-content/uploads/2026/12/2025-26-%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=56",
+          "label": "2025/26年報DSE"
+        },
+        {
+          "url": "https://ss.hoyu.edu.hk/wp-content/uploads/2026/12/2025-26-%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=11",
+          "label": "年報在讀人數"
+        },
+        {
+          "url": "https://ss.hoyu.edu.hk/wp-content/uploads/2026/12/2025-26-%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=5",
+          "label": "年報取錄例子"
+        }
+      ],
+      "examResult": "2026年20%達本地學士基本要求，48%達本地副學位要求。校方這一段未列完整科目組合和等級。",
+      "denominator": "年報列中六在讀116人。DSE段未列應考人數、精確達標人數或升學統計分母。",
+      "destinations": "年報列2026屆獲中大、理大、城大等校取錄。各院校實際入讀人數和全屆去向未核得。",
+      "medium2027_28": {
+        "english": "英國語文。",
+        "chineseAndGroups": "數學、資訊及通訊科技和生物科技校本課程按班組或校本課程安排。一般科學、歷史、地理列中文並有英語延展。"
+      }
+    },
+    {
+      "name": "靈糧堂怡文中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=196",
+      "schoolTypeAndLocation": "資助 · 東涌文東路",
+      "sources": [
+        {
+          "url": "http://web.llcew.edu.hk/wp-content/uploads/2026/10/2025-26-E-Wun-SR-v2.pdf#page=7",
+          "label": "2025/26年報英文科紀錄"
+        },
+        {
+          "url": "http://www.llcew.edu.hk/report/2425schreport.pdf",
+          "label": "2024/25年報"
+        }
+      ],
+      "examResult": "2025/26年報寫DSE英文卷一合格率71%、優良率30.4%。整科英文等級、全屆332A2及各科成績未核得。",
+      "denominator": "年報未交代這項卷一統計的應考人數、優良界線及全屆DSE分母。",
+      "destinations": "2025/26及上屆年報均未找到2026屆入讀院校、分項人數或整屆升學率。",
+      "medium2027_28": {
+        "english": "英國語文。數學及科學另按班組。",
+        "chineseAndGroups": "數學、科學、公民、經濟與社會、歷史、地理及電腦在中文欄列有英語延展。"
+      }
+    },
+    {
+      "name": "明愛胡振中書院",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=223",
+      "schoolTypeAndLocation": "資助 · 東涌松逸街",
+      "sources": [
+        {
+          "url": "https://www.cwcc.edu.hk/sites/default/files/xue_xiao_bao_gao_2025-2026_with_attachments.pdf#page=14",
+          "label": "2025/26年報學生表現"
+        },
+        {
+          "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Participating_School/2026_DSE_participating_school_list.pdf#page=61",
+          "label": "考評局參考名單"
+        }
+      ],
+      "examResult": "查閱2025/26年報的學生表現和非華語支援附件，未核得2026全屆DSE成績或332A2比例。",
+      "denominator": "未核得應考及畢業去向的統計分母。",
+      "destinations": "未核得2026屆本地學士、副學位或港外升學的最終入讀人數。",
+      "medium2027_28": {
+        "english": "英國語文、西班牙文。非華語學生的英文科目另包括數學、綜合科學、中三理化生和歷史、地理等。",
+        "chineseAndGroups": "中文組的數學、科學、歷史、地理等列中文及英語延展。iFuture等校本課程另列。"
+      }
+    },
+    {
+      "name": "港青基信書院",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=114",
+      "schoolTypeAndLocation": "直資 · 東涌松逸街",
+      "sources": [
+        {
+          "url": "https://yhkcc.edu.hk/wp-content/uploads/2026/12/appendix-b_annual-school-report-2025-2026_final.pdf#page=38",
+          "label": "2025/26年報DSE"
+        },
+        {
+          "url": "https://yhkcc.edu.hk/wp-content/uploads/2026/12/appendix-b_annual-school-report-2025-2026_final.pdf#page=41",
+          "label": "兩路線畢業去向"
+        },
+        {
+          "url": "https://yhkcc.edu.hk/wp-content/uploads/2026/12/appendix-b_annual-school-report-2025-2026_final.pdf#page=43",
+          "label": "本地院校分項"
+        }
+      ],
+      "examResult": "2026年DSE英文4級或以上68.2%，數學必修37.9%，中文20.7%。年報另列IGCSE及GCE成績，與DSE分表。",
+      "denominator": "DSE表各科只列考生百分比，未印精確單科分母。去向表有DSE 66人、GCE 63人，共129名中六畢業生。",
+      "destinations": "2026屆按年報確認升學表，DSE線59/66人繼續升學，31/66讀學士（47.0%）。GCE線48/63人確認繼續升學，46/63讀學士。兩線合共77/129讀學士（59.7%）。DSE線本地院校例子為港大3人、中大1人、科大及理大各2人。",
+      "medium2027_28": {
+        "english": "數學、綜合科學、歷史、地理、公民、經濟與社會，以及視藝、戲劇、體育等。",
+        "chineseAndGroups": "中國語文及中國歷史用中文。初中科目表沒有另列語言分班。"
+      }
+    },
+    {
+      "name": "佛教筏可紀念中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=93",
+      "schoolTypeAndLocation": "直資 · 大澳",
+      "sources": [
+        {
+          "url": "http://www.bfhmc.edu.hk/files/school-docs/TYR2124R.pdf#page=20",
+          "label": "校方發展報告：2024地理"
+        },
+        {
+          "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Participating_School/2026_DSE_participating_school_list.pdf#page=34",
+          "label": "考評局參考名單"
+        },
+        {
+          "url": "http://www.bfhmc.edu.hk/content.php?id=1002&lng=us-en",
+          "label": "校方文件入口"
+        }
+      ],
+      "examResult": "2026全屆DSE成績未核得。已核到的舊資料是2021–2024發展報告，列2024年DSE地理約六成合格。",
+      "denominator": "2024地理未列應考人數。2026全屆DSE及畢業生去向分母未核得。",
+      "destinations": "未核得2026屆實際入讀院校、學士、副學位或其他出路的整屆統計。",
+      "medium2027_28": {
+        "english": "英語教學班的數學、公民、經濟與社會、中一至中二綜合科學和中三基礎理化生用英文。",
+        "chineseAndGroups": "另設廣東話為主的母語教學班。英語班的中文、中史及普通話科各有語言安排。"
+      }
+    },
+    {
+      "name": "長洲官立中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=37",
+      "schoolTypeAndLocation": "官立 · 長洲，合併過渡",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/16GcvnFLnUXACBJHOdNCOVyXGEDNIAq2m/view",
+          "label": "2025/26年報第18頁兩圖"
+        },
+        {
+          "url": "https://sites.google.com/ccgss.edu.hk/schreport",
+          "label": "校方年報目錄"
+        },
+        {
+          "url": "https://www.edb.gov.hk/attachment/tc/sch-admin/admin/about-sch/vacancy/Vacancy%28Website%29_tc_WCH.pdf#page=1",
+          "label": "教育局合併註記"
+        }
+      ],
+      "examResult": "2026年年報圖列中文約57%、英文約40%、數學約39%達2級或以上，按柱高讀值。332A2未核得。",
+      "denominator": "年報另列中六在讀28人。兩圖未印DSE各科應考人數和去向圖分母，無法由在讀人數確認各項人頭。",
+      "destinations": "2026屆按圖約4%讀本地學士、約4%讀副學士、約39%讀高級文憑、約46%讀應用教育、基礎或職專文憑、約7%就業。校方未印分項人數或院校名單。",
+      "medium2027_28": {
+        "english": "英國語文。",
+        "chineseAndGroups": "數學、科學、地理、歷史等以中文為主，另設英語延展。屬合併過渡期在校生資料。"
+      }
+    }
+  ]
+}

@@ -177,13 +177,13 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "primary-net-88-analysis": entry("primary", "校网分析 · 申请与升学", [G.through, G.net], [G.psp, G.pNetTopic], "制度与选校", [A.net, A.simulator]),
   "tsuen-wan-secondary-net-analysis": entry("secondary", "校网分析 · 升中派位", [G.sBand, G.sOverview], [G.sResults, guide("tsuen-wan-secondary-dse-english-medium", "荃湾8校DSE与英语授课", "查毕业去向与初中科目")], "升中资料", [A.secondary, A.shortlist]),
   "kwai-tsing-secondary-net-analysis": entry("secondary", "校网分析 · 升中派位", [G.sBand, G.sOverview], [G.sResults, guide("kwai-tsing-secondary-dse-english-medium", "葵青8校DSE与英语授课", "查毕业去向与初中科目")], "升中资料", [A.secondary, A.shortlist]),
-  "tai-po-secondary-net-analysis": entry("secondary", "校网分析 · 升中派位", [G.sBand, G.sOverview], [G.sResults], "升中资料", [A.secondary, A.shortlist]),
+  "tai-po-secondary-net-analysis": entry("secondary", "校网分析 · 升中派位", [G.sBand, G.sOverview], [guide("tai-po-secondary-dse-english-medium", "大埔8校DSE与升学去向", "查分母与初中授课语言"), G.sResults], "升中资料", [A.secondary, A.shortlist]),
   "primary-net-41-analysis": entry("primary", "校网分析 · 申请与升学", [guide("kowloon-city-secondary-net-analysis", "配套学段分析", "核对学校组合与升学条件"), G.through], [G.net, G.psp], "制度与选校", [A.net, A.simulator]),
   "primary-net-89-analysis": entry("primary", "校网分析 · 申请与升学", [guide("sha-tin-secondary-net-analysis", "配套学段分析", "核对学校组合与升学条件"), G.through], [G.net, G.psp], "制度与选校", [A.net, A.simulator]),
   "primary-net-91-analysis": entry("primary", "校网分析 · 申请与升学", [guide("sha-tin-secondary-net-analysis", "配套学段分析", "核对学校组合与升学条件"), G.through], [G.net, G.psp], "制度与选校", [A.net, A.simulator]),
   "sha-tin-secondary-net-analysis": entry("secondary", "校网分析 · 申请与升学", [guide("primary-net-91-analysis", "配套学段分析", "核对学校组合与升学条件"), G.sBand], [G.sShaTinResults, G.sResults], "制度与选校", [A.secondary, A.shortlist]),
-  "tuen-mun-secondary-net-analysis": entry("secondary", "校网分析 · 申请与升学", [G.through, G.sBand], [G.sOverview, G.sResults], "制度与选校", [A.secondary, A.shortlist]),
-  "yuen-long-secondary-net-analysis": entry("secondary", "校网分析 · 申请与升学", [G.through, G.sBand], [G.sOverview, G.sResults], "制度与选校", [A.secondary, A.shortlist]),
+  "tuen-mun-secondary-net-analysis": entry("secondary", "校网分析 · 申请与升学", [G.through, G.sBand], [guide("tuen-mun-secondary-dse-english-medium", "屯门8校DSE与英语授课", "查毕业去向与初中科目"), G.sResults], "制度与选校", [A.secondary, A.shortlist]),
+  "yuen-long-secondary-net-analysis": entry("secondary", "校网分析 · 申请与升学", [G.through, G.sBand], [guide("yuen-long-secondary-dse-english-medium", "元朗8校DSE与英语授课", "查实际升学去向及初中科目"), G.sResults], "制度与选校", [A.secondary, A.shortlist]),
   "hk-kg-system-1": entry("kindergarten", "体系与预算", [G.aid, G.english], [topic("kg-system", "幼稚园制度三篇系列目录", "按顺序阅读体系、申请与入学衔接")], "本系列目录"),
   "hk-kg-system-2": entry("kindergarten", "报名与面见", [G.k1, G.interview], [topic("kg-system", "幼稚园制度三篇系列目录", "按顺序阅读体系、申请与入学衔接")], "本系列目录"),
   "hk-kg-system-3": entry("kindergarten", "注册与升小", [G.kWait, G.kResults], [topic("kg-system", "幼稚园制度三篇系列目录", "按顺序阅读体系、申请与入学衔接")], "本系列目录"),
@@ -387,6 +387,11 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "wan-chai-secondary-dse-english-medium": entry("secondary", "湾仔中学 · DSE与教学语言", [guide("wan-chai-secondary-net-analysis", "湾仔升中校网HK2", "查公开位、保留位及志愿"), G.sResults], [G.sInterviewSeries, G.sLanguage, G.sSouthernResults], "中一申请及课堂语言", [A.shortlist]),
   "wong-tai-sin-secondary-dse-english-medium": entry("secondary", "黄大仙中学 · DSE与教学语言", [guide("plk-no1-wh-cheung-s1-interview-2027", "保一中一指南", "查當屆中一報名及面試"), G.sResults], [G.sInterviewSeries, G.sLanguage, G.sShamShuiPoResults], "中一申请及初中课程", [A.shortlist]),
   "yau-tsim-mong-secondary-dse-english-medium": entry("secondary", "油尖旺中学 · DSE与教学语言", [guide("yau-tsim-mong-secondary-net-analysis", "油尖旺升中校网KL1", "查公开位、保留位及志愿"), G.sResults], [G.sInterviewSeries, G.sLanguage, G.sCurriculum], "中一申请及高中课程", [A.shortlist]),
+  "islands-secondary-dse-english-medium": entry("secondary", "离岛区中学 · DSE与教学语言", [guide("wan-chai-secondary-net-analysis", "湾仔升中校网", "查转网后的派位与选校"), G.sResults], [G.sLanguage, G.sOverview], "离岛升中与初中科目", [A.shortlist]),
+  "north-secondary-dse-english-medium": entry("secondary", "北区中学 · DSE与教学语言", [G.sResults, G.sLanguage], [G.sOverview, G.sBand], "北区升中与初中科目", [A.shortlist]),
+  "tai-po-secondary-dse-english-medium": entry("secondary", "大埔区中学 · DSE与教学语言", [guide("tai-po-secondary-net-analysis", "大埔升中校网NT6", "查派位和学额"), G.sResults], [G.sLanguage, G.sOverview], "大埔升中与初中科目", [A.shortlist]),
+  "tuen-mun-secondary-dse-english-medium": entry("secondary", "屯门区中学 · DSE与教学语言", [guide("tuen-mun-secondary-net-analysis", "屯门升中校网NT3", "查派位和学额"), G.sResults], [G.sLanguage, guide("kwai-tsing-secondary-dse-english-medium", "葵青8校DSE与英语授课", "查毕业去向与初中科目")], "屯门升中与初中科目", [A.shortlist]),
+  "yuen-long-secondary-dse-english-medium": entry("secondary", "元朗区中学 · DSE与教学语言", [guide("yuen-long-secondary-net-analysis", "元朗升中校网NT4", "查派位和学额"), G.sResults], [G.sLanguage, G.sOverview], "元朗升中与初中科目", [A.shortlist]),
 };
 
 // Weather closures apply differently to the three stages. There is no second

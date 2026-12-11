@@ -1,6 +1,66 @@
 [
   {
     "cat": "guide",
+    "slug": "islands-secondary-dse-english-medium",
+    "date": "12月12日",
+    "tag": "升中選校",
+    "cover": "/covers/blog_islands-secondary-dse-english-medium.svg",
+    "title": "離島區中學DSE成績｜9校升學去向及初中授課語言",
+    "scTitle": "离岛区中学DSE成绩｜9校升学去向及初中授课语言",
+    "tease": "逐校核對離島區9所中學的DSE、升學去向及初中授課語言。看港青基信兩條升學路線、黃楚標內地去向、長洲官中合併及校網調整。",
+    "scTease": "逐校核对离岛区9所中学的DSE、升学去向及初中授课语言。看港青基信两条升学路线、黄楚标内地去向、长洲官中合并及校网调整。",
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "cat": "guide",
+    "slug": "tai-po-secondary-dse-english-medium",
+    "date": "12月12日",
+    "tag": "升中選校",
+    "cover": "/covers/blog_tai-po-secondary-dse-english-medium.svg",
+    "title": "大埔區中學DSE成績｜8校升學去向及初中授課語言",
+    "scTitle": "大埔区中学DSE成绩｜8校升学去向及初中授课语言",
+    "tease": "比較迦密柏雨、莫壽增、恩主教、王肇枝等大埔區8所中學。逐校查2026年DSE、取錄與實際入讀、統計分母及2027/28初中授課語言。",
+    "scTease": "比较迦密柏雨、莫寿增、恩主教、王肇枝等大埔区8所中学。逐校查2026年DSE、录取与实际入读、统计分母及2027/28初中授课语言。",
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "cat": "guide",
+    "slug": "north-secondary-dse-english-medium",
+    "date": "12月12日",
+    "tag": "升中選校",
+    "cover": "/covers/blog_north-secondary-dse-english-medium.svg",
+    "title": "北區中學DSE成績｜8校升學去向及初中授課語言",
+    "scTitle": "北区中学DSE成绩｜8校升学去向及初中授课语言",
+    "tease": "比較鄧顯、甲寅、陳融、風采中學等北區8所中學。看2026年DSE、畢業去向、統計分母及2027/28初中各科用中文還是英文。",
+    "scTease": "比较邓显、甲寅、陈融、风采中学等北区8所中学。看2026年DSE、毕业去向、统计分母及2027/28初中各科用中文还是英文。",
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "cat": "guide",
+    "slug": "yuen-long-secondary-dse-english-medium",
+    "date": "12月11日",
+    "tag": "升中選校",
+    "cover": "/covers/blog_yuen-long-secondary-dse-english-medium.svg",
+    "title": "元朗區中學DSE成績與英語授課｜8校畢業去向、初中科目",
+    "scTitle": "元朗区中学DSE成绩与英语授课｜8校毕业去向、初中科目",
+    "tease": "比較鄉中、崇德、元朗信義等元朗區8所中學。逐校核對DSE成績、實際升學去向、統計分母及2027/28初中授課語言。",
+    "scTease": "比较乡中、崇德、元朗信义等元朗区8所中学。逐校核对DSE成绩、实际升学去向、统计分母及2027/28初中授课语言。",
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "cat": "guide",
+    "slug": "tuen-mun-secondary-dse-english-medium",
+    "date": "12月11日",
+    "tag": "升中選校",
+    "cover": "/covers/blog_tuen-mun-secondary-dse-english-medium.svg",
+    "title": "屯門區中學DSE成績與英語授課｜8校畢業去向、初中科目",
+    "scTitle": "屯门区中学DSE成绩与英语授课｜8校毕业去向、初中科目",
+    "tease": "比較屯門區8所中學，包括董玉娣、梁銶琚、百中及兩所官立中學。逐校查DSE成績、畢業去向、統計分母和2027/28初中授課語言。",
+    "scTease": "比较屯门区8所中学，包括董玉娣、梁銶琚、百中及两所官立中学。逐校查DSE成绩、毕业去向、统计分母和2027/28初中授课语言。",
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "cat": "guide",
     "slug": "kwai-tsing-secondary-dse-english-medium",
     "date": "12月11日",
     "tag": "升中選校",

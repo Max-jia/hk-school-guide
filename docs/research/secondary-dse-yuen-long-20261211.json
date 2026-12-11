@@ -1,0 +1,194 @@
+{
+  "verifiedAt": "2026-12-12",
+  "overviewEdition": "2026/2027",
+  "plannedSchoolYear": "2027/28",
+  "districtSource": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=18&frmMode=pagebreak&lang_id=2&li_id=2",
+  "educationBureauDistrict": "https://www.edb.gov.hk/en/student-parents/sch-info/sch-search/schlist-by-district/school-list-yl.html",
+  "examinationAuthority": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+  "schools": [
+    {
+      "name": "新界鄉議局元朗區中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=405",
+      "schoolTypeAndLocation": "官立男女校 · 教育路",
+      "sources": [
+        {
+          "url": "https://www.nthykyldss.edu.hk/attachment/publication/publicationPdf/1786497673dQBzu.pdf",
+          "label": "2026文憑試原表"
+        },
+        {
+          "url": "https://www.nthykyldss.edu.hk/attachment/publication/publicationPdf/1787902240LnYjr.pdf",
+          "label": "聯招及直接錄取"
+        },
+        {
+          "url": "https://www.nthykyldss.edu.hk/attachment/upload/files/Doc/School%20Plans%20and%20Reports/School%20Report/2026.11.09%20-%20school_report_2526.pdf#page=45",
+          "label": "2026最終去向原表"
+        }
+      ],
+      "examResult": "2026年130人應考。91.5%達332A22，整體科次4級或以上佔71.4%。數學必修4級或以上82.3%，報考分母130人。",
+      "denominator": "DSE及8月取錄表以130人為分母。年報最終去向表列131名畢業生。整體4級比例按科次，原表未列總科次。",
+      "destinations": "2026年最終去向表列87/131人入讀本地學士、4人入讀內地學士、2人入讀其他港外學士，合計93/131人（71.0%）。港大21、中大24、科大4，合計49人。另27人入讀本地副學位，11人列重考及其他。",
+      "medium2027_28": {
+        "english": "數學、科學、地理、歷史、普通電腦、生活科技、音樂、視藝、體育。中三科學分生物、化學及物理模組。",
+        "chineseAndGroups": "中國語文、中史、普通話、公民、經濟與社會。"
+      }
+    },
+    {
+      "name": "天主教崇德英文書院",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=334",
+      "schoolTypeAndLocation": "資助男女校 · 洪水橋",
+      "sources": [
+        {
+          "url": "https://www.stc.edu.hk/achievements/dse-jupas-results/",
+          "label": "2026年DSE及聯招"
+        },
+        {
+          "url": "https://www.stc.edu.hk/wp-content/uploads/Pathways-and-JUPAS-results.pdf",
+          "label": "歷屆畢業去向原表"
+        }
+      ],
+      "examResult": "2026年90.7%達332A2，整體科次4級或以上77.2%，英文與數學必修4級或以上分別為78.4%及79.4%。",
+      "denominator": "歷屆表列2026屆97人。成績頁列整體583科次，單科表未逐一列出應考人數。",
+      "destinations": "2026年8月聯招中，85.6%獲學位取錄。校方去向表另列78.4%走學士課程，其中61.9%本地資助、14.4%其他本地、2.1%港外。副學位佔18.6%。",
+      "medium2027_28": {
+        "english": "數學、地理、世界歷史、電腦、綜合科學、音樂、視藝、體育。中三物理、化學、生物及基本商業列英文。",
+        "chineseAndGroups": "中國語文、中史、普通話、倫理及宗教教育、公民、經濟與社會。"
+      }
+    },
+    {
+      "name": "基督教香港信義會元朗信義中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=139",
+      "schoolTypeAndLocation": "資助男女校 · 天耀邨",
+      "sources": [
+        {
+          "url": "https://www.yll.edu.hk/academic-achievements/2026-h-k-d-s-e/",
+          "label": "2026成績及學士入讀"
+        },
+        {
+          "url": "https://www.yll.edu.hk/wp-content/uploads/2026/10/2025-2026-School-Report.pdf#page=12",
+          "label": "2025/26年報公開試頁"
+        }
+      ],
+      "examResult": "2026年83%達332A2，整體科次4級或以上62%。年報列英文及數學必修達4級或以上分別為56.6%及64.8%。",
+      "denominator": "公開試頁列達標率、入讀人數及百分比，該頁與年報成績表均未明列該屆考生或畢業生總數。全校在讀數不能代入。",
+      "destinations": "校方明列2026屆126人（87%）入讀本地學士，130人（90%）入讀本地或海外學士，兩組數字有包含關係。副學位及逐所大學的入讀人數未核得。",
+      "medium2027_28": {
+        "english": "數學、綜合科學、英語文學、公民、經濟與社會、歷史、地理及電腦等。中三科學列物理、化學、生物。",
+        "chineseAndGroups": "中國語文、普通話、中史、宗教及中一至中二中國書法等。"
+      }
+    },
+    {
+      "name": "趙聿修紀念中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=430",
+      "schoolTypeAndLocation": "官立男女校 · 體育路",
+      "sources": [
+        {
+          "url": "https://www.clsmss.edu.hk/en/site/view?name=HKDSE+Results",
+          "label": "2026公開試成績"
+        },
+        {
+          "url": "https://www.clsmss.edu.hk/uploads/files/School%20Development/Program%20Plans%20%26%20Reports/2026-27/CLSMSS%20Annual%20School%20Report%202025-2026.pdf#page=32",
+          "label": "2025/26年報取錄分項"
+        }
+      ],
+      "examResult": "2026年138人應考，校方列70.29%達學士課程最低成績要求，整體科目合格率96.3%。英文3級或以上84.8%，數學必修3級或以上80.4%。",
+      "denominator": "公開試共138名考生。大學門檻的科目組合、取錄圖的畢業生總人數及逐項人數未列。",
+      "destinations": "年報稱逾92.8%畢業生獲專上課程取錄。圖列本地學士54%、內地或海外學士9%、本地副學位29%、內地或海外副學位1%。同屆最終註冊去向未核得。",
+      "medium2027_28": {
+        "english": "數學、科學、地理、歷史、電腦認知、音樂。中一至中二設計與科技也列英文。",
+        "chineseAndGroups": "中國語文、中史、公民、經濟與社會、視藝、體育。中一至中二普通話及科技與生活列中文。"
+      }
+    },
+    {
+      "name": "元朗商會中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=425",
+      "schoolTypeAndLocation": "資助男女校 · 豐年路",
+      "sources": [
+        {
+          "url": "https://www.ylmass.edu.hk/web/tc/activity/outstanding-massians-hkdse-2026",
+          "label": "2026校方成績"
+        },
+        {
+          "url": "https://www.ylmass.edu.hk/web/sites/default/files/files/school_report_2025-2026.pdf#page=23",
+          "label": "2025/26年報畢業出口"
+        }
+      ],
+      "examResult": "2026年整體科次5級或以上24.5%，2級或以上97.6%。資訊及通訊科技、數學延伸單元一的4級或以上均為100%。",
+      "denominator": "兩個整體比例按考試科次。成績頁未列總科次、兩科各有多少人應考，年報畢業去向段也未列全屆人數。",
+      "destinations": "2025/26年報稱逾96.6%畢業生獲本地或海外專上課程取錄，並列醫科及牙科等例子。資料未提供同屆最終入讀、學士與副學位的完整分項。",
+      "medium2027_28": {
+        "english": "數學、綜合科學、地理、歷史、電腦、視藝、家政、音樂、體育、設計與科技、公民、經濟與社會。",
+        "chineseAndGroups": "中國語文、中史、普通話及中一至中二服務學習。"
+      }
+    },
+    {
+      "name": "元朗公立中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=423",
+      "schoolTypeAndLocation": "官立男女校 · 市鎮公園南路",
+      "sources": [
+        {
+          "url": "https://www.ylpss.edu.hk/storage/folders/i9u5ceWx0F1mUFZKwKWesKoviOYpZVnCWFbu1wKH.pdf#page=10",
+          "label": "2024 DSE原表"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Kltom3F0a2kMqmBU7mjFaKuTneGM47Ar/view",
+          "label": "2023/24校方年報副本"
+        },
+        {
+          "url": "https://web.ylpss.edu.hk/administration/plans-and-reports",
+          "label": "校方報告索引"
+        }
+      ],
+      "examResult": "校方2023/24年報列2024年30.9%達332A22，甲類科目（不含公民科）2級或以上佔75.2%。截至核查未取得2026屆同口徑全校成績。",
+      "denominator": "2023/24年報列中六在讀124人。DSE及去向頁沒有分別列明當屆應考和升學統計人數。",
+      "destinations": "2023/24年報第3頁載三屆畢業生去向圖，分本地全日制學士、副學位、港外升學等，圖上沒有列各類精確人數。另有聯招學位取錄名單及人數。2026實際去向未核得。",
+      "medium2027_28": {
+        "english": "數學及科學的物理、化學、生物列英文。中一、中二整科科學另見班組欄。",
+        "chineseAndGroups": "公民、經濟與社會、體育、中國語文、中史、普通話列中文。地理、歷史、電腦、音樂、家政、視藝、設計與科技按班組。"
+      }
+    },
+    {
+      "name": "天水圍官立中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=331",
+      "schoolTypeAndLocation": "官立男女校 · 天耀邨",
+      "sources": [
+        {
+          "url": "https://tswgss.edu.hk/sites/default/files/files/2025-26Xue_Nian_Xue_Xiao_Bao_Gao_.pdf#page=24",
+          "label": "2025/26年報DSE及去向"
+        },
+        {
+          "url": "https://tswgss.edu.hk/sites/default/files/files/2025-26Xue_Nian_Xue_Xiao_Bao_Gao_.pdf#page=7",
+          "label": "年報班級結構"
+        }
+      ],
+      "examResult": "校方2025/26年報列2026年DSE整體及格率88.5%。另列15名學生的優良成績。全屆332A2或332A22達標率未核得。",
+      "denominator": "年報班級結構表列中六125人在讀，成績及去向段未另印應考人數、總科次或去向統計人數。",
+      "destinations": "2025/26中六去向表列學士22.4%、副學士29.6%、高級文憑23.2%、內地升學4.8%、海外升學3.2%。內地和海外欄未拆出課程級別，另外有文憑及其他去向。",
+      "medium2027_28": {
+        "english": "英國語文列英文。初中數學、科學、地理及歷史設英語增潤。",
+        "chineseAndGroups": "數學、科學、地理、歷史及公民、經濟與社會等列中文。增潤科目仍在中文授課欄。"
+      }
+    },
+    {
+      "name": "伊利沙伯中學舊生會湯國華中學",
+      "schoolProfile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=414",
+      "schoolTypeAndLocation": "資助男女校 · 天華路",
+      "sources": [
+        {
+          "url": "https://www.qts.edu.hk/CustomPage/169/%E6%9C%AC%E6%A0%A1%E7%AC%AC%E5%8D%81%E4%BA%94%E5%B1%86%E4%B8%AD%E5%85%AD%E5%90%8C%E5%AD%B8%E6%96%BC2026%E5%B9%B4%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%96%87%E6%86%91%E8%80%83%E8%A9%A6%E8%A1%A8%E7%8F%BE%E6%BB%BF%E6%84%8F.pdf",
+          "label": "校方文憑試撮要（年份待確認）"
+        },
+        {
+          "url": "https://www.qts.edu.hk/CustomPage/10/2025-2026%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A_V6.pdf",
+          "label": "2025/26學校報告"
+        }
+      ],
+      "examResult": "官網成績撮要正文指第十五屆、2026年，寫10個甲類科目合格率高於全港。頁末更新日期卻寫2025年8月15日，成績年份有待校方確認。",
+      "denominator": "2025/26年報列中六註冊97人。成績撮要未列考生數、逐科分母或畢業生總數。",
+      "destinations": "同一份撮要列33.0%獲本地或港外大學學位取錄，以及94.8%整體升學，年份同樣待釐清。未核得2026屆實際入讀分項。",
+      "medium2027_28": {
+        "english": "英國語文用英文。數學、科學、地理、歷史等也列英語安排，適用於非華語學生。",
+        "chineseAndGroups": "一般初中數學、科學、地理、歷史、電腦及公民、經濟與社會等列中文。"
+      }
+    }
+  ]
+}
