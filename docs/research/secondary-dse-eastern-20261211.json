@@ -1,0 +1,641 @@
+{
+  "verifiedAt": "2026-12-11",
+  "district": "香港東區",
+  "sampleSize": 8,
+  "method": {
+    "academic": "先按學校原表辨認門檻，學生及科次各用本身分母。",
+    "outcomes": "取錄、已確認去向、調查分類分開，沒有原表分母的百分比不據以倒推。嘉諾撒兩份去向圖分開寫。",
+    "language": "家校會中學概覽2026/2027的2027/28擬開科目。按科目、年級及班別核對。",
+    "coverage": "八間校址在香港東區的官立、資助或直資中學。"
+  },
+  "benchmark": {
+    "source": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+    "year": 2026,
+    "dayCandidates": 43347,
+    "dayCore332A": {
+      "count": 18498,
+      "percent": 42.7
+    },
+    "dayCore332AWithTwoElectivesLevel2Plus": {
+      "count": 17707,
+      "percent": 40.8
+    }
+  },
+  "schools": [
+    {
+      "name": "庇理羅士女子中學",
+      "type": "官立女校 · 天后廟道51號",
+      "ssp": 27,
+      "academic": "2026年校方列93人達332A，佔93.9%。",
+      "denominator": "DSE成績頁列達標人數和比例，未直接列全屆應考數。去向原表各項合計98人，另計。",
+      "destination": "2026去向表中，本地大學、指定專業／界別課程資助計劃及自資學位合計74/98人（75.5%，按表加總）。另有7人副學士或高級文憑、4人內地升學、5人海外升學、8人其他。",
+      "english": "數學、科學、歷史、地理、全人發展、家政及中三STEAM教育。",
+      "arrangement": "中文、中史、普通話列中文；公民、經濟與社會列英文。",
+      "ask": "孩子若打算留港，先看去向表內的院校和課程類別。看中一課室時，可問英語人文課的閱讀和寫作量。",
+      "results": [
+        {
+          "id": "b-results",
+          "page": null,
+          "label": "2026核心332A原表",
+          "url": "https://www.bps.hk/results-hkdse-2026"
+        },
+        {
+          "id": "b-path",
+          "page": null,
+          "label": "2026畢業去向原表",
+          "url": "https://www.bps.hk/pathways-2026-graduates"
+        }
+      ],
+      "internal": [
+        "/blog/belilios-public-school-s1-interview-2027",
+        "庇理羅士中一自行"
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "core332APercent": 93.9,
+        "core332ACount": 93,
+        "dseCandidatesExplicit": null,
+        "pathways": {
+          "reportedTableSum": 98,
+          "localInstitutions": [
+            13,
+            8,
+            8,
+            11,
+            7,
+            7,
+            3,
+            3,
+            5
+          ],
+          "sssdp": 5,
+          "selfFinancedDegree": 4,
+          "totalLocalDegree": 74,
+          "totalLocalDegreePercent": 75.5,
+          "localSubdegree": 7,
+          "mainlandStudies": 4,
+          "overseasStudies": 5,
+          "other": 8
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=27"
+    },
+    {
+      "name": "張祝珊英文中學",
+      "type": "資助男女校 · 北角雲景道11號",
+      "ssp": 429,
+      "academic": "2026年109人應考，103人達校方成績頁所列「332A22」（94.5%），其中包含一名以IGCSE中文計的非華語學生。82名考生至少一科達5級（75.2%）。",
+      "denominator": "109為DSE全屆考生。年報另述聯招及學校推薦直接錄取計劃，取錄段未逐項列人數。",
+      "destination": "2025/26年報列93.6%透過聯招或學校推薦直接錄取計劃獲錄，其間98%獲學位課程，例子有醫科、環球商業及法律。未見全屆實際入讀表。",
+      "english": "數學、歷史、地理、資訊及通訊科技，中一至中二科學、中三物理／化學／生物及企業、會計與財務概論。",
+      "arrangement": "中文、中史及普通話列中文；公民、經濟與社會列英文。",
+      "ask": "孩子若有商科方向，可問中三企業會計怎樣評核，再看高中會計、商業管理和經濟的選科組合。",
+      "results": [
+        {
+          "id": "cc-results",
+          "page": null,
+          "label": "2026應考及達標實數",
+          "url": "https://www.ccsc.edu.hk/attachment/upload/files/Achievements/CHEUNG-CHUK-SHAN-COLLEGE-HKDSE-2026-results-en.html"
+        },
+        {
+          "id": "cc26",
+          "page": 20,
+          "label": "聯招及直接錄取原表",
+          "url": "https://www.ccsc.edu.hk/attachment/upload/files/2025-26%20School%20Report.pdf#page=20"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": 109,
+        "schoolThreshold": "332A22",
+        "thresholdCount": 103,
+        "thresholdPercent": 94.5,
+        "ncsUsingIgcseChineseIncluded": 1,
+        "atLeastOneLevel5PlusStudents": 82,
+        "jupasAndSndasOffersPercent": 93.6,
+        "degreeAmongOffersPercent": 98,
+        "offersExactDenominator": null,
+        "wholeCohortActualEnrollment": null,
+        "annualThresholdNote": "年報列L3,L3,L2,Attained,L2，同百分比但原年報列項少一門。採用獨立成績頁逐項標示，不將94.5%重寫為核心332A。"
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=429"
+    },
+    {
+      "name": "香港中國婦女會中學",
+      "type": "資助男女校 · 西灣河太祥街2號B",
+      "ssp": 391,
+      "academic": "2026屆123名中六學生應考DSE，年報列91.9%達校方所稱大學最低入學要求，未逐項交代選修門檻。",
+      "denominator": "123是年報列出的DSE考生人數。聯招一欄亦列123名畢業生作分母。",
+      "destination": "2025/26年報列108/123人獲聯招學位取錄（87.8%）。原文的43.9%以學位取錄計，指港大、中大或科大。已核原件未列最終入讀人數。",
+      "english": "數學、歷史、地理、電腦及公民、經濟與社會；中一至中二綜合科學，中三物理／化學／生物及基礎商業。",
+      "arrangement": "中文、中史、普通話列中文；家政和設計與科技在中一至中二英文科目表。",
+      "ask": "若與同在西灣河的港島民生一起看，可索取同一屆兩校的最終去向，並比較中三科學和商科課業。",
+      "results": [
+        {
+          "id": "cw26",
+          "page": 12,
+          "label": "2026考生及聯招取錄",
+          "url": "https://drive.google.com/uc?export=download&id=1MoQAkkpYFMWEODH7usKEKZFtjTKHLfsr#page=12"
+        },
+        {
+          "id": "cw-dse",
+          "page": null,
+          "label": "校方逐科成績頁",
+          "url": "https://www.hkcwcc.edu.hk/en/2026-hkdse-results"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": 123,
+        "universityEntrancePercent": 91.9,
+        "schoolThresholdDetails": null,
+        "jupasDegreeOfferCount": 108,
+        "graduateCount": 123,
+        "jupasDegreeOfferPercentDerived": 87.8,
+        "threeUniversitiesShareOfDegreeOffersPercent": 43.9,
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=391"
+    },
+    {
+      "name": "港島民生書院",
+      "type": "資助男女校 · 西灣河太安街26號",
+      "ssp": 110,
+      "academic": "2026年報列487科次達4級或以上（75%）、234科次達5級或以上（36%）。",
+      "denominator": "兩項比例按科次。已核成績表未另列DSE應考總人數及科次總數；中六去向調查合計121人。",
+      "destination": "2025/26年報畢業調查列104/121人循聯招讀學位（86.0%，包括都大和指定專業／界別資助課程），13人讀其他專上課程，4人赴港外升學。原表未拆13人的課程層級。",
+      "english": "數學、綜合科學、歷史、地理、科技教育，以及中一至中二視覺藝術、中三基礎商業。",
+      "arrangement": "中文、中史、普通話、宗教及公民、經濟與社會列中文；視藝由中一至中二列英文改為中三列中文。",
+      "ask": "如果孩子有意讀視藝，可直接問三個年級的專題寫作用哪種語言，再看高中如何選修。",
+      "results": [
+        {
+          "id": "ms26",
+          "page": 21,
+          "label": "2026 DSE原表",
+          "url": "https://www2.imsc.edu.hk/gallery/webcontent/sbm/202526sch_report.pdf#page=21"
+        },
+        {
+          "id": "ms26",
+          "page": 23,
+          "label": "121名畢業生調查",
+          "url": "https://www2.imsc.edu.hk/gallery/webcontent/sbm/202526sch_report.pdf#page=23"
+        },
+        {
+          "id": "ms-result",
+          "page": null,
+          "label": "校方放榜頁",
+          "url": "https://www2.imsc.edu.hk/index.php?s=3_28"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "totalSubjectEntries": null,
+        "subjectEntriesLevel4PlusCount": 487,
+        "subjectEntriesLevel4PlusPercent": 75,
+        "subjectEntriesLevel5PlusCount": 234,
+        "subjectEntriesLevel5PlusPercent": 36,
+        "graduateSurvey": {
+          "total": 121,
+          "jupasDegreeIncludingHKMUAndSSSDP": 104,
+          "jupasDegreePercent": 86,
+          "otherPostSecondary": 13,
+          "studyingOutsideHongKong": 4
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=110"
+    },
+    {
+      "name": "嘉諾撒書院",
+      "type": "資助女校 · 鰂魚涌海澤街10號",
+      "ssp": 155,
+      "academic": "2026年報列81.6%達校方所稱「332A+2」學士門檻，91.8%達「222A+2」副學位門檻。",
+      "denominator": "DSE圖未列應考人數。三屆去向原表列2026屆100名中六學生，兩個分母分開看。",
+      "destination": "2026屆100人中，列聯招學位40人、非聯招學位4人、副學位32人、海外升學12人、私下進修4人、其他1人、去向未明7人。另一張概覽圖的學位57.0%未交代分母。",
+      "english": "數學、歷史、地理、中一至中二綜合科學和STEM、中三物理／化學／生物。中一英語話劇、中二語言藝術、中三溝通技巧也列英文。",
+      "arrangement": "中文、中史、普通話、宗教及道德教育、生活教育列中文。",
+      "ask": "可問中一話劇的排練和考評如何安排。若想留港讀學士，向校方查非聯招及海外升學中有多少是完整學位。",
+      "results": [
+        {
+          "id": "ca26",
+          "page": 29,
+          "label": "2026兩種入學要求",
+          "url": "https://drive.google.com/uc?export=download&id=1Iy26r_vwTjIR1IhhWdXI6LtVX0eVfj4V#page=29"
+        },
+        {
+          "id": "ca26",
+          "page": 34,
+          "label": "三屆原表及各屆人數",
+          "url": "https://drive.google.com/uc?export=download&id=1Iy26r_vwTjIR1IhhWdXI6LtVX0eVfj4V#page=34"
+        },
+        {
+          "id": "ca26",
+          "page": 32,
+          "label": "學位57%概覽圖",
+          "url": "https://drive.google.com/uc?export=download&id=1Iy26r_vwTjIR1IhhWdXI6LtVX0eVfj4V#page=32"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "schoolBachelorThreshold": "332A+2",
+        "schoolBachelorThresholdPercent": 81.6,
+        "schoolSubdegreeThreshold": "222A+2",
+        "schoolSubdegreeThresholdPercent": 91.8,
+        "dseCandidates": null,
+        "cohortPathways": {
+          "total": 100,
+          "jupasDegree": 40,
+          "nonJupasDegree": 4,
+          "nonJupasSubdegree": 32,
+          "overseasStudies": 12,
+          "privateStudies": 4,
+          "other": 1,
+          "unknown": 7
+        },
+        "overviewDegreePercent": 57,
+        "overviewDenominator": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=155"
+    },
+    {
+      "name": "聖馬可中學",
+      "type": "資助男女校 · 愛秩序灣愛賢街18號",
+      "ssp": 303,
+      "academic": "2026年校方列236科次達5級或以上（38.4%）、473科次達4級或以上（77.0%）。",
+      "denominator": "236和473為科次。2025/26年報及放榜圖未列全級應考、科次總數或畢業生總數。",
+      "destination": "年報稱2026屆全數畢業生繼續讀專上教育，未公布本地學士、副學位及港外升學分項。",
+      "english": "數學、英語藝術、歷史、地理、中一至中二綜合科學、中三物理／化學／生物與商業基礎。",
+      "arrangement": "中文、中史、宗教教育、普通話和體育列中文；科技與生活於中一和中二列英文。",
+      "ask": "想比較聖馬可與庇理羅士，先確認學校是否收男女，再看各科課業。問聖馬可升學時，可請校方把「專上教育」拆成學位與副學位。",
+      "results": [
+        {
+          "id": "st26",
+          "page": 12,
+          "label": "2026年報成績與去向",
+          "url": "https://www.stmarks.edu.hk/web/uploads/files/Annual%20School%20Report%202025-2026.pdf#page=12"
+        },
+        {
+          "id": "st-results",
+          "page": null,
+          "label": "2026放榜原圖頁",
+          "url": "https://www.stmarks.edu.hk/web/en/site/view?name=HKDSE+2026"
+        }
+      ],
+      "internal": [
+        "/blog/st-marks-school-s1-interview-2027",
+        "聖馬可中一自行"
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "subjectEntriesLevel5PlusCount": 236,
+        "subjectEntriesLevel5PlusPercent": 38.4,
+        "subjectEntriesLevel4PlusCount": 473,
+        "subjectEntriesLevel4PlusPercent": 77,
+        "tertiaryPathwayPercent": 100,
+        "graduationCohortTotal": null,
+        "degreeBreakdown": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=303"
+    },
+    {
+      "name": "衞理中學",
+      "type": "資助男女校 · 小西灣道33號",
+      "ssp": 349,
+      "academic": "2026放榜圖列13科全數合格，11科達4級或以上的比例高於全港日校，當中有必修數學、數學延伸二和物理。",
+      "denominator": "13及11都是科目數。已核年報及放榜圖無全級應考人數、達標率或單科應考人數。",
+      "destination": "已核2025/26年報和放榜原圖未提供2026屆實際升讀本地學士、副學位或外地課程的分項。",
+      "english": "英國語文、數學和電腦列英文。",
+      "arrangement": "學校政策列初中有三班主要用英文、一班主要用母語。科學、歷史、地理和公民、經濟與社會按組別，標有英語延展。中一、中二中文用普通話。中一、中二家政及設計與科技列中文。",
+      "ask": "直接問獲派班別的科學和人文是否用英文，哪些課節及評估用中文；有轉班需要時，再問學校何時調組。",
+      "results": [
+        {
+          "id": "w-graphic",
+          "page": null,
+          "label": "2026公開試原圖",
+          "url": "https://www.mcw.edu.hk/attachment/upload/Achievements/Public%20Exam%20Results_20261118.png"
+        },
+        {
+          "id": "w26",
+          "page": 14,
+          "label": "年報學業段",
+          "url": "https://www.mcw.edu.hk/attachment/upload/Reports/2026-2027/25-26%20Report.pdf#page=14"
+        },
+        {
+          "id": "w-policy",
+          "page": null,
+          "label": "校方分班與授課語言",
+          "url": "https://www.mcw.edu.hk/academic.php?id=4"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "subjectsWith100PercentPassCount": 13,
+        "subjectsLevel4PlusAboveDaySchoolCount": 11,
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=349"
+    },
+    {
+      "name": "中華基金中學",
+      "type": "直資男女校 · 小西灣富欣道9號",
+      "ssp": 455,
+      "academic": "2026年138人應考。放榜原表列核心332A再加一科選修達2級者為82.5%，再看「兩科選修各達3級」口徑則為75.2%。",
+      "denominator": "年報列138名DSE考生，放榜公告未另列門檻的分母。去向圖用畢業生比例，未標畢業生總數。",
+      "destination": "2026年報列97%繼續專上教育，圖中畢業去向為學位76%、副學位21%、其他3%。已核原件未分列本地、內地和海外學位人數。",
+      "english": "數學、科學、公民、經濟與社會、資訊及通訊科技、中三綜合人文及中一至中二增益課程。",
+      "arrangement": "中文、中史、普通話列中文；初中校本課程另列中一西班牙語、中二日語。",
+      "ask": "若同看小西灣的衞理，先確認兩校科學和人文課以甚麼語言上課，再分開處理直資、自行和統派的時間。",
+      "results": [
+        {
+          "id": "cf-dse",
+          "page": 1,
+          "label": "2026三種達標要求",
+          "url": "https://www.cfss.edu.hk/attachment/news/newsPdf/1784110686jJJhu.pdf#page=1"
+        },
+        {
+          "id": "cf26",
+          "page": 16,
+          "label": "2026考生與畢業去向圖",
+          "url": "https://www.cfss.edu.hk/attachment/news/newsPdf/1796110208717Ja.pdf#page=16"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": 138,
+        "core332AOneElectiveLevel2PlusPercent": 82.5,
+        "core332ATwoElectivesLevel3PlusPercent": 75.2,
+        "core332ATwoElectivesLevel4PlusPercent": 51.1,
+        "graduateDenominator": null,
+        "tertiaryPathwayPercent": 97,
+        "degreePercent": 76,
+        "subdegreePercent": 21,
+        "otherPercent": 3,
+        "localDegreePercent": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=455"
+    }
+  ],
+  "sources": {
+    "district": {
+      "url": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=2&frmMode=pagebreak&lang_id=2&li_id=2",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=2&frmMode=pagebreak&lang_id=2&li_id=2",
+      "sha256": "391994415062f9256881c7dbacea44c92bbbc5ec16c4cc8b2ef3d786cf41695e",
+      "type": "html"
+    },
+    "hkeaa": {
+      "url": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf",
+      "status": 200,
+      "final": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf",
+      "sha256": "edd38feaa385710fd891c5b1f372ebd5a6d0f43bfed6bcbb6278b8d74bf52124",
+      "type": "pdf"
+    },
+    "edb": {
+      "url": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "status": 200,
+      "final": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "sha256": "26e650bee6ce48e929a55b232cbd9a2f1a13b96ec191aead69526991c706aeb5",
+      "type": "html"
+    },
+    "cc-doc": {
+      "url": "https://www.ccsc.edu.hk/subpage.php?cid=129",
+      "status": 200,
+      "final": "https://www.ccsc.edu.hk/subpage.php?cid=129",
+      "sha256": "3604cc72e94bab6eeb275671b822ff04020397d0fc84203892b0053e5b09d893",
+      "type": "html"
+    },
+    "cc-out": {
+      "url": "https://www.ccsc.edu.hk/achievments.php?cid=161",
+      "status": 200,
+      "final": "https://www.ccsc.edu.hk/achievments.php?cid=161",
+      "sha256": "469c4c72411c011040bf448654518be90b518ecfad26914e185ec55ed5a90dff",
+      "type": "html"
+    },
+    "b-doc": {
+      "url": "https://www.bps.hk/plans-reports",
+      "status": 200,
+      "final": "https://www.bps.hk/plans-reports",
+      "sha256": "34202c1338459ddd07128559c2fe998e9f1a4ca9b1e35ddcc3779b18b376e09a",
+      "type": "html"
+    },
+    "cw-doc": {
+      "url": "https://www.hkcwcc.edu.hk/en/annual-reports",
+      "status": 200,
+      "final": "https://www.hkcwcc.edu.hk/en/annual-reports",
+      "sha256": "e526895904c74d12e248784b85520fcbd964c8d68a8ff69a5ffcf253ace4dc30",
+      "type": "html"
+    },
+    "ms-admin": {
+      "url": "https://www2.imsc.edu.hk/index.php?s=1_10",
+      "final": "https://www2.imsc.edu.hk/index.php?s=1_10",
+      "status": 200,
+      "type": "html",
+      "sha256": "9f0374ad78f05dd0e64651f46f8d578cdb0c9e1c66c3da3a3bc8acaa23572331"
+    },
+    "ca-plans": {
+      "url": "https://www.canossa.edu.hk/en/content.php?wid=15",
+      "status": 200,
+      "final": "https://www.canossa.edu.hk/en/content.php?wid=15",
+      "sha256": "8fbadeed8b28df00af0d7a692edd3ff2a7a797c60c007fda80cf85ef65d8ffe7",
+      "type": "html"
+    },
+    "st-doc": {
+      "url": "https://www.stmarks.edu.hk/web/en/site/view?name=School+Reports+and+P",
+      "status": 200,
+      "final": "https://www.stmarks.edu.hk/web/en/site/view?name=School+Reports+and+P",
+      "sha256": "b76f8d126d40b4df2752aa6bb7cfff4601b6f2dd2766961d5e73fe7d71eef438",
+      "type": "html"
+    },
+    "st-graph1": {
+      "url": "https://www.stmarks.edu.hk/web/uploads/images/HKDSE%202026%201a.png",
+      "status": 200,
+      "final": "https://www.stmarks.edu.hk/web/uploads/images/HKDSE%202026%201a.png",
+      "sha256": "194c81341d46ccc47dc8d37a0151565ef107150033baf9407577604987cf642d",
+      "type": "png"
+    },
+    "st-graph2": {
+      "url": "https://www.stmarks.edu.hk/web/uploads/images/HKDSE%202026%202a.png",
+      "status": 200,
+      "final": "https://www.stmarks.edu.hk/web/uploads/images/HKDSE%202026%202a.png",
+      "sha256": "2c96857cc33c3cad4c6f3cc0eff1c1a38371f3def14b1b11ff54759032f26670",
+      "type": "png"
+    },
+    "cf-doc": {
+      "url": "https://www.cfss.edu.hk/en/news.php?cid=15&wid=80",
+      "status": 200,
+      "final": "https://www.cfss.edu.hk/en/news.php?cid=15&wid=80",
+      "sha256": "dd8424ad9a8da26c5c071be7a4d84f671b564061a4971a1a06544b8cced2ed65",
+      "type": "html"
+    },
+    "b-results": {
+      "url": "https://www.bps.hk/results-hkdse-2026",
+      "status": 200,
+      "final": "https://www.bps.hk/results-hkdse-2026",
+      "sha256": "71c7bf9e5b063f4635058008b124542a6d1ac54949d3cabb9fc898a50d6dc053",
+      "type": "html"
+    },
+    "b-path": {
+      "url": "https://www.bps.hk/pathways-2026-graduates",
+      "status": 200,
+      "final": "https://www.bps.hk/pathways-2026-graduates",
+      "sha256": "ac629d4852d9c34da4e7cbfed57c3c81005942d76915dd7d2898d0439b09c5ab",
+      "type": "html"
+    },
+    "cc-results": {
+      "url": "https://www.ccsc.edu.hk/attachment/upload/files/Achievements/CHEUNG-CHUK-SHAN-COLLEGE-HKDSE-2026-results-en.html",
+      "status": 200,
+      "final": "https://www.ccsc.edu.hk/attachment/upload/files/Achievements/CHEUNG-CHUK-SHAN-COLLEGE-HKDSE-2026-results-en.html",
+      "sha256": "1d4c0a19bb80d1d74c290411f256dee74cfd3777b735d6c60a5ec5b2448be73d",
+      "type": "html"
+    },
+    "cc26": {
+      "url": "https://www.ccsc.edu.hk/attachment/upload/files/2025-26%20School%20Report.pdf",
+      "status": 200,
+      "final": "https://www.ccsc.edu.hk/attachment/upload/files/2025-26%20School%20Report.pdf",
+      "sha256": "61314e9f1afd5c6d1b3d6c8df7112d284075533e06ddec1af004a2a89445ec1a",
+      "type": "pdf"
+    },
+    "cw26": {
+      "url": "https://drive.google.com/uc?export=download&id=1MoQAkkpYFMWEODH7usKEKZFtjTKHLfsr",
+      "status": 200,
+      "final": "https://drive.usercontent.google.com/download?id=1MoQAkkpYFMWEODH7usKEKZFtjTKHLfsr&export=download",
+      "sha256": "7ea6fb0ae72b3b5e040178e13c19c9d8d6e383486b889c094114813b846b6a50",
+      "type": "pdf"
+    },
+    "cw-dse": {
+      "url": "https://www.hkcwcc.edu.hk/en/2026-hkdse-results",
+      "status": 200,
+      "final": "https://www.hkcwcc.edu.hk/en/2026-hkdse-results",
+      "sha256": "41fa36897cc534ef3cccf5aa65f6119cfe204ec50ed82c6b550a1914bbf5d561",
+      "type": "html"
+    },
+    "ms26": {
+      "url": "https://www2.imsc.edu.hk/gallery/webcontent/sbm/202526sch_report.pdf",
+      "final": "https://www2.imsc.edu.hk/gallery/webcontent/sbm/202526sch_report.pdf",
+      "status": 200,
+      "type": "pdf",
+      "sha256": "499349fba8431e6b8626d025b823e1ebc18bde485345a57746c6ff9724bd8b4a"
+    },
+    "ms-result": {
+      "url": "https://www2.imsc.edu.hk/index.php?s=3_28",
+      "final": "https://www2.imsc.edu.hk/index.php?s=3_28",
+      "status": 200,
+      "type": "html",
+      "sha256": "18a1e1f82ac2441d89c79ca18ede31de37666e2a10e270c2416bcccbd1d88819"
+    },
+    "ca26": {
+      "url": "https://drive.google.com/uc?export=download&id=1Iy26r_vwTjIR1IhhWdXI6LtVX0eVfj4V",
+      "status": 200,
+      "final": "https://drive.usercontent.google.com/download?id=1Iy26r_vwTjIR1IhhWdXI6LtVX0eVfj4V&export=download",
+      "sha256": "511158a99c325161e6c769a958d7ece1d794731ca723c3c6904fd0caf201ceff",
+      "type": "pdf"
+    },
+    "st26": {
+      "url": "https://www.stmarks.edu.hk/web/uploads/files/Annual%20School%20Report%202025-2026.pdf",
+      "status": 200,
+      "final": "https://www.stmarks.edu.hk/web/uploads/files/Annual%20School%20Report%202025-2026.pdf",
+      "sha256": "a923a644a92f0ff64c865bfc96c9254c792a2eab1dde9af16896d54b291fdcbf",
+      "type": "pdf"
+    },
+    "st-results": {
+      "url": "https://www.stmarks.edu.hk/web/en/site/view?name=HKDSE+2026",
+      "status": 200,
+      "final": "https://www.stmarks.edu.hk/web/en/site/view?name=HKDSE+2026",
+      "sha256": "4ca5dfa05007e398532e39da0e8652247efb4885a2fe5c86546a266cac232370",
+      "type": "html"
+    },
+    "w-graphic": {
+      "url": "https://www.mcw.edu.hk/attachment/upload/Achievements/Public%20Exam%20Results_20261118.png",
+      "status": 200,
+      "final": "https://www.mcw.edu.hk/attachment/upload/Achievements/Public%20Exam%20Results_20261118.png",
+      "sha256": "ab480b5396a65cff990b5ff39233af8cded5be6ae85e0484d3430cbf06b3c6f2",
+      "type": "png"
+    },
+    "w26": {
+      "url": "https://www.mcw.edu.hk/attachment/upload/Reports/2026-2027/25-26%20Report.pdf",
+      "status": 200,
+      "final": "https://www.mcw.edu.hk/attachment/upload/Reports/2026-2027/25-26%20Report.pdf",
+      "sha256": "ec096b163d66b1e85313365529d9b50a34cbed63febe7f9c04c7f6cc6306f789",
+      "type": "pdf"
+    },
+    "w-policy": {
+      "url": "https://www.mcw.edu.hk/academic.php?id=4",
+      "final": "https://www.mcw.edu.hk/academic.php?id=4",
+      "status": 200,
+      "type": "html",
+      "verifiedVia": "校方教學語言政策頁，由網頁檢索工具返回完整科目表和分班條款。"
+    },
+    "cf-dse": {
+      "url": "https://www.cfss.edu.hk/attachment/news/newsPdf/1784110686jJJhu.pdf",
+      "status": 200,
+      "final": "https://www.cfss.edu.hk/attachment/news/newsPdf/1784110686jJJhu.pdf",
+      "sha256": "22a5e004cad5da871d7b227a7c1feeea95d535f16b5f9cf9225b0a57b73a5b19",
+      "type": "pdf"
+    },
+    "cf26": {
+      "url": "https://www.cfss.edu.hk/attachment/news/newsPdf/1796110208717Ja.pdf",
+      "status": 200,
+      "final": "https://www.cfss.edu.hk/attachment/news/newsPdf/1796110208717Ja.pdf",
+      "sha256": "c9a9cd6907b1b8c974007e28d70018dd7e007ff0a53e6e2921e2ce5e2b2f38cc",
+      "type": "pdf"
+    },
+    "ssp-27": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=27",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=27",
+      "sha256": "540e55d54a17ab13289220fcd2a8b2b7095c25e0e8a9e6714c905251787def27",
+      "type": "html"
+    },
+    "ssp-429": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=429",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=429",
+      "sha256": "bda8f154bbcf80307b4788093ac83ba5edc2ef72facb931f12f2ae7ef91f9b7f",
+      "type": "html"
+    },
+    "ssp-391": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=391",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=391",
+      "sha256": "1b37d91b406dbbacdc4f208f4354ee22c805f4e1a74bcdb167485b00c83ae72f",
+      "type": "html"
+    },
+    "ssp-110": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=110",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=110",
+      "sha256": "448a3451331d27709eb53d9416d6b4d0e2f06f7bc1ed85cd0fe153bb7021fb36",
+      "type": "html"
+    },
+    "ssp-155": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=155",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=155",
+      "sha256": "e5cee13c5cc7b6fd6d46f1d2687adf5880f67c5016dcfdb3f3f5ce2e0f93bd0c",
+      "type": "html"
+    },
+    "ssp-303": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=303",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=303",
+      "sha256": "0ae0fae8a07690d8a30144c2baef58708e37557c756ba32673781ce46fb453e4",
+      "type": "html"
+    },
+    "ssp-349": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=349",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=349",
+      "sha256": "0e4108d2b49d500222dcadb600456b7baaff3d0015918411532b720bc203b123",
+      "type": "html"
+    },
+    "ssp-455": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=455",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=455",
+      "sha256": "c3a1cda1b456a8ed41309b164269d72800f0e49ef9df860384181c6f477fab47",
+      "type": "html"
+    }
+  }
+}

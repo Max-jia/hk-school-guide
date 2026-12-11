@@ -1,0 +1,486 @@
+{
+  "verifiedAt": "2026-12-11",
+  "district": "九龍城",
+  "sampleSize": 8,
+  "method": {
+    "academic": "記考試屆別、原表門檻及分母。選修科人數按學科原表。",
+    "outcomes": "取錄和實際入讀分記，保留學位、副學位與地域範圍。",
+    "language": "家校會2026/27概覽的2027/28擬開科目欄。",
+    "coverage": "首批8間校址在本區的學校，區內及跨區派位名單另外核對。"
+  },
+  "benchmark": {
+    "source": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+    "year": 2026,
+    "cohort": "日校考生",
+    "denominator": 43347,
+    "threshold332A22": 17707,
+    "threshold332A33": 15973
+  },
+  "schools": [
+    {
+      "name": "迦密中學",
+      "type": "資助男女校",
+      "ssp": 148,
+      "academic": "2026屆95.6%達332A22，即核心科332A加兩科選修各2級。",
+      "denominator": "校方按2026屆統計。原頁未列總人數。",
+      "destination": "94.4%中六畢業生獲聯招取錄。去向圖列90.1%升讀本地學位、5.5%升讀海外學位。",
+      "english": "數學、綜合科學（中一至中二）、歷史、地理、中一非小說閱讀",
+      "chinese": "中國語文、中國歷史。中一及中二聖經用英文，中三聖經與宗教倫理列中文。",
+      "ask": "可看一份中一英文非小說閱讀作業，了解閱讀量和老師怎樣教學生找證據。",
+      "results": [
+        {
+          "id": "carmel26",
+          "page": 5,
+          "label": "2026/27學校簡介",
+          "url": "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/09/School-Prospectus-2026-27_compressed.pdf#page=5"
+        }
+      ],
+      "guide": "/blog/carmel-secondary-school-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "threshold": "332A22",
+        "thresholdPercent": 95.6,
+        "examCount": null,
+        "jupasOffersPercent": 94.4,
+        "localDegreeEnrollmentPercent": 90.1,
+        "overseasDegreeEnrollmentPercent": 5.5
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=148"
+    },
+    {
+      "name": "香港培正中學",
+      "type": "資助男女校",
+      "ssp": 379,
+      "academic": "2026屆136人達332A33，校方公布佔全級81%。2025屆原表為149人、92.55%。",
+      "denominator": "達標率以全級中六計。2026原段未列全級總人數，亦未交代聯招數字的分母。",
+      "destination": "2026屆校方報告列78.6%「JUPAS派位」，未交代學位／副學位分項或實際入讀比例。",
+      "english": "英國語文、英語文學（中一及中二）",
+      "chinese": "數學、電腦以中文授課，用英文教材。初中科學及分科理科列中文授課，採中英文教材。",
+      "ask": "若想保留英文數理術語，問清測驗的題目和作答語言，再看孩子是否習慣。",
+      "results": [
+        {
+          "id": "pcm26",
+          "page": 15,
+          "label": "2026達標",
+          "url": "https://www.puiching.edu.hk/sites/default/files/file/25-26annual_report.pdf#page=15"
+        },
+        {
+          "id": "pcm26",
+          "page": 16,
+          "label": "2026聯招",
+          "url": "https://www.puiching.edu.hk/sites/default/files/file/25-26annual_report.pdf#page=16"
+        },
+        {
+          "id": "pcm",
+          "page": 14,
+          "label": "2025校務報告",
+          "url": "https://www.puiching.edu.hk/sites/default/files/file/24-25annual_report.pdf#page=14"
+        }
+      ],
+      "guide": "/blog/pui-ching-middle-school-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "threshold": "332A33",
+        "thresholdPercent": 81,
+        "thresholdCount": 136,
+        "formSixCount": null,
+        "jupasAllocationPercent": 78.6
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=379"
+    },
+    {
+      "name": "喇沙書院",
+      "type": "資助男校",
+      "ssp": 177,
+      "academic": "2026年有28人六科達36分或以上。2025年78.0%達332A33。",
+      "denominator": "2025年171名應考者。2026報告的高分段落未同時公布考生總數。",
+      "destination": "已核校務報告未見同屆全級學位實際入讀比例。",
+      "english": "數學、歷史、地理，中一至中二科學，中三物理、化學、生物",
+      "chinese": "中國語文、中國歷史、普通話。概覽另列法文班用法文。",
+      "ask": "想讀物理或延伸數學，可先問中三怎樣配搭選科，以及想選的科目滿額時如何分配。",
+      "results": [
+        {
+          "id": "lasalle26",
+          "page": 15,
+          "label": "2026校務報告",
+          "url": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/2-School-Report-2025-26.pdf#page=15"
+        },
+        {
+          "id": "lasalle",
+          "page": 15,
+          "label": "2025校務報告",
+          "url": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/3-School-Report-2024-2025.pdf#page=15"
+        }
+      ],
+      "guide": "/blog/la-salle-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "sixSubjects36OrAbove": 28,
+        "examCount": null,
+        "prior": {
+          "year": 2025,
+          "examCount": 171,
+          "threshold": "332A33",
+          "thresholdPercent": 78
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=177"
+    },
+    {
+      "name": "瑪利諾修院學校（中學部）",
+      "type": "資助女校",
+      "ssp": 213,
+      "academic": "校方另有2023至2026四屆DSE累計；已核原件未見2026單屆332A口徑。",
+      "denominator": "2026校務報告的去向表以畢業生百分比列示，該表未列人數。",
+      "destination": "2026屆89.5%入讀學位，其中76.3%本地、13.2%香港以外，兩項均以該屆畢業生計。",
+      "english": "數學、英語文學、歷史、地理，中一至中二科學，中三分科理科",
+      "chinese": "中國語文、中國歷史、普通話",
+      "ask": "孩子習慣讀短篇英文，可以試讀一頁英語文學或歷史教材，再問首學期有甚麼支援。",
+      "results": [
+        {
+          "id": "mcs26",
+          "page": 45,
+          "label": "2026畢業去向",
+          "url": "https://mcs.edu.hk/sites/default/files/download/schrep2627.pdf#page=45"
+        },
+        {
+          "id": "mcs-chart",
+          "page": null,
+          "label": "2023–2026四屆圖表",
+          "url": "https://mcs.edu.hk/sites/default/files/album/grad_stat_2026_v5.jpg"
+        }
+      ],
+      "guide": "/blog/maryknoll-convent-school-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "cohortCount": null,
+        "degreeEnrollmentPercent": 89.5,
+        "localDegreeEnrollmentPercent": 76.3,
+        "nonlocalDegreeEnrollmentPercent": 13.2,
+        "multiYear": {
+          "period": "2023–2026",
+          "degreeEnrollmentPercent": 89.7
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=213"
+    },
+    {
+      "name": "協恩中學",
+      "type": "直資女校",
+      "ssp": 399,
+      "academic": "2026屆約92.3%達校方所稱本地學士一般入學要求。年報該段未列具體選修級別組合。",
+      "denominator": "143名中六DSE應考者。",
+      "destination": "已核年報該節未列2026屆全級實際入讀學位比例。",
+      "english": "數學、綜合科學、地理、歷史、英語文學",
+      "chinese": "中國語文、中國歷史、普通話、家庭生活教育",
+      "ask": "如想保留國際路線，問中四銜接課程與中五國際高級程度課程的選科和遴選。",
+      "results": [
+        {
+          "id": "hys26",
+          "page": 21,
+          "label": "2026公開試",
+          "url": "https://www.hys.edu.hk/upload/plan/26/file0/HYS_Annual_School_Report_2025-26_16-10-2026_Web_Version.pdf#page=21"
+        },
+        {
+          "id": "hys26",
+          "page": 8,
+          "label": "國際課程銜接",
+          "url": "https://www.hys.edu.hk/upload/plan/26/file0/HYS_Annual_School_Report_2025-26_16-10-2026_Web_Version.pdf#page=8"
+        }
+      ],
+      "guide": "/blog/heep-yunn-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "examCount": 143,
+        "threshold": "校方所稱本地學士一般入學要求，未披露級別組合",
+        "thresholdPercent": 92.3,
+        "approximation": true
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=399"
+    },
+    {
+      "name": "何明華會督銀禧中學",
+      "type": "資助男女校",
+      "ssp": 123,
+      "academic": "2026放榜公告列86.9%達332A2。校務報告對同一數字寫作「332A或以上」。",
+      "denominator": "122名DSE考生。年報另列122名聯招申請人。",
+      "destination": "聯招申請人中79%獲取錄，年報分列學士78%、副學位1%。",
+      "english": "數學、英國文學、歷史、地理，中一至中二科學，中三分科理科",
+      "chinese": "中國語文、中國歷史、普通話",
+      "ask": "如果要用跨校百分比作決定，先問校方哪個達標定義是定稿。",
+      "results": [
+        {
+          "id": "bhjs",
+          "page": null,
+          "label": "2026放榜公告",
+          "url": "https://www.bhjs.edu.hk/en/news/view/75"
+        },
+        {
+          "id": "bhjs26",
+          "page": 23,
+          "label": "年報達標",
+          "url": "https://www.bhjs.edu.hk/uploads/files/6.9_2025-2026%20School%20Annual%20Report_Final.pdf#page=23"
+        },
+        {
+          "id": "bhjs26",
+          "page": 24,
+          "label": "年報聯招",
+          "url": "https://www.bhjs.edu.hk/uploads/files/6.9_2025-2026%20School%20Annual%20Report_Final.pdf#page=24"
+        }
+      ],
+      "evidence": {
+        "year": 2026,
+        "examCount": 122,
+        "thresholdPercent": 86.9,
+        "thresholdConflict": [
+          "校方公告：332A2",
+          "校務報告：332A或以上"
+        ],
+        "jupasApplicants": 122,
+        "jupasOffersPercent": 79,
+        "jupasDegreeOffersPercent": 78,
+        "jupasSubdegreeOffersPercent": 1
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=123"
+    },
+    {
+      "name": "民生書院（中學部）",
+      "type": "資助男女校",
+      "ssp": 219,
+      "academic": "2026年英文及必修數學各44人達5級或以上，中文21人。校方表按科列等級，未列整組332A。",
+      "denominator": "上述三科各有100名考生。選修科分母各異，例如生物49人、化學57人。",
+      "destination": "這張2026成績原表未列全屆學位取錄或實際入讀比例。",
+      "english": "數學、歷史、地理，中一至中二綜合科學，中三分科理科",
+      "chinese": "中國語文、中國歷史、普通話、聖經",
+      "ask": "想走理科，可問中四能否同選兩門理科和數學延伸，以及選科分配次序。",
+      "results": [
+        {
+          "id": "msc26",
+          "page": 1,
+          "label": "2026文憑試原表",
+          "url": "https://www.munsang.edu.hk/secondary/attachment/news/1787040056nevW4.pdf#page=1"
+        }
+      ],
+      "guide": "/blog/munsang-college-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "documentCutoff": "2026-08-14",
+        "subjectLevel5OrAbove": {
+          "english": {
+            "count": 44,
+            "examCount": 100
+          },
+          "mathematics": {
+            "count": 44,
+            "examCount": 100
+          },
+          "chinese": {
+            "count": 21,
+            "examCount": 100
+          }
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=219"
+    },
+    {
+      "name": "拔萃男書院",
+      "type": "直資男校",
+      "ssp": 2,
+      "academic": "2026年5月IB考期，校方公布8人45分、20人44分。這一則公告屬IB資料。",
+      "denominator": "IB公告未列考生總數。已核公開原件未見2026年DSE全組達標率。",
+      "destination": "本表未核得2026屆把DSE與IB分開的學位實際入讀比例。",
+      "english": "數學、綜合科學、歷史、地理、英國文學",
+      "chinese": "中國語文、中國歷史、普通話、初級中國語文",
+      "ask": "對IB有興趣，先看中四銜接課程的申請與遴選，再了解DSE和IB各自費用。",
+      "results": [
+        {
+          "id": "dbs-ib",
+          "page": null,
+          "label": "校方IB放榜",
+          "url": "https://www.ib.dbs.edu.hk/"
+        },
+        {
+          "id": "dbs-admissions",
+          "page": null,
+          "label": "中一招生及兩組收費",
+          "url": "https://www.dbs.edu.hk/index.php?m=latestnews&s=admission"
+        }
+      ],
+      "guide": "/blog/dbs-s1-interview-2027",
+      "evidence": {
+        "year": 2026,
+        "ib": {
+          "session": "2026-05",
+          "examCount": null,
+          "score45": 8,
+          "score44": 20
+        },
+        "dseThreshold": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=2"
+    }
+  ],
+  "sources": {
+    "district": {
+      "url": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=6&frmMode=pagebreak&lang_id=2&li_id=2",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=6&frmMode=pagebreak&lang_id=2&li_id=2",
+      "sha256": "ac52aa467774556b5433e87977c4bd605641590c4afca23d0fe1fb32dbdfe421",
+      "type": "html"
+    },
+    "carmel-annual": {
+      "url": "https://www.carmelss.edu.hk/site/wp-content/uploads/2025/10/CSS_ASR_2425_250926.pdf",
+      "status": 200,
+      "final": "https://www.carmelss.edu.hk/site/wp-content/uploads/2025/10/CSS_ASR_2425_250926.pdf",
+      "sha256": "603b3753638f5978fc1479904a7b98c8dd9e27ac81aed6de5ba7af7047ece688",
+      "type": "pdf"
+    },
+    "carmel26": {
+      "url": "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/09/School-Prospectus-2026-27_compressed.pdf",
+      "status": 200,
+      "final": "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/09/School-Prospectus-2026-27_compressed.pdf",
+      "sha256": "20f9588b911f6beb0b761796008d79c89f0060dd1cdf2c9f0c912a4003ca0ea7",
+      "type": "pdf"
+    },
+    "pcm26": {
+      "url": "https://www.puiching.edu.hk/sites/default/files/file/25-26annual_report.pdf",
+      "status": 200,
+      "final": "https://www.puiching.edu.hk/sites/default/files/file/25-26annual_report.pdf",
+      "sha256": "1c974dcf1da1e2898b666ddf5673c3e18bbe4fdbf69a6e86105836d1edfce12d",
+      "type": "pdf"
+    },
+    "pcm": {
+      "url": "https://www.puiching.edu.hk/sites/default/files/file/24-25annual_report.pdf",
+      "status": 200,
+      "final": "https://www.puiching.edu.hk/sites/default/files/file/24-25annual_report.pdf",
+      "sha256": "e6362339e8e648e8a2cfeae55dc69c91261c0e64255c69b0b835ea4011480225",
+      "type": "pdf"
+    },
+    "lasalle26": {
+      "url": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/2-School-Report-2025-26.pdf",
+      "status": 200,
+      "final": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/2-School-Report-2025-26.pdf",
+      "sha256": "9c33a6bfaf78f2634376da3e35775b7143b607a75562bd6aa00e98cfa333f11f",
+      "type": "pdf"
+    },
+    "lasalle": {
+      "url": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/3-School-Report-2024-2025.pdf",
+      "status": 200,
+      "final": "https://www.lasalle.edu.hk/wp-content/uploads/2023/10/3-School-Report-2024-2025.pdf",
+      "sha256": "6f8f57961e3855b095b27c1a6c5526537b8bc2f4a6c3b40a02146604039e3f1d",
+      "type": "pdf"
+    },
+    "mcs26": {
+      "url": "https://mcs.edu.hk/sites/default/files/download/schrep2627.pdf",
+      "status": 200,
+      "final": "https://mcs.edu.hk/sites/default/files/download/schrep2627.pdf",
+      "sha256": "e857f5118878ea0e8ed31a86eeed3e4f6ebb4c7dda5917f7e00c714ef3225d64",
+      "type": "pdf"
+    },
+    "mcs-chart": {
+      "url": "https://mcs.edu.hk/sites/default/files/album/grad_stat_2026_v5.jpg",
+      "status": 200,
+      "final": "https://mcs.edu.hk/sites/default/files/album/grad_stat_2026_v5.jpg",
+      "sha256": "27e34bfe0f8cb51d59e39c61a3cf3faade88025a8673b8c1a823a8bb4e570b0f",
+      "type": "jpg"
+    },
+    "hys26": {
+      "url": "https://www.hys.edu.hk/upload/plan/26/file0/HYS_Annual_School_Report_2025-26_16-10-2026_Web_Version.pdf",
+      "status": 200,
+      "final": "https://www.hys.edu.hk/upload/plan/26/file0/HYS_Annual_School_Report_2025-26_16-10-2026_Web_Version.pdf",
+      "sha256": "1e46eb7949c6e50f1fa17b6306fd4279da8373de889cb66678f31b449e359eef",
+      "type": "pdf"
+    },
+    "bhjs": {
+      "url": "https://www.bhjs.edu.hk/en/news/view/75",
+      "status": 200,
+      "final": "https://www.bhjs.edu.hk/en/news/view/75",
+      "sha256": "64bdf81356fd5dfa3acce272aab441b54e50f7da2e5e534fc9c4f6533585905c",
+      "type": "html"
+    },
+    "bhjs26": {
+      "url": "https://www.bhjs.edu.hk/uploads/files/6.9_2025-2026%20School%20Annual%20Report_Final.pdf",
+      "status": 200,
+      "final": "https://www.bhjs.edu.hk/uploads/files/6.9_2025-2026%20School%20Annual%20Report_Final.pdf",
+      "sha256": "e6a6d28a37c7d22d8a60cdb1c55348d079a55db8cdae5ed57b0eaa5fdc7758b3",
+      "type": "pdf"
+    },
+    "msc26": {
+      "url": "https://www.munsang.edu.hk/secondary/attachment/news/1787040056nevW4.pdf",
+      "status": 200,
+      "final": "https://www.munsang.edu.hk/secondary/attachment/news/1787040056nevW4.pdf",
+      "sha256": "476e3debaf0c9386d26e37bf4b86cf265dee4e997311bbb6487634b15592bfab",
+      "type": "pdf"
+    },
+    "dbs-ib": {
+      "url": "https://www.ib.dbs.edu.hk/",
+      "status": 200,
+      "final": "https://www.ib.dbs.edu.hk/",
+      "sha256": "e23d80adde80a8bbf677c44fe51ab4f0fad76f60133b88dc318fdac18a9b0cd6",
+      "type": "html"
+    },
+    "dbs-admissions": {
+      "url": "https://www.dbs.edu.hk/index.php?m=latestnews&s=admission",
+      "status": 200,
+      "final": "https://www.dbs.edu.hk/index.php?m=latestnews&s=admission",
+      "sha256": "4b6cfd176b49a4c0bf806e0afb5a752fac2674cbef5df0062b6c8e35c5e087cc",
+      "type": "html"
+    },
+    "ssp-148": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=148",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=148",
+      "sha256": "e4c877943acc658393715193cd71500aba2f8a57edb3b26ee85b17664f6af83d",
+      "type": "html"
+    },
+    "ssp-379": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=379",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=379",
+      "sha256": "ecc30d87a80c890e3b9a1000666e6dc646c0593a2fce6ef0f6f424786f2bee68",
+      "type": "html"
+    },
+    "ssp-177": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=177",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=177",
+      "sha256": "8f1cf39b41ec5c7a17e0219559f36f6b860135e44c58d49ad257dc166a21bd7d",
+      "type": "html"
+    },
+    "ssp-213": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=213",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=213",
+      "sha256": "9d1e40b70ec46498fb9aa0c07545d8e4dd732f2628d7f39619465c92f77cd13f",
+      "type": "html"
+    },
+    "ssp-399": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=399",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=399",
+      "sha256": "eb5ea4723370c8169e5d219c791abe839c22561f25b9f30d74836e34fa60b101",
+      "type": "html"
+    },
+    "ssp-123": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=123",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=123",
+      "sha256": "f744818e06cd6a7fe88f332891aa9d9850b1e9fa183e4c0bf05ba222328b1cbb",
+      "type": "html"
+    },
+    "ssp-219": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=219",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=219",
+      "sha256": "7ede399547afdea61bef3dcbbc2d64cf43be99848d1021e52bfda54da5383f6f",
+      "type": "html"
+    },
+    "ssp-2": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=2",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=2",
+      "sha256": "858b6d29c2c37ea61f36876bb40e0595bdd877561fcaf22cce5e77229773e140",
+      "type": "html"
+    }
+  }
+}

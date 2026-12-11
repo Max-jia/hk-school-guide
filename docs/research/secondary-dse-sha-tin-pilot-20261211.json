@@ -1,0 +1,270 @@
+{
+  "verifiedAt": "2026-12-11",
+  "district": "沙田",
+  "purpose": "第一區樣板，共8校，以學校屆別刊登資料；保留缺口，不用作跨校排名。",
+  "definitions": {
+    "examThreshold": "四核心332A、加一選修2級、加兩選修3級分別記錄。院校或課程可以另設要求。",
+    "outcome": "聯招整體獲取錄、聯招學士、實際入讀、個別案例需保留原始口徑。",
+    "teachingLanguage": "採家校會《中學概覽2026/2027》2027/28擬開科目；校別與小六升中派位名單各自核對。"
+  },
+  "benchmark": {
+    "year": 2026,
+    "denominator": 43347,
+    "cohort": "考評局附表6日校考生",
+    "source": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+    "core332A": 18498,
+    "corePlusOneLevel2": 18447,
+    "corePlusTwoLevel3": 15973
+  },
+  "schools": [
+    {
+      "name": "聖公會曾肇添中學",
+      "category": "資助",
+      "ssp": 296,
+      "year": 2026,
+      "metric": "97.0%達校方所稱大學基本入學要求",
+      "threshold": "校方概覽未列科目級數組合",
+      "cohort": "校方列132名DSE考生",
+      "examined": 132,
+      "outcome": "92.4%獲聯招學位派位",
+      "english": "數學、科學、地理、歷史",
+      "chinese": "中國歷史、公民、經濟與社會",
+      "family": "數理以外，初中歷史、地理也要用英語學習與作答。",
+      "source": "https://www.skhtst.edu.hk/school-overview/",
+      "where": "歷年公開試成績，第十五屆。92.4%沿用原文「獲大學聯招派位」，其中學位佔92.4%；不能稱已註冊入讀。",
+      "guide": "/blog/skh-tsang-shiu-tim-s1-interview-2027",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=296"
+    },
+    {
+      "name": "浸信會呂明才中學",
+      "category": "資助",
+      "ssp": 161,
+      "year": 2026,
+      "metric": "94.7%達332A＋1科選修2級",
+      "threshold": "332A2，校方附圖註明",
+      "cohort": "校方以該屆DSE考生報告聯招結果，文字未列總人數",
+      "examined": null,
+      "outcome": "87.7%獲聯招取錄，校方文字未限定學士",
+      "english": "數學、中一及中二科學、中三物理／化學／生物、世界歷史、地理",
+      "chinese": "中國歷史、體育、公民、經濟與社會",
+      "family": "中三數理科以英語分科，體育則列中文。",
+      "source": "https://www.blmcss.edu.hk/main/en/site/view?name=Public+exam",
+      "additionalSource": "https://www.blmcss.edu.hk/main/uploads/images/2026_33222%20and%2022222.jpg",
+      "where": "2026欄及332A2柱圖。另有去向圓圖，但原頁文字未將該圖百分比定義為全體畢業生入學率。",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=161"
+    },
+    {
+      "name": "沙田崇真中學",
+      "category": "資助",
+      "ssp": 262,
+      "year": 2025,
+      "metric": "92.9%達332A＋1科選修2級",
+      "threshold": "332A2",
+      "cohort": "兩個百分比均以全級中六為分母。報告另列127人參與聯招",
+      "examined": null,
+      "jupasApplicants": 127,
+      "outcome": "89.8%入讀本地學位，包括資助與自資",
+      "english": "數學、中一科學、中二及中三物理／化學／生物、歷史、地理",
+      "chinese": "中文科擬按報讀人數採粵語或普通話。中國歷史列中文",
+      "family": "普通話背景家庭可問中文班怎樣編，別把擬開安排當作已編班。",
+      "source": "https://sttss.edu.hk/our_school/Plans_and_Reports/2526/%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A2425_CHI.pdf#page=4",
+      "where": "2024/25校務報告PDF第4頁，分母以表下註釋為準。127是報告列出的聯招參與人數。",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=262"
+    },
+    {
+      "name": "沙田培英中學",
+      "category": "資助",
+      "ssp": 264,
+      "year": 2025,
+      "metric": "95.74%達核心科332A；校方另報95.7%達332A＋1科選修2級",
+      "threshold": "332A及332A2分別抄錄，保留原精度",
+      "cohort": "文憑試一欄用校方成績表，出路比例以中六學生為分母。兩欄原段未列總人數",
+      "examined": null,
+      "outcome": "78.7%中六學生入讀學位課程，包括本地與海外",
+      "english": "數學、科學、歷史、地理、戲劇教育",
+      "chinese": "中國歷史、公民、經濟與社會",
+      "family": "尋找英語過渡支援，可問中一及中二英文小班和初中英語會話分組怎樣安排。",
+      "source": "https://www.pyc.edu.hk/publications/plans_and_reports/24-25AnnualSchoolReport.pdf#page=11",
+      "where": "2024/25周年報告印刷第9至10頁（PDF第11至12頁），出路數字使用正文而非取錄比例圖。",
+      "guide": "/blog/shatin-pui-ying-college-s1-interview-2027",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=264"
+    },
+    {
+      "name": "沙田蘇浙公學",
+      "category": "資助",
+      "ssp": 265,
+      "year": 2026,
+      "metric": "逾85%達核心科332A；2025周年報告為87.3%",
+      "threshold": "332A，四個核心科目",
+      "cohort": "校方稱中六學生，2026公告未列總人數",
+      "examined": null,
+      "outcome": "未核得2026屆同口徑學位實際入讀比例",
+      "english": "數學、科學、歷史、地理、公民、經濟與社會",
+      "chinese": "中國語文及中國歷史列普通話。中一另有普通話戲劇",
+      "family": "熟悉普通話的孩子仍要同時適應英語數學、科學和人文學科。",
+      "source": "https://www.kccshatin.edu.hk/",
+      "additionalSource": "https://kccshatin.edu.hk/sch_plan_report/report2425.pdf#page=58",
+      "where": "2026校方首頁放榜公告提供大於85%，搜尋擷取頁可核，直連首頁之後改版且內容可能不常駐。2025採校務報告精度87.3%。",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=265"
+    },
+    {
+      "name": "沙田官立中學",
+      "category": "官立",
+      "ssp": 263,
+      "year": 2026,
+      "metric": "未核得2026屆全級達標率",
+      "threshold": null,
+      "cohort": "未核得2026屆統計分母",
+      "examined": null,
+      "outcome": "個別例子：校方公布有中六生循學校推薦直接錄取計劃獲港大內外全科醫學士取錄",
+      "english": "數學、科學、歷史、地理、公民、經濟與社會",
+      "chinese": "中國語文、中國歷史、普通話",
+      "family": "有興趣讀日語的家庭可問清楚，概覽把初中日語課程標為待確認。",
+      "source": "https://www.stgss.edu.hk/achievements/school-nominations-direct-admission-scheme-sndas-2026-entry/",
+      "additionalSource": "https://www.stgss.edu.hk/school-plans-and-reports/",
+      "where": "2026-06-24推薦錄取公告；只作個別去向。已核對2025/26校務報告及學校成就頁，未得全級達標率。",
+      "guide": "/reports/sha-tin-government-secondary-school-secondary",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=263"
+    },
+    {
+      "name": "王錦輝中小學（中學部）",
+      "category": "直資",
+      "ssp": 375,
+      "year": 2026,
+      "metric": "DSE組80%達校方所稱教資會資助大學入學要求",
+      "threshold": "2026公告未列具體科目級數組合",
+      "cohort": "DSE考生組，2026公告未列考生人數",
+      "examined": null,
+      "outcome": "校方在DSE段列85%升讀學士課程；GCE另有一組數字",
+      "english": "數學、綜合科學、綜合人文學科",
+      "chinese": "中國語文列普通話。人文素質課列粵語或英語",
+      "family": "想保留DSE和GCE A-Level兩條路，要問高中分流條件、可選科目和能否轉軌。",
+      "source": "https://www.hkbuas.edu.hk/achievements/academic-examination-results-of-hkdse-and-gce-al-2026",
+      "where": "2026 DSE Results段。UGC-funded要求未具化；大學offer明細為offer次數，部分同名院校清單口徑不同，未加總。",
+      "guide": "/reports/hkbuas-wong-kam-fai-secondary",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=375"
+    },
+    {
+      "name": "香港神託會培基書院",
+      "category": "直資",
+      "ssp": 382,
+      "year": 2026,
+      "metric": "約80%達332A＋1科選修2級",
+      "threshold": "332A2",
+      "cohort": "校方2026屆DSE公告未列考生人數",
+      "examined": null,
+      "outcome": "這份放榜公告未列學位實際入讀比例",
+      "english": "數學、綜合科學（中一及中二）、人文（中一及中二）",
+      "chinese": "中國歷史、體育、公民、經濟與社會",
+      "family": "校方另有IAL路線。可問由哪級開始、與DSE有甚麼不同，以及費用。",
+      "source": "https://www.spkc.edu.hk/spkc-diary/commending-the-dedication-and-efforts-of-our-2026-hkdse-candidates/",
+      "where": "2026-07-14放榜公告明寫around 80%，不寫成精確80%。",
+      "guide": "/reports/stewards-pooi-kei-secondary",
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=382"
+    }
+  ],
+  "sources": {
+    "legislation": {
+      "url": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "status": 200,
+      "final": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "sha256": "411ba9733dafe29fd4e7fb50a38e59e2e599814b5094ea1b00fc80a144c4f067"
+    },
+    "jupas": {
+      "url": "https://www.jupas.edu.hk/en/programmes-offered/hkust/",
+      "status": 200,
+      "final": "https://www.jupas.edu.hk/en/programmes-offered/hkust/",
+      "sha256": "d0a33bcdf63c2d6b14bc9dec7728a7551bd0213f7ecf6e4ec357daf4466514e9"
+    },
+    "district": {
+      "url": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=13&frmMode=pagebreak&lang_id=2&li_id=2",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=13&frmMode=pagebreak&lang_id=2&li_id=2",
+      "sha256": "681588adae67e37c9b8ac0685332d3e95108a82ddade5ee68f6516fcafc5332e"
+    },
+    "tst": {
+      "url": "https://www.skhtst.edu.hk/school-overview/",
+      "status": 200,
+      "final": "https://www.skhtst.edu.hk/school-overview/",
+      "sha256": "938c4a42625209fb6a887601499a274b9be03711d8c76c34d599190a4f96637b"
+    },
+    "blmc": {
+      "url": "https://www.blmcss.edu.hk/main/en/site/view?name=Public+exam",
+      "status": 200,
+      "final": "https://www.blmcss.edu.hk/main/en/site/view?name=Public+exam",
+      "sha256": "c16cee9db869ac956fcd0a262645d199b85c9006cba4f3c5795546fc72bf1d32"
+    },
+    "stt-pdf": {
+      "url": "https://sttss.edu.hk/our_school/Plans_and_Reports/2526/%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A2425_CHI.pdf",
+      "status": 200,
+      "final": "https://sttss.edu.hk/our_school/Plans_and_Reports/2526/%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A2425_CHI.pdf",
+      "sha256": "f73b1d6850ba57cb200d1334a603fa670f91842cbdec40e044c1e548ef433c9d"
+    },
+    "wkf": {
+      "url": "https://www.hkbuas.edu.hk/achievements/examination-results-of-hkdse-and-gce-al-2026",
+      "status": 200,
+      "final": "https://www.hkbuas.edu.hk/achievements/examination-results-of-hkdse-and-gce-al-2026",
+      "sha256": "d8ca20bd9dd514c2f3683e896908fc6667282df39c2046cc6573f8f111b9b6d7"
+    },
+    "stgss-pdf": {
+      "url": "https://www.stgss.edu.hk/wp-content/uploads/2026/11/4.-2025-%E8%87%B3-2026-%E5%B9%B4%E5%BA%A6%E5%91%A8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A-v2.pdf",
+      "status": 200,
+      "final": "https://www.stgss.edu.hk/wp-content/uploads/2026/11/4.-2025-%E8%87%B3-2026-%E5%B9%B4%E5%BA%A6%E5%91%A8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A-v2.pdf",
+      "sha256": "46ff31a6aa34ce52e147029f29cc57dce2a84d3f2139d35f793527af5932a431"
+    },
+    "ssp-161": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=161",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=161",
+      "sha256": "ef989eba4a769d33a04cd6c0ae1a4c91bb4f44dce773929eb9d676790e5dc587"
+    },
+    "ssp-262": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=262",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=262",
+      "sha256": "2149463f065fcfceb4f7e8291ac53e5b7a989ba97c78894904110bba2e5118df"
+    },
+    "ssp-263": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=263",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=263",
+      "sha256": "e4464e4fb63fdcad3722a9cce5ac82cf4c0c1b2758eb7c41dfc50f3d32d51b3b"
+    },
+    "ssp-264": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=264",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=264",
+      "sha256": "54cc3692f88e041a90a100b5738a53aed91258e1604a0da88d0722451ad015f2"
+    },
+    "ssp-265": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=265",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=265",
+      "sha256": "826295504cb10775d8f63d094b19abc9ca7ff79c75d39a0faf9873c0fb56dac4"
+    },
+    "ssp-296": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=296",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=296",
+      "sha256": "98c7e120efb61952fff2b6bc35592f55542a7696d0efbbf3f894c079701064ce"
+    },
+    "ssp-375": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=375",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=375",
+      "sha256": "0c1af75d13c0d79ccab873c0b8216aadca9b5f9e6a82e752680005a058a46fa2"
+    },
+    "hkeaa-release": {
+      "url": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+      "sha256": "edd38feaa385710fd891c5b1f372ebd5a6d0f43bfed6bcbb6278b8d74bf52124"
+    },
+    "blmc-chart": {
+      "url": "https://www.blmcss.edu.hk/main/uploads/images/2026_33222%20and%2022222.jpg",
+      "sha256": "e1cb9926cdc67154f247115dc73bebaab892f792095420a1cd2f450202603324"
+    },
+    "spkc": {
+      "url": "https://www.spkc.edu.hk/spkc-diary/commending-the-dedication-and-efforts-of-our-2026-hkdse-candidates/",
+      "sha256": "6dcd2a788f1b6c537ecab5aaf13114add794143601a6dd7a9c62502a90586926"
+    }
+  }
+}

@@ -1,0 +1,641 @@
+{
+  "verifiedAt": "2026-12-11",
+  "district": "西貢區",
+  "sampleSize": 8,
+  "method": {
+    "academic": "分開人、科目、科次。學位要求保留選修科數。",
+    "outcomes": "取錄、個案實際入讀和全屆實際入讀各按原文記錄。缺分母不倒推。去向過往學年保留年份。",
+    "language": "家校會中學概覽2026/2027的2027/28擬開科目，按科目、年級及班別核對。",
+    "coverage": "八所官立、資助或直資中學，校址均在將軍澳。"
+  },
+  "benchmark": {
+    "source": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf#page=15",
+    "year": 2026,
+    "dayCandidates": 43347,
+    "dayCore332AWithOneElectiveLevel2Plus": {
+      "count": 18447,
+      "percent": 42.6
+    },
+    "dayCore332AWithTwoElectivesLevel2Plus": {
+      "count": 17707,
+      "percent": 40.8
+    }
+  },
+  "schools": [
+    {
+      "name": "迦密主恩中學",
+      "type": "資助男女校 · 寶林邨",
+      "ssp": 149,
+      "academic": "2026年92.3%達332A加一科選修2級，99.0%達222A加一科選修2級。年報的4級或以上整體比率為71.2%，英文科為67.6%。",
+      "denominator": "92.3%按人計。71.2%為年報列出的整體比率，67.6%單計英文科。已核成績頁未列全級應考人數、總科次或整體比率的加總方法。",
+      "destination": "2026年報列89.3%獲聯招學位取錄，另述2人經學校推薦直接錄取計劃獲錄。校方刊出部分學生及課程，未見全屆最終註冊人數。",
+      "english": "數學、科學、物理、化學、生物、歷史、地理、經濟及跨科目英語課程。",
+      "arrangement": "中國語文、普通話、中史、聖經及公民、經濟與社會列中文。",
+      "ask": "想讀醫療或理科，可問中三到中四怎樣選修物理、化學、生物，再問近屆有多少人實際入讀相應課程。",
+      "results": [
+        {
+          "id": "carmel26",
+          "page": 19,
+          "label": "2026成績及學位取錄",
+          "url": "https://www.cdgfss.edu.hk/attachment/upload/files/1.6-School%20Plans%2C%20Reports%20%26%20Guidelines/Annual_School_Report_2526.pdf#page=19"
+        },
+        {
+          "id": "carmel-dse",
+          "page": 1,
+          "label": "校方放榜原表",
+          "url": "https://www.cdgfss.edu.hk/attachment/achievement/newsPdf/1796000745aOslL.pdf#page=1"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "core332APlusOneElectiveLevel2Percent": 92.3,
+        "core222APlusOneElectiveLevel2Percent": 99,
+        "dseCandidates": null,
+        "overallReportedLevel4PlusPercent": 71.2,
+        "englishLevel4PlusPercent": 67.6,
+        "jupasDegreeOfferPercent": 89.3,
+        "offerDenominatorHeadcount": null,
+        "sndasOffers": 2,
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=149"
+    },
+    {
+      "name": "基督教宣道會宣基中學",
+      "type": "資助男女校 · 唐俊街6號",
+      "ssp": 140,
+      "academic": "2026年93人達332A22（83.8%），即核心332A再加兩科選修各達2級。",
+      "denominator": "83.8%按全校DSE考生計。年報該段及頒獎稿均列93人和83.8%，未直接列總應考人數。",
+      "destination": "校方頒獎稿另列93人實際入讀學士課程，佔全校DSE考生83.8%。未拆本地與港外學位，亦未公布副學位入讀人數。",
+      "english": "數學、地理、資訊及通訊科技。中一至中二綜合科學、歷史、專題研習和家政，中三綜合科學及基本商業。",
+      "arrangement": "中國語文、中一至中二普通話、中史、視藝和宗教教育列中文。",
+      "ask": "若只考慮留港讀學士，可請校方把93人按本地、港外及課程類別拆開。也可問中一專題研習如何評改英文。",
+      "results": [
+        {
+          "id": "sun26",
+          "page": 27,
+          "label": "2026學士門檻原文",
+          "url": "https://www.skss.edu.hk/wp-content/uploads/2026/10/2025-2026_School_Report_20251020_Public-version.pdf#page=27"
+        },
+        {
+          "id": "sun-share-zh",
+          "page": null,
+          "label": "2026實際入讀公告",
+          "url": "https://www.skss.edu.hk/zh/2026%e5%b9%b4%e9%a6%99%e6%b8%af%e4%b8%ad%e5%ad%b8%e6%96%87%e6%86%91%e8%a9%a6%e9%a0%92%e7%8d%8e%e7%a6%ae%e6%9a%a8%e6%a0%a1%e5%8f%8b%e5%88%86%e4%ba%ab%e6%9c%83/"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidatesExplicit": null,
+        "threshold": "332A22",
+        "thresholdCount": 93,
+        "thresholdPercent": 83.8,
+        "actualBachelorEnrolment": 93,
+        "actualBachelorPercent": 83.8,
+        "denominatorPopulation": "all school DSE candidates",
+        "localDegreeCount": null,
+        "overseasDegreeCount": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=140"
+    },
+    {
+      "name": "景嶺書院",
+      "type": "資助男女校 · 林盛路1號",
+      "ssp": 163,
+      "academic": "2026年校方公布逾100科次達5級或以上，至少三成學生有兩科或以上達5級。13科的4級或以上比例高於全港日校首次應考者。",
+      "denominator": "100以上計科次。13計科目。校方7月放榜稿未列考生總數或個別科目的應考人數。",
+      "destination": "已核2026放榜稿及校方公開年報，未見2026屆全級實際入讀本地學位、副學位和港外課程的分項。",
+      "english": "數學、綜合科學、歷史、地理、資訊及通訊科技。中三英語文學及經濟、商業及會計。",
+      "arrangement": "中國語文、中史與中三中國文學列中文。",
+      "ask": "孩子偏數理，可問中四如何選物理與數學延伸單元二，同時修讀要符合甚麼條件。",
+      "results": [
+        {
+          "id": "king-principal",
+          "page": null,
+          "label": "2026校長放榜稿",
+          "url": "https://www.kingling.edu.hk/tc/principals_message/15-july-2026"
+        },
+        {
+          "id": "king-report-index",
+          "page": null,
+          "label": "校方年報索引",
+          "url": "https://www.kingling.edu.hk/tc/annual-reports"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "level5PlusSubjectEntries": "more than 100",
+        "atLeastTwoLevel5Plus": "at least 30% of students",
+        "subjectsAboveDaySchoolFirstTimersAtLevel4Plus": 13,
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=163"
+    },
+    {
+      "name": "將軍澳官立中學",
+      "type": "官立男女校 · 敬賢里2號",
+      "ssp": 156,
+      "academic": "2026年70.0%達332A22，63.6%達332A33。校方另列117科次達5級或以上。",
+      "denominator": "2026成績公告未列應考總人數。去向為2024/25年報畢業生的百分比分項，原圖未標人數。",
+      "destination": "最新核到的全級去向圖為2024/25，本地學位38.9%、高級文憑13.5%、副學士36.5%，香港以外（含內地及澳門）4.0%。2026屆同口徑數據未見。",
+      "english": "數學、科學、電腦、歷史、地理、商業、家政和音樂。",
+      "arrangement": "中國語文、中史、普通話、公民、經濟與社會及設計與科技（創科）列中文。中、英、數優化學習計劃另列校本安排。",
+      "ask": "要比較今年的畢業出口，可請校方提供與2024/25圖表同口徑的2026去向，並追問以多少名畢業生計。",
+      "results": [
+        {
+          "id": "gov-results",
+          "page": null,
+          "label": "2026 DSE官方摘要",
+          "url": "https://www.tkogss.edu.hk/en/public-exam-results"
+        },
+        {
+          "id": "gov25",
+          "page": 45,
+          "label": "2024/25實際去向原圖",
+          "url": "https://www.tkogss.edu.hk/sites/default/files/school_report2425_20251125.final.pdf#page=45"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "core332APlusTwoElectivesLevel2Percent": 70,
+        "core332APlusTwoElectivesLevel3Percent": 63.6,
+        "level5PlusSubjectEntries": 117,
+        "actualDestination2026": null,
+        "olderDestination": {
+          "year": "2024/25",
+          "denominator": null,
+          "localDegreePercent": 38.9,
+          "localHigherDiplomaPercent": 13.5,
+          "localAssociateDegreePercent": 36.5,
+          "outsideHKIncludingMainlandAndMacaoPercent": 4
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=156"
+    },
+    {
+      "name": "港澳信義會慕德中學",
+      "type": "資助男女校 · 厚德邨第三期",
+      "ssp": 108,
+      "academic": "2026年校方稱四個核心科目及12科選修的合格率高於全港，並列若干科目達5級的表現。",
+      "denominator": "12是選修科數。公告未列各科的確切百分比、各科應考人數或全級應考人數。",
+      "destination": "已核2026放榜稿，未見全屆實際去向。2024/25升學輔導報告有直接錄取個案，可看申請途徑，原件未列全級實際入讀比例。",
+      "english": "數學、中一至中二綜合科學和英國語文藝術。",
+      "arrangement": "中三綜合科學、歷史及地理按班或組別，概覽標有英語延展。中三基本商業也另列分組。中國語文、中史、普通話、公民、經濟與社會列中文。",
+      "ask": "中一可用英文讀科學。到中三，請校方說明如何編科學組、課本用甚麼語言、測驗能否用中文作答。",
+      "results": [
+        {
+          "id": "qm-web",
+          "page": null,
+          "label": "2026校方放榜稿",
+          "url": "https://qmss.edu.hk/en/node/483"
+        },
+        {
+          "id": "qm-path25",
+          "page": null,
+          "label": "2024/25升學輔導報告",
+          "url": "https://www.qmss.edu.hk/sites/default/files/download/2024-2025%E5%8D%87%E5%AD%B8%E5%8F%8A%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E6%8C%87%E5%B0%8E%E7%B5%84%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf"
+        }
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": null,
+        "coreSubjectsWithPassRateAboveHK": 4,
+        "electivesWithPassRateAboveHK": 12,
+        "exactPassRates": null,
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=108"
+    },
+    {
+      "name": "保良局羅氏基金中學",
+      "type": "直資男女校 · 陶樂路8號",
+      "ssp": 14,
+      "academic": "2026年共111科次達5*或5**。英文科3級或以上95.7%，中文73.6%。必修數學2級或以上100%，公民與社會發展科達標99.3%。",
+      "denominator": "111按科次計。四項比率各按該科統計，年報這一頁未列各科應考人數及全級332A達標率。",
+      "destination": "校方有2026年個別學生入讀香港中文大學醫科環球醫學領袖培訓專修組別的記錄。已核年報和公告未見2026屆全級實際入讀分項。",
+      "english": "數學、生物科技、地理、全球研究與創業。中一至中二綜合科學，中三物理、化學及生物。",
+      "arrangement": "中國語文、中史和生命教育列中文。初中的公民、經濟與社會列英文。",
+      "ask": "若看重生物科技，可要求看初中一份實驗或報告，再對照高中可選的生物、化學和數學組合。",
+      "results": [
+        {
+          "id": "laws26",
+          "page": 11,
+          "label": "2026 DSE年報原表",
+          "url": "https://www.plklfc.edu.hk/sites/default/files/download/2526%20School%20Report.pdf#page=11"
+        },
+        {
+          "id": "laws-med",
+          "page": null,
+          "label": "2026實際入讀個案",
+          "url": "https://www.plklfc.edu.hk/en/latest_new/our-schools-super-top-scorer-2026-hkdse"
+        }
+      ],
+      "internal": [
+        "/reports/plk-laws-foundation-college-secondary",
+        "羅氏基金深度報告"
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "subjectEntries5StarOr5DoubleStarCount": 111,
+        "englishLevel3PlusPercent": 95.7,
+        "chineseLevel3PlusPercent": 73.6,
+        "compulsoryMathLevel2PlusPercent": 100,
+        "csdAttainmentPercent": 99.3,
+        "subjectHeadcounts": null,
+        "joint332A": null,
+        "actualIndividualExample": "CUHK GPS",
+        "wholeCohortActualEnrollment": null
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=14"
+    },
+    {
+      "name": "優才（楊殷有娣）書院",
+      "type": "直資男女校 · 調景嶺嶺光街10號",
+      "ssp": 420,
+      "academic": "2026年51人應考DSE，最佳5科平均21.5分、最佳6科平均24分。校方列10科達5級或以上的平均比例為29.4%。",
+      "denominator": "51是DSE考生人數。29.4%是10科比率的平均值，沒有交代達標學生有多少人。IB由另一批考生應考。",
+      "destination": "已核2025/26年報、公開成績及路線安排。可查DSE和IB課程及校內分流，未見2026兩路合計且逐類列出實際入讀的全級去向表。",
+      "english": "數學、地理、校本與劍橋英語課程。中一至中二綜合科學，中三物理，另列生物、化學及經濟。",
+      "arrangement": "中國語文、中史、普通話、體育和公民、經濟與社會列中文。才華班及選修日按校本安排。",
+      "ask": "若IB是考慮入學的主因，先問近屆申請、獲准入讀的人數，以及選科和校內分流的取捨。",
+      "results": [
+        {
+          "id": "gt-dse",
+          "page": 1,
+          "label": "2026 DSE考生及分數",
+          "url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/10/P25-0349_Dr.-Tams-Memo-147_The-15th-Cohort-DSE-Results-2025-2026_v1.pdf#page=1"
+        },
+        {
+          "id": "gt-stream",
+          "page": null,
+          "label": "校方高中分流辦法",
+          "url": "https://www.gtcollege.edu.hk/g9-streaming-policy/"
+        }
+      ],
+      "internal": [
+        "/blog/g-t-ellen-yeung-college-s1-interview-2027",
+        "優才中一面試指南"
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "dseCandidates": 51,
+        "best5Mean": 21.5,
+        "best6Mean": 24,
+        "meanOfTenSubjectLevel5PlusPercent": 29.4,
+        "wholeCohortActualEnrollment": null,
+        "ibStreaming": "Grade 9, academic results and other school criteria"
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=420"
+    },
+    {
+      "name": "香港華人基督教聯會真道書院（中學部）",
+      "type": "直資男女校 · 勤學里1號",
+      "ssp": 371,
+      "academic": "2026年DSE英文科達3級或以上95.6%，中文70.6%。另有37名IB考生，平均40.65分，29人達40分或以上。",
+      "denominator": "年報未列DSE兩科各自的應考人數。IB分母為37。去向調查獨立統計，105名畢業生中104人回覆。",
+      "destination": "2026年報以問卷跟進去向。本地及港外學士或以上課程合計約77%，未交代比率按104份回覆還是105名畢業生計，亦未分開DSE、IB或本地與港外。",
+      "english": "中一至中二數學、科學、歷史、地理及公民、經濟與社會。中三物理、化學、生物、視藝與設計和音樂也列英文。",
+      "arrangement": "中國語文和中史列中文。視藝與設計和音樂在中一至中二列中文。宗教教育和家庭生活教育另有分組欄。",
+      "ask": "打算留港升學，可問校方把77%按DSE、IB及本地大學分開。若孩子讀到中三才換語言，先問視藝或音樂的評核要求。",
+      "results": [
+        {
+          "id": "logos26",
+          "page": 41,
+          "label": "2026兩項公開試",
+          "url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Report%202025-2026.pdf#page=41"
+        },
+        {
+          "id": "logos26",
+          "page": 42,
+          "label": "2026畢業去向調查",
+          "url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Report%202025-2026.pdf#page=42"
+        }
+      ],
+      "internal": [
+        "/reports/logos-academy-secondary",
+        "真道書院深度報告"
+      ],
+      "evidence": {
+        "examYear": 2026,
+        "subjectDseHeadcounts": null,
+        "dseEnglishLevel3PlusPercent": 95.6,
+        "dseChineseLevel3PlusPercent": 70.6,
+        "ibCandidates": 37,
+        "ibMean": 40.65,
+        "ibAtLeast40PointsCount": 29,
+        "destinationSurvey": {
+          "graduateCount": 105,
+          "responseCount": 104,
+          "bachelorOrAboveApproxPercent": 77,
+          "ratioDenominatorNotExplicit": true,
+          "splitByPlaceOrExamRoute": null
+        }
+      },
+      "profile": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=371"
+    }
+  ],
+  "sources": {
+    "district": {
+      "url": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=8&frmMode=pagebreak&lang_id=2&li_id=2",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_list.php?district_id=8&frmMode=pagebreak&lang_id=2&li_id=2",
+      "sha256": "6ee1ea91e667e3f6ea94590d04616fa58779a7eedd32ff0ea217a5add56cef7a",
+      "type": "html"
+    },
+    "hkeaa": {
+      "url": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf",
+      "status": 200,
+      "final": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/HKDSE26_ResultsReleased_en.pdf",
+      "sha256": "edd38feaa385710fd891c5b1f372ebd5a6d0f43bfed6bcbb6278b8d74bf52124",
+      "type": "pdf"
+    },
+    "edb": {
+      "url": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "status": 200,
+      "final": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "sha256": "26e650bee6ce48e929a55b232cbd9a2f1a13b96ec191aead69526991c706aeb5",
+      "type": "html"
+    },
+    "carmel-doc": {
+      "url": "https://www.cdgfss.edu.hk/en/content.php?wid=49",
+      "status": 200,
+      "final": "https://www.cdgfss.edu.hk/en/content.php?wid=49",
+      "sha256": "e6bcfc6d6b0344b58ce6aa07685c735e60f8b03e30e7e04e84c31a291e695bae",
+      "type": "html"
+    },
+    "sun-doc": {
+      "url": "https://www.skss.edu.hk/about/plans-reports/",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/about/plans-reports/",
+      "sha256": "f6d678d7974e820c1bbce16e14cef18bf4d6659f3f2aea9caf207ff1b4137aa5",
+      "type": "html"
+    },
+    "sun-results": {
+      "url": "https://www.skss.edu.hk/2026-hkdse-examination-results/",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/2026-hkdse-examination-results/",
+      "sha256": "7f0872cdabde26f41ba730471584ef76246c4e47ecc80a4c982f40f83f6edda1",
+      "type": "html"
+    },
+    "sun-share": {
+      "url": "https://www.skss.edu.hk/2026-hkdse-prize-giving-ceremony-and-alumni-sharing/",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/2026-hkdse-prize-giving-ceremony-and-alumni-sharing/",
+      "sha256": "4cc048eabdd8900f7211a0e94264473db71d24ff9671e80215acef460fb3015c",
+      "type": "html"
+    },
+    "sun-chart1": {
+      "url": "https://www.skss.edu.hk/wp-content/uploads/2026/07/DSE-chart2026-01-scaled.jpg",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/wp-content/uploads/2026/07/DSE-chart2026-01-scaled.jpg",
+      "sha256": "00e1fab31dd3ac4678eff55f29324801ab7fc401569037b265a0467aa7d7cb39",
+      "type": "jpg"
+    },
+    "sun-chart2": {
+      "url": "https://www.skss.edu.hk/wp-content/uploads/2026/07/DSE-chart2026-02-scaled.jpg",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/wp-content/uploads/2026/07/DSE-chart2026-02-scaled.jpg",
+      "sha256": "c18b5d25030145f34485b0725213fb76ebe94ab07710d339422cc135d23c73b2",
+      "type": "jpg"
+    },
+    "king25": {
+      "url": "https://www.kingling.edu.hk/sites/default/files/2425_Annual%20report.pdf",
+      "status": 200,
+      "final": "https://www.kingling.edu.hk/sites/default/files/2425_Annual%20report.pdf",
+      "sha256": "4d2e130be9eb0c96d4d39315c39784294a3f35c6b390c6f5d30043937975ae3f",
+      "type": "pdf"
+    },
+    "king-dse": {
+      "url": "https://kingling.edu.hk/tc/award/achievements-hkdse-2026",
+      "status": 200,
+      "final": "https://kingling.edu.hk/tc/award/achievements-hkdse-2026",
+      "sha256": "03898c70916b6dc86305bc08c9d11b39cb1f8734ccfeacb974c319bb1c622111",
+      "type": "html"
+    },
+    "gov-doc": {
+      "url": "https://www.tkogss.edu.hk/en/school-report",
+      "status": 200,
+      "final": "https://www.tkogss.edu.hk/en/school-report",
+      "sha256": "1c8f81244b7fdc94dff760e3cc1692c2e44422797bd6ae9d2003e18d03cfc904",
+      "type": "html"
+    },
+    "qm25": {
+      "url": "https://www.qmss.edu.hk/sites/default/files/download/2024-2025%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf",
+      "status": 200,
+      "final": "https://www.qmss.edu.hk/sites/default/files/download/2024-2025%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf",
+      "sha256": "ea9cea2a0ea979b4ade84dc6a6346e8ab79436380d5f48f4e4e1f387791c12ca",
+      "type": "pdf"
+    },
+    "laws-curriculum": {
+      "url": "https://www.plklfc.edu.hk/en/curriculum",
+      "status": 200,
+      "final": "https://www.plklfc.edu.hk/en/curriculum",
+      "sha256": "3da46c2ca9d1cffe4207bcee2a0f178112ac96f9d905f86a587aa1b9a8726801",
+      "type": "html"
+    },
+    "laws-senior": {
+      "url": "https://www.plklfc.edu.hk/en/senior-secondary-education",
+      "status": 200,
+      "final": "https://www.plklfc.edu.hk/en/senior-secondary-education",
+      "sha256": "4f3774f7575a3eae73fdee857323a688017904eb9795dc569472191ed58a6b99",
+      "type": "html"
+    },
+    "gt-doc": {
+      "url": "https://www.gtcollege.edu.hk/overview/prospectus-reports/",
+      "status": 200,
+      "final": "https://www.gtcollege.edu.hk/overview/prospectus-reports/",
+      "sha256": "1105cf0a015f9f175885c079cce5df3f4c3c8a5647bef93dab6e80ed5ee88a9e",
+      "type": "html"
+    },
+    "gt26": {
+      "url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/11/2025-26-School-Report-compressed.pdf",
+      "status": 200,
+      "final": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/11/2025-26-School-Report-compressed.pdf",
+      "sha256": "a33b0801cc721726799bc01f95d212ee4171a798a9c02c08d04c73e706a9c09b",
+      "type": "pdf"
+    },
+    "gt-profile": {
+      "url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/06/G.T.-Ellen-Yeung-College-2025-26-School-Profile-2025-2026.pdf",
+      "status": 200,
+      "final": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/06/G.T.-Ellen-Yeung-College-2025-26-School-Profile-2025-2026.pdf",
+      "sha256": "2617db73411f549d21dfcd598473c932ac39d1b8f35c197db55d71ae413467c5",
+      "type": "pdf"
+    },
+    "logos-ib-dse": {
+      "url": "https://www.logosacademy.edu.hk/index.php/en/news/ib-examination-results-1",
+      "status": 200,
+      "final": "https://www.logosacademy.edu.hk/index.php/en/news/ib-examination-results-1",
+      "sha256": "b9872cea5da290095280fce9f7c2a582a25cff2cb74f9c7e8e7adef578fdd4ad",
+      "type": "html"
+    },
+    "logos-path": {
+      "url": "https://logosacademy.edu.hk/tc/graduate-articulation-overview",
+      "status": 200,
+      "final": "https://logosacademy.edu.hk/tc/graduate-articulation-overview",
+      "sha256": "efa07d21bc395f4a1cd517f352d1688b90232ec36fab96e67b990f087fa30baf",
+      "type": "html"
+    },
+    "carmel26": {
+      "url": "https://www.cdgfss.edu.hk/attachment/upload/files/1.6-School%20Plans%2C%20Reports%20%26%20Guidelines/Annual_School_Report_2526.pdf",
+      "status": 200,
+      "final": "https://www.cdgfss.edu.hk/attachment/upload/files/1.6-School%20Plans%2C%20Reports%20%26%20Guidelines/Annual_School_Report_2526.pdf",
+      "sha256": "7a3a5569525cca760c0c79ac43d9148ca5e942e553ec8251476ccebb75d34fee",
+      "type": "pdf"
+    },
+    "carmel-dse": {
+      "url": "https://www.cdgfss.edu.hk/attachment/achievement/newsPdf/1796000745aOslL.pdf",
+      "status": 200,
+      "final": "https://www.cdgfss.edu.hk/attachment/achievement/newsPdf/1796000745aOslL.pdf",
+      "sha256": "6e8c595c8b535b77281572f0e3fb3590dd8843943957ead094c533778e912550",
+      "type": "pdf"
+    },
+    "sun26": {
+      "url": "https://www.skss.edu.hk/wp-content/uploads/2026/10/2025-2026_School_Report_20251020_Public-version.pdf",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/wp-content/uploads/2026/10/2025-2026_School_Report_20251020_Public-version.pdf",
+      "sha256": "c0b2b0af6703a5d7e442eadd058cc02ca8c2046d18134efbcfbc91195ff7700a",
+      "type": "pdf"
+    },
+    "sun-share-zh": {
+      "url": "https://www.skss.edu.hk/zh/2026%e5%b9%b4%e9%a6%99%e6%b8%af%e4%b8%ad%e5%ad%b8%e6%96%87%e6%86%91%e8%a9%a6%e9%a0%92%e7%8d%8e%e7%a6%ae%e6%9a%a8%e6%a0%a1%e5%8f%8b%e5%88%86%e4%ba%ab%e6%9c%83/",
+      "status": 200,
+      "final": "https://www.skss.edu.hk/zh/2026%e5%b9%b4%e9%a6%99%e6%b8%af%e4%b8%ad%e5%ad%b8%e6%96%87%e6%86%91%e8%a9%a6%e9%a0%92%e7%8d%8e%e7%a6%ae%e6%9a%a8%e6%a0%a1%e5%8f%8b%e5%88%86%e4%ba%ab%e6%9c%83/",
+      "sha256": "340abfd43f2cb8d3c4714ac764c0071a8caa1d5900a7edd8eb4b541ce5a2bc31",
+      "type": "html"
+    },
+    "king-principal": {
+      "url": "https://www.kingling.edu.hk/tc/principals_message/15-july-2026",
+      "status": 200,
+      "final": "https://www.kingling.edu.hk/tc/principals_message/15-july-2026",
+      "sha256": "15414ac56760857229285a0ba5e978139ed066668c1258c3c3c65c98d792cacb",
+      "type": "html"
+    },
+    "king-report-index": {
+      "url": "https://www.kingling.edu.hk/tc/annual-reports",
+      "status": 200,
+      "final": "https://www.kingling.edu.hk/tc/annual-reports",
+      "sha256": "3cfa64f065549e9a15702b9ae8b2d46fe0260b9ea7218d0bceca34d3363f8ea2",
+      "type": "html"
+    },
+    "gov-results": {
+      "url": "https://www.tkogss.edu.hk/en/public-exam-results",
+      "status": 200,
+      "final": "https://www.tkogss.edu.hk/en/public-exam-results",
+      "sha256": "9e167d876f4a72e46e1ca6dfb2e7ebc6247df6971ee77ca70b18911ae415c3f5",
+      "type": "html"
+    },
+    "gov25": {
+      "url": "https://www.tkogss.edu.hk/sites/default/files/school_report2425_20251125.final.pdf",
+      "status": 200,
+      "final": "https://www.tkogss.edu.hk/sites/default/files/school_report2425_20251125.final.pdf",
+      "sha256": "858ad0e11f993e374db471b606f1c88a81af434694565c269d6b6fc728da8fb3",
+      "type": "pdf"
+    },
+    "qm-web": {
+      "url": "https://qmss.edu.hk/en/node/483",
+      "status": 200,
+      "type": "html",
+      "verifiedVia": "校方網頁檢索正文"
+    },
+    "qm-path25": {
+      "url": "https://www.qmss.edu.hk/sites/default/files/download/2024-2025%E5%8D%87%E5%AD%B8%E5%8F%8A%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E6%8C%87%E5%B0%8E%E7%B5%84%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf",
+      "status": 200,
+      "final": "https://www.qmss.edu.hk/sites/default/files/download/2024-2025%E5%8D%87%E5%AD%B8%E5%8F%8A%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E6%8C%87%E5%B0%8E%E7%B5%84%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf",
+      "sha256": "5d761c63ff2daac7a02da7841d7eaa4e2beb1f01ef3b8f02df28c3a09388b55b",
+      "type": "pdf"
+    },
+    "laws26": {
+      "url": "https://www.plklfc.edu.hk/sites/default/files/download/2526%20School%20Report.pdf",
+      "status": 200,
+      "final": "https://www.plklfc.edu.hk/sites/default/files/download/2526%20School%20Report.pdf",
+      "sha256": "2366747b6aefe99a769bc12c69cfe1d49583cdffba4cf3b6d423f9790016137b",
+      "type": "pdf"
+    },
+    "laws-med": {
+      "url": "https://www.plklfc.edu.hk/en/latest_new/our-schools-super-top-scorer-2026-hkdse",
+      "status": 200,
+      "final": "https://www.plklfc.edu.hk/en/latest_new/our-schools-super-top-scorer-2026-hkdse",
+      "sha256": "914cbe1077d9d5b8191e090f3f9a80a6a04833eea116cc92a903cf0e7df0e102",
+      "type": "html"
+    },
+    "gt-dse": {
+      "url": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/10/P25-0349_Dr.-Tams-Memo-147_The-15th-Cohort-DSE-Results-2025-2026_v1.pdf",
+      "status": 200,
+      "final": "https://www.gtcollege.edu.hk/wp-content/uploads/2026/10/P25-0349_Dr.-Tams-Memo-147_The-15th-Cohort-DSE-Results-2025-2026_v1.pdf",
+      "sha256": "9b8b7918a437d46650146ced5f82391ca475ed1ed4ddfd32eff7f102464b0aaa",
+      "type": "pdf"
+    },
+    "gt-stream": {
+      "url": "https://www.gtcollege.edu.hk/g9-streaming-policy/",
+      "status": 200,
+      "final": "https://www.gtcollege.edu.hk/g9-streaming-policy/",
+      "sha256": "f55ad5c9392931cd7af054dcd560f52e03b90d3238e120ff5be5e440d1987e6e",
+      "type": "html"
+    },
+    "logos26": {
+      "url": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Report%202025-2026.pdf",
+      "status": 200,
+      "final": "https://www.logosacademy.edu.hk/sites/default/files/web/type/reports/2026/Logos%20Academy%20Annual%20School%20Report%202025-2026.pdf",
+      "sha256": "db8981703263f0e85efc3c853f53ce2236b65df27569bfa50bf265afd204aad9",
+      "type": "pdf"
+    },
+    "ssp-149": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=149",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=149",
+      "sha256": "d50cf013d208f346a0d4d4a5f6a6dbcaad6fae197dabc5c73a841e86d67ff277",
+      "type": "html"
+    },
+    "ssp-140": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=140",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=140",
+      "sha256": "6f1db2b8d5606a48456263b2e8b085b48834cd018d32f0836a53a43cb2e1dc18",
+      "type": "html"
+    },
+    "ssp-163": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=163",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=163",
+      "sha256": "47f61c20c3a0e7f0e2bc0f5188defca2260daa2d43aad99bd8efa88ccb31eb47",
+      "type": "html"
+    },
+    "ssp-156": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=156",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=156",
+      "sha256": "bd88950ec0d3b126e96ee204c6aec02bcd1e9a3e5db2ccbe8d5b2f266d6d9e9a",
+      "type": "html"
+    },
+    "ssp-108": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=108",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=108",
+      "sha256": "991dbe06d841e09eabeaed5084630ede07ef395c902c422ff71c15f4df1ae766",
+      "type": "html"
+    },
+    "ssp-14": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=14",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=14",
+      "sha256": "4eca6d34413704ff9d7af1aa9871ce264a7142282679f29a6acd3f2fec6cb790",
+      "type": "html"
+    },
+    "ssp-420": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=420",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=420",
+      "sha256": "3d021551ea120fc0f3d7a732433842e0985f702f9e55463d18d8be02a33abdb9",
+      "type": "html"
+    },
+    "ssp-371": {
+      "url": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=371",
+      "status": 200,
+      "final": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=371",
+      "sha256": "7c5651a11f0736a0b1acb4bb67b58c5e54bf1828df0bbec69cd99526ca13a765",
+      "type": "html"
+    }
+  }
+}
