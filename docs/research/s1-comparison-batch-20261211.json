@@ -1,0 +1,991 @@
+{
+  "verifiedAt": "2026-12-11",
+  "handbook": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf",
+  "handbookSHA256": "8fc5b16acb81ea5d2350beaf17094cd2ae0e415c708827f4cc493e98e9286b45",
+  "applications": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/",
+  "comparedSchools": 24,
+  "comparisons": [
+    {
+      "slug": "st-clares-vs-st-stephens-girls-s1",
+      "comparisonFocus": "中西區兩間女校，交表後何時知道面試時段？",
+      "schools": [
+        {
+          "code": 107,
+          "name": "聖嘉勒女書院",
+          "handbookPage": 7,
+          "seats": 40,
+          "screening": "全體獲邀",
+          "weighting": "學業50%、面試30%、課外活動與獎項20%",
+          "interview": "3月13日，最遲3月3日寄通知。時段不可更改。",
+          "sources": [
+            "https://www.stclare.edu.hk/content/72",
+            "https://www.stclare.edu.hk/storage/documents/2026-10-26/2c9f49b8-fd1d-4c74-87c4-511767832b4a.pdf#page=2"
+          ],
+          "guide": "st-clares-girls-school-s1-interview-2027"
+        },
+        {
+          "code": 113,
+          "name": "聖士提反女子中學",
+          "handbookPage": 7,
+          "seats": 54,
+          "screening": "全體獲邀",
+          "weighting": "成績及教育局次第50%、面試及操行35%、聯課活動服務與獎項15%",
+          "interview": "3月6日或13日。紙本交表即獲時段，網上申請由1月19日起收電郵。",
+          "sources": [
+            "https://www.ssgc.edu.hk/misc/f1apply/2027YRMXDFJMPMZNSZ8E/info2027.pdf",
+            "https://www.ssgc.edu.hk/index.php"
+          ],
+          "guide": "st-stephens-girls-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "marymount-vs-tai-hang-true-light-s1",
+      "comparisonFocus": "灣仔女校怎樣揀？面試50%和20%各看甚麼",
+      "schools": [
+        {
+          "code": 122,
+          "name": "瑪利曼中學",
+          "handbookPage": 8,
+          "seats": 43,
+          "screening": "所有非直屬小學申請人獲邀",
+          "weighting": "學業、操行、活動與獎項合計50%，面試50%",
+          "interview": "3月13日，校方公告列上午9時至下午4時，個人時段看通知。",
+          "sources": [
+            "https://www.mss.edu.hk/en/content.php?wid=39"
+          ],
+          "guide": "marymount-secondary-school-s1-interview-2027"
+        },
+        {
+          "code": 134,
+          "name": "香港真光中學",
+          "handbookPage": 9,
+          "seats": 40,
+          "screening": "全體獲邀，缺席不獲分配該校自行學位",
+          "weighting": "成績55%、面試20%、操行、活動、服務及獎項25%",
+          "interview": "3月6日，時段另書面通知。",
+          "sources": [
+            "https://www.tlmshk.edu.hk/wp-content/uploads/2026/09/2027-28-Application-for-Admission-to-Secondary-One-%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf#page=6",
+            "https://www.tlmshk.edu.hk/top-news/6420/"
+          ],
+          "guide": "hong-kong-true-light-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "belilios-vs-marymount-s1",
+      "comparisonFocus": "同在3月13日，無成績次第怎樣選？",
+      "schools": [
+        {
+          "code": 136,
+          "name": "庇理羅士女子中學",
+          "handbookPage": 10,
+          "seats": 43,
+          "screening": "有教育局次第者按次第70%、活動30%篩選。無次第者個別審視。",
+          "weighting": "有次第：次第45%、面試40%、活動15%。無次第：面試70%、活動30%。",
+          "interview": "3月13日，獲邀者按校方通知。",
+          "sources": [
+            "https://www.bps.hk/admission"
+          ],
+          "guide": "belilios-public-school-s1-interview-2027"
+        },
+        {
+          "code": 122,
+          "name": "瑪利曼中學",
+          "handbookPage": 8,
+          "seats": 43,
+          "screening": "所有非直屬小學申請人獲邀",
+          "weighting": "學業、操行、活動與獎項合計50%，面試50%",
+          "interview": "3月13日，校方公告列上午9時至下午4時，個人時段看通知。",
+          "sources": [
+            "https://www.mss.edu.hk/en/content.php?wid=39"
+          ],
+          "guide": "marymount-secondary-school-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "tai-hang-true-light-vs-st-stephens-girls-s1",
+      "comparisonFocus": "小六表現穩定，怎樣比較面試和操行？",
+      "schools": [
+        {
+          "code": 134,
+          "name": "香港真光中學",
+          "handbookPage": 9,
+          "seats": 40,
+          "screening": "全體獲邀，缺席不獲分配該校自行學位",
+          "weighting": "成績55%、面試20%、操行、活動、服務及獎項25%",
+          "interview": "3月6日，時段另書面通知。",
+          "sources": [
+            "https://www.tlmshk.edu.hk/wp-content/uploads/2026/09/2027-28-Application-for-Admission-to-Secondary-One-%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf#page=6",
+            "https://www.tlmshk.edu.hk/top-news/6420/"
+          ],
+          "guide": "hong-kong-true-light-s1-interview-2027"
+        },
+        {
+          "code": 113,
+          "name": "聖士提反女子中學",
+          "handbookPage": 7,
+          "seats": 54,
+          "screening": "全體獲邀",
+          "weighting": "成績及教育局次第50%、面試及操行35%、聯課活動服務與獎項15%",
+          "interview": "3月6日或13日。紙本交表即獲時段，網上申請由1月19日起收電郵。",
+          "sources": [
+            "https://www.ssgc.edu.hk/misc/f1apply/2027YRMXDFJMPMZNSZ8E/info2027.pdf",
+            "https://www.ssgc.edu.hk/index.php"
+          ],
+          "guide": "st-stephens-girls-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "queens-vs-wah-yan-hong-kong-s1",
+      "comparisonFocus": "同有54個自行學位，兩輪評分怎樣看？",
+      "schools": [
+        {
+          "code": 124,
+          "name": "皇仁書院",
+          "handbookPage": 8,
+          "seats": 54,
+          "screening": "操行、學業及教育局次第78%，活動及服務22%。擬邀約260人。",
+          "weighting": "操行及學業35%、活動及服務10%、個別面試55%",
+          "interview": "3月6日面試，3月3日仍未收到是否獲邀的通知可向校方查詢。",
+          "sources": [
+            "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+            "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/05_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%A1%A8%202027%20intake.pdf"
+          ],
+          "guide": "queens-college-s1-interview-2027"
+        },
+        {
+          "code": 135,
+          "name": "香港華仁書院",
+          "handbookPage": 9,
+          "seats": 54,
+          "screening": "按學業及全人發展60%、自行分配次第40%甄選部分申請人",
+          "weighting": "全人發展及學習30%、教育局次第20%、個人及小組面試50%",
+          "interview": "入學政策暫定3月14日，申請程序寫3月上旬。確切日期看校方電話和電郵。",
+          "sources": [
+            "https://web.wahyan.edu.hk/wp-content/uploads/2026/11/2027_F1DP_AdmissionPolicy.pdf#page=2",
+            "https://web.wahyan.edu.hk/wp-content/uploads/2026/11/2027_F1DP_ApplicationProcedure.pdf",
+            "https://web.wahyan.edu.hk/admissions/#form-one-admissions"
+          ],
+          "guide": "wah-yan-college-hong-kong-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "queens-vs-st-josephs-college-s1",
+      "comparisonFocus": "港島男校同有54席，誰可以走進面試室？",
+      "schools": [
+        {
+          "code": 124,
+          "name": "皇仁書院",
+          "handbookPage": 8,
+          "seats": 54,
+          "screening": "操行、學業及教育局次第78%，活動及服務22%。擬邀約260人。",
+          "weighting": "操行及學業35%、活動及服務10%、個別面試55%",
+          "interview": "3月6日面試，3月3日仍未收到是否獲邀的通知可向校方查詢。",
+          "sources": [
+            "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+            "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/05_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%A1%A8%202027%20intake.pdf"
+          ],
+          "guide": "queens-college-s1-interview-2027"
+        },
+        {
+          "code": 108,
+          "name": "聖若瑟書院",
+          "handbookPage": 7,
+          "seats": 54,
+          "screening": "全體獲邀。校方列操行須優秀或良好。",
+          "weighting": "學業及教育局次第25%、活動及獎項15%、操行10%、面試50%",
+          "interview": "2月27日面試。",
+          "sources": [
+            "https://www.sjc.edu.hk/admission/"
+          ],
+          "guide": "st-joseph-s-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "kings-vs-st-josephs-college-s1",
+      "comparisonFocus": "西環與中環男校，2月27日會撞期嗎？",
+      "schools": [
+        {
+          "code": 103,
+          "name": "英皇書院",
+          "handbookPage": 7,
+          "seats": 43,
+          "screening": "學術60%、課外活動25%、服務及特別才能15%",
+          "weighting": "學術35%、活動服務及特別才能25%、面試40%",
+          "interview": "2月16日查面試名單，暫定2月27日面試。",
+          "sources": [
+            "https://www.kings.edu.hk/sites/default/files/download/%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5%20Application%20Guidelines_0.pdf",
+            "https://www.kings.edu.hk/sites/default/files/download/Application%20Schedule_1.pdf"
+          ],
+          "guide": "kings-college-s1-interview-2027"
+        },
+        {
+          "code": 108,
+          "name": "聖若瑟書院",
+          "handbookPage": 7,
+          "seats": 54,
+          "screening": "全體獲邀。校方列操行須優秀或良好。",
+          "weighting": "學業及教育局次第25%、活動及獎項15%、操行10%、面試50%",
+          "interview": "2月27日面試。",
+          "sources": [
+            "https://www.sjc.edu.hk/admission/"
+          ],
+          "guide": "st-joseph-s-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "wah-yan-hong-kong-vs-st-josephs-college-s1",
+      "comparisonFocus": "香港華仁先入圍，聖若瑟全體約見，兩個志願怎樣用？",
+      "schools": [
+        {
+          "code": 135,
+          "name": "香港華仁書院",
+          "handbookPage": 9,
+          "seats": 54,
+          "screening": "按學業及全人發展60%、自行分配次第40%甄選部分申請人",
+          "weighting": "全人發展及學習30%、教育局次第20%、個人及小組面試50%",
+          "interview": "入學政策暫定3月14日，申請程序寫3月上旬。確切日期看校方電話和電郵。",
+          "sources": [
+            "https://web.wahyan.edu.hk/wp-content/uploads/2026/11/2027_F1DP_AdmissionPolicy.pdf#page=2",
+            "https://web.wahyan.edu.hk/wp-content/uploads/2026/11/2027_F1DP_ApplicationProcedure.pdf",
+            "https://web.wahyan.edu.hk/admissions/#form-one-admissions"
+          ],
+          "guide": "wah-yan-college-hong-kong-s1-interview-2027"
+        },
+        {
+          "code": 108,
+          "name": "聖若瑟書院",
+          "handbookPage": 7,
+          "seats": 54,
+          "screening": "全體獲邀。校方列操行須優秀或良好。",
+          "weighting": "學業及教育局次第25%、活動及獎項15%、操行10%、面試50%",
+          "interview": "2月27日面試。",
+          "sources": [
+            "https://www.sjc.edu.hk/admission/"
+          ],
+          "guide": "st-joseph-s-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "st-marks-vs-tang-shiu-kin-s1",
+      "comparisonFocus": "港島兩間男女校都面試，50%和40%如何讀？",
+      "schools": [
+        {
+          "code": 158,
+          "name": "聖馬可中學",
+          "handbookPage": 12,
+          "seats": 50,
+          "screening": "全體獲邀，面試日期不能更改",
+          "weighting": "校內成績與教育局次第佔50%。面試一欄50%，也計操行、獎項、活動和服務。",
+          "interview": "3月6日或13日，按校方通知出席。",
+          "sources": [
+            "https://www.stmarks.edu.hk/web/en/site/view?name=Form+1+Admissions"
+          ],
+          "guide": "st-marks-school-s1-interview-2027"
+        },
+        {
+          "code": 126,
+          "name": "聖公會鄧肇堅中學",
+          "handbookPage": 8,
+          "seats": 41,
+          "screening": "全體獲邀，缺席不補見",
+          "weighting": "學業30%、面試40%、活動及服務20%、操行10%",
+          "interview": "2月27日。文件齊備、申請確認後書面通知。",
+          "sources": [
+            "https://www.tsk.edu.hk/sites/default/files/files/application_form_2027-28.pdf#page=2",
+            "https://www.tsk.edu.hk/f1-admission"
+          ],
+          "guide": "skh-tang-shiu-kin-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "tang-shiu-kin-vs-hoi-ping-s1",
+      "comparisonFocus": "2月27日同日面試，網上首輪怎樣安排？",
+      "schools": [
+        {
+          "code": 126,
+          "name": "聖公會鄧肇堅中學",
+          "handbookPage": 8,
+          "seats": 41,
+          "screening": "全體獲邀，缺席不補見",
+          "weighting": "學業30%、面試40%、活動及服務20%、操行10%",
+          "interview": "2月27日。文件齊備、申請確認後書面通知。",
+          "sources": [
+            "https://www.tsk.edu.hk/sites/default/files/files/application_form_2027-28.pdf#page=2",
+            "https://www.tsk.edu.hk/f1-admission"
+          ],
+          "guide": "skh-tang-shiu-kin-s1-interview-2027"
+        },
+        {
+          "code": 221,
+          "name": "旅港開平商會中學",
+          "handbookPage": 20,
+          "seats": 50,
+          "screening": "首輪全體，次輪綜合收生準則及首輪表現甄選",
+          "weighting": "學業40%、面試30%、獎項20%、活動服務10%，另列操行達B或以上",
+          "interview": "2月27日網上首輪，3月5日通知入圍者，3月13日到校。",
+          "sources": [
+            "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+            "https://www.hpccss.edu.hk/en/s1-discretionary-places"
+          ],
+          "guide": "hoi-ping-chamber-of-commerce-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "lam-woo-vs-tsuen-wan-government-s1",
+      "comparisonFocus": "葵青、荃灣兩校，操行B和B+分別過哪一關？",
+      "schools": [
+        {
+          "code": 318,
+          "name": "聖公會林護紀念中學",
+          "handbookPage": 32,
+          "seats": 40,
+          "screening": "小五及小六上學期操行B或以上獲第一輪面試，次輪最少80人",
+          "weighting": "成績與教育局次第40%、活動服務獎項10%、聯繫10%、首輪15%、次輪25%",
+          "interview": "首輪1月30日，次輪3月6日、13日或15日。",
+          "sources": [
+            "https://www.lamwoo.edu.hk/attachment/upload/files/Form%201/2027-2028/Application%20Schedule%20for%20Form%201%20Admission%20%28Chinese%20and%20English%29%20%282027-2028%29.pdf#page=3"
+          ],
+          "guide": "skh-lam-woo-s1-interview-2027"
+        },
+        {
+          "code": 346,
+          "name": "荃灣官立中學",
+          "handbookPage": 35,
+          "seats": 43,
+          "screening": "操行B+或以上才獲約見",
+          "weighting": "有次第：面試、次第各40%，活動等15%、聯繫5%。無次第：面試65%、活動等30%、聯繫5%。",
+          "interview": "2月16日上午9時查名單。3月6日或13日粵英個別面試。",
+          "sources": [
+            "https://www.twgss.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&newsType=generalAnouncement&styleId=1",
+            "https://drive.google.com/file/d/1QzQu0RwQDR73gIwD7w3WVyrfupepbF1n/preview",
+            "https://drive.google.com/file/d/1PFJGchr8VDefTWLVv9xLYudrvVbcx7tj/preview"
+          ],
+          "guide": "tsuen-wan-government-secondary-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "lam-woo-vs-tsang-shiu-tim-s1",
+      "comparisonFocus": "林護兩輪、曾肇添全體，教育局次第各佔多少？",
+      "schools": [
+        {
+          "code": 318,
+          "name": "聖公會林護紀念中學",
+          "handbookPage": 32,
+          "seats": 40,
+          "screening": "小五及小六上學期操行B或以上獲第一輪面試，次輪最少80人",
+          "weighting": "成績與教育局次第40%、活動服務獎項10%、聯繫10%、首輪15%、次輪25%",
+          "interview": "首輪1月30日，次輪3月6日、13日或15日。",
+          "sources": [
+            "https://www.lamwoo.edu.hk/attachment/upload/files/Form%201/2027-2028/Application%20Schedule%20for%20Form%201%20Admission%20%28Chinese%20and%20English%29%20%282027-2028%29.pdf#page=3"
+          ],
+          "guide": "skh-lam-woo-s1-interview-2027"
+        },
+        {
+          "code": 473,
+          "name": "聖公會曾肇添中學",
+          "handbookPage": 53,
+          "seats": 50,
+          "screening": "全體獲邀",
+          "weighting": "教育局次第50%、面試30%、操行及活動20%",
+          "interview": "2月25日發通知，3月6日粵英小組面試。若教育局宣布中小學停課則順延至3月13日。",
+          "sources": [
+            "https://www.skhtst.edu.hk/download/download/F1AdmissionForm_2728.pdf"
+          ],
+          "guide": "skh-tsang-shiu-tim-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "sing-yin-vs-kwun-tong-maryknoll-s1",
+      "comparisonFocus": "觀塘兩間男校，先查操行還是先留面試日？",
+      "schools": [
+        {
+          "code": 295,
+          "name": "聖言中學",
+          "handbookPage": 29,
+          "seats": 51,
+          "screening": "先查小四至小六操行，一般良好，「常」或以下最多一項",
+          "weighting": "學業60%、活動15%、面試20%、其他5%",
+          "interview": "2月面試，月初開始通知入圍者。先英語溝通，再粵語解難。",
+          "sources": [
+            "https://www.singyin.edu.hk/images/files/forms/SSPA_application_form_27-28.pdf#page=3",
+            "https://singyin.edu.hk/zh/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/%E4%B8%AD%E4%B8%80"
+          ],
+          "guide": "sing-yin-secondary-school-s1-interview-2027"
+        },
+        {
+          "code": 283,
+          "name": "觀塘瑪利諾書院",
+          "handbookPage": 28,
+          "seats": 41,
+          "screening": "全體獲邀",
+          "weighting": "學業35%、面試25%、操行15%、聯繫10%、活動及其他成就15%",
+          "interview": "2月27日。面試帶成績表與證書正本。",
+          "sources": [
+            "https://www.ktmc.edu.hk/sites/default/files/S1DP/KTMC_S1_Application_Guideline_2027-28.pdf",
+            "https://www.ktmc.edu.hk/frequently-asked-questions"
+          ],
+          "guide": "kwun-tong-maryknoll-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "lam-tin-st-pauls-vs-belilios-s1",
+      "comparisonFocus": "同樣先篩選，無成績次第怎樣比較兩間女校？",
+      "schools": [
+        {
+          "code": 299,
+          "name": "藍田聖保祿中學",
+          "handbookPage": 29,
+          "seats": 50,
+          "screening": "按面試以外的收生準則甄選",
+          "weighting": "學業95、活動15、操行與態度10、宗教5、聯屬10、面試15。總分150。",
+          "interview": "2月26日寄約見信，3月6日面試。",
+          "sources": [
+            "https://www.spslt.edu.hk/_files/ugd/625b4c_f4a5943c7d654235922390950bb02377.pdf#page=3",
+            "https://www.spslt.edu.hk/s1-interview-list"
+          ],
+          "guide": "st-pauls-school-lam-tin-s1-interview-2027"
+        },
+        {
+          "code": 136,
+          "name": "庇理羅士女子中學",
+          "handbookPage": 10,
+          "seats": 43,
+          "screening": "有教育局次第者按次第70%、活動30%篩選。無次第者個別審視。",
+          "weighting": "有次第：次第45%、面試40%、活動15%。無次第：面試70%、活動30%。",
+          "interview": "3月13日，獲邀者按校方通知。",
+          "sources": [
+            "https://www.bps.hk/admission"
+          ],
+          "guide": "belilios-public-school-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "carmel-vs-hoi-ping-s1",
+      "comparisonFocus": "何文田兩間中學，課業正本與網上兩輪怎樣準備？",
+      "schools": [
+        {
+          "code": 217,
+          "name": "迦密中學",
+          "handbookPage": 20,
+          "seats": 40,
+          "screening": "全體獲邀",
+          "weighting": "小四至小六成績40%、操行20%、活動20%、面試20%",
+          "interview": "3月6日。評估中、英、數，帶三份老師批改過的小六課業正本。",
+          "sources": [
+            "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/10/2027_28_S1_Admission_Guidelines.pdf#page=2",
+            "https://www.carmelss.edu.hk/site/about-school/s1admission_eng/"
+          ],
+          "guide": "carmel-secondary-school-s1-interview-2027"
+        },
+        {
+          "code": 221,
+          "name": "旅港開平商會中學",
+          "handbookPage": 20,
+          "seats": 50,
+          "screening": "首輪全體，次輪綜合收生準則及首輪表現甄選",
+          "weighting": "學業40%、面試30%、獎項20%、活動服務10%，另列操行達B或以上",
+          "interview": "2月27日網上首輪，3月5日通知入圍者，3月13日到校。",
+          "sources": [
+            "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+            "https://www.hpccss.edu.hk/en/s1-discretionary-places"
+          ],
+          "guide": "hoi-ping-chamber-of-commerce-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "carmel-pak-u-vs-tsang-shiu-tim-s1",
+      "comparisonFocus": "大埔與沙田，15分鐘粵英面試和小組面試有甚麼差別？",
+      "schools": [
+        {
+          "code": 434,
+          "name": "迦密柏雨中學",
+          "handbookPage": 48,
+          "seats": 40,
+          "screening": "全體獲邀",
+          "weighting": "學業50%、活動20%、面試20%、操行及服務10%",
+          "interview": "3月6日，粵語及英語面試約15分鐘。",
+          "sources": [
+            "https://www.cpu.edu.hk/uploads/files/2027%20SSPA%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+            "https://www.cpu.edu.hk/zh_tw/site/view?name=F1Application+27-28"
+          ],
+          "guide": "carmel-pak-u-secondary-s1-interview-2027"
+        },
+        {
+          "code": 473,
+          "name": "聖公會曾肇添中學",
+          "handbookPage": 53,
+          "seats": 50,
+          "screening": "全體獲邀",
+          "weighting": "教育局次第50%、面試30%、操行及活動20%",
+          "interview": "2月25日發通知，3月6日粵英小組面試。若教育局宣布中小學停課則順延至3月13日。",
+          "sources": [
+            "https://www.skhtst.edu.hk/download/download/F1AdmissionForm_2728.pdf"
+          ],
+          "guide": "skh-tsang-shiu-tim-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "tsang-shiu-tim-vs-shatin-pui-ying-s1",
+      "comparisonFocus": "禾輋兩校3月6日同日，首輪和次輪怎樣排？",
+      "schools": [
+        {
+          "code": 473,
+          "name": "聖公會曾肇添中學",
+          "handbookPage": 53,
+          "seats": 50,
+          "screening": "全體獲邀",
+          "weighting": "教育局次第50%、面試30%、操行及活動20%",
+          "interview": "2月25日發通知，3月6日粵英小組面試。若教育局宣布中小學停課則順延至3月13日。",
+          "sources": [
+            "https://www.skhtst.edu.hk/download/download/F1AdmissionForm_2728.pdf"
+          ],
+          "guide": "skh-tsang-shiu-tim-s1-interview-2027"
+        },
+        {
+          "code": 471,
+          "name": "沙田培英中學",
+          "handbookPage": 52,
+          "seats": 40,
+          "screening": "首輪全體，次輪甄選首輪表現較好的申請人",
+          "weighting": "學業50%、面試40%、其他10%。校方未公布兩輪面試分別佔總分多少。",
+          "interview": "3月6日首輪，3月13日次輪。首輪看郵件，次輪看電郵。",
+          "sources": [
+            "https://www.pyc.edu.hk/publications/application_forms/ApplicationMethod_AdmissionCriteria_Weightings_Procedures_2027c.pdf",
+            "https://www.pyc.edu.hk/admission?lang=tc",
+            "https://www.pyc.edu.hk/publications/application_forms/AdmissionGuide.pdf"
+          ],
+          "guide": "shatin-pui-ying-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "po-leung-kuk-no1-vs-carmel-s1",
+      "comparisonFocus": "成績、操行和課業怎樣比？",
+      "schools": [
+        {
+          "code": 265,
+          "name": "保良局第一張永慶中學",
+          "handbookPage": 25,
+          "seats": 50,
+          "screening": "官網列全體獲邀。家長須知英文寫「可能獲約見」，中文寫另函通知獲邀者。",
+          "weighting": "學業50%、面試30%、操行10%、課外活動10%",
+          "interview": "3月，確切日期及時段待校方通知。",
+          "sources": [
+            "https://www.plkno1.edu.hk/en/applications-f1-discretionary-places",
+            "https://www.plkno1.edu.hk/sites/default/files/sites/default/files/Download%20Application%20Form%20and%20Notes%20to%20Parents2627.pdf"
+          ],
+          "guide": "plk-no1-wh-cheung-s1-interview-2027"
+        },
+        {
+          "code": 217,
+          "name": "迦密中學",
+          "handbookPage": 20,
+          "seats": 40,
+          "screening": "全體獲邀",
+          "weighting": "小四至小六成績40%、操行20%、活動20%、面試20%",
+          "interview": "3月6日。評估中、英、數，帶三份老師批改過的小六課業正本。",
+          "sources": [
+            "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/10/2027_28_S1_Admission_Guidelines.pdf#page=2",
+            "https://www.carmelss.edu.hk/site/about-school/s1admission_eng/"
+          ],
+          "guide": "carmel-secondary-school-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "tai-hang-true-light-vs-sacred-heart-secondary-s1",
+      "comparisonFocus": "同在3月6日，專項才能會否提早面試？",
+      "schools": [
+        {
+          "code": 134,
+          "name": "香港真光中學",
+          "handbookPage": 9,
+          "seats": 40,
+          "screening": "全體獲邀，缺席不獲分配該校自行學位",
+          "weighting": "成績55%、面試20%、操行、活動、服務及獎項25%",
+          "interview": "3月6日，時段另書面通知。",
+          "sources": [
+            "https://www.tlmshk.edu.hk/wp-content/uploads/2026/09/2027-28-Application-for-Admission-to-Secondary-One-%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf#page=6",
+            "https://www.tlmshk.edu.hk/top-news/6420/"
+          ],
+          "guide": "hong-kong-true-light-s1-interview-2027"
+        },
+        {
+          "code": 170,
+          "name": "嘉諾撒聖心書院",
+          "handbookPage": 13,
+          "seats": 59,
+          "screening": "一般面試按校方通知，專項才能另選申請人約見",
+          "weighting": "學業50%、面試40%、成就10%。符合校方列出的操行或專項才能條件可得額外分。",
+          "interview": "一般3月6日，入圍專項2月13日。",
+          "sources": [
+            "https://shcc.edu.hk/Admission/s1a_application_2728/"
+          ],
+          "guide": "sacred-heart-canossian-college-s1-interview-2027"
+        }
+      ]
+    },
+    {
+      "slug": "tsuen-wan-government-vs-plk-li-shiu-chung-s1",
+      "comparisonFocus": "操行B+才面試，兩校門檻一樣嗎？",
+      "schools": [
+        {
+          "code": 346,
+          "name": "荃灣官立中學",
+          "handbookPage": 35,
+          "seats": 43,
+          "screening": "操行B+或以上才獲約見",
+          "weighting": "有次第：面試、次第各40%，活動等15%、聯繫5%。無次第：面試65%、活動等30%、聯繫5%。",
+          "interview": "2月16日上午9時查名單。3月6日或13日粵英個別面試。",
+          "sources": [
+            "https://www.twgss.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&newsType=generalAnouncement&styleId=1",
+            "https://drive.google.com/file/d/1QzQu0RwQDR73gIwD7w3WVyrfupepbF1n/preview",
+            "https://drive.google.com/file/d/1PFJGchr8VDefTWLVv9xLYudrvVbcx7tj/preview"
+          ],
+          "guide": "tsuen-wan-government-secondary-s1-interview-2027"
+        },
+        {
+          "code": 364,
+          "name": "保良局百周年李兆忠紀念中學",
+          "handbookPage": 38,
+          "seats": 40,
+          "screening": "合資格者獲邀，校方要求學業及操行優良，未公開固定等第",
+          "weighting": "學業50%、面試30%、課外活動20%",
+          "interview": "2月下旬發信，3月上旬校網查名單，3月6日上午粵英面試。",
+          "sources": [
+            "https://www.plkc.edu.hk/wp-content/uploads/2026/12/SSPA-1-%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5-2728.pdf",
+            "https://www.plkc.edu.hk/curricula/application-for-f-1-discretionary-places-2027-28/"
+          ],
+          "guide": "plk-centenary-li-shiu-chung-s1-interview-2027"
+        }
+      ]
+    }
+  ],
+  "releaseVerification": {
+    "date": "2026-12-12",
+    "admissionYear": "2027/28",
+    "comparisonCount": 20,
+    "schools": [
+      {
+        "code": 103,
+        "name": "英皇書院",
+        "schoolSource": "https://www.kings.edu.hk/sites/default/files/download/%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5%20Application%20Guidelines_0.pdf",
+        "sha256": "4d125159d095463858e81a4f6e049df32276f921702c4e7d87b2acd2e66004e5",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 107,
+        "name": "聖嘉勒女書院",
+        "schoolSource": "https://www.stclare.edu.hk/storage/documents/2026-10-26/2c9f49b8-fd1d-4c74-87c4-511767832b4a.pdf#page=2",
+        "sha256": "f1830a7d72b88ad0c25ea20e30beb87b13f2abe01c4dbf0ad3543a5fd12b0a0a",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ],
+        "notes": [
+          "中文版申請截止年份誤植，按同一原件英文版及教育局日程為2027年1月18日。"
+        ]
+      },
+      {
+        "code": 108,
+        "name": "聖若瑟書院",
+        "schoolSource": "https://www.sjc.edu.hk/admission/",
+        "sha256": "a16671eacc2de9bfc360ff644a6fb7b889b6aabdbc93e0cf4783035bac3db022",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 113,
+        "name": "聖士提反女子中學",
+        "schoolSource": "https://www.ssgc.edu.hk/misc/f1apply/2027YRMXDFJMPMZNSZ8E/info2027.pdf",
+        "sha256": "a5474522f807d08d1d6e6e0763ef6695a94bf42b156cb2f2ee2676fb51cc6d20",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ],
+        "notes": [
+          "第5頁目視核對面試日期及50/35/15三項，因原件文字層遺漏。"
+        ]
+      },
+      {
+        "code": 122,
+        "name": "瑪利曼中學",
+        "schoolSource": "https://www.mss.edu.hk/en/content.php?wid=39",
+        "sha256": "87492684338fdb624ad01896f04b15354f54f8f384fda970521725c4aa4d3d04",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 124,
+        "name": "皇仁書院",
+        "schoolSource": "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+        "sha256": "7d911acdca43f9acc4fe2bc4322e3a96f96e53aca5db59c6a5cb6a9002a25fd0",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 126,
+        "name": "聖公會鄧肇堅中學",
+        "schoolSource": "https://www.tsk.edu.hk/sites/default/files/files/application_form_2027-28.pdf#page=2",
+        "sha256": "3d520854e189a8c35bae839e5d31d6627ea4e01ddaa9ef4b6821359866c9530c",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 134,
+        "name": "香港真光中學",
+        "schoolSource": "https://www.tlmshk.edu.hk/wp-content/uploads/2026/09/2027-28-Application-for-Admission-to-Secondary-One-%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf#page=6",
+        "sha256": "5ad04dc2e99bb4e67ff0cde6181242db7f8cad19f407c56b78173164c5a621f4",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 135,
+        "name": "香港華仁書院",
+        "schoolSource": "https://web.wahyan.edu.hk/wp-content/uploads/2026/11/2027_F1DP_AdmissionPolicy.pdf#page=2",
+        "sha256": "6dbd099e7b0764bea22a2d5925b1b56423e8d044eeea6b6b872fa5cef2e79d92",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ],
+        "notes": [
+          "重新下載兩份當屆校方PDF，與留存原件的SHA-256均相同。入學政策列暫定3月14日，申請程序寫3月上旬，確切日程以個別電話及電郵為準。"
+        ],
+        "procedureSHA256": "3d1ad0e48b0f72e49afd29a7f39bd994dcee0e644f929780692004224c8ae1ec"
+      },
+      {
+        "code": 136,
+        "name": "庇理羅士女子中學",
+        "schoolSource": "https://www.bps.hk/admission",
+        "sha256": "986ac1277fbcfb587d8c2e9db34e47be350a526ff165a51d5fc90631201e0f6d",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 158,
+        "name": "聖馬可中學",
+        "schoolSource": "https://www.stmarks.edu.hk/web/en/site/view?name=Form+1+Admissions",
+        "sha256": "7ea474f41294b5fdba8e35215aaa6b8282aac1bdff88f79317aa311f417d322f",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 170,
+        "name": "嘉諾撒聖心書院",
+        "schoolSource": "https://shcc.edu.hk/Admission/s1a_application_2728/",
+        "sha256": "34dfc9f5e9427f217e6977efe70a42f00a3dc632409c075855a120dbc3adce4f",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 217,
+        "name": "迦密中學",
+        "schoolSource": "https://www.carmelss.edu.hk/site/wp-content/uploads/2026/10/2027_28_S1_Admission_Guidelines.pdf#page=2",
+        "sha256": "1b0c451cca0cc6236ee751b9ded609fb4db67ed22f1be64a5ba496a3d386e2e4",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 221,
+        "name": "旅港開平商會中學",
+        "schoolSource": "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+        "sha256": "8e1712abceff461fdbdf9b90970bc7a9e109e2aad5ee462b4777c7eac93f5672",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 265,
+        "name": "保良局第一張永慶中學",
+        "schoolSource": "https://www.plkno1.edu.hk/en/applications-f1-discretionary-places",
+        "sha256": "705a68178a4b75e8f68ebb66264e28d284424ccddad7335aa0a0d2148e45ba6e",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ],
+        "notes": [
+          "校網明列全體獲邀；連結檔名雖含2627，原件標題、申請及面試日期均屬2027/28。須知英文稱可能獲約見，中文稱另函通知獲邀者，確切日期未公布。"
+        ]
+      },
+      {
+        "code": 283,
+        "name": "觀塘瑪利諾書院",
+        "schoolSource": "https://www.ktmc.edu.hk/sites/default/files/S1DP/KTMC_S1_Application_Guideline_2027-28.pdf",
+        "sha256": "fb4f8a49fe36c1518f55a02127eeb4eccc88f146dee61f24927b5724e9ef2bd1",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 295,
+        "name": "聖言中學",
+        "schoolSource": "https://www.singyin.edu.hk/images/files/forms/SSPA_application_form_27-28.pdf#page=3",
+        "sha256": "9a9fb3c2a725e4369f11b13414bfd089eb28bae05547a2b18277d3fa2a37bde6",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 299,
+        "name": "藍田聖保祿中學",
+        "schoolSource": "https://www.spslt.edu.hk/_files/ugd/625b4c_f4a5943c7d654235922390950bb02377.pdf#page=3",
+        "sha256": "321742684c77884ede8d89f3fa5072dedc28ef62181210c19b7bf884d153cdf7",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 318,
+        "name": "聖公會林護紀念中學",
+        "schoolSource": "https://www.lamwoo.edu.hk/attachment/upload/files/Form%201/2027-2028/Application%20Schedule%20for%20Form%201%20Admission%20%28Chinese%20and%20English%29%20%282027-2028%29.pdf#page=3",
+        "sha256": "ba7e833a4b5d7110145b0e9b9911a3571c0c2c1c2a39d992565c94f8df3dcb07",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 346,
+        "name": "荃灣官立中學",
+        "schoolSource": "https://drive.google.com/file/d/1PFJGchr8VDefTWLVv9xLYudrvVbcx7tj/preview",
+        "sha256": "dbe9975e040a58e474ca9f33f3eb0c635f7b28cccf07641fe9a2e247dc96dc25",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 364,
+        "name": "保良局百周年李兆忠紀念中學",
+        "schoolSource": "https://www.plkc.edu.hk/wp-content/uploads/2026/12/SSPA-1-%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5-2728.pdf",
+        "sha256": "6ce58d3d470a778fab1b389902af722556ecd517bec7b5d51fdcd517cd6f2608",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 434,
+        "name": "迦密柏雨中學",
+        "schoolSource": "https://www.cpu.edu.hk/uploads/files/2027%20SSPA%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+        "sha256": "6350b1ba221d9deca2123ca7a1b0822833ae2fde0b115040777c78fea9604cc3",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      },
+      {
+        "code": 471,
+        "name": "沙田培英中學",
+        "schoolSource": "https://www.pyc.edu.hk/publications/application_forms/ApplicationMethod_AdmissionCriteria_Weightings_Procedures_2027c.pdf",
+        "sha256": "5b7e80d4843c4e39344e2f7abacb7b2162934f04943e5bd1654bb6e00993c905",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ],
+        "notes": [
+          "評分原件內頁的年度標題有誤植，實際日程與當屆資訊日簡報一致。面試形式由當屆簡報另證。"
+        ]
+      },
+      {
+        "code": 473,
+        "name": "聖公會曾肇添中學",
+        "schoolSource": "https://www.skhtst.edu.hk/download/download/F1AdmissionForm_2728.pdf",
+        "sha256": "55a468090a6faffa1e222771d278e70cf74b862aa3c51d283e6f8d9d18f1a525",
+        "checked": [
+          "自行學額（教育局手冊）",
+          "入圍條件",
+          "面試日期與流程",
+          "收生評分"
+        ]
+      }
+    ]
+  }
+}

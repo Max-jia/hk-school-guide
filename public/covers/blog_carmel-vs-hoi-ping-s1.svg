@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700">
+    <rect width="600" height="700" fill="#6D6658"/>
+    <text x="48" y="61" font-family="'Songti SC', 'STHeiti', serif" font-size="23" font-weight="500" fill="#fff">港學薈</text>
+    <rect x="48" y="127" width="504" height="482" rx="8" fill="#FCFAF5"/>
+    <text x="78" y="196" font-family="'Songti SC', 'STHeiti', serif" font-size="28" font-weight="700" fill="#6D6658">2027/28 中一自行比較</text>
+    <text x="78" y="308" font-family="'Songti SC', 'STHeiti', serif" font-size="32" font-weight="700" fill="#242420">迦密中學</text>
+    <text x="78" y="366" font-family="'Songti SC', 'STHeiti', serif" font-size="25" font-weight="500" fill="#6D6658">vs</text>
+    <text x="78" y="431" font-family="'Songti SC', 'STHeiti', serif" font-size="32" font-weight="700" fill="#242420">旅港開平商會中學</text>
+    <text x="78" y="548" font-family="'Songti SC', 'STHeiti', serif" font-size="22" font-weight="500" fill="#6D6658">入圍、面試及志願取捨</text>
+  </svg>
