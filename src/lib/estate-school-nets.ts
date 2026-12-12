@@ -9,6 +9,7 @@ export type EstateAddress = {
 };
 
 export type Estate = {
+  checkedOn?: string;
   slug: string;
   name: string;
   english: string;

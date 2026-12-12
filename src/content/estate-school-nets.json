@@ -1,5 +1,2192 @@
 [
   {
+    "slug": "harbour-green",
+    "checkedOn": "2026-12-13",
+    "name": "君滙港",
+    "english": "Harbour Green",
+    "area": "油尖旺區大角咀",
+    "nets": [
+      "32"
+    ],
+    "summary": "深旺道8號君滙港兩期都屬32校網。若同時看奧運站一帶的柏景灣，海庭道18號柏景灣屬31網。",
+    "note": "租約寫「君滙港1座」，查表要看第2期。若看到同在深旺道的匯璽，先核對門牌，匯璽是28號，屬40網。",
+    "gap": "地政總署把第3、5、6座列入屋苑第1期，第1、2座列入第2期。下表按這兩期排列。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=152",
+        "label": "差餉物業估價署《樓宇名稱》第152頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=16",
+        "label": "地政總署公契及同意書紀錄第16頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "屋苑第1期",
+        "building": "3座",
+        "street": "深旺道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "屋苑第1期",
+        "building": "5座",
+        "street": "深旺道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "屋苑第1期",
+        "building": "6座",
+        "street": "深旺道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "屋苑第2期",
+        "building": "1座",
+        "street": "深旺道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "屋苑第2期",
+        "building": "2座",
+        "street": "深旺道",
+        "numbers": "8",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "park-avenue",
+      "the-long-beach",
+      "cullinan-west"
+    ]
+  },
+  {
+    "slug": "the-long-beach",
+    "checkedOn": "2026-12-13",
+    "name": "浪澄灣",
+    "english": "The Long Beach",
+    "area": "油尖旺區大角咀",
+    "nets": [
+      "32"
+    ],
+    "summary": "海輝道8號浪澄灣八座住宅都屬32校網。同一條街的維港灣在11號，同屬32網。",
+    "note": "若想搬近奧運站又希望沿用31網的乙部名單，先分清海輝道和海庭道。由柏景灣搬到浪澄灣，兩個住址對應的校網不同。",
+    "gap": "政府地址服務列出第1、2、3及5至9座。地政總署以浪澄灣整項列名，未見住宅分期。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=456",
+        "label": "差餉物業估價署《樓宇名稱》第456頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=44",
+        "label": "地政總署公契及同意書紀錄第44頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "9座",
+        "street": "海輝道",
+        "numbers": "8",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "island-harbourview",
+      "park-avenue",
+      "harbour-green"
+    ]
+  },
+  {
+    "slug": "the-waterfront",
+    "checkedOn": "2026-12-13",
+    "name": "漾日居",
+    "english": "The Waterfront",
+    "area": "油尖旺區九龍站",
+    "nets": [
+      "31"
+    ],
+    "summary": "九龍站柯士甸道西1號漾日居，兩期六座住宅均屬31校網。第5、6、7座在漾日居第2期。",
+    "note": "港鐵年報把整個漾日居列為九龍站發展項目第1期。住址寫「漾日居第2期」時，查下面的屋苑分期就可以。",
+    "gap": "地政總署用羅馬數字列座號。第1期的 I、II、III 對應1至3座，第2期的 V、VI、VII 對應5至7座。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=489",
+        "label": "差餉物業估價署《樓宇名稱》第489頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=49",
+        "label": "地政總署公契及同意書紀錄第49頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=50",
+        "label": "地政總署公契及同意書紀錄第50頁"
+      },
+      {
+        "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/2008frpt_c/C113.pdf#page=9",
+        "label": "港鐵年報的九龍站發展期數"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "漾日居第1期",
+        "building": "1座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "漾日居第1期",
+        "building": "2座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "漾日居第1期",
+        "building": "3座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "漾日居第2期",
+        "building": "5座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "漾日居第2期",
+        "building": "6座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "漾日居第2期",
+        "building": "7座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "the-arch",
+      "the-harbourside",
+      "sorrento"
+    ]
+  },
+  {
+    "slug": "the-arch",
+    "checkedOn": "2026-12-13",
+    "name": "凱旋門",
+    "english": "The Arch",
+    "area": "油尖旺區九龍站",
+    "nets": [
+      "31"
+    ],
+    "summary": "九龍站凱旋門四座均屬31校網，門牌是柯士甸道西1號。朝日閣是1A座，映月閣是2A座。",
+    "note": "住址證明只寫英文閣名時，Sky Tower 是摩天閣，Sun Tower 是朝日閣，Star Tower 是觀星閣，Moon Tower 是映月閣。",
+    "gap": "表內第3期指港鐵九龍站發展項目。四個閣名和座號按差餉物業估價署名冊及政府地址服務核對。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=488",
+        "label": "差餉物業估價署《樓宇名稱》第488頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=40",
+        "label": "地政總署公契及同意書紀錄第40頁"
+      },
+      {
+        "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/2008frpt_c/C113.pdf#page=9",
+        "label": "港鐵年報的九龍站發展期數"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "九龍站第3期",
+        "building": "摩天閣（1座）",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "九龍站第3期",
+        "building": "朝日閣（1A座）",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "九龍站第3期",
+        "building": "觀星閣（2座）",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "九龍站第3期",
+        "building": "映月閣（2A座）",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "the-waterfront",
+      "the-harbourside",
+      "sorrento"
+    ]
+  },
+  {
+    "slug": "the-harbourside",
+    "checkedOn": "2026-12-13",
+    "name": "君臨天下",
+    "english": "The Harbourside",
+    "area": "油尖旺區九龍站",
+    "nets": [
+      "31"
+    ],
+    "summary": "柯士甸道西1號君臨天下第1至3座均屬31校網。名稱相近的君滙港在深旺道8號，屬32網。",
+    "note": "只寫「柯士甸道西1號第2座」也可能指漾日居。對照住址證明時，要連同「君臨天下」一起核對。",
+    "gap": "港鐵年報把君臨天下列為九龍站發展項目第4期。地政總署住宅同意書列明第1、2及3座。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=489",
+        "label": "差餉物業估價署《樓宇名稱》第489頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=43",
+        "label": "地政總署公契及同意書紀錄第43頁"
+      },
+      {
+        "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/2008frpt_c/C113.pdf#page=9",
+        "label": "港鐵年報的九龍站發展期數"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "九龍站第4期",
+        "building": "1座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "九龍站第4期",
+        "building": "2座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "九龍站第4期",
+        "building": "3座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "harbour-green",
+      "the-waterfront",
+      "the-arch"
+    ]
+  },
+  {
+    "slug": "banyan-garden",
+    "checkedOn": "2026-12-13",
+    "name": "泓景臺",
+    "english": "Banyan Garden",
+    "area": "深水埗區長沙灣",
+    "nets": [
+      "40"
+    ],
+    "summary": "荔枝角道863號泓景臺兩期七座都屬40校網。同街的昇悅居在833號，兩個屋苑的第5座分屬不同期。",
+    "note": "泓景臺第5座是第2期，昇悅居第5座是第1期。若在兩個屋苑之間搬家，乙部可參考同一校網的名單，住址要按新門牌填寫。",
+    "gap": "地政總署列明第1期是第1至3座，第2期是第5至8座。差餉物業估價署也把商場泓景滙列在863號。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=21",
+        "label": "差餉物業估價署《樓宇名稱》第21頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=3",
+        "label": "地政總署公契及同意書紀錄第3頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "荔枝角道",
+        "numbers": "863",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "liberte",
+      "aqua-marine"
+    ]
+  },
+  {
+    "slug": "liberte",
+    "checkedOn": "2026-12-13",
+    "name": "昇悅居",
+    "english": "Liberte",
+    "area": "深水埗區長沙灣",
+    "nets": [
+      "40"
+    ],
+    "summary": "荔枝角道833號昇悅居屬40校網。第1期包括第5、6座，第2期只有第7、8座。",
+    "note": "同街泓景臺的門牌是863號。兩個屋苑都有第6座，核對租約時要看清833和863，尤其是手寫地址。",
+    "gap": "第1期的住宅分批預售，地政總署其後的轉讓同意書把第1、2、3、5、6座合列。下表按屋苑兩期排列。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=274",
+        "label": "差餉物業估價署《樓宇名稱》第274頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=27",
+        "label": "地政總署公契及同意書紀錄第27頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "荔枝角道",
+        "numbers": "833",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "banyan-garden",
+      "aqua-marine"
+    ]
+  },
+  {
+    "slug": "aqua-marine",
+    "checkedOn": "2026-12-13",
+    "name": "碧海藍天",
+    "english": "AquaMarine",
+    "area": "深水埗區長沙灣",
+    "nets": [
+      "40"
+    ],
+    "summary": "深盛路8號碧海藍天五座住宅都在40校網。深旺道8號君滙港則在32網，兩個地址只差一個字。",
+    "note": "看樓資料若只寫「8號」或英文街名，可先認清 Sham Shing Road 是深盛路，再核對屋苑和座號。",
+    "gap": "政府地址服務列出第1、2、3、5及6座。會所也用8號，表內只列住宅。公契紀錄未見住宅分期。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=16",
+        "label": "差餉物業估價署《樓宇名稱》第16頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=2",
+        "label": "地政總署公契及同意書紀錄第2頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "深盛路",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "深盛路",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "深盛路",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "深盛路",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "深盛路",
+        "numbers": "8",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "harbour-green",
+      "banyan-garden",
+      "liberte"
+    ]
+  },
+  {
+    "slug": "sceneway-garden",
+    "checkedOn": "2026-12-13",
+    "name": "滙景花園",
+    "english": "Sceneway Garden",
+    "area": "觀塘區藍田",
+    "nets": [
+      "48"
+    ],
+    "summary": "藍田匯景道8號滙景花園第1至17座均屬48校網。教育局48網名冊寫作「匯景花園」。",
+    "note": "同樣在觀塘區，藍田滙景花園和麗港城同屬48網，九龍灣德福花園屬46網。若要比較乙部可選學校，請分開看兩份名單。",
+    "gap": "香港公共圖書館的流動圖書館站址列明第4座屬A期。其餘16座未查到逐座分期。差餉物業估價署列的是落成年份，不能據此推算期數。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=384",
+        "label": "差餉物業估價署《樓宇名稱》第384頁"
+      },
+      {
+        "url": "https://www.hkpl.gov.hk/tc/locations/kwun-tong/mobile7/adjacent-to-block-4-phase-a.html",
+        "label": "香港公共圖書館滙景花園A期第4座站址"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "期數待確認",
+        "building": "1座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "2座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "3座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "A期",
+        "building": "4座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "5座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "6座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "7座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "8座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "9座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "10座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "11座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "12座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "13座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "14座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "15座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "16座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "17座",
+        "street": "匯景道",
+        "numbers": "8",
+        "net": "48"
+      }
+    ],
+    "relatedSlugs": [
+      "laguna-city",
+      "telford-gardens",
+      "grand-central"
+    ]
+  },
+  {
+    "slug": "island-resort",
+    "checkedOn": "2026-12-13",
+    "name": "藍灣半島",
+    "english": "Island Resort",
+    "area": "東區小西灣",
+    "nets": [
+      "16"
+    ],
+    "summary": "小西灣道28號藍灣半島八座住宅同屬16校網。西灣河逸濤灣也在16網，嘉亨灣則在14網。",
+    "note": "同樣是28號，藍灣半島用小西灣道，逸濤灣用太安街。兩個地址可參考同一份乙部名單，接送路線要從各自樓座起計。",
+    "gap": "政府地址服務列出第1、2、3及5至9座，同門牌的藍灣廣場另列。地政總署以整個屋苑列名，未見住宅分期。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=200",
+        "label": "差餉物業估價署《樓宇名稱》第200頁"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/HKE%5Bfrom%201994%5D.pdf#page=8",
+        "label": "地政總署公契及同意書紀錄第8頁"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "9座",
+        "street": "小西灣道",
+        "numbers": "28",
+        "net": "16"
+      }
+    ],
+    "relatedSlugs": [
+      "les-saisons",
+      "grand-promenade"
+    ]
+  },
+  {
+    "slug": "laguna-verde",
+    "name": "海逸豪園",
+    "english": "Laguna Verde",
+    "area": "九龍城區紅磡",
+    "nets": [
+      "35"
+    ],
+    "summary": "紅磡海逸道8號海逸豪園，已核對的25個住宅座號全部屬35校網。綠庭軒、玉庭軒、悅濤灣、海逸灣、翠堤灣都用這個門牌。",
+    "note": "住址證明有期數和座號時，兩項都保留。若租盤和公契使用不同期數，可先用分區名和座號對照，例如翠堤灣23A座。",
+    "gap": "表內期數採地政總署同意書的寫法。悅濤灣列作第2期B，翠堤灣列作第4期B。不同期數稱呼可用分區名和座號對照。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=24",
+        "label": "地政總署綠庭軒預售及轉讓紀錄"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=25",
+        "label": "地政總署玉庭軒及悅濤灣同意書"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=26",
+        "label": "地政總署海逸灣及翠堤灣同意書"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期｜綠庭軒",
+        "building": "1座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第1期｜綠庭軒",
+        "building": "2座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第1期｜綠庭軒",
+        "building": "3座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第1期｜綠庭軒",
+        "building": "4座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第1期｜綠庭軒",
+        "building": "5座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期A｜玉庭軒",
+        "building": "6座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期A｜玉庭軒",
+        "building": "7座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期A｜玉庭軒",
+        "building": "9座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期A｜玉庭軒",
+        "building": "10座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "8座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "11座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "12座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "12A座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "15座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第2期B｜悅濤灣",
+        "building": "15A座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "16座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "17座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "18座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "19座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "20座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期A｜海逸灣",
+        "building": "21座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期B｜翠堤灣",
+        "building": "22座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期B｜翠堤灣",
+        "building": "23座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期B｜翠堤灣",
+        "building": "23A座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "第4期B｜翠堤灣",
+        "building": "25座",
+        "street": "海逸道",
+        "numbers": "8",
+        "net": "35"
+      }
+    ],
+    "relatedSlugs": [
+      "harbour-place",
+      "whampoa-garden"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "harbour-place",
+    "name": "海濱南岸",
+    "english": "Harbour Place",
+    "area": "九龍城區紅磡",
+    "nets": [
+      "35"
+    ],
+    "summary": "紅磡愛景街8號海濱南岸，第1至7座均屬35校網。查「南岸」時，先看清楚住址是否在紅磡愛景街。",
+    "note": "若在紅磡海旁比較住址，海濱南岸用愛景街8號，海逸豪園用海逸道8號。兩個屋苑同屬35網，地址證明應填各自街名和座號。",
+    "gap": "地政總署公契以整個海濱南岸列名，政府地址服務列出第1至7座及同門牌的會所。下表只列住宅座號。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=16",
+        "label": "地政總署海濱南岸公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "4座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "愛景街",
+        "numbers": "8",
+        "net": "35"
+      }
+    ],
+    "relatedSlugs": [
+      "laguna-verde",
+      "whampoa-garden"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "les-saisons",
+    "name": "逸濤灣",
+    "english": "Les Saisons",
+    "area": "東區西灣河",
+    "nets": [
+      "16"
+    ],
+    "summary": "西灣河太安街28號逸濤灣，四座都屬16校網。附近太康街38號嘉亨灣屬14網，找樓時要按街名分開查。",
+    "note": "住址證明如只寫夏池軒或秋盈軒，可用下表對回第2座或第3座，再跟太安街28號一併填寫。",
+    "gap": "地政總署把逸濤灣作一個發展項目列出，政府地址服務可核對四個座名、座號及同一門牌。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/HKE%5Bfrom%201994%5D.pdf#page=9",
+        "label": "地政總署逸濤灣公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "春瑤軒（第1座）",
+        "street": "太安街",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "夏池軒（第2座）",
+        "street": "太安街",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "秋盈軒（第3座）",
+        "street": "太安街",
+        "numbers": "28",
+        "net": "16"
+      },
+      {
+        "phase": "住宅",
+        "building": "冬和軒（第4座）",
+        "street": "太安街",
+        "numbers": "28",
+        "net": "16"
+      }
+    ],
+    "relatedSlugs": [
+      "grand-promenade",
+      "kornhill"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "celestial-heights",
+    "name": "半山壹號",
+    "english": "Celestial Heights",
+    "area": "九龍城區何文田",
+    "nets": [
+      "34"
+    ],
+    "summary": "常盛街80號半山壹號屬34校網。第1期及第2期富甲半山，已核對的33個住宅樓宇地址均在34網。",
+    "note": "例如富甲半山半山徑11號，政府地址資料把樓宇名稱連到常盛街80號。填表時保留「富甲半山半山徑11號」和「常盛街80號」，方便對照住址證明。",
+    "gap": "第1、2期對照地政總署預售紀錄及差餉物業估價署樓宇名冊，半山徑各號則依政府地址服務逐項列出。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=6",
+        "label": "地政總署半山壹號兩期預售紀錄"
+      },
+      {
+        "url": "https://www.rvd.gov.hk/doc/en/urban.pdf#page=44",
+        "label": "差餉物業估價署兩期名稱與門牌"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "半山徑9號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑10號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑26號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑27號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑28號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑29號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑30號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑31號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑32號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑33號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑35號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑36號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑37號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第1期",
+        "building": "半山徑38號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑1號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑2號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑3號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑5號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑6號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑7號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑8號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑11號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑12號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑15號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑16號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑17號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑18號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑19號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑20號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑21號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑22號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑23號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      },
+      {
+        "phase": "第2期｜富甲半山",
+        "building": "富甲半山半山徑25號",
+        "street": "常盛街",
+        "numbers": "80",
+        "net": "34"
+      }
+    ],
+    "relatedSlugs": [
+      "mantin-heights",
+      "homantin-hillside"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "grand-central",
+    "name": "凱滙",
+    "english": "Grand Central",
+    "area": "觀塘區觀塘",
+    "nets": [
+      "48"
+    ],
+    "summary": "觀塘協和街33號凱滙的第1、2、3及5座屬48校網。九龍灣德福花園同樣是33號，街道是偉業街，屬46網。",
+    "note": "差餉物業估價署用「凱滙」，項目網站也可見「凱匯」。按協和街33號和座號即可對回同一個屋苑。",
+    "gap": "地政總署分開列出兩期，政府地址服務核對了四個座號和門牌。各期樓座按項目資料列示。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KE%5Bfrom%201994%5D.pdf#page=13",
+        "label": "地政總署凱滙兩期預售紀錄"
+      },
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=138",
+        "label": "差餉物業估價署凱滙門牌"
+      },
+      {
+        "url": "https://www.grandcentral.hk/en/",
+        "label": "凱滙項目網站兩期門牌"
+      },
+      {
+        "url": "https://annualreport.ura.org.hk/2017-2018/en/30/",
+        "label": "市區重建局項目總圖"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "協和街",
+        "numbers": "33",
+        "net": "48"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "協和街",
+        "numbers": "33",
+        "net": "48"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "協和街",
+        "numbers": "33",
+        "net": "48"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "協和街",
+        "numbers": "33",
+        "net": "48"
+      }
+    ],
+    "relatedSlugs": [
+      "telford-gardens",
+      "laguna-city"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "telford-gardens",
+    "name": "德福花園",
+    "english": "Telford Gardens",
+    "area": "觀塘區九龍灣",
+    "nets": [
+      "46"
+    ],
+    "summary": "九龍灣偉業街33號德福花園屬46校網。政府地址服務按A至U座定位，下表另列水務署名冊所用的細座號。",
+    "note": "如果住址證明寫U2座，填表保留U2。跟凱滙比較時，兩者同為33號，德福花園用偉業街、凱滙用協和街。",
+    "gap": "政府地址服務按A至U座定位，水務署另列41個住宅座名。查U2座時，校網按U座的位置核對。差餉物業估價署按落成年份分組，逐座住宅期數仍待確認。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=446",
+        "label": "差餉物業估價署德福花園門牌與座組"
+      },
+      {
+        "url": "https://www.wsd.gov.hk/filemanager/tc/share/pdf/QWSSB_Management_System_c.pdf#page=36",
+        "label": "水務署德福花園A1至G1細座名冊"
+      },
+      {
+        "url": "https://www.wsd.gov.hk/filemanager/tc/share/pdf/QWSSB_Management_System_c.pdf#page=37",
+        "label": "水務署德福花園G2至U2細座名冊"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "A1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "A2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "B1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "B2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "C1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "C2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "D1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "D2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "E1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "E2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "F1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "F2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "G1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "G2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "H1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "H2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "I1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "I2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "J1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "J2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "K1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "K2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "L座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "M1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "M2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "N1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "N2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "O1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "O2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "P1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "P2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "Q1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "Q2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "R1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "R2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "S1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "S2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "T1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "T2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "U1座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      },
+      {
+        "phase": "住宅｜期數待確認",
+        "building": "U2座",
+        "street": "偉業街",
+        "numbers": "33",
+        "net": "46"
+      }
+    ],
+    "relatedSlugs": [
+      "grand-central",
+      "laguna-city"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "century-gateway",
+    "name": "瓏門",
+    "english": "Century Gateway",
+    "area": "屯門區屯門市中心",
+    "nets": [
+      "71"
+    ],
+    "summary": "屯門鄉事會路83號瓏門，第1期和第2期住宅均屬71校網。欣寶路8號 NOVO LAND 則屬70網。",
+    "note": "「瓏門 II」是第2期。若住址證明寫7座，可對到第2期及同一門牌。商場 V City 也用83號，查住址時要加屋苑名和住宅座號。",
+    "gap": "地政總署同意書列明第1期為第1、2、3、5座，第2期為第6、7、8座。七座門牌與政府地址查詢服務一致。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tuen%20Mun%5Bfrom%201994%5D.pdf#page=3",
+        "label": "地政總署瓏門第1期樓座"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tuen%20Mun%5Bfrom%201994%5D.pdf#page=4",
+        "label": "地政總署瓏門第2期樓座"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期｜瓏門",
+        "building": "1座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第1期｜瓏門",
+        "building": "2座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第1期｜瓏門",
+        "building": "3座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第1期｜瓏門",
+        "building": "5座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第2期｜瓏門 II",
+        "building": "6座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第2期｜瓏門 II",
+        "building": "7座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      },
+      {
+        "phase": "第2期｜瓏門 II",
+        "building": "8座",
+        "street": "屯門鄉事會路",
+        "numbers": "83",
+        "net": "71"
+      }
+    ],
+    "relatedSlugs": [
+      "novo-land"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "novo-land",
+    "name": "NOVO LAND",
+    "english": "NOVO LAND",
+    "area": "屯門區兆康",
+    "nets": [
+      "70"
+    ],
+    "summary": "屯門欣寶路8號 NOVO LAND 的六個住宅期數均屬70校網。若同時看屯門站瓏門，瓏門屬71網。",
+    "note": "同一屋苑有多個「第1座」。抄住址時保留前面的英文座名，例如第1A期 Elverum 第1座，或第3A期 Dragor 第1座。",
+    "gap": "期數按地政總署紀錄和賣方資料核對。政府地址服務把個別細座按主座定位，例如第3B期 Fiskars 第2座，賣方文件另分第2A、2B座。請保留住址證明上的完整座名。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tuen%20Mun%5Bfrom%201994%5D.pdf#page=13",
+        "label": "地政總署 NOVO LAND 期數紀錄"
+      },
+      {
+        "url": "https://www.shkp.com/sites/assets/files/2022-07/20220712_PressRelease_TC.pdf#page=1",
+        "label": "發展商第1A期 Elverum 樓座"
+      },
+      {
+        "url": "https://www.shkp.com/sites/assets/files/2022-08/20220811_PressRelease_TC.pdf#page=1",
+        "label": "發展商第1B期樓座與布局"
+      },
+      {
+        "url": "https://www.shkp.com/sites/assets/files/2023-05/20230523_PressRelease_TC.pdf#page=1",
+        "label": "發展商第2A期 Arreso 及 Charlot 樓座"
+      },
+      {
+        "url": "https://www.shkp.com/sites/assets/files/2023-12/20231023_PressRelease_TC.pdf#page=2",
+        "label": "發展商第2A期 Charlot 細座"
+      },
+      {
+        "url": "https://www.shkp.com/sites/assets/files/2023-02/20230214_PressRelease_tc.pdf#page=1",
+        "label": "發展商第2B期 Arreso 樓座"
+      },
+      {
+        "url": "https://promotions.shkp.com/shkpclub/bin/promo/2025001643/2025001643_webcontent_tc.php",
+        "label": "發展商第3A期 Dragor 樓座"
+      },
+      {
+        "url": "https://www.novoland3b.com.hk/filemanager/article/common/upload/15/NovoLand3B_TenderDocuments_NL3BT3A_20241230.pdf#page=84",
+        "label": "賣方第3B期 Fiskars 樓座"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1A期",
+        "building": "Elverum 第1座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第1A期",
+        "building": "Elverum 第2座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第1B期",
+        "building": "Bergen 第1座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第1B期",
+        "building": "Bergen 第3座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2A期",
+        "building": "Arreso 第3座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2A期",
+        "building": "Arreso 第5座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2A期",
+        "building": "Charlot 第1A座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2A期",
+        "building": "Charlot 第1B座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2B期",
+        "building": "Arreso 第1A座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2B期",
+        "building": "Arreso 第1B座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第2B期",
+        "building": "Arreso 第2座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第3A期",
+        "building": "Dragor 第1座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第3A期",
+        "building": "Dragor 第2座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第3B期",
+        "building": "Fiskars 第1座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      },
+      {
+        "phase": "第3B期",
+        "building": "Fiskars 第2座",
+        "street": "欣寶路",
+        "numbers": "8",
+        "net": "70"
+      }
+    ],
+    "relatedSlugs": [
+      "century-gateway"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "lake-silver",
+    "name": "銀湖‧天峰",
+    "english": "Lake Silver",
+    "area": "沙田區馬鞍山烏溪沙",
+    "nets": [
+      "89"
+    ],
+    "summary": "馬鞍山烏溪沙西沙路599號銀湖‧天峰，已核對的七座住宅都屬89校網。",
+    "note": "若同時看馬鞍山、火炭和大圍，先各查住址再比較學校。銀湖‧天峰屬89網、火炭御龍山屬91網、大圍柏傲莊屬88網。",
+    "gap": "地政總署公契按銀湖‧天峰整個發展項目列出，政府地址服務可核對各座及同一門牌。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=17",
+        "label": "地政總署銀湖‧天峰公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "西沙路",
+        "numbers": "599",
+        "net": "89"
+      }
+    ],
+    "relatedSlugs": [
+      "the-palazzo",
+      "the-pavilia-farm"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
+    "slug": "the-palazzo",
+    "name": "御龍山",
+    "english": "The Palazzo",
+    "area": "沙田區火炭",
+    "nets": [
+      "91"
+    ],
+    "summary": "火炭樂景街28號御龍山，已核對的十座住宅都屬91校網。",
+    "note": "御龍山和沙田第一城同屬91網。若把範圍擴至大圍柏傲莊或馬鞍山銀湖‧天峰，應分別用88網和89網的小學名單。",
+    "gap": "地政總署預售紀錄把住宅合列在御龍山項目。下表依政府地址服務原有座號列出第1、2、3、5至11座。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=29",
+        "label": "地政總署御龍山公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "9座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "10座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "11座",
+        "street": "樂景街",
+        "numbers": "28",
+        "net": "91"
+      }
+    ],
+    "relatedSlugs": [
+      "city-one-shatin",
+      "lake-silver",
+      "the-pavilia-farm"
+    ],
+    "checkedOn": "2026-12-13"
+  },
+  {
     "slug": "one-beacon-hill",
     "name": "畢架山一號",
     "english": "One Beacon Hill",

@@ -106,10 +106,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
-    { url: `${SITE_URL}${estatePath}`, lastModified: checkedOn, changeFrequency: "monthly" },
-    ...estates.map(({ slug }) => ({
+    {
+      url: `${SITE_URL}${estatePath}`,
+      lastModified: estates.reduce((latest, estate) => {
+        const date = estate.checkedOn ?? checkedOn;
+        return date > latest ? date : latest;
+      }, checkedOn),
+      changeFrequency: "monthly",
+    },
+    ...estates.map(({ slug, checkedOn: verified = checkedOn }) => ({
       url: `${SITE_URL}${estatePath}/${slug}`,
-      lastModified: checkedOn,
+      lastModified: verified,
       changeFrequency: "monthly" as const,
     })),
     {

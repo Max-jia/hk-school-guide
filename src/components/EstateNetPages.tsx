@@ -103,7 +103,7 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
       <header className="mt-6 max-w-3xl">
         <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)} · {addressText(estate.area, locale)}</p>
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L(`${estate.name}小一校網`, locale)}</h1>
-        <p className={`mt-2 text-sm ${muted}`}>{estate.english} · {L("核對日期", locale)} {checkedOn}</p>
+        <p className={`mt-2 text-sm ${muted}`}>{estate.english} · {L("核對日期", locale)} {estate.checkedOn ?? checkedOn}</p>
         <p className="mt-4 text-xl font-semibold">{netLabel}</p>
         <p className="mt-2 leading-relaxed">{L(estate.summary, locale)}</p>
         <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.note, locale)}</p>
