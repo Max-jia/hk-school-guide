@@ -17,6 +17,7 @@ export type Estate = {
   summary: string;
   note: string;
   gap: string;
+  relatedSlugs?: string[];
   sources: { label: string; url: string }[];
   addresses: EstateAddress[];
 };

@@ -9,6 +9,7 @@ import {
   checkedOn,
   estatePath,
   estates,
+  getEstate,
   officialAddressData,
   officialBoundaryData,
   officialSchoolNetMap,
@@ -64,7 +65,7 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
       <header className="mt-6 max-w-3xl">
         <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)}</p>
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L("按屋苑查小一校網", locale)}</h1>
-        <p className={`mt-4 leading-relaxed ${muted}`}>{L("選屋苑後，用住址證明上的期數、樓座和門牌核對。每頁附已核地址、校網攻略、官津小學名單和乙部填表入口。本批已核地址均落在各屋苑列出的同一校網內。", locale)}</p>
+        <p className={`mt-4 leading-relaxed ${muted}`}>{L("選屋苑後，用住址證明上的期數、樓座和門牌核對。每頁附已核地址、校網攻略、官津小學名單和乙部填表入口。兩個屋苑即使同用一個港鐵站作地標，所屬校網也可能不同。", locale)}</p>
       </header>
       <ul className="mt-8 grid gap-3 sm:grid-cols-2">
         {estates.map(estate => (
@@ -89,6 +90,7 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
 export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Locale }) {
   const path = `${estatePath}/${estate.slug}`;
   const netLabel = yearNetLabel(estate.nets, locale);
+  const related = (estate.relatedSlugs ?? []).map(getEstate).filter(estate => estate !== undefined);
 
   return (
     <>
@@ -106,6 +108,16 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
         <p className="mt-2 leading-relaxed">{L(estate.summary, locale)}</p>
         <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.note, locale)}</p>
         <a className={`mt-3 inline-block text-sm ${prominent}`} href="#address-lookup">{L("跳到樓座和門牌", locale)}</a>
+        {related.length > 0 && (
+          <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-2 text-sm">
+            <span className={muted}>{L("一併核對", locale)}</span>
+            {related.map(item => (
+              <Link key={item.slug} className={prominent} href={localeHref(`${estatePath}/${item.slug}`, locale)}>
+                {addressText(item.name, locale)} · {yearNetLabel(item.nets, locale)}
+              </Link>
+            ))}
+          </div>
+        )}
       </header>
 
       <section className={`mt-7 ${card}`} aria-labelledby="net-next">
@@ -135,7 +147,7 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
             phase: addressText(phase || "期數未核實", locale),
             building: addressText(building, locale),
             street: addressText(street, locale), numbers,
-            address: numbers ? `${addressText(street, locale)} ${numbers}${L("號", locale)}` : L("門牌待核", locale),
+            address: numbers ? `${addressText(street, locale)} ${numbers}${L("號", locale)}` : [addressText(street, locale), L("門牌待核", locale)].filter(Boolean).join(" · "),
             net,
           }))}
         />

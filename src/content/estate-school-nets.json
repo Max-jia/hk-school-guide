@@ -1,5 +1,2696 @@
 [
   {
+    "slug": "island-harbourview",
+    "name": "維港灣",
+    "english": "Island Harbourview",
+    "area": "油尖旺區大角咀",
+    "nets": [
+      "32"
+    ],
+    "summary": "海輝道11號維港灣的已核住宅樓座在32校網。奧運站附近的柏景灣和帝柏海灣則在31校網。",
+    "note": "找租盤時先問清楚是海輝道11號，還是海庭道18號。兩邊都用「奧運站」作地標，乙部名單不同。",
+    "gap": "港鐵把維港灣列入奧運站第一期發展。表內樓座和門牌以政府地址記錄為準。",
+    "sources": [
+      {
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tcl_olympic.html",
+        "label": "港鐵奧運站住宅物業"
+      },
+      {
+        "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/2007frpt_c/2007frpt_full_c.pdf#page=53",
+        "label": "港鐵奧運站第一、二期發展資料"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "奧運站第1期",
+        "building": "1座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "2座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "3座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "5座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "6座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "7座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "8座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "9座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      },
+      {
+        "phase": "奧運站第1期",
+        "building": "10座",
+        "street": "海輝道",
+        "numbers": "11",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "park-avenue"
+    ]
+  },
+  {
+    "slug": "park-avenue",
+    "name": "柏景灣",
+    "english": "Park Avenue",
+    "area": "油尖旺區奧運站一帶",
+    "nets": [
+      "31"
+    ],
+    "summary": "海庭道18號柏景灣已核住宅樓座在31校網。海輝道11號維港灣屬32校網。",
+    "note": "海庭道18號同時用於柏景灣和帝柏海灣，兩者都在31校網。柏景灣請查第6至10座，地址寫第1、2、3或5座的，應核對帝柏海灣的樓名。",
+    "gap": "港鐵把柏景灣和帝柏海灣都列入奧運站第二期發展。表內將同門牌的兩個住宅名稱分開列，奧海城商業地址另計。",
+    "sources": [
+      {
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tcl_olympic.html",
+        "label": "港鐵奧運站住宅物業"
+      },
+      {
+        "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/2007frpt_c/2007frpt_full_c.pdf#page=53",
+        "label": "港鐵奧運站第一、二期發展資料"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "奧運站第2期 帝柏海灣",
+        "building": "1座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 帝柏海灣",
+        "building": "2座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 帝柏海灣",
+        "building": "3座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 帝柏海灣",
+        "building": "5座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 柏景灣",
+        "building": "6座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 柏景灣",
+        "building": "7座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 柏景灣",
+        "building": "8座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 柏景灣",
+        "building": "9座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      },
+      {
+        "phase": "奧運站第2期 柏景灣",
+        "building": "10座",
+        "street": "海庭道",
+        "numbers": "18",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "island-harbourview",
+      "sorrento"
+    ]
+  },
+  {
+    "slug": "sorrento",
+    "name": "擎天半島",
+    "english": "Sorrento",
+    "area": "油尖旺區九龍站",
+    "nets": [
+      "31"
+    ],
+    "summary": "柯士甸道西1號擎天半島的已核住宅樓座在31校網。",
+    "note": "地址紀錄有時在「UNION SQUARE」下顯示擎天半島。核對時保留屋苑名和座號，單憑「九龍站」查到的可能是同站另一屋苑。",
+    "gap": "地政總署原件列第1期為第3、5、6座，第2期為第1、2座。兩期地址同為柯士甸道西1號。",
+    "sources": [
+      {
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tcl_kowloon.html",
+        "label": "港鐵九龍站住宅物業"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=39",
+        "label": "地政總署擎天半島兩期樓座"
+      },
+      {
+        "url": "https://www.wsd.gov.hk/filemanager/tc/share/pdf/listc.pdf#page=42",
+        "label": "水務署擎天半島樓座紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "第2期",
+        "building": "1座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "第2期",
+        "building": "2座",
+        "street": "柯士甸道西",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "park-avenue"
+    ]
+  },
+  {
+    "slug": "kai-tak-garden",
+    "name": "啟德花園",
+    "english": "Kai Tak Garden",
+    "area": "黃大仙區",
+    "nets": [
+      "43"
+    ],
+    "summary": "彩虹道121號啟德花園兩期的5座住宅都在43校網。沐寧街的啟德1號屬34校網。",
+    "note": "樓名都帶「啟德」，先看住址證明上的街道。彩虹道121號查本頁，沐寧街2號或8號查啟德1號。",
+    "gap": "房協和地政總署資料可對上第一期第1至3座、第二期第4及5座。教育局區域表以黃大仙一帶列入43網，逐座結果由圖層覆核。",
+    "sources": [
+      {
+        "url": "https://www.hkhs.com/tc/housing_archive/id/3",
+        "label": "房協項目門牌及總座數"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KE%5Bfrom%201994%5D.pdf#page=16",
+        "label": "地政總署第一期第1至3座"
+      },
+      {
+        "url": "https://www.hkhs.com/tc/media/press_release_detail/id/165",
+        "label": "房協第二期第4、5座"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "彩虹道",
+        "numbers": "121",
+        "net": "43"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "彩虹道",
+        "numbers": "121",
+        "net": "43"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "彩虹道",
+        "numbers": "121",
+        "net": "43"
+      },
+      {
+        "phase": "第2期",
+        "building": "4座",
+        "street": "彩虹道",
+        "numbers": "121",
+        "net": "43"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "彩虹道",
+        "numbers": "121",
+        "net": "43"
+      }
+    ],
+    "relatedSlugs": [
+      "one-kai-tak"
+    ]
+  },
+  {
+    "slug": "caribbean-coast",
+    "name": "映灣園",
+    "english": "Caribbean Coast",
+    "area": "離島區東涌",
+    "nets": [
+      "98"
+    ],
+    "summary": "東涌映灣園的已核住宅屬98校網。賞濤軒用健東路2號，其餘已列期數用健東路1號。",
+    "note": "同一屋苑有兩個門牌。查樓時先問分期和座號。如果地址寫海珀名邸，再用洋房號碼核對。",
+    "gap": "分期按地政總署公契和政府地址名稱整理。海珀名邸只列政府地址已取得座標的洋房號碼。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Islands%5Bfrom%201994%5D.pdf",
+        "label": "地政總署離島區住宅同意書及公契"
+      },
+      {
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tcl_tungchung.html",
+        "label": "港鐵東涌站住宅物業"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期 賞濤軒",
+        "building": "1座",
+        "street": "健東路",
+        "numbers": "2",
+        "net": "98"
+      },
+      {
+        "phase": "第1期 賞濤軒",
+        "building": "2座",
+        "street": "健東路",
+        "numbers": "2",
+        "net": "98"
+      },
+      {
+        "phase": "第1期 賞濤軒",
+        "building": "3座",
+        "street": "健東路",
+        "numbers": "2",
+        "net": "98"
+      },
+      {
+        "phase": "第1期 賞濤軒",
+        "building": "5座",
+        "street": "健東路",
+        "numbers": "2",
+        "net": "98"
+      },
+      {
+        "phase": "第2期 映濤軒",
+        "building": "6座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第2期 映濤軒",
+        "building": "7座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第2期 映濤軒",
+        "building": "8座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第3期 悅濤軒",
+        "building": "9座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第3期 悅濤軒",
+        "building": "10座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第3期 悅濤軒",
+        "building": "11座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第3期 悅濤軒",
+        "building": "12座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第4期 聽濤軒",
+        "building": "15座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第4期 聽濤軒",
+        "building": "16座",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "1屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "2屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "3屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "5屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "6屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "7屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "8屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "9屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "10屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "11屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "12屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "15屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "16屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "17屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "18屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "19屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "20屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "21屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "22屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "23屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "25屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "26屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "27屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "28屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "29屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "30屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "31屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "32屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "33屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "35屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "36屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "37屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "38屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "39屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "40屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "41屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "42屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "43屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "45屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "46屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "47屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "48屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "49屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "50屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "51屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "52屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "53屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "55屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "56屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "57屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "59屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "60屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "61屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "62屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "63屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      },
+      {
+        "phase": "第5期 海珀名邸",
+        "building": "65屋",
+        "street": "健東路",
+        "numbers": "1",
+        "net": "98"
+      }
+    ],
+    "relatedSlugs": [
+      "discovery-bay",
+      "park-island"
+    ]
+  },
+  {
+    "slug": "discovery-bay",
+    "name": "愉景灣",
+    "english": "Discovery Bay",
+    "area": "離島區大嶼山",
+    "nets": [
+      "99"
+    ],
+    "summary": "教育局把愉景灣列入99校網。馬灣珀麗灣在62網，東涌映灣園則在98網。",
+    "note": "先用住址證明上的分區或樓名查，例如尚堤、津堤、悅堤和意堤是不同地址。海澄湖畔一段、二段要連同座號或洋房號核對。",
+    "gap": "部分舊分區的正式期數，以及海澄湖畔部分獨立門牌未能逐項核實。滿‧意和滿‧意2期的期數、座號及意濤徑1號已按地政總署資料和賣方售樓書核對。教育局把愉景灣列入99網，政府地址及地圖暫未有能直接對上這8個座號的地址記錄，表內的逐座校網仍待確認。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/accessible/Islands%5Bfrom%201994%5Dwac_e.pdf#page=8",
+        "label": "地政總署意濤兩期公契及同意書"
+      },
+      {
+        "url": "https://scadmin.hkri.com/zh-CN/Our-Businesses/Hong-Kong/Discovery-Bay",
+        "label": "香港興業愉景灣住宅沿革"
+      },
+      {
+        "url": "https://ilpicco.com.hk/uploads/155/HKR_DB18_salesbrochure_r32-v3.pdf#page=9",
+        "label": "意峰售樓說明書"
+      },
+      {
+        "url": "https://scadmin.hkri.com/zh-CN/Media-Centre/e-News/2026/202606-A-Discovery-Bay-Toscana-Landmarked-Seaview-Residences-Phase-19-1-and-19-2A-Named",
+        "label": "香港興業第19-1及19-2A期項目資料"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/mapping/ehkg/individual_PDF/3_Index_Content.pdf#page=159",
+        "label": "地政總署愉景灣住宅分區"
+      },
+      {
+        "url": "https://cms.onetoscana.com.hk/storage/app/media/SalesBrochure/PH19-1%20SB%20260625.pdf#page=10",
+        "label": "滿‧意賣方售樓說明書"
+      },
+      {
+        "url": "https://phase2cms.onetoscana.com.hk/storage/app/media/SalesBrochure/BD_PHASE_19_2A_260618.pdf#page=10",
+        "label": "滿‧意2期賣方售樓說明書"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "寶峰",
+        "building": "寶怡閣",
+        "street": "寶峰徑",
+        "numbers": "10",
+        "net": "99"
+      },
+      {
+        "phase": "寶峰",
+        "building": "寶晶閣",
+        "street": "寶峰徑",
+        "numbers": "4",
+        "net": "99"
+      },
+      {
+        "phase": "寶峰",
+        "building": "寶珊閣",
+        "street": "寶峰徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "寶峰",
+        "building": "寶琳閣",
+        "street": "寶峰徑",
+        "numbers": "6",
+        "net": "99"
+      },
+      {
+        "phase": "寶峰",
+        "building": "寶翠閣",
+        "street": "寶峰徑",
+        "numbers": "8",
+        "net": "99"
+      },
+      {
+        "phase": "寶峰",
+        "building": "按門牌",
+        "street": "寶峰徑",
+        "numbers": "1、3、5、7、9、11、13",
+        "net": "99"
+      },
+      {
+        "phase": "尚堤",
+        "building": "映蘆 6座",
+        "street": "尚堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "尚堤",
+        "building": "漪蘆 3座",
+        "street": "尚堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "尚堤",
+        "building": "珀蘆 2座",
+        "street": "尚堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "尚堤",
+        "building": "碧蘆 1座",
+        "street": "尚堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "尚堤",
+        "building": "翠蘆 5座",
+        "street": "尚堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "康慧台",
+        "building": "康和閣",
+        "street": "愉景灣道",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "康慧台",
+        "building": "康寧閣",
+        "street": "愉景灣道",
+        "numbers": "5",
+        "net": "99"
+      },
+      {
+        "phase": "康慧台",
+        "building": "康頤閣",
+        "street": "愉景灣道",
+        "numbers": "1",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L1座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L2座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L3座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L5座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L6座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L7座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L8座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L9座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L10座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L11座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L12座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L15座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L16座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L17座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L18座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L19座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "悅堤",
+        "building": "L20座",
+        "street": "堤畔徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "愉景廣場",
+        "building": "A座",
+        "street": "廣場徑",
+        "numbers": "12",
+        "net": "99"
+      },
+      {
+        "phase": "愉景廣場",
+        "building": "B座",
+        "street": "廣場徑",
+        "numbers": "10",
+        "net": "99"
+      },
+      {
+        "phase": "時峰",
+        "building": "1座",
+        "street": "愉景灣道",
+        "numbers": "25",
+        "net": "99"
+      },
+      {
+        "phase": "時峰",
+        "building": "2座",
+        "street": "愉景灣道",
+        "numbers": "27",
+        "net": "99"
+      },
+      {
+        "phase": "津堤",
+        "building": "1座",
+        "street": "津堤徑",
+        "numbers": "8",
+        "net": "99"
+      },
+      {
+        "phase": "津堤",
+        "building": "2座",
+        "street": "津堤徑",
+        "numbers": "8",
+        "net": "99"
+      },
+      {
+        "phase": "津堤",
+        "building": "3座",
+        "street": "津堤徑",
+        "numbers": "8",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "1屋",
+        "street": "海堤徑",
+        "numbers": "1",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "2座",
+        "street": "海堤徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "3屋",
+        "street": "海堤徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "5屋",
+        "street": "海堤徑",
+        "numbers": "5",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "6座",
+        "street": "海堤徑",
+        "numbers": "6",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "7屋",
+        "street": "海堤徑",
+        "numbers": "7",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "8座",
+        "street": "海堤徑",
+        "numbers": "8",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "9屋",
+        "street": "海堤徑",
+        "numbers": "9",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "10座",
+        "street": "海堤徑",
+        "numbers": "10",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "11屋",
+        "street": "海堤徑",
+        "numbers": "11",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "12座",
+        "street": "海堤徑",
+        "numbers": "12",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "13屋",
+        "street": "海堤徑",
+        "numbers": "13",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "15屋",
+        "street": "海堤徑",
+        "numbers": "15",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "16座",
+        "street": "海堤徑",
+        "numbers": "16",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "17屋",
+        "street": "海堤徑",
+        "numbers": "17",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "18座",
+        "street": "海堤徑",
+        "numbers": "18",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "19屋",
+        "street": "海堤徑",
+        "numbers": "19",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "20座",
+        "street": "海堤徑",
+        "numbers": "20",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "21屋",
+        "street": "海堤徑",
+        "numbers": "21",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "22座",
+        "street": "海堤徑",
+        "numbers": "22",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "23屋",
+        "street": "海堤徑",
+        "numbers": "23",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "25屋",
+        "street": "海堤徑",
+        "numbers": "25",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "27屋",
+        "street": "海堤徑",
+        "numbers": "27",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "29屋",
+        "street": "海堤徑",
+        "numbers": "29",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "31屋",
+        "street": "海堤徑",
+        "numbers": "31",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "33屋",
+        "street": "海堤徑",
+        "numbers": "33",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "海堤閣",
+        "street": "海堤徑",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "海堤居",
+        "building": "海濤閣",
+        "street": "海堤徑",
+        "numbers": "26",
+        "net": "99"
+      },
+      {
+        "phase": "海寧居",
+        "building": "按門牌",
+        "street": "海寧徑",
+        "numbers": "1、2、3、4、5、6、7、8、9、10、11",
+        "net": "99"
+      },
+      {
+        "phase": "海寧居",
+        "building": "海愉閣",
+        "street": "海寧徑",
+        "numbers": "12",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "2座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "6座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "8座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "10座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "12座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "16座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "18座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "20座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "22座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "26座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "28座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "30座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "32座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "36座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "38座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "40座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "42座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "46座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "48座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "50座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "52座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "56座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "58座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "天澄閣 M2座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔一段",
+        "building": "海澄閣 M1座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔二段",
+        "building": "安澄閣 H3座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔二段",
+        "building": "悠澄閣 H1座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔二段",
+        "building": "按門牌",
+        "street": "海澄湖畔二段",
+        "numbers": "1、2、3、5、6、7、8、9、10、11、12、15、16、17、18、20、22、26、28、30、32、36、38、40、42、46",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔二段",
+        "building": "逸澄閣 H5座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海澄湖畔二段",
+        "building": "閒澄閣 H2座",
+        "street": "愉景灣",
+        "numbers": "",
+        "net": "99"
+      },
+      {
+        "phase": "海藍居",
+        "building": "按門牌",
+        "street": "海藍徑",
+        "numbers": "1、2、3、5、6、7、8、9、10、11",
+        "net": "99"
+      },
+      {
+        "phase": "海藍居",
+        "building": "海藍閣",
+        "street": "海藍徑",
+        "numbers": "12",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "按門牌",
+        "street": "畔山徑",
+        "numbers": "1、3、5、7、9、11、13",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "觀景樓",
+        "street": "畔山徑",
+        "numbers": "15",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "觀柏樓",
+        "street": "畔山徑",
+        "numbers": "23",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "觀港樓",
+        "street": "畔山徑",
+        "numbers": "21",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "觀濤樓",
+        "street": "畔山徑",
+        "numbers": "19",
+        "net": "99"
+      },
+      {
+        "phase": "畔峰",
+        "building": "觀灣樓",
+        "street": "畔山徑",
+        "numbers": "17",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 明翠台",
+        "building": "按門牌",
+        "street": "明蔚徑",
+        "numbers": "1、3、5、7",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 明翠台",
+        "building": "觀峰樓",
+        "street": "明翠徑",
+        "numbers": "4",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 明翠台",
+        "building": "觀星樓",
+        "street": "明翠徑",
+        "numbers": "1",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 明翠台",
+        "building": "觀海樓",
+        "street": "明翠徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 明翠台",
+        "building": "觀霞樓",
+        "street": "明翠徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 碧濤",
+        "building": "按門牌",
+        "street": "海燕徑",
+        "numbers": "1、3、5、7、9、11、13、15、17、19、21、23、25、27、29、31、33、35、37、39、41、43、45、47、49、51、53、55、57、59、61",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 碧濤",
+        "building": "按門牌",
+        "street": "海蜂徑",
+        "numbers": "1、3、5、7、9、11、13、15",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 碧濤",
+        "building": "按門牌",
+        "street": "海馬徑",
+        "numbers": "1、2、3、4、5、6、7、8、9、10、11、12、13、14、15、16、17、19、21、23、25、27、29、31、33、35、37、39、41、43、45、47",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 蔚陽",
+        "building": "按門牌",
+        "street": "朝暉徑",
+        "numbers": "1、2、3、4、5、6、7、8、9、10、11、12、13、14、15、16、17、18、19、20、21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90、91、93、95、97、99、101、103",
+        "net": "99"
+      },
+      {
+        "phase": "第1期 蔚陽",
+        "building": "按門牌",
+        "street": "海蜂徑",
+        "numbers": "2、4、6、8、10、12、14、16、17、18、19、20、21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90、91、92、93、94、95、96、98、100、102、104、201、202、203、204、205、206、207、208、209、210、211、212、213、214、215、216、217、218、219、220、221、222、223、224、225、226、227、228、229、230、231、232、233、235、237、239、241、243、245、247、249、251、253、255、257、259、261、263、265、267、269",
+        "net": "99"
+      },
+      {
+        "phase": "第16期 意堤",
+        "building": "5座",
+        "street": "堤畔徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "第16期 意堤",
+        "building": "6座",
+        "street": "堤畔徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "第16期 意堤",
+        "building": "8座",
+        "street": "堤畔徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "1號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "2號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "3號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "5號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "6號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "7號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "8號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "9號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "10號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "11號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "12號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "15號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "16號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "17號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "18號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "19號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "20號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "21號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "22號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "23號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "第18期 意峰",
+        "building": "25號洋房",
+        "street": "愉景山道",
+        "numbers": "28",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "倚濤軒",
+        "street": "蘅欣徑",
+        "numbers": "32、34、36、38、40、41、42、43、44、45、46、47、48、49、51、53、55、57、59",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "寶安閣",
+        "street": "蘅安徑",
+        "numbers": "1",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "庭安閣",
+        "street": "蘅安徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "彩暉閣",
+        "street": "蘅暉徑",
+        "numbers": "3",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "按門牌",
+        "street": "蘅欣徑",
+        "numbers": "1、3、4、5、6、7、8、9、10、11、12、13、14、15、16、17、18、19、20、21、22、23、24、25、26、27、28、29、30、31、33、35、37、39",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "旭暉閣",
+        "street": "蘅暉徑",
+        "numbers": "1",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "曦欣閣",
+        "street": "蘅欣徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "碧濤軒",
+        "street": "愉景灣道",
+        "numbers": "2、4、6、8、10、12、14、16、18、20、22、24、26、28、30、32、34、36、38、40、42、44、46",
+        "net": "99"
+      },
+      {
+        "phase": "蘅峯",
+        "building": "霞暉閣",
+        "street": "蘅暉徑",
+        "numbers": "2",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "峻山閣",
+        "street": "愉景灣道",
+        "numbers": "15",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "怡山閣",
+        "street": "愉景灣道",
+        "numbers": "13",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "濤山閣",
+        "street": "愉景灣道",
+        "numbers": "23",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "翠山閣",
+        "street": "愉景灣道",
+        "numbers": "11",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "菘山閣",
+        "street": "愉景灣道",
+        "numbers": "19",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "蔚山閣",
+        "street": "愉景灣道",
+        "numbers": "21",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "逸山閣",
+        "street": "愉景灣道",
+        "numbers": "17",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "靖山閣",
+        "street": "愉景灣道",
+        "numbers": "7",
+        "net": "99"
+      },
+      {
+        "phase": "頤峰",
+        "building": "韶山閣",
+        "street": "愉景灣道",
+        "numbers": "9",
+        "net": "99"
+      },
+      {
+        "phase": "第19-1期 滿‧意",
+        "building": "3座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-1期 滿‧意",
+        "building": "6座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-1期 滿‧意",
+        "building": "8座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-1期 滿‧意",
+        "building": "9座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-2A期 滿‧意2期",
+        "building": "1A座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-2A期 滿‧意2期",
+        "building": "1B座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-2A期 滿‧意2期",
+        "building": "2A座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      },
+      {
+        "phase": "第19-2A期 滿‧意2期",
+        "building": "2B座",
+        "street": "意濤徑",
+        "numbers": "1",
+        "net": null
+      }
+    ],
+    "relatedSlugs": [
+      "park-island",
+      "caribbean-coast",
+      "discovery-park"
+    ]
+  },
+  {
+    "slug": "park-island",
+    "name": "珀麗灣",
+    "english": "Park Island",
+    "area": "荃灣區馬灣",
+    "nets": [
+      "62"
+    ],
+    "summary": "馬灣珀麗路8號珀麗灣的已核住宅樓座在62校網，包括海珏三座。愉景灣屬99網。",
+    "note": "看見「海珏」或「日漣天、月漣天、海漣天」，按第六期第32、33、35座查。海珀名邸則是東涌映灣園的住宅。",
+    "gap": "第一、二期按地政總署分開發出的預售同意書核對。第5B及5C期的原件合列第26、30及31座，個別座號的細分期數待核。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/tc/consent/district/since1994/accessible/Tsuen%20Wan%5Bfrom%201994%5Dwac_c.pdf#page=7",
+        "label": "地政總署珀麗灣各期樓座"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/mapping/ehkg/digital_map_files/GEOPDF/NTW417_ShamTseng.pdf",
+        "label": "地政總署馬灣地圖"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "8座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "9座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "10座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "11座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "12座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "13座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "15座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "16座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "17座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "18座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "2座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "1座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "19座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "20座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "21座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "22座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "23座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "25座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5A期",
+        "building": "27座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5A期",
+        "building": "28座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5A期",
+        "building": "29座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5B／5C期",
+        "building": "26座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5B／5C期",
+        "building": "30座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第5B／5C期",
+        "building": "31座",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第6期 海珏",
+        "building": "32座 日漣天",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第6期 海珏",
+        "building": "33座 月漣天",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      },
+      {
+        "phase": "第6期 海珏",
+        "building": "35座 海漣天",
+        "street": "珀麗路",
+        "numbers": "8",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "discovery-bay",
+      "caribbean-coast"
+    ]
+  },
+  {
+    "slug": "festival-city",
+    "name": "名城",
+    "english": "Festival City",
+    "area": "沙田區大圍",
+    "nets": [
+      "88"
+    ],
+    "summary": "美田路1號名城三期的已核住宅都在88校網。沙田第一城則在91校網。",
+    "note": "第1期名城、第2期盛薈、第3期盛世同用一個門牌，各期都有相同座號，還分南翼和北翼。請連期數、座號及翼別一併核對。",
+    "gap": "期數、座號、南北翼和門牌來自政府地址記錄。學校和住宅可共用門牌，本表只列住宅。",
+    "sources": [
+      {
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tml_taiwaimaincentre.html",
+        "label": "港鐵大圍車廠住宅項目"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "1座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "1座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "1座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "2座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "2座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "3座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "3座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "5座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 盛薈",
+        "building": "5座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "1座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "1座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "2座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "2座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "3座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "3座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "5座 北翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 盛世",
+        "building": "5座 南翼",
+        "street": "美田路",
+        "numbers": "1",
+        "net": "88"
+      }
+    ],
+    "relatedSlugs": [
+      "city-one-shatin"
+    ]
+  },
+  {
+    "slug": "cullinan-west",
+    "name": "匯璽",
+    "english": "Cullinan West",
+    "area": "深水埗區南昌站",
+    "nets": [
+      "40"
+    ],
+    "summary": "深旺道28號匯璽、匯璽II及匯璽III的已核住宅都在40校網。",
+    "note": "樓名的羅馬數字和正式期數不同。匯璽是第2A期，匯璽II是第3期，匯璽III是第5期。門牌同是28號，仍要核對實際座號。",
+    "gap": "正式期數和大廈對照地政總署及售樓原件，政府地址資料再逐座確認。商場V Walk未納入住宅表。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=10",
+        "label": "地政總署匯璽住宅三期"
+      },
+      {
+        "url": "https://www.cullinanwest.com.hk/Public/documents/CW2A_SB_Part1_250620.pdf#page=10",
+        "label": "第2A期樓名及門牌"
+      },
+      {
+        "url": "https://www.cullinanwest.com.hk/cw3/Public/documents3/CW_CPS%20doc%20-%20202112%281%29.pdf#page=11",
+        "label": "匯璽II樓座原件"
+      },
+      {
+        "url": "https://www.cullinanwest.com.hk/cw3/Public/documents2/CWIII_SB_Part1_250919.pdf#page=10",
+        "label": "匯璽III樓座原件"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第2A期 匯璽",
+        "building": "1A座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "1B座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "2A座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "2B座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "天鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "日鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "星鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "月鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第2A期 匯璽",
+        "building": "海鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 匯璽II",
+        "building": "3A座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 匯璽II",
+        "building": "3B座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 匯璽II",
+        "building": "5A座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 匯璽II",
+        "building": "5B座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第5期 匯璽III",
+        "building": "6座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第5期 匯璽III",
+        "building": "7座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第5期 匯璽III",
+        "building": "8座",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第5期 匯璽III",
+        "building": "彗鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      },
+      {
+        "phase": "第5期 匯璽III",
+        "building": "皇鑽匯",
+        "street": "深旺道",
+        "numbers": "28",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "mei-foo-sun-chuen"
+    ]
+  },
+  {
+    "slug": "grand-promenade",
+    "name": "嘉亨灣",
+    "english": "Grand Promenade",
+    "area": "港島東區西灣河",
+    "nets": [
+      "14"
+    ],
+    "summary": "太康街38號嘉亨灣的已核住宅在14校網。教育局把同在西灣河一帶的逸濤灣列入16網。",
+    "note": "租盤只寫「西灣河」時，先問門牌。嘉亨灣請用太康街38號和樓座核對，逸濤灣要按自己的地址另查。",
+    "gap": "政府地址記錄可核第1、2、3、5及6座。政府地址以座號區分住宅，暫未找到須另列的分期。",
+    "sources": [
+      {
+        "url": "https://www.bd.gov.hk/tc/resources/codes-and-references/public-open-space/HK/dedicated_areas_HK_E.html",
+        "label": "屋宇署嘉亨灣門牌資料"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "嘉亨灣住宅",
+        "building": "1座",
+        "street": "太康街",
+        "numbers": "38",
+        "net": "14"
+      },
+      {
+        "phase": "嘉亨灣住宅",
+        "building": "2座",
+        "street": "太康街",
+        "numbers": "38",
+        "net": "14"
+      },
+      {
+        "phase": "嘉亨灣住宅",
+        "building": "3座",
+        "street": "太康街",
+        "numbers": "38",
+        "net": "14"
+      },
+      {
+        "phase": "嘉亨灣住宅",
+        "building": "5座",
+        "street": "太康街",
+        "numbers": "38",
+        "net": "14"
+      },
+      {
+        "phase": "嘉亨灣住宅",
+        "building": "6座",
+        "street": "太康街",
+        "numbers": "38",
+        "net": "14"
+      }
+    ],
+    "relatedSlugs": [
+      "taikoo-shing",
+      "kornhill"
+    ]
+  },
+  {
     "slug": "taikoo-shing",
     "name": "太古城",
     "english": "Taikoo Shing",
