@@ -1,0 +1,1847 @@
+{
+  "date": "2026-12-11",
+  "existingComparisons": 40,
+  "newComparisons": 20,
+  "completeSeries": 60,
+  "counts": {
+    "kg": 11,
+    "primary": 8,
+    "secondary": 41
+  },
+  "originals": {
+    "secondary": {
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf",
+      "sha256": "8fc5b16acb81ea5d2350beaf17094cd2ae0e415c708827f4cc493e98e9286b45"
+    }
+  },
+  "comparisons": [
+    {
+      "slug": "dbs-vs-spcc-secondary",
+      "stage": "secondary",
+      "comparedDecision": "兩所直資怎樣看面試、專長和書面成績？",
+      "editorialCharacters": 369,
+      "schools": [
+        {
+          "key": "dbs",
+          "name": "拔萃男書院",
+          "short": "男拔",
+          "code": "510777",
+          "guide": "dbs-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；本屆校方文件未列外校生確實學額。"
+            ],
+            [
+              "獲邀條件",
+              "按資料篩選，部分申請人另有體藝評核"
+            ],
+            [
+              "評分比重",
+              "學業60%、活動20%、面試15%、其他5%"
+            ],
+            [
+              "面試和通知",
+              "2026年11月17日截止。面試按通知，2027年3月底或4月初預計公布。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=g7appc&s=admission",
+              "label": "校方當屆收生準則",
+              "sha256": "6ad424ff1e48bb4fcc806c5b5c21515266f3c2159d3831e5abaf56dce9b2e5c5"
+            },
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=latestnewsc&s=admission",
+              "label": "校方補充文件",
+              "sha256": "e224e57753ac7cb306826b8dc5adb8bff34ff3617c1ed99b58b7bccf7b94bd81"
+            }
+          ]
+        },
+        {
+          "key": "spcc",
+          "name": "聖保羅男女中學",
+          "short": "聖保羅男女",
+          "code": "510980",
+          "guide": "spcc-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；非附屬小學申請人約100個學位，涵蓋不同申請途徑。"
+            ],
+            [
+              "獲邀條件",
+              "按資料遴選，校方預計約450人獲邀；提名、才藝與一般組分批約見。"
+            ],
+            [
+              "評分比重",
+              "品行10、學業及非學業20、教育局次第35、面試35，合計100分"
+            ],
+            [
+              "面試和通知",
+              "提名及才藝2026年12月12日，一般組2027年3月13日。個別面試，不設筆試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.spcc.edu.hk/chi/admissions/local-admissions/secondary/f1",
+              "label": "校方當屆收生準則",
+              "sha256": "6a62e7e3e870681d0f899ec395edbf5c80617dd82e5c749c793b43e896ab409c"
+            },
+            {
+              "url": "https://www.spcc.edu.hk/f/page/1820/10434/FAQs%2027-28.pdf",
+              "label": "校方補充文件",
+              "sha256": "8e71ade0201f91c973088ddd9ca4655d1dc38656431e7a54519b69e54d3b7a83"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/dbs-s1-interview-2027",
+        "/blog/spcc-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "dbs-vs-la-salle-secondary",
+      "stage": "secondary",
+      "comparedDecision": "九龍城男校，直資面試和自行分配能否一起準備？",
+      "editorialCharacters": 335,
+      "schools": [
+        {
+          "key": "dbs",
+          "name": "拔萃男書院",
+          "short": "男拔",
+          "code": "510777",
+          "guide": "dbs-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；本屆校方文件未列外校生確實學額。"
+            ],
+            [
+              "獲邀條件",
+              "按資料篩選，部分申請人另有體藝評核"
+            ],
+            [
+              "評分比重",
+              "學業60%、活動20%、面試15%、其他5%"
+            ],
+            [
+              "面試和通知",
+              "2026年11月17日截止。面試按通知，2027年3月底或4月初預計公布。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=g7appc&s=admission",
+              "label": "校方當屆收生準則",
+              "sha256": "6ad424ff1e48bb4fcc806c5b5c21515266f3c2159d3831e5abaf56dce9b2e5c5"
+            },
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=latestnewsc&s=admission",
+              "label": "校方補充文件",
+              "sha256": "e224e57753ac7cb306826b8dc5adb8bff34ff3617c1ed99b58b7bccf7b94bd81"
+            }
+          ]
+        },
+        {
+          "key": "ls",
+          "name": "喇沙書院",
+          "short": "喇沙",
+          "code": 228,
+          "guide": "la-salle-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；76個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "全體申請人獲邀，沒有筆試"
+            ],
+            [
+              "評分比重",
+              "書面60%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月中至下旬的下午，按個別通知。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.lasalle.edu.hk/admissions/admission-to-form-1/",
+              "label": "校方當屆收生準則",
+              "sha256": "c877ea9d87bf3863e7da543397f9818bda5a50ec96e2e7d2049c530ade725355"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/dbs-s1-interview-2027",
+        "/blog/la-salle-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "dbs-vs-ying-wa-secondary",
+      "stage": "secondary",
+      "comparedDecision": "男拔看權重、英華看學科門檻，怎樣讀成績表？",
+      "editorialCharacters": 337,
+      "schools": [
+        {
+          "key": "dbs",
+          "name": "拔萃男書院",
+          "short": "男拔",
+          "code": "510777",
+          "guide": "dbs-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；本屆校方文件未列外校生確實學額。"
+            ],
+            [
+              "獲邀條件",
+              "按資料篩選，部分申請人另有體藝評核"
+            ],
+            [
+              "評分比重",
+              "學業60%、活動20%、面試15%、其他5%"
+            ],
+            [
+              "面試和通知",
+              "2026年11月17日截止。面試按通知，2027年3月底或4月初預計公布。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=g7appc&s=admission",
+              "label": "校方當屆收生準則",
+              "sha256": "6ad424ff1e48bb4fcc806c5b5c21515266f3c2159d3831e5abaf56dce9b2e5c5"
+            },
+            {
+              "url": "https://www.dbs.edu.hk/index.php?m=latestnewsc&s=admission",
+              "label": "校方補充文件",
+              "sha256": "e224e57753ac7cb306826b8dc5adb8bff34ff3617c1ed99b58b7bccf7b94bd81"
+            }
+          ]
+        },
+        {
+          "key": "yw",
+          "name": "英華書院",
+          "short": "英華",
+          "code": "515027",
+          "guide": "ying-wa-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；校方列60個學位。"
+            ],
+            [
+              "獲邀條件",
+              "按指定學期的主要學科、操行及教師評語的門檻約見"
+            ],
+            [
+              "評分比重",
+              "當屆公告未列最終各項比重"
+            ],
+            [
+              "面試和通知",
+              "2027年1月16日，後備1月17日，英語及粵語。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://yingwa.edu.hk/index.php?s=3_48",
+              "label": "校方當屆收生準則",
+              "sha256": "e4c08ca1cf3c998934bb8058301dfceca7af899fd50149ab1982efaebbc1f802"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/dbs-s1-interview-2027",
+        "/blog/ying-wa-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "spcc-vs-hkuga-secondary",
+      "stage": "secondary",
+      "comparedDecision": "約100席和約80席的口徑，怎樣比較直資面試？",
+      "editorialCharacters": 344,
+      "schools": [
+        {
+          "key": "spcc",
+          "name": "聖保羅男女中學",
+          "short": "聖保羅男女",
+          "code": "510980",
+          "guide": "spcc-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；非附屬小學申請人約100個學位，涵蓋不同申請途徑。"
+            ],
+            [
+              "獲邀條件",
+              "按資料遴選，校方預計約450人獲邀；提名、才藝與一般組分批約見。"
+            ],
+            [
+              "評分比重",
+              "品行10、學業及非學業20、教育局次第35、面試35，合計100分"
+            ],
+            [
+              "面試和通知",
+              "提名及才藝2026年12月12日，一般組2027年3月13日。個別面試，不設筆試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.spcc.edu.hk/chi/admissions/local-admissions/secondary/f1",
+              "label": "校方當屆收生準則",
+              "sha256": "6a62e7e3e870681d0f899ec395edbf5c80617dd82e5c749c793b43e896ab409c"
+            },
+            {
+              "url": "https://www.spcc.edu.hk/f/page/1820/10434/FAQs%2027-28.pdf",
+              "label": "校方補充文件",
+              "sha256": "8e71ade0201f91c973088ddd9ca4655d1dc38656431e7a54519b69e54d3b7a83"
+            }
+          ]
+        },
+        {
+          "key": "hkuga",
+          "name": "港大同學會書院",
+          "short": "港同",
+          "code": "560472",
+          "guide": "hkuga-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；全級198，預計取錄約80位外校生。"
+            ],
+            [
+              "獲邀條件",
+              "全體獲首輪小組面試，再邀合適者次輪"
+            ],
+            [
+              "評分比重",
+              "學業40%、其他學習經歷及成就15%、面試40%、其他5%"
+            ],
+            [
+              "面試和通知",
+              "2026年12月14日23:59截止。2027年1月30日首輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hkugac.edu.hk/tc/engage/as-a-student/application-guidelines",
+              "label": "校方當屆收生準則",
+              "sha256": "bc0f1b3e2b3e6cc26165d1059e1c3f53a3f9e0463932a71c19a6ea77add438f6"
+            },
+            {
+              "url": "https://hkugac.edu.hk/tc/engage/as-a-student/faq",
+              "label": "校方補充文件",
+              "sha256": "c9e26093f08896797cb0781629d4a91f2dffa77885cb2a1c96726b239624e90f"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/spcc-s1-interview-2027",
+        "/blog/hkuga-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "hkuga-vs-wong-kam-fai-secondary",
+      "stage": "secondary",
+      "comparedDecision": "首輪先小組還是先個人？兩所直資怎樣準備",
+      "editorialCharacters": 329,
+      "schools": [
+        {
+          "key": "hkuga",
+          "name": "港大同學會書院",
+          "short": "港同",
+          "code": "560472",
+          "guide": "hkuga-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；全級198，預計取錄約80位外校生。"
+            ],
+            [
+              "獲邀條件",
+              "全體獲首輪小組面試，再邀合適者次輪"
+            ],
+            [
+              "評分比重",
+              "學業40%、其他學習經歷及成就15%、面試40%、其他5%"
+            ],
+            [
+              "面試和通知",
+              "2026年12月14日23:59截止。2027年1月30日首輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hkugac.edu.hk/tc/engage/as-a-student/application-guidelines",
+              "label": "校方當屆收生準則",
+              "sha256": "bc0f1b3e2b3e6cc26165d1059e1c3f53a3f9e0463932a71c19a6ea77add438f6"
+            },
+            {
+              "url": "https://hkugac.edu.hk/tc/engage/as-a-student/faq",
+              "label": "校方補充文件",
+              "sha256": "c9e26093f08896797cb0781629d4a91f2dffa77885cb2a1c96726b239624e90f"
+            }
+          ]
+        },
+        {
+          "key": "wkf",
+          "name": "香港浸會大學附屬學校王錦輝中小學",
+          "short": "王錦輝",
+          "code": "567353",
+          "guide": "hkbuas-wong-kam-fai-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；公開學額未公布。沙田區住址的取錄人數最多為公開學額15%。"
+            ],
+            [
+              "獲邀條件",
+              "首輪個人面試，擇部分進入次輪小組及個人環節"
+            ],
+            [
+              "評分比重",
+              "首輪書面50%、首輪面試50%；次輪形式另列"
+            ],
+            [
+              "面試和通知",
+              "2026年12月9日截止。2027年1月首輪、2月次輪、3月查結果。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hkbuas.edu.hk/zh_HK/admissions/admissions/g7-admission",
+              "label": "校方當屆收生準則",
+              "sha256": "20fb01bbc171f4321d964e326a3fb3d99470e0f621e9855f233adfc5913d99d8"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/hkuga-college-s1-interview-2027",
+        "/blog/hkbuas-wong-kam-fai-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "gt-vs-evangel-secondary",
+      "stage": "secondary",
+      "comparedDecision": "將軍澳兩所直資，12月等次輪還是1月準備收據？",
+      "editorialCharacters": 324,
+      "schools": [
+        {
+          "key": "gt",
+          "name": "優才（楊殷有娣）書院",
+          "short": "優才",
+          "code": "543292",
+          "guide": "g-t-ellen-yeung-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆未列公開外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "分兩輪，首輪後按甄選結果邀次輪"
+            ],
+            [
+              "評分比重",
+              "當屆招生專頁未列量化比重"
+            ],
+            [
+              "面試和通知",
+              "首輪2026年12月5至6日，12月11日之後通知次輪，入圍者12月19日面試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.gtcollege.edu.hk/2027-2028-g7-admission/",
+              "label": "校方當屆收生準則",
+              "sha256": "f11fa58c0f029b3e1de94993e5ea213bb2bae82b787b86291cf16e19df47be7c"
+            }
+          ]
+        },
+        {
+          "key": "ev",
+          "name": "播道書院",
+          "short": "播道",
+          "code": "567337",
+          "guide": "evangel-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "合資格申請人獲面試，按通知另繳考試費"
+            ],
+            [
+              "評分比重",
+              "2027/28申請頁未列分項比重；校方另有未標學年的收生政策，當屆是否沿用待校方確認。"
+            ],
+            [
+              "面試和通知",
+              "2027年1月9日面試，面試前約一星期查通知。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.evangel.edu.hk/admission2728_s1_chi.html",
+              "label": "校方當屆收生準則",
+              "sha256": "e18293f4c4d9d295299c9995f353835cb878cd11b56fe0e3330e0d84d813a335"
+            },
+            {
+              "url": "https://www.evangel.edu.hk/ecube/index.php?id=6154&option=com_attachments&task=download",
+              "label": "通用收生政策（未標學年）",
+              "sha256": "df93d0baadfab0a6fe3d36f47dcb289a866e952d200d0f1ce2698392f81e5a97"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/g-t-ellen-yeung-college-s1-interview-2027",
+        "/blog/evangel-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "gt-vs-wong-kam-fai-secondary",
+      "stage": "secondary",
+      "comparedDecision": "優才12月次輪、王錦輝1月首輪，怎樣排準備？",
+      "editorialCharacters": 330,
+      "schools": [
+        {
+          "key": "gt",
+          "name": "優才（楊殷有娣）書院",
+          "short": "優才",
+          "code": "543292",
+          "guide": "g-t-ellen-yeung-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆未列公開外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "分兩輪，首輪後按甄選結果邀次輪"
+            ],
+            [
+              "評分比重",
+              "當屆招生專頁未列量化比重"
+            ],
+            [
+              "面試和通知",
+              "首輪2026年12月5至6日，12月11日之後通知次輪，入圍者12月19日面試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.gtcollege.edu.hk/2027-2028-g7-admission/",
+              "label": "校方當屆收生準則",
+              "sha256": "f11fa58c0f029b3e1de94993e5ea213bb2bae82b787b86291cf16e19df47be7c"
+            }
+          ]
+        },
+        {
+          "key": "wkf",
+          "name": "香港浸會大學附屬學校王錦輝中小學",
+          "short": "王錦輝",
+          "code": "567353",
+          "guide": "hkbuas-wong-kam-fai-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；公開學額未公布。沙田區住址的取錄人數最多為公開學額15%。"
+            ],
+            [
+              "獲邀條件",
+              "首輪個人面試，擇部分進入次輪小組及個人環節"
+            ],
+            [
+              "評分比重",
+              "首輪書面50%、首輪面試50%；次輪形式另列"
+            ],
+            [
+              "面試和通知",
+              "2026年12月9日截止。2027年1月首輪、2月次輪、3月查結果。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hkbuas.edu.hk/zh_HK/admissions/admissions/g7-admission",
+              "label": "校方當屆收生準則",
+              "sha256": "20fb01bbc171f4321d964e326a3fb3d99470e0f621e9855f233adfc5913d99d8"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/g-t-ellen-yeung-college-s1-interview-2027",
+        "/blog/hkbuas-wong-kam-fai-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "dgs-vs-good-hope-secondary",
+      "stage": "secondary",
+      "comparedDecision": "兩間直資女校，見校長和家長面談的時點有何不同？",
+      "editorialCharacters": 317,
+      "schools": [
+        {
+          "key": "dgs",
+          "name": "拔萃女書院",
+          "short": "女拔",
+          "code": "511714",
+          "guide": "dgs-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆公告未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "先審資料，第二階段見教師或參加指定技能測試，部分申請人再見校長"
+            ],
+            [
+              "評分比重",
+              "學業及操行25%、校內外經歷25%、面試與技能測試合計50%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月上旬留意第三階段通知，1月或2月校長面談。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.dgs.edu.hk/admissions/s1-application-chi",
+              "label": "校方當屆收生準則",
+              "sha256": "d3e1670ae5e69e2a4fce4d50528fed44bd5a03b82649ca850a7e23d9414ae137"
+            },
+            {
+              "url": "https://admission.dgs.edu.hk/",
+              "label": "校方補充文件",
+              "sha256": "da6b40b9bf13d910b24aeec7537e9ce15d512bce89a6e2a8a8906845b9a892f3"
+            }
+          ]
+        },
+        {
+          "key": "gh",
+          "name": "德望學校",
+          "short": "德望",
+          "code": "132837",
+          "guide": "good-hope-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆公告未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "先按書面資料甄選，次輪學生及家長獲邀"
+            ],
+            [
+              "評分比重",
+              "學業及操行40%、課外活動與專長等20%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月9日首輪，1月25日至3月5日安排次輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www2.ghs.edu.hk/admission",
+              "label": "校方當屆收生準則",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            },
+            {
+              "url": "https://www2.ghs.edu.hk/admission/S1Admission/NewS1AdmissionFAQ",
+              "label": "校方補充文件",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/dgs-s1-interview-2027",
+        "/blog/good-hope-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "dgs-vs-maryknoll-secondary",
+      "stage": "secondary",
+      "comparedDecision": "女拔校本與瑪利諾自行，時間表如何一起看？",
+      "editorialCharacters": 343,
+      "schools": [
+        {
+          "key": "dgs",
+          "name": "拔萃女書院",
+          "short": "女拔",
+          "code": "511714",
+          "guide": "dgs-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆公告未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "先審資料，第二階段見教師或參加指定技能測試，部分申請人再見校長"
+            ],
+            [
+              "評分比重",
+              "學業及操行25%、校內外經歷25%、面試與技能測試合計50%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月上旬留意第三階段通知，1月或2月校長面談。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.dgs.edu.hk/admissions/s1-application-chi",
+              "label": "校方當屆收生準則",
+              "sha256": "d3e1670ae5e69e2a4fce4d50528fed44bd5a03b82649ca850a7e23d9414ae137"
+            },
+            {
+              "url": "https://admission.dgs.edu.hk/",
+              "label": "校方補充文件",
+              "sha256": "da6b40b9bf13d910b24aeec7537e9ce15d512bce89a6e2a8a8906845b9a892f3"
+            }
+          ]
+        },
+        {
+          "key": "mcssec",
+          "name": "瑪利諾修院學校（中學部）",
+          "short": "瑪利諾修院中學部",
+          "code": 229,
+          "guide": "maryknoll-convent-school-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；54個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "入圍學業70%，其餘30%合計操行、課外成就與服務等"
+            ],
+            [
+              "評分比重",
+              "學業35%、操行10%、活動服務25%、面試30%"
+            ],
+            [
+              "面試和通知",
+              "2027年3月6日，3月3日仍無消息應查詢。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.mcs.edu.hk/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+              "label": "校方當屆收生準則",
+              "sha256": "4785e5c1da323277c77e40c051f7ba75b4addbea9a360194069174f86bfdfb84"
+            },
+            {
+              "url": "https://www.mcs.edu.hk/~mcs/sites/default/files/pdf/2728_Notes_to_Applicants_chi_v2.pdf",
+              "label": "當屆申請須知（第二版）",
+              "sha256": "556d0cc4f9cc053d6f96eb86cb3f6a05b8b0aceff18a6de14e933fa505c65a83"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/dgs-s1-interview-2027",
+        "/blog/maryknoll-convent-school-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "good-hope-vs-st-pauls-convent-secondary",
+      "stage": "secondary",
+      "comparedDecision": "首輪用兩種語言，還是帶四本書？",
+      "editorialCharacters": 329,
+      "schools": [
+        {
+          "key": "gh",
+          "name": "德望學校",
+          "short": "德望",
+          "code": "132837",
+          "guide": "good-hope-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆公告未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "先按書面資料甄選，次輪學生及家長獲邀"
+            ],
+            [
+              "評分比重",
+              "學業及操行40%、課外活動與專長等20%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月9日首輪，1月25日至3月5日安排次輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www2.ghs.edu.hk/admission",
+              "label": "校方當屆收生準則",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            },
+            {
+              "url": "https://www2.ghs.edu.hk/admission/S1Admission/NewS1AdmissionFAQ",
+              "label": "校方補充文件",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            }
+          ]
+        },
+        {
+          "key": "pcv",
+          "name": "聖保祿學校",
+          "short": "聖保祿學校",
+          "code": "514217",
+          "guide": "st-pauls-convent-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；本屆申請須知未分列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "申請人按通知出席首輪；入圍者與家長獲邀參加次輪。"
+            ],
+            [
+              "評分比重",
+              "學業30%、非學業及操行20%、面試50%"
+            ],
+            [
+              "面試和通知",
+              "2026年12月19日首輪，2027年3月中次輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://spcs.edu.hk/w/wp-content/uploads/2026/10/2027-28_Notes_on_Application_English.pdf",
+              "label": "校方當屆收生準則",
+              "sha256": "9100bc831012d9a52492eb6e90701dc58745eb8fdab609405e88acd2e683685d"
+            },
+            {
+              "url": "https://spcs.edu.hk/w/2026/12/02/",
+              "label": "校方補充文件",
+              "sha256": "917255e68da8b6296ead850e6b289e3ed950ac52cc6519c209bf45594f7fae11"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/good-hope-s1-interview-2027",
+        "/blog/st-pauls-convent-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "heep-yunn-vs-true-light-girls-secondary",
+      "stage": "secondary",
+      "comparedDecision": "直資女校與自行派位，來年約見怎樣準備？",
+      "editorialCharacters": 332,
+      "schools": [
+        {
+          "key": "hys",
+          "name": "協恩中學",
+          "short": "協恩中學",
+          "code": "511935",
+          "guide": "heep-yunn-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆時間表未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "首輪學生個別面談，部分學生與家長再獲約見"
+            ],
+            [
+              "評分比重",
+              "已核對的當屆文件未列分項比重"
+            ],
+            [
+              "面試和通知",
+              "首輪2026年11月14日，次輪2026年12月上旬至2027年3月中。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hys.edu.hk/en/admission/form1admissions/",
+              "label": "校方當屆收生準則",
+              "sha256": "5daf6e294e4a1922c6c71dfcfaf49eb987484f0fada8139f65e5f28dd5ac5d86"
+            },
+            {
+              "url": "https://www.hys.edu.hk/upload/page/135/self/%E7%B6%B2%E4%B8%8A%E7%94%B3%E8%AB%8B%E8%A1%A8%E5%A1%AB%E5%AF%AB%E6%8C%87%E5%BC%95_2027%E5%B9%B49%E6%9C%88%E5%85%A5%E5%AD%B8.pdf",
+              "label": "校方補充文件",
+              "sha256": "63e0e8767fed3f7f768169cda178d24a82a3fa258a1735a3c07a95536cdd6705"
+            }
+          ]
+        },
+        {
+          "key": "tlg",
+          "name": "真光女書院",
+          "short": "真光女書院",
+          "code": 190,
+          "guide": "true-light-girls-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；40個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "校方列品學兼優及合資格參加派位為申請條件；已申請者全體獲邀。"
+            ],
+            [
+              "評分比重",
+              "學業及教育局次第40%、面試40%、操行5%、活動服務獎項10%、與校聯繫5%"
+            ],
+            [
+              "面試和通知",
+              "2027年3月6日上午，主要用英語，惡劣天氣後備3月13日。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=16",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://d2dfteklrodxua.cloudfront.net/wp-content/uploads/2026/11/21091725/S1-App-Secondary-One-Discretionary-Places2025-2027pdf-1.pdf",
+              "label": "校方當屆收生準則",
+              "sha256": "ceab05e87bb4403dd94de027df20feeeb93c9237d373d7b3bd88e7b252773dec"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/heep-yunn-s1-interview-2027",
+        "/blog/true-light-girls-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "heep-yunn-vs-munsang-secondary",
+      "stage": "secondary",
+      "comparedDecision": "九龍城直資和資助，同區如何兼顧兩條招生線？",
+      "editorialCharacters": 312,
+      "schools": [
+        {
+          "key": "hys",
+          "name": "協恩中學",
+          "short": "協恩中學",
+          "code": "511935",
+          "guide": "heep-yunn-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆時間表未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "首輪學生個別面談，部分學生與家長再獲約見"
+            ],
+            [
+              "評分比重",
+              "已核對的當屆文件未列分項比重"
+            ],
+            [
+              "面試和通知",
+              "首輪2026年11月14日，次輪2026年12月上旬至2027年3月中。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hys.edu.hk/en/admission/form1admissions/",
+              "label": "校方當屆收生準則",
+              "sha256": "5daf6e294e4a1922c6c71dfcfaf49eb987484f0fada8139f65e5f28dd5ac5d86"
+            },
+            {
+              "url": "https://www.hys.edu.hk/upload/page/135/self/%E7%B6%B2%E4%B8%8A%E7%94%B3%E8%AB%8B%E8%A1%A8%E5%A1%AB%E5%AF%AB%E6%8C%87%E5%BC%95_2027%E5%B9%B49%E6%9C%88%E5%85%A5%E5%AD%B8.pdf",
+              "label": "校方補充文件",
+              "sha256": "63e0e8767fed3f7f768169cda178d24a82a3fa258a1735a3c07a95536cdd6705"
+            }
+          ]
+        },
+        {
+          "key": "mun",
+          "name": "民生書院",
+          "short": "民生中學",
+          "code": 230,
+          "guide": "munsang-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；54個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "小五及小六操行須優良，再按學業等資料篩選"
+            ],
+            [
+              "評分比重",
+              "第一階段校內成績10%、教育局次第40%；第二階段面試35%、活動等15%"
+            ],
+            [
+              "面試和通知",
+              "2027年3月13日，2月27日或以前通知入圍者。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.munsang.edu.hk/secondary/pdf/info_for_public/Admission/S1_DP_Application_Procedure_2026_27.pdf",
+              "label": "校方當屆收生準則",
+              "sha256": "d932be28fcaef8ddec973d925f887ea7d5144a404b2b2aa207e3349d52585d77"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/heep-yunn-s1-interview-2027",
+        "/blog/munsang-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "pui-ching-vs-munsang-secondary",
+      "stage": "secondary",
+      "comparedDecision": "外校生能報哪個自行學位？九龍城兩校先查資格",
+      "editorialCharacters": 362,
+      "schools": [
+        {
+          "key": "pui",
+          "name": "香港培正中學",
+          "short": "香港培正中學",
+          "code": 236,
+          "guide": "pui-ching-middle-school-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行（只供香港培正小學學生申請）；校方列65個，教育局外校自行手冊標NA。"
+            ],
+            [
+              "獲邀條件",
+              "合資格者再按學業40%、活動20%、服務及特別才能40%挑選面試"
+            ],
+            [
+              "評分比重",
+              "學業40%、活動25%、面試35%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月4日至18日紙本交表，個人及小組形式按校方安排。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=22",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.puiching.edu.hk/tc/f1",
+              "label": "校方當屆收生準則",
+              "sha256": "7a3db88e5a8761cf816257db86a94631411646a22151e719b9e2c09a3fc02b0f"
+            }
+          ]
+        },
+        {
+          "key": "mun",
+          "name": "民生書院",
+          "short": "民生中學",
+          "code": 230,
+          "guide": "munsang-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；54個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "小五及小六操行須優良，再按學業等資料篩選"
+            ],
+            [
+              "評分比重",
+              "第一階段校內成績10%、教育局次第40%；第二階段面試35%、活動等15%"
+            ],
+            [
+              "面試和通知",
+              "2027年3月13日，2月27日或以前通知入圍者。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.munsang.edu.hk/secondary/pdf/info_for_public/Admission/S1_DP_Application_Procedure_2026_27.pdf",
+              "label": "校方當屆收生準則",
+              "sha256": "d932be28fcaef8ddec973d925f887ea7d5144a404b2b2aa207e3349d52585d77"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/pui-ching-middle-school-s1-interview-2027",
+        "/blog/munsang-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "queens-vs-la-salle-secondary",
+      "stage": "secondary",
+      "comparedDecision": "兩間男校同走自行，1月和3月怎樣排面試？",
+      "editorialCharacters": 329,
+      "schools": [
+        {
+          "key": "qc",
+          "name": "皇仁書院",
+          "short": "皇仁",
+          "code": 124,
+          "guide": "queens-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "官立男校，銅鑼灣高士威道；自行54個"
+            ],
+            [
+              "獲邀條件",
+              "操行、學業及教育局次第78%，活動及服務22%。擬邀約260人。"
+            ],
+            [
+              "評分比重",
+              "操行及學業35%、活動及服務10%、個別面試55%"
+            ],
+            [
+              "面試和通知",
+              "3月6日面試，3月3日仍未收到是否獲邀的通知可向校方查詢。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=8",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        },
+        {
+          "key": "ls",
+          "name": "喇沙書院",
+          "short": "喇沙",
+          "code": 228,
+          "guide": "la-salle-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；76個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "全體申請人獲邀，沒有筆試"
+            ],
+            [
+              "評分比重",
+              "書面60%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月中至下旬的下午，按個別通知。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.lasalle.edu.hk/admissions/admission-to-form-1/",
+              "label": "校方當屆收生準則",
+              "sha256": "c877ea9d87bf3863e7da543397f9818bda5a50ec96e2e7d2049c530ade725355"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/queens-college-s1-interview-2027",
+        "/blog/la-salle-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "kings-vs-ying-wa-secondary",
+      "stage": "secondary",
+      "comparedDecision": "英皇自行和英華直資，各先看甚麼人成為面試人選？",
+      "editorialCharacters": 332,
+      "schools": [
+        {
+          "key": "kc",
+          "name": "英皇書院",
+          "short": "英皇",
+          "code": 103,
+          "guide": "kings-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "官立男校，西環般咸道；自行43個"
+            ],
+            [
+              "獲邀條件",
+              "學術60%、課外活動25%、服務及特別才能15%"
+            ],
+            [
+              "評分比重",
+              "學術35%、活動服務及特別才能25%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2月16日查面試名單，暫定2月27日面試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=7",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.kings.edu.hk/sites/default/files/download/%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5%20Application%20Guidelines_0.pdf",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        },
+        {
+          "key": "yw",
+          "name": "英華書院",
+          "short": "英華",
+          "code": "515027",
+          "guide": "ying-wa-college-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；校方列60個學位。"
+            ],
+            [
+              "獲邀條件",
+              "按指定學期的主要學科、操行及教師評語的門檻約見"
+            ],
+            [
+              "評分比重",
+              "當屆公告未列最終各項比重"
+            ],
+            [
+              "面試和通知",
+              "2027年1月16日，後備1月17日，英語及粵語。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://yingwa.edu.hk/index.php?s=3_48",
+              "label": "校方當屆收生準則",
+              "sha256": "e4c08ca1cf3c998934bb8058301dfceca7af899fd50149ab1982efaebbc1f802"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/kings-college-s1-interview-2027",
+        "/blog/ying-wa-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "tang-shiu-kin-vs-queens-secondary",
+      "stage": "secondary",
+      "comparedDecision": "灣仔兩間自行中學，誰全體獲邀、誰先篩選？",
+      "editorialCharacters": 314,
+      "schools": [
+        {
+          "key": "tsk",
+          "name": "聖公會鄧肇堅中學",
+          "short": "鄧肇堅",
+          "code": 126,
+          "guide": "skh-tang-shiu-kin-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "資助男女校，灣仔愛群道；自行41個"
+            ],
+            [
+              "獲邀條件",
+              "全體獲邀，缺席不補見"
+            ],
+            [
+              "評分比重",
+              "學業30%、面試40%、活動及服務20%、操行10%"
+            ],
+            [
+              "面試和通知",
+              "2月27日。文件齊備、申請確認後書面通知。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=8",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.tsk.edu.hk/sites/default/files/files/application_form_2027-28.pdf#page=2",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        },
+        {
+          "key": "qc",
+          "name": "皇仁書院",
+          "short": "皇仁",
+          "code": 124,
+          "guide": "queens-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "官立男校，銅鑼灣高士威道；自行54個"
+            ],
+            [
+              "獲邀條件",
+              "操行、學業及教育局次第78%，活動及服務22%。擬邀約260人。"
+            ],
+            [
+              "評分比重",
+              "操行及學業35%、活動及服務10%、個別面試55%"
+            ],
+            [
+              "面試和通知",
+              "3月6日面試，3月3日仍未收到是否獲邀的通知可向校方查詢。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=8",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.qc.edu.hk/uploads/files/Admission/S1_Admission/2027-09-Intake/02_%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%20%282027%20intake%29.pdf",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/skh-tang-shiu-kin-s1-interview-2027",
+        "/blog/queens-college-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "st-marks-vs-belilios-secondary",
+      "stage": "secondary",
+      "comparedDecision": "東區女兒的兩個自行志願，無成績次第怎樣安排？",
+      "editorialCharacters": 317,
+      "schools": [
+        {
+          "key": "sm",
+          "name": "聖馬可中學",
+          "short": "聖馬可",
+          "code": 158,
+          "guide": "st-marks-school-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "資助男女校，愛秩序灣愛賢街；自行50個"
+            ],
+            [
+              "獲邀條件",
+              "全體獲邀，面試日期不能更改"
+            ],
+            [
+              "評分比重",
+              "校內成績與教育局次第佔50%。面試一欄50%，也計操行、獎項、活動和服務。"
+            ],
+            [
+              "面試和通知",
+              "3月6日或13日，按校方通知出席。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=12",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.stmarks.edu.hk/web/en/site/view?name=Form+1+Admissions",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        },
+        {
+          "key": "bps",
+          "name": "庇理羅士女子中學",
+          "short": "庇理羅士",
+          "code": 136,
+          "guide": "belilios-public-school-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "官立女校，天后廟道；自行43個"
+            ],
+            [
+              "獲邀條件",
+              "有教育局次第者按次第70%、活動30%篩選。無次第者個別審視。"
+            ],
+            [
+              "評分比重",
+              "有次第：次第45%、面試40%、活動15%。無次第：面試70%、活動30%。"
+            ],
+            [
+              "面試和通知",
+              "3月13日，獲邀者按校方通知。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=10",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.bps.hk/admission",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/st-marks-school-s1-interview-2027",
+        "/blog/belilios-public-school-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "good-hope-vs-lam-tin-st-pauls-secondary",
+      "stage": "secondary",
+      "comparedDecision": "一所直資、一所資助女校，先查哪些面試要求？",
+      "editorialCharacters": 311,
+      "schools": [
+        {
+          "key": "gh",
+          "name": "德望學校",
+          "short": "德望",
+          "code": "132837",
+          "guide": "good-hope-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆公告未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "先按書面資料甄選，次輪學生及家長獲邀"
+            ],
+            [
+              "評分比重",
+              "學業及操行40%、課外活動與專長等20%、面試40%"
+            ],
+            [
+              "面試和通知",
+              "2027年1月9日首輪，1月25日至3月5日安排次輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www2.ghs.edu.hk/admission",
+              "label": "校方當屆收生準則",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            },
+            {
+              "url": "https://www2.ghs.edu.hk/admission/S1Admission/NewS1AdmissionFAQ",
+              "label": "校方補充文件",
+              "sha256": "d4fdc1eb7d2b4e6b328caeda99152a3bcca04e1c4131f13788ec80b5e4f820bf"
+            }
+          ]
+        },
+        {
+          "key": "lp",
+          "name": "藍田聖保祿中學",
+          "short": "藍田聖保祿",
+          "code": 299,
+          "guide": "st-pauls-school-lam-tin-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "資助女校，安田街；自行50個"
+            ],
+            [
+              "獲邀條件",
+              "按面試以外的收生準則甄選"
+            ],
+            [
+              "評分比重",
+              "學業95、活動15、操行與態度10、宗教5、聯屬10、面試15。總分150。"
+            ],
+            [
+              "面試和通知",
+              "2月26日寄約見信，3月6日面試。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=29",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.spslt.edu.hk/_files/ugd/625b4c_f4a5943c7d654235922390950bb02377.pdf#page=3",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/good-hope-s1-interview-2027",
+        "/blog/st-pauls-school-lam-tin-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "maryknoll-vs-heep-yunn-secondary",
+      "stage": "secondary",
+      "comparedDecision": "九龍城女校，54個自行與直資個別申請如何比較？",
+      "editorialCharacters": 318,
+      "schools": [
+        {
+          "key": "mcssec",
+          "name": "瑪利諾修院學校（中學部）",
+          "short": "瑪利諾修院中學部",
+          "code": 229,
+          "guide": "maryknoll-convent-school-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "政府派位自行；54個自行學位。"
+            ],
+            [
+              "獲邀條件",
+              "入圍學業70%，其餘30%合計操行、課外成就與服務等"
+            ],
+            [
+              "評分比重",
+              "學業35%、操行10%、活動服務25%、面試30%"
+            ],
+            [
+              "面試和通知",
+              "2027年3月6日，3月3日仍無消息應查詢。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=21",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.mcs.edu.hk/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+              "label": "校方當屆收生準則",
+              "sha256": "4785e5c1da323277c77e40c051f7ba75b4addbea9a360194069174f86bfdfb84"
+            },
+            {
+              "url": "https://www.mcs.edu.hk/~mcs/sites/default/files/pdf/2728_Notes_to_Applicants_chi_v2.pdf",
+              "label": "當屆申請須知（第二版）",
+              "sha256": "556d0cc4f9cc053d6f96eb86cb3f6a05b8b0aceff18a6de14e933fa505c65a83"
+            }
+          ]
+        },
+        {
+          "key": "hys",
+          "name": "協恩中學",
+          "short": "協恩中學",
+          "code": "511935",
+          "guide": "heep-yunn-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；當屆時間表未列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "首輪學生個別面談，部分學生與家長再獲約見"
+            ],
+            [
+              "評分比重",
+              "已核對的當屆文件未列分項比重"
+            ],
+            [
+              "面試和通知",
+              "首輪2026年11月14日，次輪2026年12月上旬至2027年3月中。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.hys.edu.hk/en/admission/form1admissions/",
+              "label": "校方當屆收生準則",
+              "sha256": "5daf6e294e4a1922c6c71dfcfaf49eb987484f0fada8139f65e5f28dd5ac5d86"
+            },
+            {
+              "url": "https://www.hys.edu.hk/upload/page/135/self/%E7%B6%B2%E4%B8%8A%E7%94%B3%E8%AB%8B%E8%A1%A8%E5%A1%AB%E5%AF%AB%E6%8C%87%E5%BC%95_2027%E5%B9%B49%E6%9C%88%E5%85%A5%E5%AD%B8.pdf",
+              "label": "校方補充文件",
+              "sha256": "63e0e8767fed3f7f768169cda178d24a82a3fa258a1735a3c07a95536cdd6705"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/maryknoll-convent-school-s1-interview-2027",
+        "/blog/heep-yunn-s1-interview-2027"
+      ]
+    },
+    {
+      "slug": "st-pauls-convent-vs-st-stephens-girls-secondary",
+      "stage": "secondary",
+      "comparedDecision": "港島兩間女校，12月準備讀書分享、1月怎樣交表？",
+      "editorialCharacters": 341,
+      "schools": [
+        {
+          "key": "pcv",
+          "name": "聖保祿學校",
+          "short": "聖保祿學校",
+          "code": "514217",
+          "guide": "st-pauls-convent-s1-interview-2027",
+          "mode": "dss",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "非參加派位直資，校本申請；本屆申請須知未分列外校學額。"
+            ],
+            [
+              "獲邀條件",
+              "申請人按通知出席首輪；入圍者與家長獲邀參加次輪。"
+            ],
+            [
+              "評分比重",
+              "學業30%、非學業及操行20%、面試50%"
+            ],
+            [
+              "面試和通知",
+              "2026年12月19日首輪，2027年3月中次輪。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://spcs.edu.hk/w/wp-content/uploads/2026/10/2027-28_Notes_on_Application_English.pdf",
+              "label": "校方當屆收生準則",
+              "sha256": "9100bc831012d9a52492eb6e90701dc58745eb8fdab609405e88acd2e683685d"
+            },
+            {
+              "url": "https://spcs.edu.hk/w/2026/12/02/",
+              "label": "校方補充文件",
+              "sha256": "917255e68da8b6296ead850e6b289e3ed950ac52cc6519c209bf45594f7fae11"
+            }
+          ]
+        },
+        {
+          "key": "ssgc",
+          "name": "聖士提反女子中學",
+          "short": "聖士提反女中",
+          "code": 113,
+          "guide": "st-stephens-girls-college-s1-interview-2027",
+          "mode": "dp",
+          "rows": [
+            [
+              "申請途徑及當屆學額",
+              "資助女校，列堤頓道；自行54個"
+            ],
+            [
+              "獲邀條件",
+              "全體獲邀"
+            ],
+            [
+              "評分比重",
+              "成績及教育局次第50%、面試及操行35%、聯課活動服務與獎項15%"
+            ],
+            [
+              "面試和通知",
+              "3月6日或13日。紙本交表即獲時段，網上申請由1月19日起收電郵。"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/DPHB-2027.pdf#page=7",
+              "label": "教育局當屆手冊"
+            },
+            {
+              "url": "https://www.ssgc.edu.hk/misc/f1apply/2027YRMXDFJMPMZNSZ8E/info2027.pdf",
+              "label": "校方當屆收生準則"
+            }
+          ]
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/blog/st-pauls-convent-s1-interview-2027",
+        "/blog/st-stephens-girls-college-s1-interview-2027"
+      ]
+    }
+  ],
+  "followUp": {
+    "date": "2026-12-12",
+    "schoolsByComparison": {
+      "dbs-vs-spcc-secondary": [
+        "dbs",
+        "spcc"
+      ],
+      "dbs-vs-la-salle-secondary": [
+        "dbs",
+        "ls"
+      ],
+      "dbs-vs-ying-wa-secondary": [
+        "dbs",
+        "yw"
+      ],
+      "spcc-vs-hkuga-secondary": [
+        "spcc",
+        "hkuga"
+      ],
+      "hkuga-vs-wong-kam-fai-secondary": [
+        "hkuga",
+        "wkf"
+      ],
+      "gt-vs-evangel-secondary": [
+        "gt",
+        "ev"
+      ],
+      "gt-vs-wong-kam-fai-secondary": [
+        "gt",
+        "wkf"
+      ],
+      "dgs-vs-good-hope-secondary": [
+        "dgs",
+        "gh"
+      ],
+      "dgs-vs-maryknoll-secondary": [
+        "dgs",
+        "mcssec"
+      ],
+      "good-hope-vs-st-pauls-convent-secondary": [
+        "gh",
+        "pcv"
+      ],
+      "heep-yunn-vs-true-light-girls-secondary": [
+        "hys",
+        "tlg"
+      ],
+      "heep-yunn-vs-munsang-secondary": [
+        "hys",
+        "mun"
+      ],
+      "pui-ching-vs-munsang-secondary": [
+        "pui",
+        "mun"
+      ],
+      "queens-vs-la-salle-secondary": [
+        "qc",
+        "ls"
+      ],
+      "kings-vs-ying-wa-secondary": [
+        "kc",
+        "yw"
+      ],
+      "tang-shiu-kin-vs-queens-secondary": [
+        "tsk",
+        "qc"
+      ],
+      "st-marks-vs-belilios-secondary": [
+        "sm",
+        "bps"
+      ],
+      "good-hope-vs-lam-tin-st-pauls-secondary": [
+        "gh",
+        "lp"
+      ],
+      "maryknoll-vs-heep-yunn-secondary": [
+        "mcssec",
+        "hys"
+      ],
+      "st-pauls-convent-vs-st-stephens-girls-secondary": [
+        "pcv",
+        "ssgc"
+      ]
+    },
+    "edbNonParticipatingDSSList": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/NDSS_List_SSPA2027.pdf",
+    "edbDSSAcceptance": "https://www.edb.gov.hk/tc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261203.html",
+    "notes": [
+      "瑪利諾修院中學部須知改用校方第二版，保留30%面試比重，第二版移除了「實體／網上」字樣。",
+      "民生校方文件檔名含2026_27，首頁及日程均屬2027/28；移除另列的2023/24舊文件。",
+      "德望當屆原文以校方搜尋索引全文核對，直接下載只回傳驗證畫面。"
+    ]
+  }
+}

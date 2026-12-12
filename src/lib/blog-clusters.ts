@@ -450,7 +450,7 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
     slug: "popular-school-comparisons",
     kind: "series",
     title: "香港熱門學校比較：幼稚園、小學與中學",
-    description: "11篇幼稚園、8篇小學及21篇中學比較。查學費與銜接條款，也可逐組對照2027/28中一自行學額、面試日期、入圍和評分。",
+    description: "11篇幼稚園、8篇小學及41篇中學比較。按校舍查班制和學費，對照小一入學與升中銜接，或比較2027/28中一學額、入圍、面試和評分。",
     intent: "手上有兩所候選學校，想比較學費、教學與升學去向的家庭",
     coreSlug: "veo-vs-causeway-bay-victoria",
     articleSlugs: Object.keys(schoolComparisonStages),
