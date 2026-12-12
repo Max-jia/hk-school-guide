@@ -1,5 +1,954 @@
 [
   {
+    "slug": "one-beacon-hill",
+    "name": "畢架山一號",
+    "english": "One Beacon Hill",
+    "area": "九龍城區九龍塘",
+    "nets": [
+      "41"
+    ],
+    "summary": "筆架山道1號畢架山一號的已核住宅樓座屬41校網。龍坪道的畢架山花園屬40網。",
+    "note": "找租盤時先看街名。畢架山一號各座同用筆架山道1號，搬入哪一座要跟住址證明一致。",
+    "gap": "差餉物業估價署的門牌和政府地址服務的16個座號均已核對。地政總署公契紀錄及發展商的落成紀錄以整個屋苑列出，新九龍內地段第6277號可核，各座所屬期數仍待確認。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=334",
+        "label": "差餉物業估價署樓宇名稱及門牌"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KE%5Bfrom%201994%5D.pdf#page=29",
+        "label": "地政總署畢架山一號公契及預售紀錄"
+      },
+      {
+        "url": "https://www.ckh.com.hk/upload/attachments/en/pr/ckhp050331.pdf#page=7",
+        "label": "長江實業畢架山一號落成紀錄"
+      },
+      {
+        "url": "https://www.cedd.gov.hk/filemanager/sc/content_96/27/SCVA25_zh.pdf#page=7",
+        "label": "土木工程拓展署筆架山東位置圖"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "期數待確認",
+        "building": "1座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "2座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "3座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "5座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "6座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "7座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "8座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "9座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "10座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "11座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "12座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "15座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "16座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "17座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "18座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      },
+      {
+        "phase": "期數待確認",
+        "building": "19座",
+        "street": "筆架山道",
+        "numbers": "1",
+        "net": "41"
+      }
+    ],
+    "relatedSlugs": [
+      "beacon-heights"
+    ]
+  },
+  {
+    "slug": "beacon-heights",
+    "name": "畢架山花園",
+    "english": "Beacon Heights",
+    "area": "深水埗區龍坪道",
+    "nets": [
+      "40"
+    ],
+    "summary": "龍坪道畢架山花園四期的14座住宅屬40校網。筆架山道1號的畢架山一號屬41網。",
+    "note": "這裏的住宅座號與門牌號碼相同，例如第17座用龍坪道17號。龍坪道9至13號另有商場，住址要用住宅樓座。",
+    "gap": "差餉物業估價署逐座列出四期及門牌。第2期是第15、17、19座，第4期反而是第2、4、6座。查期數時可直接用座號篩選。",
+    "sources": [
+      {
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=22",
+        "label": "差餉物業估價署畢架山花園四期門牌"
+      },
+      {
+        "url": "https://www.rvd.gov.hk/doc/en/urban_201504.pdf#page=111",
+        "label": "差餉物業估價署住宅與商場地址"
+      },
+      {
+        "url": "https://www.bd.gov.hk/tc/resources/codes-and-references/public-open-space/KLN/dedicated_areas_KLN_SSP.html",
+        "label": "屋宇署深水埗區屋苑資料"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "龍坪道",
+        "numbers": "1",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "龍坪道",
+        "numbers": "3",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "龍坪道",
+        "numbers": "5",
+        "net": "40"
+      },
+      {
+        "phase": "第1期",
+        "building": "7座",
+        "street": "龍坪道",
+        "numbers": "7",
+        "net": "40"
+      },
+      {
+        "phase": "第3期",
+        "building": "8座",
+        "street": "龍坪道",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第3期",
+        "building": "10座",
+        "street": "龍坪道",
+        "numbers": "10",
+        "net": "40"
+      },
+      {
+        "phase": "第3期",
+        "building": "12座",
+        "street": "龍坪道",
+        "numbers": "12",
+        "net": "40"
+      },
+      {
+        "phase": "第3期",
+        "building": "14座",
+        "street": "龍坪道",
+        "numbers": "14",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "15座",
+        "street": "龍坪道",
+        "numbers": "15",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "17座",
+        "street": "龍坪道",
+        "numbers": "17",
+        "net": "40"
+      },
+      {
+        "phase": "第2期",
+        "building": "19座",
+        "street": "龍坪道",
+        "numbers": "19",
+        "net": "40"
+      },
+      {
+        "phase": "第4期",
+        "building": "2座",
+        "street": "龍坪道",
+        "numbers": "2",
+        "net": "40"
+      },
+      {
+        "phase": "第4期",
+        "building": "4座",
+        "street": "龍坪道",
+        "numbers": "4",
+        "net": "40"
+      },
+      {
+        "phase": "第4期",
+        "building": "6座",
+        "street": "龍坪道",
+        "numbers": "6",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "one-beacon-hill",
+      "mei-foo-sun-chuen"
+    ]
+  },
+  {
+    "slug": "the-pavilia-farm",
+    "name": "柏傲莊",
+    "english": "The Pavilia Farm",
+    "area": "沙田區大圍",
+    "nets": [
+      "88"
+    ],
+    "summary": "大圍車公廟路18號柏傲莊三期已核樓座在88校網。荃灣柏傲灣在62網。",
+    "note": "只看「柏傲」二字容易選錯頁。柏傲莊用車公廟路18號，三期同門牌，再用座號及A、B翼確認。住址證明要用孩子實際居住的單位地址。",
+    "gap": "第1期為第2及3座、第2期為第5至7座、第3期為第1及8座。政府地址以主座定位，A、B翼按售樓書列出。第3期的校網核對只說明位置，交樓和實際入住日期須另核。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=29",
+        "label": "地政總署柏傲莊分期紀錄"
+      },
+      {
+        "url": "https://www.thepaviliafarm.com.hk/",
+        "label": "柏傲莊I賣方期數及樓座資料"
+      },
+      {
+        "url": "https://www.thepaviliafarm.com.hk/tpfii",
+        "label": "柏傲莊II賣方期數及樓座資料"
+      },
+      {
+        "url": "https://www.thepaviliafarm.com.hk/tpfiii",
+        "label": "柏傲莊III賣方期數和樓座資料"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期 柏傲莊I",
+        "building": "2座（2A、2B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第1期 柏傲莊I",
+        "building": "3座（3A、3B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 柏傲莊II",
+        "building": "5座（5A、5B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 柏傲莊II",
+        "building": "6座（6A、6B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第2期 柏傲莊II",
+        "building": "7座（7A、7B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 柏傲莊III",
+        "building": "1座（1A、1B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      },
+      {
+        "phase": "第3期 柏傲莊III",
+        "building": "8座（8A、8B）",
+        "street": "車公廟路",
+        "numbers": "18",
+        "net": "88"
+      }
+    ],
+    "relatedSlugs": [
+      "the-pavilia-bay",
+      "festival-city"
+    ]
+  },
+  {
+    "slug": "the-pavilia-bay",
+    "name": "柏傲灣",
+    "english": "The Pavilia Bay",
+    "area": "荃灣區荃灣西",
+    "nets": [
+      "62"
+    ],
+    "summary": "荃灣永順街51號柏傲灣在62校網；大圍車公廟路的柏傲莊屬88網。",
+    "note": "住址寫T1A、T1B看第1座，T2A、T2B看第2座。兩座同用永順街51號。",
+    "gap": "賣方售樓書列柏傲灣為「荃灣6發展項目」第2期的住宅部分。政府地址分兩個主座定位，表內按樓書補上各座的標記。",
+    "sources": [
+      {
+        "url": "https://cms.nwd.com.hk/download/2003/25_6391_B9726/THE%20PAVILIA%20BAY-Sales%20Brochure-20210617.pdf#page=12",
+        "label": "柏傲灣賣方售樓說明書"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tsuen%20Wan%5Bfrom%201994%5D.pdf#page=12",
+        "label": "地政總署柏傲灣公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "荃灣6發展項目第2期",
+        "building": "1座（T1A、T1B）",
+        "street": "永順街",
+        "numbers": "51",
+        "net": "62"
+      },
+      {
+        "phase": "荃灣6發展項目第2期",
+        "building": "2座（T2A、T2B）",
+        "street": "永順街",
+        "numbers": "51",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "the-pavilia-farm",
+      "discovery-park"
+    ]
+  },
+  {
+    "slug": "grand-victoria",
+    "name": "維港滙",
+    "english": "Grand Victoria",
+    "area": "深水埗區西南九龍",
+    "nets": [
+      "40"
+    ],
+    "summary": "荔盈街6號及8號維港滙三期已核樓座屬40校網。教育局網頁寫作「維港匯」。",
+    "note": "第1期住宅查荔盈街6號，第2、3期同用荔盈街8號，兩期都有第1、2座。填地址要保留期數或樓座旁的字母。",
+    "gap": "分期門牌採用賣方的住宅口徑。地政總署部分同意書合列荔盈街6及8號，表內再用賣方資料和政府地址拆到各期、各座。",
+    "sources": [
+      {
+        "url": "https://www.grandvictoria1.hk/tc/",
+        "label": "賣方公布的三期門牌"
+      },
+      {
+        "url": "https://www.grandvictoria2.hk/en/sales_info?type=sales+brochure",
+        "label": "維港滙II賣方售樓說明書"
+      },
+      {
+        "url": "https://www.grandvictoria3.hk/tc/sales_info?type=sales+brochure",
+        "label": "維港滙III賣方售樓說明書"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=15",
+        "label": "地政總署維港匯三期紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期 維港滙I",
+        "building": "1座",
+        "street": "荔盈街",
+        "numbers": "6",
+        "net": "40"
+      },
+      {
+        "phase": "第1期 維港滙I",
+        "building": "2座",
+        "street": "荔盈街",
+        "numbers": "6",
+        "net": "40"
+      },
+      {
+        "phase": "第1期 維港滙I",
+        "building": "3座（3A）",
+        "street": "荔盈街",
+        "numbers": "6",
+        "net": "40"
+      },
+      {
+        "phase": "第1期 維港滙I",
+        "building": "3座（3B）",
+        "street": "荔盈街",
+        "numbers": "6",
+        "net": "40"
+      },
+      {
+        "phase": "第1期 維港滙I",
+        "building": "5座",
+        "street": "荔盈街",
+        "numbers": "6",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "1座",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "2座",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "3座（3A）",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "3座（3B）",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "5座",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第2期 維港滙II",
+        "building": "6座",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 維港滙III",
+        "building": "1座（1A）",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 維港滙III",
+        "building": "1座（1B）",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      },
+      {
+        "phase": "第3期 維港滙III",
+        "building": "2座",
+        "street": "荔盈街",
+        "numbers": "8",
+        "net": "40"
+      }
+    ],
+    "relatedSlugs": [
+      "island-harbourview",
+      "cullinan-west",
+      "ocean-shores"
+    ]
+  },
+  {
+    "slug": "ocean-shores",
+    "name": "維景灣畔",
+    "english": "Ocean Shores",
+    "area": "西貢區調景嶺",
+    "nets": [
+      "95"
+    ],
+    "summary": "調景嶺澳景路88號維景灣畔三期已核樓座在95校網。維港灣和維港滙是另外兩個屋苑。",
+    "note": "三期同用澳景路88號，填表可先用座號辨認。例如第5座屬第1期B，第16座屬第3期B。",
+    "gap": "地政總署把第1、3期各分為A、B兩段，第2期為第7至10座。表內只列15座住宅。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=23",
+        "label": "地政總署維景灣畔第1、2期樓座"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=24",
+        "label": "地政總署維景灣畔第3期A、B樓座"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期A",
+        "building": "1座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第1期A",
+        "building": "2座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第1期A",
+        "building": "3座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第1期B",
+        "building": "5座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第1期B",
+        "building": "6座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期A",
+        "building": "11座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期A",
+        "building": "12座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期A",
+        "building": "13座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期A",
+        "building": "15座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期B",
+        "building": "16座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      },
+      {
+        "phase": "第3期B",
+        "building": "17座",
+        "street": "澳景路",
+        "numbers": "88",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "grand-victoria",
+      "island-harbourview",
+      "lohas-park"
+    ]
+  },
+  {
+    "slug": "mantin-heights",
+    "name": "皓畋",
+    "english": "Mantin Heights",
+    "area": "九龍城區何文田",
+    "nets": [
+      "34"
+    ],
+    "summary": "常盛街28號皓畋九座住宅在34校網；薈然徑8號何文田山畔屬35網。",
+    "note": "如果租盤只寫「何文田」，先問是哪條街。皓畋第10座仍用常盛街28號，座號與門牌是兩項資料。",
+    "gap": "地政總署以皓畋整個住宅項目列錄。政府地址可查第1、2、3、5至10座，暫未見需另填的住宅分期。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/tc/consent/monthly/t2c_1602wac_c.pdf#page=13",
+        "label": "地政總署皓畋門牌"
+      },
+      {
+        "url": "https://www.tpb.gov.hk/en/papers/MPC/K/A_K_21/A-K-21-Plan.pdf#page=9",
+        "label": "規劃署皓畋一帶樓座位置圖"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=28",
+        "label": "地政總署皓畋公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "皓畋住宅",
+        "building": "1座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "2座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "3座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "5座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "6座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "7座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "8座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "9座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      },
+      {
+        "phase": "皓畋住宅",
+        "building": "10座",
+        "street": "常盛街",
+        "numbers": "28",
+        "net": "34"
+      }
+    ],
+    "relatedSlugs": [
+      "homantin-hillside",
+      "one-kai-tak"
+    ]
+  },
+  {
+    "slug": "homantin-hillside",
+    "name": "何文田山畔",
+    "english": "Homantin Hillside",
+    "area": "九龍城區紅磡",
+    "nets": [
+      "35"
+    ],
+    "summary": "薈然徑8號何文田山畔第1及2座在35校網。常盛街28號皓畋屬34網。",
+    "note": "何文田山畔的名稱帶「何文田」，填乙部時仍要按薈然徑8號查35網。兩座同一門牌，住址證明要保留座號。",
+    "gap": "地政總署以何文田山畔整個項目列錄，政府地址可查第1及2座，暫未見須另列的住宅分期。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=18",
+        "label": "地政總署何文田山畔公契及預售紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "何文田山畔住宅",
+        "building": "1座",
+        "street": "薈然徑",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "何文田山畔住宅",
+        "building": "2座",
+        "street": "薈然徑",
+        "numbers": "8",
+        "net": "35"
+      }
+    ],
+    "relatedSlugs": [
+      "mantin-heights",
+      "whampoa-garden"
+    ]
+  },
+  {
+    "slug": "the-belchers",
+    "name": "寶翠園",
+    "english": "The Belcher’s",
+    "area": "中西區石塘咀",
+    "nets": [
+      "11"
+    ],
+    "summary": "薄扶林道89號寶翠園兩期六座住宅在11校網。查「薄扶林」時要看完整門牌，南區部分地址屬18網。",
+    "note": "寶翠園住宅用薄扶林道89號加座號。若搜尋先見卑路乍街8號，該條政府地址記錄對應西寶城商場，請再核對住宅地址。",
+    "gap": "地政總署明列第2期為第5、6及8座。政府地址服務可查六座住宅，表內按兩期列出。",
+    "sources": [
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/HKW%5Bfrom%201994%5D.pdf#page=9",
+        "label": "地政總署寶翠園兩期住宅紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "薄扶林道",
+        "numbers": "89",
+        "net": "11"
+      }
+    ]
+  },
+  {
+    "slug": "grand-yoho",
+    "name": "Grand YOHO",
+    "english": "Grand YOHO",
+    "area": "元朗區元朗站一帶",
+    "nets": [
+      "74"
+    ],
+    "summary": "朗日路9號Grand YOHO第1、2期七座已核住宅在74校網。",
+    "note": "元朗站附近有多個YOHO屋苑。Grand YOHO用朗日路9號，政府地址把元龍街9號另列為新時代中城。查住址時先分清朗日路和元龍街。",
+    "gap": "新鴻基列第1期為第1、2、9、10座，第2期為第3、5、8座。第3期可查到發展商曾公布的地段（元朗市地段第507號餘段），樓座、住宅門牌及逐座校網仍待確認。朗日路9號的地址表只涵蓋已核的第1、2期。",
+    "sources": [
+      {
+        "url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2021q4/tc/PDF/SHKPQTY_2021q4_ENTC_4-17.pdf#page=6",
+        "label": "新鴻基地產Grand YOHO第1、2期門牌及座號"
+      },
+      {
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Yuen%20Long%5Bfrom%201994%5D.pdf#page=8",
+        "label": "地政總署元朗Grand YOHO分期紀錄"
+      },
+      {
+        "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2020_21.pdf#page=40",
+        "label": "新鴻基地產年報第3期項目資料"
+      },
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1004/2023100400815.pdf#page=40",
+        "label": "港交所刊載的第3期地段紀錄"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第1期",
+        "building": "9座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第1期",
+        "building": "10座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "朗日路",
+        "numbers": "9",
+        "net": "74"
+      }
+    ]
+  },
+  {
     "slug": "island-harbourview",
     "name": "維港灣",
     "english": "Island Harbourview",
