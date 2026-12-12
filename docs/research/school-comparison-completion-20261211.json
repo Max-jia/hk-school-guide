@@ -1,10 +1,10 @@
 {
   "date": "2026-12-11",
   "existingComparisons": 40,
-  "newComparisons": 40,
-  "completeSeries": 80,
+  "newComparisons": 60,
+  "completeSeries": 100,
   "counts": {
-    "kg": 11,
+    "kg": 31,
     "primary": 28,
     "secondary": 41
   },
@@ -16,9 +16,1938 @@
     "primary": {
       "url": "https://www.chsc.hk/datagovhk/psp_2026_tc.csv",
       "sha256": "6f788f6196abb3236c7547adb3909ca85fd27af67514a7b2cd27dc79877c27a8"
+    },
+    "kindergarten": {
+      "url": "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/free-quality-kg-edu/KGP_2026_tc.csv",
+      "sha256": "38fe77e0d1bb13f3e55e411c26409cc27a664345791d59612c46418bd589925e"
     }
   },
   "comparisons": [
+    {
+      "slug": "st-catherines-vs-alliance-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "九龍塘K1，半日上課與語言組別怎樣選？",
+      "editorialCharacters": 365,
+      "schools": [
+        {
+          "key": "stcat",
+          "name": "國際英文幼稚園",
+          "short": "國際英文",
+          "code": "215120",
+          "addr": "九龍九龍塘羅福道4及6號；九龍九龍塘雅息士道1號",
+          "report": "stcat",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 80,234元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘羅福道4及6號；九龍九龍塘雅息士道1號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 80,234元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2151200001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215120.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "b0fb65c2b83964171ffb29d3d99b50e36512bdbb1eaacecc5ade835f0e43134e"
+            }
+          ],
+          "rawRow": "2151200001"
+        },
+        {
+          "key": "alliance",
+          "name": "宣道幼稚園",
+          "short": "宣道幼稚園",
+          "code": "138835",
+          "addr": "九龍蘭開夏道2號1樓部份及2樓部份",
+          "report": "alliance",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 41,000元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍蘭開夏道2號1樓部份及2樓部份"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 41,000元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1388350003",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/138835.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c65699b07070c1f4bb512be17312bc99be74a79482217fad755e2851eed19457"
+            }
+          ],
+          "rawRow": "1388350003"
+        }
+      ],
+      "extraSource": "https://admission.ekinder.com.hk/stcikg",
+      "internalLinks": [
+        "/reports/stcat",
+        "/reports/alliance"
+      ]
+    },
+    {
+      "slug": "st-catherines-vs-ycis-kent-road",
+      "stage": "kg",
+      "comparedDecision": "半日K1與全日幼兒班，兩個預算怎樣算？",
+      "editorialCharacters": 361,
+      "schools": [
+        {
+          "key": "stcat",
+          "name": "國際英文幼稚園",
+          "short": "國際英文",
+          "code": "215120",
+          "addr": "九龍九龍塘羅福道4及6號；九龍九龍塘雅息士道1號",
+          "report": "stcat",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 80,234元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘羅福道4及6號；九龍九龍塘雅息士道1號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 80,234元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2151200001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215120.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "b0fb65c2b83964171ffb29d3d99b50e36512bdbb1eaacecc5ade835f0e43134e"
+            }
+          ],
+          "rawRow": "2151200001"
+        },
+        {
+          "key": "ycis-kt",
+          "name": "耀中國際幼稚園（根德道）",
+          "short": "耀中根德道",
+          "code": "566128",
+          "addr": "九龍九龍塘根德道29號地下及1樓",
+          "report": "ycis-kt",
+          "part": "沒有參加",
+          "grade": "非本地",
+          "fee": "全日幼兒班235,730元，另有7,403元膳費；低班K2另有定價。",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘根德道29號地下及1樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "概覽未列K1在讀學生，按證明書及校方評估可報級別。"
+            ],
+            [
+              "獲核准學費資料",
+              "全日幼兒班235,730元，另有7,403元膳費；低班K2另有定價。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5661280001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/566128.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "bae022d97d138fdf53eb6c23cb1f37b7dd5c4f1c3ead4565cd3bc90ab88f0c4a"
+            }
+          ],
+          "rawRow": "5661280001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/stcat",
+        "/reports/ycis-kt"
+      ]
+    },
+    {
+      "slug": "keen-mind-vs-st-nicholas-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "金巴倫道兩間半日園，先比接送還是語言？",
+      "editorialCharacters": 373,
+      "schools": [
+        {
+          "key": "keenmind",
+          "name": "劍鳴幼稚園",
+          "short": "劍鳴",
+          "code": "537713",
+          "addr": "九龍九龍塘金巴倫道13號地下",
+          "report": "keenmind",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 77,462元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘金巴倫道13號地下"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 77,462元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5377130001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/537713.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "26c98a240ee7a5ce0077343219e6a06efeff1cf2c813922c5b2712732e6aa276"
+            }
+          ],
+          "rawRow": "5377130001"
+        },
+        {
+          "key": "snicholas",
+          "name": "金巴倫英文幼稚園",
+          "short": "金巴倫英文",
+          "code": "214868",
+          "addr": "九龍九龍塘金巴倫道57號",
+          "report": "snicholas",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 71,500元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘金巴倫道57號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 71,500元，11期（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2148680001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214868.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "96dc3ec16cffe46108b4f61a5f03820c47cf7ea9f7c2e0f91b58935d23a11719"
+            }
+          ],
+          "rawRow": "2148680001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/keenmind",
+        "/reports/snicholas"
+      ]
+    },
+    {
+      "slug": "cckg-vs-alliance-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "兩所九龍塘幼稚園，為甚麼要先分K1和K2？",
+      "editorialCharacters": 372,
+      "schools": [
+        {
+          "key": "cckg",
+          "name": "基督堂幼稚園",
+          "short": "基督堂",
+          "code": "210196",
+          "addr": "九龍九龍塘志士達道5號3-5樓",
+          "report": "cckg",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "上午低班K2 76,500元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘志士達道5號3-5樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "校方不設K1。2027/28公布低班K2及高班K3申請。"
+            ],
+            [
+              "獲核准學費資料",
+              "上午低班K2 76,500元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2101960001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/210196.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "47316daf32979f4e60c29af1d53bd04ea44753234488770f54048d7f125cb86c"
+            }
+          ],
+          "rawRow": "2101960001"
+        },
+        {
+          "key": "alliance",
+          "name": "宣道幼稚園",
+          "short": "宣道幼稚園",
+          "code": "138835",
+          "addr": "九龍蘭開夏道2號1樓部份及2樓部份",
+          "report": "alliance",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 41,000元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍蘭開夏道2號1樓部份及2樓部份"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 41,000元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1388350003",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/138835.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c65699b07070c1f4bb512be17312bc99be74a79482217fad755e2851eed19457"
+            }
+          ],
+          "rawRow": "1388350003"
+        }
+      ],
+      "extraSource": "https://www.cckg.edu.hk/application-for-admission",
+      "internalLinks": [
+        "/reports/cckg",
+        "/reports/alliance"
+      ]
+    },
+    {
+      "slug": "cckg-vs-soka-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "想由創價讀K1再轉基督堂，先算哪一步？",
+      "editorialCharacters": 365,
+      "schools": [
+        {
+          "key": "cckg",
+          "name": "基督堂幼稚園",
+          "short": "基督堂",
+          "code": "210196",
+          "addr": "九龍九龍塘志士達道5號3-5樓",
+          "report": "cckg",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "上午低班K2 76,500元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍塘志士達道5號3-5樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "校方不設K1。2027/28公布低班K2及高班K3申請。"
+            ],
+            [
+              "獲核准學費資料",
+              "上午低班K2 76,500元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2101960001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/210196.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "47316daf32979f4e60c29af1d53bd04ea44753234488770f54048d7f125cb86c"
+            }
+          ],
+          "rawRow": "2101960001"
+        },
+        {
+          "key": "soka",
+          "name": "香港創價幼稚園",
+          "short": "香港創價",
+          "code": "325856",
+          "addr": "九龍九龍城慕禮道4號",
+          "report": "soka",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後2,167元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城慕禮道4號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後2,167元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3258560001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325856.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "664931c7acc0f3f788afdbcba4300bedadfaba354217d043bc9ae4488edd9905"
+            }
+          ],
+          "rawRow": "3258560001"
+        }
+      ],
+      "extraSource": "https://www.cckg.edu.hk/application-for-admission",
+      "internalLinks": [
+        "/reports/cckg",
+        "/reports/soka"
+      ]
+    },
+    {
+      "slug": "soka-vs-munsang-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "九龍城K1的資助差額，跟升小計劃怎樣一起算？",
+      "editorialCharacters": 364,
+      "schools": [
+        {
+          "key": "soka",
+          "name": "香港創價幼稚園",
+          "short": "香港創價",
+          "code": "325856",
+          "addr": "九龍九龍城慕禮道4號",
+          "report": "soka",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後2,167元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城慕禮道4號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後2,167元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3258560001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325856.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "664931c7acc0f3f788afdbcba4300bedadfaba354217d043bc9ae4488edd9905"
+            }
+          ],
+          "rawRow": "3258560001"
+        },
+        {
+          "key": "munsang",
+          "name": "民生書院幼稚園",
+          "short": "民生幼稚園",
+          "code": "575410",
+          "addr": "九龍東寶庭道8號A座地下至三樓, F座地下至三樓及F座新翼地下F102及二樓F202室",
+          "report": "munsang",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 53,390元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍東寶庭道8號A座地下至三樓, F座地下至三樓及F座新翼地下F102及二樓F202室"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 53,390元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5754100001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/575410.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "31b1aea6d7b2f875ca89aeb5b22eb74d017fbc5271b1cc23d8281aeaa13aeccd"
+            }
+          ],
+          "rawRow": "5754100001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/soka",
+        "/reports/munsang"
+      ]
+    },
+    {
+      "slug": "heep-yunn-vs-soka-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "同參加教育計劃，協恩和創價怎樣用校舍與課堂取捨？",
+      "editorialCharacters": 364,
+      "schools": [
+        {
+          "key": "hy",
+          "name": "協恩中學附屬幼稚園",
+          "short": "協恩附屬幼稚園",
+          "code": "132870",
+          "addr": "九龍九龍城農圃道1號",
+          "report": "hy",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城農圃道1號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後免學費（證明書生效：2026-09-02）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1328700001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132870.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c059e247b5cf162b1cb72051aaff844b31cc347f58547380e478471fc54b5404"
+            }
+          ],
+          "rawRow": "1328700001"
+        },
+        {
+          "key": "soka",
+          "name": "香港創價幼稚園",
+          "short": "香港創價",
+          "code": "325856",
+          "addr": "九龍九龍城慕禮道4號",
+          "report": "soka",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後2,167元，11期",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城慕禮道4號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後2,167元，11期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3258560001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325856.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "664931c7acc0f3f788afdbcba4300bedadfaba354217d043bc9ae4488edd9905"
+            }
+          ],
+          "rawRow": "3258560001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/hy",
+        "/reports/soka"
+      ]
+    },
+    {
+      "slug": "heep-yunn-vs-kowloon-ling-liang-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "農圃道和嘉林邊道，半日免學費之後看甚麼？",
+      "editorialCharacters": 345,
+      "schools": [
+        {
+          "key": "hy",
+          "name": "協恩中學附屬幼稚園",
+          "short": "協恩附屬幼稚園",
+          "code": "132870",
+          "addr": "九龍九龍城農圃道1號",
+          "report": "hy",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城農圃道1號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後免學費（證明書生效：2026-09-02）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1328700001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132870.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c059e247b5cf162b1cb72051aaff844b31cc347f58547380e478471fc54b5404"
+            }
+          ],
+          "rawRow": "1328700001"
+        },
+        {
+          "key": "kowloon-ling-liang-church-kg",
+          "name": "九龍靈糧堂幼稚園",
+          "short": "九龍靈糧堂幼稚園",
+          "code": "324680",
+          "addr": "九龍九龍城嘉林邊道1號3樓",
+          "report": "kowloon-ling-liang-church-kg",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城嘉林邊道1號3樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後免學費（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324680.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "dcb6d23e54c14e087552c5cfc348d58f112147d0cd6469d1e56818d1213a7c14"
+            }
+          ],
+          "rawRow": "3246800001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/hy",
+        "/reports/kowloon-ling-liang-church-kg"
+      ]
+    },
+    {
+      "slug": "veo-homantin-vs-learning-habitat-hampton",
+      "stage": "kg",
+      "comparedDecision": "何文田與凱帆薈，半日班時段和語言先核哪項？",
+      "editorialCharacters": 378,
+      "schools": [
+        {
+          "key": "veo-hmt",
+          "name": "維多利亞（何文田）國際幼稚園",
+          "short": "何文田維多利亞",
+          "code": "618039",
+          "addr": "九龍何文田迦密村街9號君逸山地下",
+          "report": "veo-hmt",
+          "part": "沒有參加",
+          "grade": "非本地",
+          "fee": "半日K1 120,934元，11期；PN按年齡另列。",
+          "rows": [
+            [
+              "校址",
+              "九龍何文田迦密村街9號君逸山地下"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 120,934元，11期；PN按年齡另列。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6180390001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/618039.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "2146e27987ca29ada8ee9bf1e333a6f386c7fa565ef0f9d1cc363d5b385e4f41"
+            },
+            {
+              "url": "https://www.victoria.edu.hk/tution/",
+              "label": "校方2026/27校舍及級別學費表",
+              "sha256": "9b8a340753e57d062688eccf53550e9c32c454d30201a4dd0f8748f173a22e5a"
+            }
+          ],
+          "rawRow": "6180390001"
+        },
+        {
+          "key": "lh-sf",
+          "name": "學之園幼稚園（凱帆薈）",
+          "short": "學之園凱帆薈",
+          "code": "561207",
+          "addr": "九龍大角咀海帆道11號凱帆薈5樓2號舖",
+          "report": "lh-sf",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "校方2026/27半日K1粵英90,000元、普英93,600元，各12期。收費證也列核准全日費，校方該學年費表只列半日。",
+          "rows": [
+            [
+              "校址",
+              "九龍大角咀海帆道11號凱帆薈5樓2號舖"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "校方2026/27半日K1粵英90,000元、普英93,600元，各12期。收費證也列核准全日費，校方該學年費表只列半日。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5612070001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/561207.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c46b9cf1861188ab09b456022cd7932d4923c94087f20fb12f7e181f8bb83023"
+            },
+            {
+              "url": "https://www.learninghabitat.org/en/admission/fees",
+              "label": "校方2026/27半日學費表",
+              "sha256": "0bcb7d22daa98b50eab6c4cc57dfeb63d89ba336ffa842fd078f74babc5cc9e6"
+            }
+          ],
+          "rawRow": "5612070001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/veo-hmt",
+        "/reports/lh-sf"
+      ]
+    },
+    {
+      "slug": "veo-belchers-vs-kau-yan-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "西區K1，寶翠園和救恩要先核對哪張收費證？",
+      "editorialCharacters": 378,
+      "schools": [
+        {
+          "key": "veo-bcy",
+          "name": "維多利亞（寶翠園）幼稚園",
+          "short": "寶翠園維多利亞",
+          "code": "542164",
+          "addr": "香港卑路乍街8號西寶城3樓幼稚園",
+          "report": "veo-bcy",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 133,100元，11期；兩歲以上PN費用另列。",
+          "rows": [
+            [
+              "校址",
+              "香港卑路乍街8號西寶城3樓幼稚園"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 133,100元，11期；兩歲以上PN費用另列。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5421640001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/542164.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "7607ced66b36196d9a2a673f8d681d64816a84bff915aacb003e7695df0c77c2"
+            },
+            {
+              "url": "https://www.victoria.edu.hk/tution/",
+              "label": "校方2026/27校舍及級別學費表",
+              "sha256": "9b8a340753e57d062688eccf53550e9c32c454d30201a4dd0f8748f173a22e5a"
+            }
+          ],
+          "rawRow": "5421640001"
+        },
+        {
+          "key": "ky",
+          "name": "救恩學校",
+          "short": "救恩幼稚園",
+          "code": "512273",
+          "addr": "香港西營盤高街97號A及B",
+          "report": "ky",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後10,930元，10期；證明書另有小學及未扣資助頁。",
+          "rows": [
+            [
+              "校址",
+              "香港西營盤高街97號A及B"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後10,930元，10期；證明書另有小學及未扣資助頁。（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5122730002",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/512273.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1da104b9fb934f10f9552b5471be1748f51c60fa64cd576d2bb87c866b09bba4"
+            }
+          ],
+          "rawRow": "5122730002"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/veo-bcy",
+        "/reports/ky"
+      ]
+    },
+    {
+      "slug": "veo-ocean-pride-vs-tsuen-wan-ling-liang",
+      "stage": "kg",
+      "comparedDecision": "荃灣西半日和全日選校，膳食及接送怎樣計？",
+      "editorialCharacters": 398,
+      "schools": [
+        {
+          "key": "veo-op",
+          "name": "維多利亞（海之戀）國際幼稚園",
+          "short": "海之戀維多利亞",
+          "code": "619850",
+          "addr": "新界荃灣西大河道100號海之戀商場地下G36-G37及地下幼稚園",
+          "report": "veo-op",
+          "part": "沒有參加",
+          "grade": "非本地",
+          "fee": "半日K1 117,370元，11期；兩歲以上PN費用另列。",
+          "rows": [
+            [
+              "校址",
+              "新界荃灣西大河道100號海之戀商場地下G36-G37及地下幼稚園"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 117,370元，11期；兩歲以上PN費用另列。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=6198500001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/619850.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "f801d8292baedf4f12461eb03bbcb49a3abc232e93a490d9de1b5e5467434738"
+            },
+            {
+              "url": "https://www.victoria.edu.hk/tution/",
+              "label": "校方2026/27校舍及級別學費表",
+              "sha256": "9b8a340753e57d062688eccf53550e9c32c454d30201a4dd0f8748f173a22e5a"
+            }
+          ],
+          "rawRow": "6198500001"
+        },
+        {
+          "key": "llc-tsuen-wan",
+          "name": "香港靈糧堂荃灣幼稚園",
+          "short": "荃灣靈糧堂",
+          "code": "595969",
+          "addr": "新界荃灣海濱花園平台C（第9至12座）P層幼稚園及128-129號舖",
+          "report": "llc-tsuen-wan",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1 3,260元；全日K1 29,900元，另膳食5,500元，為扣資助後學費欄。",
+          "rows": [
+            [
+              "校址",
+              "新界荃灣海濱花園平台C（第9至12座）P層幼稚園及128-129號舖"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午、全日"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 3,260元；全日K1 29,900元，另膳食5,500元，為扣資助後學費欄。（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5959690001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/595969.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "ffcdd2726601e10fadfbe2fa443a558676871c5de5011ce16ce238291cc206ab"
+            }
+          ],
+          "rawRow": "5959690001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/veo-op",
+        "/reports/llc-tsuen-wan"
+      ]
+    },
+    {
+      "slug": "learning-habitat-hampton-vs-tak-sun",
+      "stage": "kg",
+      "comparedDecision": "大角咀與佐敦K1，固定接送和語言組別怎樣權衡？",
+      "editorialCharacters": 390,
+      "schools": [
+        {
+          "key": "lh-sf",
+          "name": "學之園幼稚園（凱帆薈）",
+          "short": "學之園凱帆薈",
+          "code": "561207",
+          "addr": "九龍大角咀海帆道11號凱帆薈5樓2號舖",
+          "report": "lh-sf",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "校方2026/27半日K1粵英90,000元、普英93,600元，各12期。收費證也列核准全日費，校方該學年費表只列半日。",
+          "rows": [
+            [
+              "校址",
+              "九龍大角咀海帆道11號凱帆薈5樓2號舖"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "校方2026/27半日K1粵英90,000元、普英93,600元，各12期。收費證也列核准全日費，校方該學年費表只列半日。（證明書生效：2026-08-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=5612070001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/561207.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c46b9cf1861188ab09b456022cd7932d4923c94087f20fb12f7e181f8bb83023"
+            },
+            {
+              "url": "https://www.learninghabitat.org/en/admission/fees",
+              "label": "校方2026/27半日學費表",
+              "sha256": "0bcb7d22daa98b50eab6c4cc57dfeb63d89ba336ffa842fd078f74babc5cc9e6"
+            }
+          ],
+          "rawRow": "5612070001"
+        },
+        {
+          "key": "tak-sun-kg",
+          "name": "德信幼稚園",
+          "short": "德信幼稚園",
+          "code": "133582",
+          "addr": "九龍尖沙咀柯士甸道103號",
+          "report": "tak-sun-kg",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "九龍尖沙咀柯士甸道103號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後免學費（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1335820001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133582.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "86d3ebe84772a94facdfce9f1e2fc55f1dc1c7463822fadf2dcf7e6f29baf43b"
+            }
+          ],
+          "rawRow": "1335820001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/lh-sf",
+        "/reports/tak-sun-kg"
+      ]
+    },
+    {
+      "slug": "st-pauls-vs-st-stephens-girls-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "銅鑼灣與柏道K1，怎樣看同名小學及註冊？",
+      "editorialCharacters": 352,
+      "schools": [
+        {
+          "key": "spk",
+          "name": "聖保祿幼稚園",
+          "short": "聖保祿幼稚園",
+          "code": "214612",
+          "addr": "香港銅鑼灣禮頓道1018地段地下至2樓",
+          "report": "spk",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1 34,050元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港銅鑼灣禮頓道1018地段地下至2樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1 34,050元，10期（證明書生效：2021-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2146120001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214612.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1ec869a973a01b0709e083bbc9809d7a1deac996e0a1721d27736e9e6b054f4e"
+            }
+          ],
+          "rawRow": "2146120001"
+        },
+        {
+          "key": "ssgc",
+          "name": "聖士提反女子中學附屬幼稚園",
+          "short": "聖士提反女幼",
+          "code": "132896",
+          "addr": "香港中環柏道33號地下部份車庫及1樓全層",
+          "report": "ssgc",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港中環柏道33號地下部份車庫及1樓全層"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2018-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1328960001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132896.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "d0e9aea7bf48e2d690709211b1b0b0b5476f28bbcfa4b5dbc14e01e1c55e30af"
+            }
+          ],
+          "rawRow": "1328960001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/spk",
+        "/reports/ssgc"
+      ]
+    },
+    {
+      "slug": "st-pauls-vs-st-margarets-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "銅鑼灣和跑馬地的天主教幼稚園，怎樣比較K1？",
+      "editorialCharacters": 346,
+      "schools": [
+        {
+          "key": "spk",
+          "name": "聖保祿幼稚園",
+          "short": "聖保祿幼稚園",
+          "code": "214612",
+          "addr": "香港銅鑼灣禮頓道1018地段地下至2樓",
+          "report": "spk",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1 34,050元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港銅鑼灣禮頓道1018地段地下至2樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1 34,050元，10期（證明書生效：2021-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2146120001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214612.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1ec869a973a01b0709e083bbc9809d7a1deac996e0a1721d27736e9e6b054f4e"
+            }
+          ],
+          "rawRow": "2146120001"
+        },
+        {
+          "key": "smm",
+          "name": "天主教聖瑪加利大幼稚園",
+          "short": "聖瑪加利大",
+          "code": "325368",
+          "addr": "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓",
+          "report": "smm",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2021-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3253680001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325368.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1770711b2981a241b3cb8ca8ac80a0a6bdf52aa98df3685a26ce344ce64e3846"
+            }
+          ],
+          "rawRow": "3253680001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/spk",
+        "/reports/smm"
+      ]
+    },
+    {
+      "slug": "precious-blood-vs-st-margarets-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "跑馬地兩所天主教幼稚園，免學費後怎樣比？",
+      "editorialCharacters": 350,
+      "schools": [
+        {
+          "key": "pb",
+          "name": "寶血幼稚園",
+          "short": "跑馬地寶血",
+          "code": "133019",
+          "addr": "香港跑馬地冬青道9號",
+          "report": "pb",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港跑馬地冬青道9號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2024-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1330190001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133019.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "5cdd6988e0b4ec5c22393050687d7039e1bf34beae403a627a84cf445fd87af0"
+            }
+          ],
+          "rawRow": "1330190001"
+        },
+        {
+          "key": "smm",
+          "name": "天主教聖瑪加利大幼稚園",
+          "short": "聖瑪加利大",
+          "code": "325368",
+          "addr": "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓",
+          "report": "smm",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2021-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3253680001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325368.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1770711b2981a241b3cb8ca8ac80a0a6bdf52aa98df3685a26ce344ce64e3846"
+            }
+          ],
+          "rawRow": "3253680001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/pb",
+        "/reports/smm"
+      ]
+    },
+    {
+      "slug": "causeway-bay-ling-liang-vs-precious-blood",
+      "stage": "kg",
+      "comparedDecision": "銅鑼灣靈糧堂和跑馬地寶血，接送與升小怎樣選？",
+      "editorialCharacters": 340,
+      "schools": [
+        {
+          "key": "llc",
+          "name": "香港靈糧堂幼稚園",
+          "short": "銅鑼灣靈糧堂",
+          "code": "133744",
+          "addr": "香港銅鑼灣禮頓里6號",
+          "report": "llc",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港銅鑼灣禮頓里6號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2018-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1337440001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133744.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "d30a36ca963b929463d239067d3aa41cc0e406dd678aad4dfa0967a801cb51d2"
+            }
+          ],
+          "rawRow": "1337440001"
+        },
+        {
+          "key": "pb",
+          "name": "寶血幼稚園",
+          "short": "跑馬地寶血",
+          "code": "133019",
+          "addr": "香港跑馬地冬青道9號",
+          "report": "pb",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港跑馬地冬青道9號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2024-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1330190001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/133019.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "5cdd6988e0b4ec5c22393050687d7039e1bf34beae403a627a84cf445fd87af0"
+            }
+          ],
+          "rawRow": "1330190001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/llc",
+        "/reports/pb"
+      ]
+    },
+    {
+      "slug": "sacred-heart-vs-skh-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "羅便臣道和畢拉山K1，先拿到哪種時段較重要？",
+      "editorialCharacters": 356,
+      "schools": [
+        {
+          "key": "sacred-heart-canossian-kindergarten",
+          "name": "嘉諾撒聖心幼稚園",
+          "short": "聖心幼稚園",
+          "code": "325970",
+          "addr": "香港中環羅便臣道10號2-5樓",
+          "report": "sacred-heart-canossian-kindergarten",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後1,610元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港中環羅便臣道10號2-5樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後1,610元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3259700001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325970.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "69fc253cc3e68506b9cb047a4e962e042d4414f8c57b75cb0537e7ca5a343c35"
+            }
+          ],
+          "rawRow": "3259700001"
+        },
+        {
+          "key": "skh",
+          "name": "聖公會幼稚園",
+          "short": "聖公會幼稚園",
+          "code": "131636",
+          "addr": "香港畢拉山金文泰道2號",
+          "report": "skh",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 100,000元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港畢拉山金文泰道2號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 100,000元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1316360003",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/131636.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "b4ba4220218c2e4c6db1447a3d48d74b3170898f54899b51d716829c515951d9"
+            }
+          ],
+          "rawRow": "1316360003"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/sacred-heart-canossian-kindergarten",
+        "/reports/skh"
+      ]
+    },
+    {
+      "slug": "raimondi-vs-skh-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "北角高主教和畢拉山聖公會，兩封K1錄取信怎樣讀？",
+      "editorialCharacters": 347,
+      "schools": [
+        {
+          "key": "rc",
+          "name": "高主教書院幼稚園部",
+          "short": "高主教幼稚園部",
+          "code": "215538",
+          "addr": "香港北角建華街30地下至2樓",
+          "report": "rc",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1 40,800元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港北角建華街30地下至2樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1 40,800元，10期（證明書生效：2023-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=2155380001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215538.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "b439d8526a7879b9d64a0a50addd445347eb4729f33acc6ed23a20305b41fc46"
+            }
+          ],
+          "rawRow": "2155380001"
+        },
+        {
+          "key": "skh",
+          "name": "聖公會幼稚園",
+          "short": "聖公會幼稚園",
+          "code": "131636",
+          "addr": "香港畢拉山金文泰道2號",
+          "report": "skh",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 100,000元，10期",
+          "rows": [
+            [
+              "校址",
+              "香港畢拉山金文泰道2號"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 100,000元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1316360003",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/131636.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "b4ba4220218c2e4c6db1447a3d48d74b3170898f54899b51d716829c515951d9"
+            }
+          ],
+          "rawRow": "1316360003"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/rc",
+        "/reports/skh"
+      ]
+    },
+    {
+      "slug": "causeway-bay-veo-vs-st-margarets",
+      "stage": "kg",
+      "comparedDecision": "興發街與樂活道K1，半日收費之外怎樣選？",
+      "editorialCharacters": 343,
+      "schools": [
+        {
+          "key": "veo-cwb",
+          "name": "銅鑼灣維多利亞國際幼稚園",
+          "short": "銅鑼灣維多利亞（興發街）",
+          "code": "325651",
+          "addr": "香港銅鑼灣興發街32-36號3樓及天台",
+          "report": "veo-cwb",
+          "part": "沒有參加",
+          "grade": "非本地",
+          "fee": "興發街半日幼兒班（K1）96,480元，10期；新學年另按校方通知核對。",
+          "rows": [
+            [
+              "校址",
+              "香港銅鑼灣興發街32-36號3樓及天台"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "興發街半日幼兒班（K1）96,480元，10期；新學年另按校方通知核對。（證明書生效：2025-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3256510001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325651.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "a6c2b8259c1687307fa7e9043aac2ac1687c0f0067abe5f9ab674f023239378e"
+            }
+          ],
+          "rawRow": "3256510001"
+        },
+        {
+          "key": "smm",
+          "name": "天主教聖瑪加利大幼稚園",
+          "short": "聖瑪加利大",
+          "code": "325368",
+          "addr": "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓",
+          "report": "smm",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "公開證明書列半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "香港跑馬地樂活道2號A聖瑪加利大堂區中心3樓及4樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "公開證明書列半日K1扣資助後免學費（證明書生效：2021-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3253680001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325368.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "1770711b2981a241b3cb8ca8ac80a0a6bdf52aa98df3685a26ce344ce64e3846"
+            }
+          ],
+          "rawRow": "3253680001"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/veo-cwb",
+        "/reports/smm"
+      ]
+    },
+    {
+      "slug": "kowloon-ling-liang-vs-alliance-kindergarten",
+      "stage": "kg",
+      "comparedDecision": "嘉林邊道與蘭開夏道，半日K1怎樣比支出？",
+      "editorialCharacters": 349,
+      "schools": [
+        {
+          "key": "kowloon-ling-liang-church-kg",
+          "name": "九龍靈糧堂幼稚園",
+          "short": "九龍靈糧堂幼稚園",
+          "code": "324680",
+          "addr": "九龍九龍城嘉林邊道1號3樓",
+          "report": "kowloon-ling-liang-church-kg",
+          "part": "有參加",
+          "grade": "本地",
+          "fee": "半日K1扣資助後免學費",
+          "rows": [
+            [
+              "校址",
+              "九龍九龍城嘉林邊道1號3樓"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1扣資助後免學費（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=3246800001",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/324680.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "dcb6d23e54c14e087552c5cfc348d58f112147d0cd6469d1e56818d1213a7c14"
+            }
+          ],
+          "rawRow": "3246800001"
+        },
+        {
+          "key": "alliance",
+          "name": "宣道幼稚園",
+          "short": "宣道幼稚園",
+          "code": "138835",
+          "addr": "九龍蘭開夏道2號1樓部份及2樓部份",
+          "report": "alliance",
+          "part": "沒有參加",
+          "grade": "本地",
+          "fee": "半日K1 41,000元，10期",
+          "rows": [
+            [
+              "校址",
+              "九龍蘭開夏道2號1樓部份及2樓部份"
+            ],
+            [
+              "幼稚園教育計劃／2至3歲幼兒服務",
+              "計劃沒有參加；概覽所列2至3歲服務：沒有"
+            ],
+            [
+              "K1時段（概覽載有在讀紀錄）",
+              "上午、下午"
+            ],
+            [
+              "獲核准學費資料",
+              "半日K1 41,000元，10期（證明書生效：2026-09-01）"
+            ]
+          ],
+          "sources": [
+            {
+              "url": "https://kgp2026.kindergartenprofile.com/school/?schid=1388350003",
+              "label": "幼稚園概覽"
+            },
+            {
+              "url": "https://applications.edb.gov.hk/schoolsearch/schoolfee/138835.pdf",
+              "label": "教育局收費證明書",
+              "sha256": "c65699b07070c1f4bb512be17312bc99be74a79482217fad755e2851eed19457"
+            }
+          ],
+          "rawRow": "1388350003"
+        }
+      ],
+      "extraSource": null,
+      "internalLinks": [
+        "/reports/kowloon-ling-liang-church-kg",
+        "/reports/alliance"
+      ]
+    },
     {
       "slug": "maryknoll-vs-heep-yunn-primary",
       "stage": "primary",
@@ -3845,6 +5774,86 @@
   "followUp": {
     "date": "2026-12-12",
     "schoolsByComparison": {
+      "st-catherines-vs-alliance-kindergarten": [
+        "stcat",
+        "alliance"
+      ],
+      "st-catherines-vs-ycis-kent-road": [
+        "stcat",
+        "ycis-kt"
+      ],
+      "keen-mind-vs-st-nicholas-kindergarten": [
+        "keenmind",
+        "snicholas"
+      ],
+      "cckg-vs-alliance-kindergarten": [
+        "cckg",
+        "alliance"
+      ],
+      "cckg-vs-soka-kindergarten": [
+        "cckg",
+        "soka"
+      ],
+      "soka-vs-munsang-kindergarten": [
+        "soka",
+        "munsang"
+      ],
+      "heep-yunn-vs-soka-kindergarten": [
+        "hy",
+        "soka"
+      ],
+      "heep-yunn-vs-kowloon-ling-liang-kindergarten": [
+        "hy",
+        "kowloon-ling-liang-church-kg"
+      ],
+      "veo-homantin-vs-learning-habitat-hampton": [
+        "veo-hmt",
+        "lh-sf"
+      ],
+      "veo-belchers-vs-kau-yan-kindergarten": [
+        "veo-bcy",
+        "ky"
+      ],
+      "veo-ocean-pride-vs-tsuen-wan-ling-liang": [
+        "veo-op",
+        "llc-tsuen-wan"
+      ],
+      "learning-habitat-hampton-vs-tak-sun": [
+        "lh-sf",
+        "tak-sun-kg"
+      ],
+      "st-pauls-vs-st-stephens-girls-kindergarten": [
+        "spk",
+        "ssgc"
+      ],
+      "st-pauls-vs-st-margarets-kindergarten": [
+        "spk",
+        "smm"
+      ],
+      "precious-blood-vs-st-margarets-kindergarten": [
+        "pb",
+        "smm"
+      ],
+      "causeway-bay-ling-liang-vs-precious-blood": [
+        "llc",
+        "pb"
+      ],
+      "sacred-heart-vs-skh-kindergarten": [
+        "sacred-heart-canossian-kindergarten",
+        "skh"
+      ],
+      "raimondi-vs-skh-kindergarten": [
+        "rc",
+        "skh"
+      ],
+      "causeway-bay-veo-vs-st-margarets": [
+        "veo-cwb",
+        "smm"
+      ],
+      "kowloon-ling-liang-vs-alliance-kindergarten": [
+        "kowloon-ling-liang-church-kg",
+        "alliance"
+      ],
       "maryknoll-vs-heep-yunn-primary": [
         "mcs",
         "hyps"
@@ -4011,7 +6020,9 @@
     "notes": [
       "瑪利諾修院中學部須知改用校方第二版，保留30%面試比重，第二版移除了「實體／網上」字樣。",
       "民生校方文件檔名含2026_27，首頁及日程均屬2027/28；移除另列的2023/24舊文件。",
-      "德望當屆原文以校方搜尋索引全文核對，直接下載只回傳驗證畫面。"
+      "德望當屆原文以校方搜尋索引全文核對，直接下載只回傳驗證畫面。",
+      "幼稚園概覽個別頁如出現429，以教育局當屆CSV同校舍行核對，並在20篇對比加入CSV下載入口。",
+      "基督堂官網明列不設K1，2027/28招生頁同時提供K2、K3申請安排。"
     ]
   }
 }
