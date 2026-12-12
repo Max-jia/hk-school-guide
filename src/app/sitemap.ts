@@ -11,6 +11,7 @@ import { directoryStaticPages } from "@/lib/school-directory-pages";
 import { directoryAlternates, directoryIndexable } from "@/lib/directory-search-policy";
 import { directoryPagePath } from "@/lib/school-directory-pagination";
 import { loadReport, reportRevisionDate } from "@/lib/reports";
+import { checkedOn, estatePath, estates } from "@/lib/estate-school-nets";
 
 const REPORTS_DIR = path.join(process.cwd(), "src/content/reports");
 const DISTRICTS = districts as { slug: string }[];
@@ -105,6 +106,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    { url: `${SITE_URL}${estatePath}`, lastModified: checkedOn, changeFrequency: "monthly" },
+    ...estates.map(({ slug }) => ({
+      url: `${SITE_URL}${estatePath}/${slug}`,
+      lastModified: checkedOn,
+      changeFrequency: "monthly" as const,
+    })),
     {
       url: `${SITE_URL}/tools/p1-simulator`,
       changeFrequency: "monthly",

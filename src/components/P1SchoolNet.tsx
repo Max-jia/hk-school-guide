@@ -1,6 +1,7 @@
 "use client";
 
 import Localize from "@/components/Localize";
+import Link from "next/link";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 
 import { useMemo, useState, useSyncExternalStore } from "react";
@@ -86,6 +87,9 @@ export default function P1SchoolNet({ guide, locale = "tc", articles }: { guide?
             统一派位阶段部分学校亦供其他校网选择（暂定统一派位学额），此处为自行分配阶段所属校网。
           </p>
           <DataVersionBadge locale={locale} />
+          <Link href={localeHref("/estates", locale)} className="mt-3 inline-block text-sm font-semibold underline underline-offset-4">
+            {L("知道屋苑名？按樓座和門牌查校網", locale)}
+          </Link>
         </div>
 
         {/* 校网选择 */}

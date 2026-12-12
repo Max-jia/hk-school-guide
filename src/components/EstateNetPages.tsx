@@ -1,0 +1,166 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
+import EstateAddressTable from "@/components/EstateAddressTable";
+import { primaryNetArticles } from "@/lib/blog-clusters";
+import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
+import {
+  checkedOn,
+  estatePath,
+  estates,
+  officialAddressData,
+  officialBoundaryData,
+  officialSchoolNetMap,
+  officialSchoolNets,
+  schoolYear,
+  type Estate,
+} from "@/lib/estate-school-nets";
+
+const card = "rounded-2xl border border-[var(--p-gray-300)] bg-[var(--p-card)] p-5 sm:p-6";
+const prominent = "text-[var(--p-fg)] underline decoration-[var(--p-purple)] underline-offset-4 hover:decoration-2";
+const muted = "text-[var(--p-secondary)]";
+const frame = "mx-auto w-full max-w-5xl px-4 pb-16 pt-8 text-[var(--p-fg)] sm:px-8 sm:pt-12";
+
+function addressText(value: string, locale: Locale) {
+  return locale === "tc" ? value : L(value, locale);
+}
+
+function yearNetLabel(nets: string[], locale: Locale) {
+  return L(nets.map(net => `${net}校網`).join("、"), locale);
+}
+
+export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
+  const path = estate ? `${estatePath}/${estate.slug}` : estatePath;
+  const title = estate
+    ? `${estate.name}小一校網｜${yearNetLabel(estate.nets, locale)}、樓座及門牌 ${schoolYear}`
+    : `香港熱門屋苑小一校網查詢｜按樓座及門牌查 ${schoolYear}`;
+  const description = estate
+    ? `${estate.summary}${schoolYear} 小一選校可查已核地址、官立及資助小學名單、校網攻略和乙部填表工具。`
+    : `按香港屋苑、期數、樓座和門牌查 ${schoolYear} 小一校網。可查看已核地址、官立及資助小學名單和統一派位乙部填表工具。`;
+  return {
+    title: L(title, locale),
+    description: L(description, locale),
+    alternates: { canonical: localeHref(path, locale), languages: languageAlternates(path) },
+    openGraph: {
+      title: L(title, locale),
+      description: L(description, locale),
+      url: localeHref(path, locale),
+      type: "website",
+    },
+    twitter: { card: "summary", title: L(title, locale), description: L(description, locale) },
+  };
+}
+
+export function EstateNetIndex({ locale }: { locale: Locale }) {
+  return (
+    <>
+    <SiteHeader locale={locale} />
+    <main className={frame}>
+      <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
+        <Link className={prominent} href={localeHref("/tools/p1-school-net", locale)}>{L("小一校網及學校名單", locale)}</Link>
+        <Link className={prominent} href={localeHref(estatePath, otherLocale(locale))}>{locale === "tc" ? "简体" : "繁體"}</Link>
+      </div>
+      <header className="mt-6 max-w-3xl">
+        <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)}</p>
+        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L("按屋苑查小一校網", locale)}</h1>
+        <p className={`mt-4 leading-relaxed ${muted}`}>{L("選屋苑後，用住址證明上的期數、樓座和門牌核對。每頁附已核地址、校網攻略、官津小學名單和乙部填表入口。本批已核地址均落在各屋苑列出的同一校網內。", locale)}</p>
+      </header>
+      <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+        {estates.map(estate => (
+          <li key={estate.slug}>
+            <Link href={localeHref(`${estatePath}/${estate.slug}`, locale)} className={`${card} group block h-full hover:border-[var(--p-purple)]`}>
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 className="text-xl font-semibold group-hover:underline">{L(estate.name, locale)}</h2>
+                <span className="text-sm font-semibold">{yearNetLabel(estate.nets, locale)}</span>
+              </div>
+              <p className={`mt-1 text-sm ${muted}`}>{addressText(estate.area, locale)} · {estate.english}</p>
+              <p className="mt-2 text-sm leading-relaxed">{L(estate.summary, locale)}</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </main>
+    <SiteFooter locale={locale} />
+    </>
+  );
+}
+
+export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Locale }) {
+  const path = `${estatePath}/${estate.slug}`;
+  const netLabel = yearNetLabel(estate.nets, locale);
+
+  return (
+    <>
+    <SiteHeader locale={locale} />
+    <main className={frame}>
+      <nav className="flex flex-wrap items-center justify-between gap-3 text-sm" aria-label={L("屋苑校網", locale)}>
+        <Link className={prominent} href={localeHref(estatePath, locale)}>{L("全部屋苑", locale)}</Link>
+        <Link className={prominent} href={localeHref(path, otherLocale(locale))}>{locale === "tc" ? "简体" : "繁體"}</Link>
+      </nav>
+      <header className="mt-6 max-w-3xl">
+        <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)} · {addressText(estate.area, locale)}</p>
+        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L(`${estate.name}小一校網`, locale)}</h1>
+        <p className={`mt-2 text-sm ${muted}`}>{estate.english} · {L("核對日期", locale)} {checkedOn}</p>
+        <p className="mt-4 text-xl font-semibold">{netLabel}</p>
+        <p className="mt-2 leading-relaxed">{L(estate.summary, locale)}</p>
+        <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.note, locale)}</p>
+        <a className={`mt-3 inline-block text-sm ${prominent}`} href="#address-lookup">{L("跳到樓座和門牌", locale)}</a>
+      </header>
+
+      <section className={`mt-7 ${card}`} aria-labelledby="net-next">
+        <h2 id="net-next" className="text-lg font-semibold">{L("查學校及排乙部志願", locale)}</h2>
+        <p className={`mt-2 text-sm leading-relaxed ${muted}`}>{L("乙部是統一派位按住址校網填報的部分。先用名單和攻略挑選學校，再用工具練習排志願。正式可填的學校及編號以當屆教育局統一派位選校名冊為準。", locale)}</p>
+        {estate.nets.map(net => (
+          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium" key={net}>
+            <li><Link className={prominent} href={localeHref(`/blog/${primaryNetArticles[net]}`, locale)}>{L(`${net}校網攻略`, locale)}</Link></li>
+            <li><Link className={prominent} href={localeHref(`/tools/p1-school-net#net-${net}`, locale)}>{L(`${net}校網官津小學名單`, locale)}</Link></li>
+          </ul>
+        ))}
+        <Link className={`mt-3 inline-block text-sm font-medium ${prominent}`} href={localeHref("/tools/p1-simulator", locale)}>{L("打開乙部填表工具", locale)}</Link>
+      </section>
+
+      <section id="address-lookup" className="mt-8 scroll-mt-24" aria-labelledby="address-heading">
+        <h2 id="address-heading" className="text-xl font-semibold">{L("核對期數、樓座和門牌", locale)}</h2>
+        <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.gap, locale)}</p>
+        <EstateAddressTable
+          labels={{
+            phase: L("期數／分區", locale), building: L("樓座", locale),
+            address: L("街道及門牌", locale), net: L("校網", locale),
+            search: L("篩選地址", locale), sample: L("輸入期數、樓座、街道或門牌", locale),
+            unmatched: L("未找到相符記錄。可減少搜尋字，或用下方政府地圖查完整地址。", locale),
+            unverified: L("待確認", locale),
+          }}
+          rows={estate.addresses.map(({ phase, building, street, numbers, net }) => ({
+            phase: addressText(phase || "期數未核實", locale),
+            building: addressText(building, locale),
+            street: addressText(street, locale), numbers,
+            address: numbers ? `${addressText(street, locale)} ${numbers}${L("號", locale)}` : L("門牌待核", locale),
+            net,
+          }))}
+        />
+      </section>
+
+      <section className={`mt-8 ${card}`} aria-labelledby="estate-sources">
+        <h2 id="estate-sources" className="text-lg font-semibold">{L("未列地址怎麼查", locale)}</h2>
+        <p className="mt-2 text-sm leading-relaxed">{L("本頁把政府地址查詢服務的樓座和門牌，與教育局公開的小一校網界線逐項比對。地址找不到或有出入，可用孩子的實際居住地址，在地理資訊地圖的「教育 → 小學」選2027年度小一校網圖層，或致電教育局學位分配組 2832 7700 核實。", locale)}</p>
+        <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {[
+            { label: "教育局小一學校網", url: officialSchoolNets },
+            ...estate.nets.map(net => ({
+              label: `教育局2027年度${net}網小學名冊`,
+              url: `https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net${net}.pdf`,
+            })),
+            { label: "政府地圖查地址", url: officialSchoolNetMap },
+            { label: "教育局查住址校網指南", url: "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/ParentGuide8_TC.pdf" },
+            { label: "教育局校網界線資料", url: officialBoundaryData },
+            { label: "政府地址資料", url: officialAddressData },
+            ...estate.sources,
+          ].map(({ label, url }) => <li key={url}><a className={prominent} href={url}>{addressText(label, locale)}</a></li>)}
+        </ul>
+      </section>
+    </main>
+    <SiteFooter locale={locale} />
+    </>
+  );
+}
