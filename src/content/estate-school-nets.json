@@ -1,5 +1,1737 @@
 [
   {
+    "slug": "metro-city",
+    "checkedOn": "2026-12-13",
+    "name": "新都城",
+    "english": "Metro City",
+    "area": "西貢區將軍澳寶琳",
+    "nets": [
+      "95"
+    ],
+    "summary": "寶琳新都城分三期，共21座住宅，全部屬95校網。第1期在運亨路1號，第2期在欣景路8號，第3期都會豪庭在貿業路8號。",
+    "note": "第2期和第3期都有「8號第1座」。若租約寫的是都會豪庭，查貿業路8號。兩個門牌同屬一網，安排校車接送時仍要說清街名。",
+    "gap": "三期都從第1座開始編號。下表按地政總署分期列出6座、11座和4座。輸入街名可以只看其中一期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第189頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=189"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第16頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=16"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第17頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=17"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第36頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=36"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "4座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "運亨路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "1座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "2座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "4座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "11座",
+        "street": "欣景路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第3期 都會豪庭",
+        "building": "1座",
+        "street": "貿業路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第3期 都會豪庭",
+        "building": "2座",
+        "street": "貿業路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第3期 都會豪庭",
+        "building": "3座",
+        "street": "貿業路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "第3期 都會豪庭",
+        "building": "4座",
+        "street": "貿業路",
+        "numbers": "8",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "east-point-city",
+      "la-cite-noble",
+      "residence-oasis"
+    ]
+  },
+  {
+    "slug": "park-central",
+    "checkedOn": "2026-12-13",
+    "name": "將軍澳中心",
+    "english": "Park Central",
+    "area": "西貢區將軍澳",
+    "nets": [
+      "95"
+    ],
+    "summary": "將軍澳中心在唐德街9號，屬95校網。第1座屬第2期，第5座才屬第1期。將軍澳豪庭也用唐德街9號。",
+    "note": "同樣寫「將軍澳、9號」，唐俊街9號是君傲灣。若在唐德街看樓，還要分清1號將軍澳廣場和9號將軍澳中心。",
+    "gap": "地政總署把第12座（地段66）和將軍澳豪庭（地段74）分開列項，未見兩者的正式期數，表內按原名列出。政府地址服務的住宅座號由第3座跳到第5座。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第211頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=211"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第30頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=30"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第31頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=31"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第3頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=3"
+      },
+      {
+        "label": "港鐵將軍澳站住宅項目",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tkol_tseungkwano.html"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "7座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "8座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "9座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "1座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "2座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "11座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "另列",
+        "building": "12座",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "另列",
+        "building": "將軍澳豪庭",
+        "street": "唐德街",
+        "numbers": "9",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "tseung-kwan-o-plaza",
+      "the-grandiose",
+      "metro-city"
+    ]
+  },
+  {
+    "slug": "tseung-kwan-o-plaza",
+    "checkedOn": "2026-12-13",
+    "name": "將軍澳廣場",
+    "english": "Tseung Kwan O Plaza",
+    "area": "西貢區將軍澳",
+    "nets": [
+      "95"
+    ],
+    "summary": "將軍澳廣場兩期八座住宅都在唐德街1號，屬95校網。第3座和第3A座是兩座不同的住宅，均屬第1期。",
+    "note": "住址證明寫「3A」就保留英文字母。查第2期時用第5至8座，兩期的街名和門牌相同。",
+    "gap": "地政總署的住宅同意書列明第1期為第1、2、3及3A座，第2期為第5至8座，與政府地址服務的座號相符。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第318頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=318"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第40頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=40"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第1期",
+        "building": "3A座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "唐德街",
+        "numbers": "1",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "park-central",
+      "the-grandiose",
+      "ocean-shores"
+    ]
+  },
+  {
+    "slug": "the-grandiose",
+    "checkedOn": "2026-12-13",
+    "name": "君傲灣",
+    "english": "The Grandiose",
+    "area": "西貢區將軍澳",
+    "nets": [
+      "95"
+    ],
+    "summary": "君傲灣第1至3座在唐俊街9號，屬95校網。唐德街9號的將軍澳中心也有第1至3座，核對地址時要看清「俊」和「德」。",
+    "note": "在政府地址服務查唐俊街9號，會同時見到PopCorn II和住宅。選孩子住的樓座，別把商場名稱填作座號。",
+    "gap": "港鐵列明君傲灣有三座住宅。教育局地區表列出將軍澳，未單列君傲灣。三座的政府地址點均在95網界線內，未查到分期資料。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第297頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=297"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第35頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=35"
+      },
+      {
+        "label": "港鐵將軍澳站住宅項目",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tkol_tseungkwano.html"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "唐俊街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "唐俊街",
+        "numbers": "9",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "唐俊街",
+        "numbers": "9",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "park-central",
+      "tseung-kwan-o-plaza",
+      "residence-oasis"
+    ]
+  },
+  {
+    "slug": "east-point-city",
+    "checkedOn": "2026-12-13",
+    "name": "東港城",
+    "english": "East Point City",
+    "area": "西貢區將軍澳坑口",
+    "nets": [
+      "95"
+    ],
+    "summary": "坑口重華路8號東港城屬95校網。住宅共七座，座號由第3座跳到第5座，最後一座是第8座。",
+    "note": "如果也在看坑口新寶城，兩個屋苑可以用同一份95網小學名單。新寶城在銀澳路1號，有第4座，東港城的地址表沒有這個座號。",
+    "gap": "地政總署按東港城整個項目列出住宅同意書，未見分期。表內只列政府地址服務查到的七個住宅座號。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第67頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=67"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第6頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=6"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "重華路",
+        "numbers": "8",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "la-cite-noble",
+      "residence-oasis",
+      "metro-city"
+    ]
+  },
+  {
+    "slug": "la-cite-noble",
+    "checkedOn": "2026-12-13",
+    "name": "新寶城",
+    "english": "La Cite Noble",
+    "area": "西貢區將軍澳坑口",
+    "nets": [
+      "95"
+    ],
+    "summary": "新寶城在坑口銀澳路1號，第1至6座均屬95校網。寶琳新都城第1期也有六座，門牌是運亨路1號。",
+    "note": "如果資料只寫「1號第4座」，先對街名。銀澳路找新寶城，運亨路找新都城第1期，兩處的校網相同。",
+    "gap": "地政總署把第1至3座和第4至6座分兩批列出，文件沒有標明第1期、第2期。下表按座號查找，不用預售批次推算期數。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第158頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=158"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第8頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=8"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "4座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "銀澳路",
+        "numbers": "1",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "east-point-city",
+      "metro-city",
+      "residence-oasis"
+    ]
+  },
+  {
+    "slug": "residence-oasis",
+    "checkedOn": "2026-12-13",
+    "name": "蔚藍灣畔",
+    "english": "Residence Oasis",
+    "area": "西貢區將軍澳坑口",
+    "nets": [
+      "95"
+    ],
+    "summary": "坑口蔚藍灣畔在培成路15號，六座住宅均屬95校網。第7座在名單內，座號中間沒有第4座。",
+    "note": "同一門牌還有商場「連理街」。核對住宅地址時，街道一欄看培成路，樓座一欄看住址證明上的數字。",
+    "gap": "港鐵坑口站資料列出六座住宅，與政府地址服務的第1、2、3、5、6及7座相符。未見逐座分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第231頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=231"
+      },
+      {
+        "label": "地政總署西貢區公契及同意書第32頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Sai%20Kung%5Bfrom%201994%5D.pdf#page=32"
+      },
+      {
+        "label": "港鐵坑口站住宅項目",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/tkol_hanghau.html"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "培成路",
+        "numbers": "15",
+        "net": "95"
+      }
+    ],
+    "relatedSlugs": [
+      "east-point-city",
+      "la-cite-noble",
+      "the-grandiose"
+    ]
+  },
+  {
+    "slug": "galaxia",
+    "checkedOn": "2026-12-13",
+    "name": "星河明居",
+    "english": "Galaxia",
+    "area": "黃大仙區鑽石山",
+    "nets": [
+      "45"
+    ],
+    "summary": "鑽石山星河明居A至E座在龍蟠街3號，屬45校網。同街8號的龍蟠苑也有A至E座。",
+    "note": "在政府地址服務查龍蟠街3號，荷里活廣場也會出現。查住宅請選星河明居，再按英文字母找樓座。",
+    "gap": "地政總署分列住宅和商業部分，未見住宅分期。下表只列政府地址服務可核對的五個住宅座號。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第127頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=127"
+      },
+      {
+        "label": "地政總署九龍東公契及同意書第12頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KE%5Bfrom%201994%5D.pdf#page=12"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座",
+        "street": "龍蟠街",
+        "numbers": "3",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座",
+        "street": "龍蟠街",
+        "numbers": "3",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座",
+        "street": "龍蟠街",
+        "numbers": "3",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "D座",
+        "street": "龍蟠街",
+        "numbers": "3",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "E座",
+        "street": "龍蟠街",
+        "numbers": "3",
+        "net": "45"
+      }
+    ],
+    "relatedSlugs": [
+      "lung-poon-court",
+      "amoy-gardens"
+    ]
+  },
+  {
+    "slug": "lung-poon-court",
+    "checkedOn": "2026-12-13",
+    "name": "龍蟠苑",
+    "english": "Lung Poon Court",
+    "area": "黃大仙區鑽石山",
+    "nets": [
+      "45"
+    ],
+    "summary": "鑽石山龍蟠苑在龍蟠街8號，A至G座均屬45校網。住址證明若只寫閣名，可用下表反查英文字母。",
+    "note": "龍珊閣是A座，龍瑚閣是B座。若只知道是龍蟠街B座，還要核對門牌，3號B座屬星河明居。",
+    "gap": "差餉物業估價署附錄逐一列出七座閣名和座號。龍環閣落成年份較晚，未查到官方分期對照，故按G座列出。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第604頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=604"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座 龍珊閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座 龍瑚閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座 龍珠閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "D座 龍璣閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "E座 龍璋閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "F座 龍璧閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      },
+      {
+        "phase": "住宅",
+        "building": "G座 龍環閣",
+        "street": "龍蟠街",
+        "numbers": "8",
+        "net": "45"
+      }
+    ],
+    "relatedSlugs": [
+      "galaxia",
+      "amoy-gardens"
+    ]
+  },
+  {
+    "slug": "amoy-gardens",
+    "checkedOn": "2026-12-13",
+    "name": "淘大花園",
+    "english": "Amoy Gardens",
+    "area": "觀塘區九龍灣",
+    "nets": [
+      "46"
+    ],
+    "summary": "九龍灣淘大花園四期共19座住宅，地址都是牛頭角道77號，屬46校網。A至G座屬第1期，H至K座第2期，L至P座第3期，Q至S座第4期。",
+    "note": "淘大商場也用牛頭角道77號。查住宅時請按英文字母選座，例如I座和O座，別把字母當成數字1和0。",
+    "gap": "下表按水務署2026年3月名單第11頁逐座列出的業主委員會分期整理。四期共用同一門牌，查樓座請輸入英文字母，別用淘大商場的期數代替。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第14頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=14"
+      },
+      {
+        "label": "水務署參與水安全計劃大廈名單第11頁（座號及業委會分期）",
+        "url": "https://www.wsd.gov.hk/filemanager/tc/content_1927/20260410_%E5%B7%B2%E5%8F%83%E5%8A%A0%E6%B0%B4%E5%AE%89%E5%85%A8%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E8%A8%88%E5%8A%83%E7%9A%84%E5%A4%A7%E5%BB%88%E5%90%8D%E5%96%AE31-3-2026.pdf#page=11"
+      },
+      {
+        "label": "恒隆集團2024年可持續發展報告第148頁",
+        "url": "https://www.hanglung.com/getmedia/e9af8b48-8681-4068-a7f2-a014fcd410ba/HLG_2024-Sustainability-Report_TC.pdf#page=148"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "A座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "B座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "C座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "D座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "E座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "F座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第1期",
+        "building": "G座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第2期",
+        "building": "H座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第2期",
+        "building": "I座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第2期",
+        "building": "J座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第2期",
+        "building": "K座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第3期",
+        "building": "L座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第3期",
+        "building": "M座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第3期",
+        "building": "N座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第3期",
+        "building": "O座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第3期",
+        "building": "P座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第4期",
+        "building": "Q座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第4期",
+        "building": "R座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      },
+      {
+        "phase": "第4期",
+        "building": "S座",
+        "street": "牛頭角道",
+        "numbers": "77",
+        "net": "46"
+      }
+    ],
+    "relatedSlugs": [
+      "telford-gardens",
+      "galaxia",
+      "lung-poon-court"
+    ]
+  },
+  {
+    "slug": "one-silversea",
+    "checkedOn": "2026-12-13",
+    "name": "一號銀海",
+    "english": "One Silversea",
+    "area": "油尖旺區奧運站一帶",
+    "nets": [
+      "32"
+    ],
+    "summary": "一號銀海的七座住宅在海輝道18號，屬32校網。只差一個字的海庭道18號是柏景灣，屬31網。",
+    "note": "如果想在32網內比較租盤，海輝道8號浪澄灣、11號維港灣及18號一號銀海可一起看。抄地址時留意「一號」是屋苑名的一部分。",
+    "gap": "立法會書面答覆附表列出七座住宅。政府地址服務列第1、2、3及5至8座，未見逐座分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第335頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=335"
+      },
+      {
+        "label": "立法會書面答覆附表的住宅座數及門牌",
+        "url": "https://www.legco.gov.hk/yr09-10/chinese/counmtg/hansard/cm1111-translate-c.pdf#page=56"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "海輝道",
+        "numbers": "18",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "park-avenue",
+      "the-long-beach",
+      "island-harbourview"
+    ]
+  },
+  {
+    "slug": "florient-rise",
+    "checkedOn": "2026-12-13",
+    "name": "海桃灣",
+    "english": "Florient Rise",
+    "area": "油尖旺區奧運站一帶",
+    "nets": [
+      "32"
+    ],
+    "summary": "海桃灣第1至3座的住宅門牌為櫻桃街38號，三座都屬32校網。海泓道1號帝峯．皇殿則在31網。",
+    "note": "若政府地址查詢同時顯示大角咀道9號，先看紀錄有沒有住宅座號。三座住宅均可用櫻桃街38號查到。",
+    "gap": "立法會附表列明櫻桃街38號和大角咀道9號均屬海桃灣，兩個地址點都在32網。大角咀道9號的政府地址紀錄未列住宅座號，表內只列能逐座查到的櫻桃街38號。未見住宅分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第108頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=108"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第13頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=13"
+      },
+      {
+        "label": "立法會書面答覆附表第20項（兩個門牌）",
+        "url": "https://www.legco.gov.hk/yr09-10/chinese/counmtg/hansard/cm0414-translate-c.pdf#page=38"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "櫻桃街",
+        "numbers": "38",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "櫻桃街",
+        "numbers": "38",
+        "net": "32"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "櫻桃街",
+        "numbers": "38",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "the-hermitage",
+      "harbour-green",
+      "metro-harbour-view"
+    ]
+  },
+  {
+    "slug": "metro-harbour-view",
+    "checkedOn": "2026-12-13",
+    "name": "港灣豪庭",
+    "english": "Metro Harbour View",
+    "area": "油尖旺區大角咀",
+    "nets": [
+      "32"
+    ],
+    "summary": "福利街8號港灣豪庭兩期十座都在32校網。第5座屬第2期，第6座卻屬第1期。",
+    "note": "若租約寫「港灣豪庭第6座」，可在下表直接搜尋6座。名字相近的半島豪庭位於紅磡，住宅門牌是紅荔道8號，屬35網。",
+    "gap": "地政總署的住宅同意書把第1至4座和第6座列在第1期，第5座和第7至10座列在第2期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第305頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=305"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第28頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=28"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第29頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=29"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第1期",
+        "building": "4座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "福利街",
+        "numbers": "8",
+        "net": "32"
+      }
+    ],
+    "relatedSlugs": [
+      "royal-peninsula",
+      "florient-rise"
+    ]
+  },
+  {
+    "slug": "the-hermitage",
+    "checkedOn": "2026-12-13",
+    "name": "帝峯．皇殿",
+    "english": "The Hermitage",
+    "area": "油尖旺區奧運站一帶",
+    "nets": [
+      "31"
+    ],
+    "summary": "海泓道1號帝峯．皇殿六座住宅屬31校網。奧運站附近的海桃灣和君滙港則屬32網。",
+    "note": "搜尋地址時也會見到「奧海城三期」。這是同一門牌下的商場名稱，填住宅地址時要看帝峯．皇殿的座號。",
+    "gap": "教育局小一校網地區對照表寫作「帝峯皇殿」。政府地址服務列第1、2、3、6、7及8座，地政總署紀錄未見住宅另分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第452頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=452"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第44頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=44"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "海泓道",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "florient-rise",
+      "harbour-green",
+      "park-avenue"
+    ]
+  },
+  {
+    "slug": "the-coronation",
+    "checkedOn": "2026-12-13",
+    "name": "御金．國峯",
+    "english": "The Coronation",
+    "area": "油尖旺區西九龍",
+    "nets": [
+      "31"
+    ],
+    "summary": "友翔道1號御金．國峯第1、2、3、5、6、7座均屬31校網。匯翔道8號是另一個屋苑 The Austin。",
+    "note": "英文地址也容易看漏第一個字。御金．國峯用 Yau Cheung Road，The Austin 用 Wui Cheung Road。兩個住址可以參考同一份乙部學校名單。",
+    "gap": "政府地址服務同時列出中港薈和六個住宅座號。下表只列住宅，公契紀錄未見逐座分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第450頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=450"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第42頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=42"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "友翔道",
+        "numbers": "1",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "the-austin",
+      "grand-austin",
+      "the-waterfront"
+    ]
+  },
+  {
+    "slug": "the-austin",
+    "checkedOn": "2026-12-13",
+    "name": "The Austin",
+    "english": "The Austin",
+    "area": "油尖旺區柯士甸站",
+    "nets": [
+      "31"
+    ],
+    "summary": "The Austin 在匯翔道8號，屬31校網。Grand Austin 在柯士甸道西9號，兩個屋苑都有T1A等相同樓座標記。",
+    "note": "若住址只寫「柯士甸站T2A」，仍無法辨認是哪個屋苑。看清楚街名和門牌後，再按住址證明保留完整英文名稱。",
+    "gap": "港鐵列出四座住宅。政府地址服務為每座列出兩個標記，例如T1及T1A。下表分八行方便查找，地政總署以The Austin列名。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第447頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=447"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第41頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=41"
+      },
+      {
+        "label": "港鐵柯士甸站兩個住宅項目的座數",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/wrl_austin.html"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "The Austin",
+        "building": "T1",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T1A",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T2",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T2A",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T3",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T3A",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T5",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      },
+      {
+        "phase": "The Austin",
+        "building": "T5A",
+        "street": "匯翔道",
+        "numbers": "8",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "grand-austin",
+      "the-coronation"
+    ]
+  },
+  {
+    "slug": "grand-austin",
+    "checkedOn": "2026-12-13",
+    "name": "Grand Austin",
+    "english": "Grand Austin",
+    "area": "油尖旺區柯士甸站",
+    "nets": [
+      "31"
+    ],
+    "summary": "Grand Austin 的住宅門牌是柯士甸道西9號，屬31校網。同一條街的1號另有漾日居和凱旋門等屋苑。",
+    "note": "若租約寫T5A，請保留字母A。匯翔道8號的The Austin也有T5A，兩個屋苑同屬31網，地址各有不同。",
+    "gap": "地政總署把Grand Austin列為Grand Austin Development第2期。港鐵列四座住宅，政府地址資料則分列八個樓座標記，方便按完整座名核對。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第137頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=137"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第14頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=14"
+      },
+      {
+        "label": "港鐵柯士甸站兩個住宅項目的座數",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/wrl_austin.html"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T1",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T1A",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T2",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T2A",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T3",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T3A",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T5",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      },
+      {
+        "phase": "Grand Austin 第2期",
+        "building": "T5A",
+        "street": "柯士甸道西",
+        "numbers": "9",
+        "net": "31"
+      }
+    ],
+    "relatedSlugs": [
+      "the-austin",
+      "the-waterfront",
+      "the-arch"
+    ]
+  },
+  {
+    "slug": "royal-peninsula",
+    "checkedOn": "2026-12-13",
+    "name": "半島豪庭",
+    "english": "Royal Peninsula",
+    "area": "九龍城區紅磡",
+    "nets": [
+      "35"
+    ],
+    "summary": "紅磡半島豪庭第1至5座均屬35校網。五座住宅在政府地址服務都列作紅荔道8號。",
+    "note": "差餉物業估價署另列紅菱街1號及3號。若住址證明只寫紅菱街，請按完整地址再查政府地圖，先確認樓座對應。",
+    "gap": "紅菱街兩個門牌的地址點也在35網，但政府地址紀錄沒有列出對應座號。下表列出可直接核到座號的紅荔道住址，未見住宅分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第376頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=376"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第38頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=38"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "紅荔道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "紅荔道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "紅荔道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "4座",
+        "street": "紅荔道",
+        "numbers": "8",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "紅荔道",
+        "numbers": "8",
+        "net": "35"
+      }
+    ],
+    "relatedSlugs": [
+      "metro-harbour-view",
+      "harbourfront-landmark",
+      "whampoa-garden"
+    ]
+  },
+  {
+    "slug": "harbourfront-landmark",
+    "checkedOn": "2026-12-13",
+    "name": "海名軒",
+    "english": "Harbourfront Landmark",
+    "area": "九龍城區紅磡",
+    "nets": [
+      "35"
+    ],
+    "summary": "紅磡環海街11號海名軒三座住宅都在35校網。大角咀海輝道11號維港灣則在32網。",
+    "note": "在紅磡海旁比較海名軒和海逸豪園，可以先共用35網學校名單。看校時再從環海街11號及海逸道8號分別估算接送時間。",
+    "gap": "地政總署以海名軒整個項目列名，未見住宅分期。政府地址服務列第1、2及3座，門牌一致。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第153頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=153"
+      },
+      {
+        "label": "地政總署九龍西公契及同意書第17頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/KW%5Bfrom%201994%5D.pdf#page=17"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "環海街",
+        "numbers": "11",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "環海街",
+        "numbers": "11",
+        "net": "35"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "環海街",
+        "numbers": "11",
+        "net": "35"
+      }
+    ],
+    "relatedSlugs": [
+      "laguna-verde",
+      "island-harbourview",
+      "harbour-place"
+    ]
+  },
+  {
+    "slug": "sky-tower",
+    "checkedOn": "2026-12-13",
+    "name": "傲雲峰",
+    "english": "Sky Tower",
+    "area": "九龍城區土瓜灣",
+    "nets": [
+      "34"
+    ],
+    "summary": "土瓜灣宋皇臺道38號傲雲峰六座住宅屬34校網。若也看紅磡半島豪庭，該屋苑屬35網。",
+    "note": "在政府地址服務搜傲雲峰，還可能見到九龍城道199號的酒店紀錄。查住宅請用宋皇臺道38號，再選座號。",
+    "gap": "立法會書面答覆附表列明住宅共六座。政府地址服務列第1、2、3、5、6及7座，未見逐座分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》第406頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/urban.pdf#page=406"
+      },
+      {
+        "label": "立法會書面答覆附表的住宅座數及門牌",
+        "url": "https://www.legco.gov.hk/yr09-10/chinese/counmtg/hansard/cm1111-translate-c.pdf#page=56"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "宋皇臺道",
+        "numbers": "38",
+        "net": "34"
+      }
+    ],
+    "relatedSlugs": [
+      "royal-peninsula",
+      "one-kai-tak",
+      "mantin-heights"
+    ]
+  },
+  {
     "slug": "harbour-green",
     "checkedOn": "2026-12-13",
     "name": "君滙港",
