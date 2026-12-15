@@ -40,16 +40,16 @@ export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
     ? `${estate.summary}${schoolYear} 小一選校可查已核地址、官立及資助小學名單、校網攻略和乙部填表工具。`
     : `按香港屋苑、期數、樓座和門牌查 ${schoolYear} 小一校網。可查看已核地址、官立及資助小學名單和統一派位乙部填表工具。`;
   return {
-    title: L(title, locale),
-    description: L(description, locale),
+    title: addressText(title, locale),
+    description: addressText(description, locale),
     alternates: { canonical: localeHref(path, locale), languages: languageAlternates(path) },
     openGraph: {
-      title: L(title, locale),
-      description: L(description, locale),
+      title: addressText(title, locale),
+      description: addressText(description, locale),
       url: localeHref(path, locale),
       type: "website",
     },
-    twitter: { card: "summary", title: L(title, locale), description: L(description, locale) },
+    twitter: { card: "summary", title: addressText(title, locale), description: addressText(description, locale) },
   };
 }
 
@@ -72,11 +72,11 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
           <li key={estate.slug}>
             <Link href={localeHref(`${estatePath}/${estate.slug}`, locale)} className={`${card} group block h-full hover:border-[var(--p-purple)]`}>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h2 className="text-xl font-semibold group-hover:underline">{L(estate.name, locale)}</h2>
+                <h2 className="text-xl font-semibold group-hover:underline">{addressText(estate.name, locale)}</h2>
                 <span className="text-sm font-semibold">{yearNetLabel(estate.nets, locale)}</span>
               </div>
               <p className={`mt-1 text-sm ${muted}`}>{addressText(estate.area, locale)} · {estate.english}</p>
-              <p className="mt-2 text-sm leading-relaxed">{L(estate.summary, locale)}</p>
+              <p className="mt-2 text-sm leading-relaxed">{addressText(estate.summary, locale)}</p>
             </Link>
           </li>
         ))}
@@ -102,11 +102,11 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
       </nav>
       <header className="mt-6 max-w-3xl">
         <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)} · {addressText(estate.area, locale)}</p>
-        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L(`${estate.name}小一校網`, locale)}</h1>
+        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{addressText(`${estate.name}小一校網`, locale)}</h1>
         <p className={`mt-2 text-sm ${muted}`}>{estate.english} · {L("核對日期", locale)} {estate.checkedOn ?? checkedOn}</p>
         <p className="mt-4 text-xl font-semibold">{netLabel}</p>
-        <p className="mt-2 leading-relaxed">{L(estate.summary, locale)}</p>
-        <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.note, locale)}</p>
+        <p className="mt-2 leading-relaxed">{addressText(estate.summary, locale)}</p>
+        <p className={`mt-2 leading-relaxed ${muted}`}>{addressText(estate.note, locale)}</p>
         <a className={`mt-3 inline-block text-sm ${prominent}`} href="#address-lookup">{L("跳到樓座和門牌", locale)}</a>
         {related.length > 0 && (
           <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-2 text-sm">
@@ -134,7 +134,7 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
 
       <section id="address-lookup" className="mt-8 scroll-mt-24" aria-labelledby="address-heading">
         <h2 id="address-heading" className="text-xl font-semibold">{L("核對期數、樓座和門牌", locale)}</h2>
-        <p className={`mt-2 leading-relaxed ${muted}`}>{L(estate.gap, locale)}</p>
+        <p className={`mt-2 leading-relaxed ${muted}`}>{addressText(estate.gap, locale)}</p>
         <EstateAddressTable
           labels={{
             phase: L("期數／分區", locale), building: L("樓座", locale),

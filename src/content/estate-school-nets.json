@@ -1,5 +1,1876 @@
 [
   {
+    "slug": "ocean-pride",
+    "checkedOn": "2026-12-15",
+    "name": "海之戀",
+    "english": "Ocean Pride",
+    "area": "荃灣區荃灣西",
+    "nets": [
+      "62"
+    ],
+    "summary": "荃灣西海之戀和海之戀．愛炫美同用大河道100號，均屬62校網。第6至10座屬第3期，愛炫美屬第3A期。",
+    "note": "「3A」可以指期數，也可以指座號。例如住愛炫美5C座，查表時輸入「5C座」。若輸入「第3A期」，會看到愛炫美全部座號。",
+    "gap": "港鐵列出9座住宅。機電工程署登記冊把第6至10座列為海之戀，第1、2、3、5座列為愛炫美。愛炫美第2、3、5座再按字母細分，所以兩期合共可查14個住宅座號。分期另對照地政總署記錄和兩期價單。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第201頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=201"
+      },
+      {
+        "label": "機電工程署登記冊（查 Ocean Pride、Ocean Supreme）",
+        "url": "https://www.emsd.gov.hk/beeo/en/register/search_cocr.php"
+      },
+      {
+        "label": "地政總署荃灣區公契及同意書第7頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tsuen%20Wan%5Bfrom%201994%5D.pdf#page=7"
+      },
+      {
+        "label": "港鐵荃灣西站物業發展資料",
+        "url": "https://www.mtr.com.hk/ch/corporate/properties/wrl_tsuenwanwest.html"
+      },
+      {
+        "label": "發展商第3期價單首頁（28Hse存檔）",
+        "url": "https://in1.28hse.com/d352/PL_592f9bcfa70e46.64211437.pdf#page=1"
+      },
+      {
+        "label": "發展商第3A期價單首頁（28Hse存檔）",
+        "url": "https://in1.28hse.com/d356/PL_59f2abdbc73409.48670096.pdf#page=1"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第3期 海之戀",
+        "building": "6座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3期 海之戀",
+        "building": "7座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3期 海之戀",
+        "building": "8座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3期 海之戀",
+        "building": "9座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3期 海之戀",
+        "building": "10座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "1座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "2A座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "2B座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "3A座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "3B座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "3C座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "5A座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "5B座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      },
+      {
+        "phase": "第3A期 愛炫美",
+        "building": "5C座",
+        "street": "大河道",
+        "numbers": "100",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "city-point",
+      "the-pavilia-bay",
+      "the-aurora"
+    ]
+  },
+  {
+    "slug": "belvedere-garden",
+    "checkedOn": "2026-12-15",
+    "name": "麗城花園",
+    "english": "Belvedere Garden",
+    "area": "荃灣區青山公路荃灣段",
+    "nets": [
+      "62"
+    ],
+    "summary": "麗城花園三期共19座，都屬62校網。三期各有第1至3座，單看座號分不出住哪一期。",
+    "note": "先對青山公路荃灣段的門牌。第1期列530至590號，第2期是620號，第3期是625號。例如同樣寫第2座，門牌625號就查第3期。",
+    "gap": "第1期三座在政府地址服務都列作530至590號，未見每座獨立門牌。水務署的名單則逐座列出第2期第1至9座，門牌同為620號。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第16頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=16"
+      },
+      {
+        "label": "水務署水安全計劃資助名單（2026年3月）第2頁",
+        "url": "https://www.wsd.gov.hk/filemanager/tc/content_1927/20260410_%E5%B7%B2%E5%8F%83%E5%8A%A0%E6%B0%B4%E5%AE%89%E5%85%A8%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E8%A8%88%E5%8A%83%E7%9A%84%E5%A4%A7%E5%BB%88%E5%90%8D%E5%96%AE31-3-2026.pdf#page=2"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "青山公路荃灣段",
+        "numbers": "530-590",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "青山公路荃灣段",
+        "numbers": "530-590",
+        "net": "62"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "青山公路荃灣段",
+        "numbers": "530-590",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "1座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "2座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "3座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "4座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "青山公路荃灣段",
+        "numbers": "620",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "1座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "2座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "3座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "4座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "5座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "6座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      },
+      {
+        "phase": "第3期",
+        "building": "7座",
+        "street": "青山公路荃灣段",
+        "numbers": "625",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "discovery-park",
+      "ocean-pride",
+      "park-island"
+    ]
+  },
+  {
+    "slug": "city-point",
+    "checkedOn": "2026-12-15",
+    "name": "環宇海灣",
+    "english": "City Point",
+    "area": "荃灣區荃灣西",
+    "nets": [
+      "62"
+    ],
+    "summary": "環宇海灣在永順街48號，7座住宅同屬62校網。座號由第1座排到第8座，中間跳過第4座。",
+    "note": "若住址寫「第8座」，門牌仍是48號。查表輸入「8座」可直接找到該座，輸入「永順街48號」則會列出全苑。",
+    "gap": "政府地址服務按座號列出住宅，地政總署的住宅預售記錄未列分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第55頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=55"
+      },
+      {
+        "label": "地政總署荃灣區公契及同意書第3頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tsuen%20Wan%5Bfrom%201994%5D.pdf#page=3"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "永順街",
+        "numbers": "48",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "ocean-pride",
+      "the-pavilia-bay",
+      "vision-city"
+    ]
+  },
+  {
+    "slug": "vision-city",
+    "checkedOn": "2026-12-15",
+    "name": "萬景峯",
+    "english": "Vision City",
+    "area": "荃灣區楊屋道",
+    "nets": [
+      "62"
+    ],
+    "summary": "荃灣萬景峯第1、2、3、5及6座同屬62校網。五座住宅與荃新天地共用楊屋道1號。",
+    "note": "若住址只寫楊屋道第1座，請再核對門牌。1號是萬景峯，88號是映日灣，兩個屋苑都有第1座。",
+    "gap": "政府地址服務把荃新天地另列，表中只收錄5座住宅。所查公契及住宅預售記錄未列住宅分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第335頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=335"
+      },
+      {
+        "label": "地政總署荃灣區公契及同意書第13頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tsuen%20Wan%5Bfrom%201994%5D.pdf#page=13"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "楊屋道",
+        "numbers": "1",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "楊屋道",
+        "numbers": "1",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "楊屋道",
+        "numbers": "1",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "楊屋道",
+        "numbers": "1",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "楊屋道",
+        "numbers": "1",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "the-aurora",
+      "ocean-pride",
+      "city-point"
+    ]
+  },
+  {
+    "slug": "the-aurora",
+    "checkedOn": "2026-12-15",
+    "name": "映日灣",
+    "english": "The Aurora",
+    "area": "荃灣區楊屋道",
+    "nets": [
+      "62"
+    ],
+    "summary": "映日灣第1至3座都在荃灣楊屋道88號，屬62校網。同一條街的萬景峯也有第1至3座，門牌是1號。",
+    "note": "查楊屋道88號時若見到「PLAZA 88」，請再核對住址證明上的住宅座號。三座的門牌相同。",
+    "gap": "機電工程署的登記冊把第1至3座都列在楊屋道88號。政府地址服務另列PLAZA 88，表內只列住宅。地政總署的住宅預售記錄未列分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第288頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=288"
+      },
+      {
+        "label": "機電工程署登記冊（查 Aurora）",
+        "url": "https://www.emsd.gov.hk/beeo/en/register/search_cocr.php"
+      },
+      {
+        "label": "地政總署荃灣區公契及同意書第11頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Tsuen%20Wan%5Bfrom%201994%5D.pdf#page=11"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "楊屋道",
+        "numbers": "88",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "楊屋道",
+        "numbers": "88",
+        "net": "62"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "楊屋道",
+        "numbers": "88",
+        "net": "62"
+      }
+    ],
+    "relatedSlugs": [
+      "vision-city",
+      "ocean-pride",
+      "the-pavilia-bay"
+    ]
+  },
+  {
+    "slug": "ning-fung-court",
+    "checkedOn": "2026-12-15",
+    "name": "寧峰苑",
+    "english": "Ning Fung Court",
+    "area": "葵青區梨木道",
+    "nets": [
+      "64"
+    ],
+    "summary": "梨木道99號寧峰苑四座都屬64校網。差餉物業估價署的地址寫「荃灣梨木道99號」，教育局則把寧峰苑列在64網。",
+    "note": "若住址證明只寫閣名，可按閣名查座號。晴峰閣是A座，朗峰閣是B座，庭峰閣是C座，潤峰閣是D座。別因地址有「荃灣」兩字便選62網。",
+    "gap": "差餉物業估價署附錄列明四個閣名及座號，未見分期。四座的政府地址座標都在教育局64網範圍內。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第198頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=198"
+      },
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第411頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=411"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座 晴峰閣",
+        "street": "梨木道",
+        "numbers": "99",
+        "net": "64"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座 朗峰閣",
+        "street": "梨木道",
+        "numbers": "99",
+        "net": "64"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座 庭峰閣",
+        "street": "梨木道",
+        "numbers": "99",
+        "net": "64"
+      },
+      {
+        "phase": "住宅",
+        "building": "D座 潤峰閣",
+        "street": "梨木道",
+        "numbers": "99",
+        "net": "64"
+      }
+    ],
+    "relatedSlugs": [
+      "sun-kwai-hing-gardens",
+      "new-kwai-fong-gardens",
+      "vision-city"
+    ]
+  },
+  {
+    "slug": "sun-kwai-hing-gardens",
+    "checkedOn": "2026-12-15",
+    "name": "新葵興花園",
+    "english": "Sun Kwai Hing Gardens",
+    "area": "葵青區葵興",
+    "nets": [
+      "65"
+    ],
+    "summary": "新葵興花園屬65校網，三座住宅各有門牌。A座是大窩口道161號，B座163號，C座165號。",
+    "note": "有些地址只寫大窩口道151至159號。差餉物業估價署把這組門牌列在地下至3樓，樓上住宅另按A、B、C座列出。",
+    "gap": "水務署的資助名單把三座都列作161號。差餉物業估價署和政府地址服務逐座列明A座161號、B座163號、C座165號，兩者一致。表內採用這組住宅門牌，未見分期。若住址證明與座號對不上，請先向管理處核實。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第270頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=270"
+      },
+      {
+        "label": "水務署水安全計劃資助名單（2026年3月）第17頁",
+        "url": "https://www.wsd.gov.hk/filemanager/tc/content_1927/20260410_%E5%B7%B2%E5%8F%83%E5%8A%A0%E6%B0%B4%E5%AE%89%E5%85%A8%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E8%A8%88%E5%8A%83%E7%9A%84%E5%A4%A7%E5%BB%88%E5%90%8D%E5%96%AE31-3-2026.pdf#page=17"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座",
+        "street": "大窩口道",
+        "numbers": "161",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座",
+        "street": "大窩口道",
+        "numbers": "163",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座",
+        "street": "大窩口道",
+        "numbers": "165",
+        "net": "65"
+      }
+    ],
+    "relatedSlugs": [
+      "new-kwai-fong-gardens",
+      "ning-fung-court",
+      "tierra-verde"
+    ]
+  },
+  {
+    "slug": "new-kwai-fong-gardens",
+    "checkedOn": "2026-12-15",
+    "name": "新葵芳花園",
+    "english": "New Kwai Fong Gardens",
+    "area": "葵青區葵芳",
+    "nets": [
+      "65"
+    ],
+    "summary": "新葵芳花園五座住宅屬65校網。由A座到E座，葵義路門牌依次是20、18、16、14、12號。",
+    "note": "新葵芳花園和新葵興花園只差一個字，兩邊都有A至C座。住址寫葵義路就查新葵芳，大窩口道則查新葵興。",
+    "gap": "差餉物業估價署把整個屋苑列作葵義路2至20號，再逐座列出住宅門牌。表內採用逐座門牌，未見住宅分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第196頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=196"
+      },
+      {
+        "label": "地政總署葵青區早期公契及同意書第6頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/before1994/pdf/kt%28pre1994%29.pdf#page=6"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座",
+        "street": "葵義路",
+        "numbers": "20",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座",
+        "street": "葵義路",
+        "numbers": "18",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座",
+        "street": "葵義路",
+        "numbers": "16",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "D座",
+        "street": "葵義路",
+        "numbers": "14",
+        "net": "65"
+      },
+      {
+        "phase": "住宅",
+        "building": "E座",
+        "street": "葵義路",
+        "numbers": "12",
+        "net": "65"
+      }
+    ],
+    "relatedSlugs": [
+      "sun-kwai-hing-gardens",
+      "ning-fung-court",
+      "villa-esplanada"
+    ]
+  },
+  {
+    "slug": "villa-esplanada",
+    "checkedOn": "2026-12-15",
+    "name": "灝景灣",
+    "english": "Villa Esplanada",
+    "area": "葵青區青衣",
+    "nets": [
+      "66"
+    ],
+    "summary": "青衣灝景灣三期共10座，同用牙鷹洲街8號，均屬66校網。第1期有第1至3座，第2期有第5至7座，第3期有第8至11座。",
+    "note": "住址上的「8號」是整個屋苑的門牌。要查第3期第8座，輸入「8座」即可。單憑「牙鷹洲街8號」無法分辨期數。",
+    "gap": "地政總署逐期列明住宅座號，第3座之後是第5座。第11座可在第3期記錄查到。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第334頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=334"
+      },
+      {
+        "label": "地政總署葵青區公契及同意書第8頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Kwai%20Tsing%5Bfrom%201994%5D.pdf#page=8"
+      },
+      {
+        "label": "地政總署葵青區公契及同意書第9頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Kwai%20Tsing%5Bfrom%201994%5D.pdf#page=9"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第3期",
+        "building": "8座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第3期",
+        "building": "9座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第3期",
+        "building": "10座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      },
+      {
+        "phase": "第3期",
+        "building": "11座",
+        "street": "牙鷹洲街",
+        "numbers": "8",
+        "net": "66"
+      }
+    ],
+    "relatedSlugs": [
+      "tierra-verde",
+      "new-kwai-fong-gardens",
+      "sun-kwai-hing-gardens"
+    ]
+  },
+  {
+    "slug": "tierra-verde",
+    "checkedOn": "2026-12-15",
+    "name": "盈翠半島",
+    "english": "Tierra Verde",
+    "area": "葵青區青衣",
+    "nets": [
+      "66"
+    ],
+    "summary": "青衣盈翠半島兩期都在青敬路33號，屬66校網。第1座在第2期，第3座和第3A座則是第1期的兩個獨立座號。",
+    "note": "住址若寫「3A座」，查表時要連字母A一起輸入。第1期共有5座，第2期除第1座外，還包括第7至12座。",
+    "gap": "地政總署的住宅預售及轉讓同意書逐期列出座號。政府地址服務另列同一門牌的青衣城，表內只列住宅。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第304頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=304"
+      },
+      {
+        "label": "地政總署葵青區公契及同意書第7頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Kwai%20Tsing%5Bfrom%201994%5D.pdf#page=7"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "3A座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "1座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "11座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      },
+      {
+        "phase": "第2期",
+        "building": "12座",
+        "street": "青敬路",
+        "numbers": "33",
+        "net": "66"
+      }
+    ],
+    "relatedSlugs": [
+      "villa-esplanada",
+      "new-kwai-fong-gardens",
+      "sun-kwai-hing-gardens"
+    ]
+  },
+  {
+    "slug": "sunshine-city",
+    "checkedOn": "2026-12-15",
+    "name": "新港城",
+    "english": "Sunshine City",
+    "area": "沙田區馬鞍山",
+    "nets": [
+      "89"
+    ],
+    "summary": "馬鞍山新港城五期共20座住宅，全部在89校網。第1期和第4期的門牌都是18號，前者在鞍誠街，後者在鞍祿街。",
+    "note": "第3期用N、P、Q、R座，第4期反而由E座開始。住址證明若寫「海濤居」，請查西沙路628號，四座住宅用數字編號。",
+    "gap": "第1至3期的門牌可對照差餉物業估價署、規劃署位置圖及政府回收點地址。第4期的八個座號見地政總署和水務署名單。海濤居屬第5期，見馬鞍山分區計劃大綱圖說明書第9.3.6段。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第272頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=272"
+      },
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第303頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=303"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第25頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=25"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第30頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=30"
+      },
+      {
+        "label": "規劃署位置圖（第1、3、4期）",
+        "url": "https://www.pland.gov.hk/file/resources/vsp/vsp_list/pdf/FDBWAMrs.FungPingShanPrimarySchool_sc.pdf"
+      },
+      {
+        "label": "地政總署沙田區早期公契及同意書第28頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/before1994/pdf/st%28pre1994%29.pdf#page=28"
+      },
+      {
+        "label": "香港減廢網站第2期地址",
+        "url": "https://www.wastereduction.gov.hk/en-hk/recycling-point/sunshine-city-phase-2"
+      },
+      {
+        "label": "香港減廢網站第3期地址",
+        "url": "https://www.wastereduction.gov.hk/en-hk/recycling-point/sunshine-city-phase-3"
+      },
+      {
+        "label": "馬鞍山分區計劃大綱圖說明書（海濤居）",
+        "url": "https://www.legco.gov.hk/yr2023/chinese/brief/smos26_20230911-c.pdf#page=55"
+      },
+      {
+        "label": "水務署水安全計劃資助名單（2026年3月）第14頁",
+        "url": "https://www.wsd.gov.hk/filemanager/tc/content_1927/20260410_%E5%B7%B2%E5%8F%83%E5%8A%A0%E6%B0%B4%E5%AE%89%E5%85%A8%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E8%A8%88%E5%8A%83%E7%9A%84%E5%A4%A7%E5%BB%88%E5%90%8D%E5%96%AE31-3-2026.pdf#page=14"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "A座",
+        "street": "鞍誠街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "B座",
+        "street": "鞍誠街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "C座",
+        "street": "鞍誠街",
+        "numbers": "22",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "D座",
+        "street": "鞍誠街",
+        "numbers": "22",
+        "net": "89"
+      },
+      {
+        "phase": "第3期",
+        "building": "N座",
+        "street": "鞍誠街",
+        "numbers": "8",
+        "net": "89"
+      },
+      {
+        "phase": "第3期",
+        "building": "P座",
+        "street": "鞍誠街",
+        "numbers": "8",
+        "net": "89"
+      },
+      {
+        "phase": "第3期",
+        "building": "Q座",
+        "street": "鞍誠街",
+        "numbers": "8",
+        "net": "89"
+      },
+      {
+        "phase": "第3期",
+        "building": "R座",
+        "street": "鞍誠街",
+        "numbers": "8",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "E座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "F座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "G座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "H座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "J座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "K座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "L座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第4期",
+        "building": "M座",
+        "street": "鞍祿街",
+        "numbers": "18",
+        "net": "89"
+      },
+      {
+        "phase": "第5期 海濤居",
+        "building": "1座",
+        "street": "西沙路",
+        "numbers": "628",
+        "net": "89"
+      },
+      {
+        "phase": "第5期 海濤居",
+        "building": "2座",
+        "street": "西沙路",
+        "numbers": "628",
+        "net": "89"
+      },
+      {
+        "phase": "第5期 海濤居",
+        "building": "3座",
+        "street": "西沙路",
+        "numbers": "628",
+        "net": "89"
+      },
+      {
+        "phase": "第5期 海濤居",
+        "building": "4座",
+        "street": "西沙路",
+        "numbers": "628",
+        "net": "89"
+      }
+    ],
+    "relatedSlugs": [
+      "bayshore-towers",
+      "lake-silver",
+      "vista-paradiso"
+    ]
+  },
+  {
+    "slug": "golden-lion-garden",
+    "checkedOn": "2026-12-15",
+    "name": "金獅花園",
+    "english": "Golden Lion Garden",
+    "area": "沙田區大圍",
+    "nets": [
+      "88"
+    ],
+    "summary": "大圍金獅花園兩期都屬88校網。第1期在翠田街5至7號，第2期在隔田街1至3號。兩期都有A至F座。",
+    "note": "只寫「金獅花園A座」會找到兩個地址。金康閣是第1期A座，金富閣是第2期A座。若只記得閣名，直接輸入閣名即可。",
+    "gap": "政府地址服務的第I期和第II期，表內寫作第1期和第2期。水務署逐座列出第1期六座，全部用翠田街5/7號。兩期都未查到每座獨立門牌，請按住址證明填寫。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第89頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=89"
+      },
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第90頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=90"
+      },
+      {
+        "label": "水務署水安全計劃資助名單（2026年3月）第12頁",
+        "url": "https://www.wsd.gov.hk/filemanager/tc/content_1927/20260410_%E5%B7%B2%E5%8F%83%E5%8A%A0%E6%B0%B4%E5%AE%89%E5%85%A8%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E8%A8%88%E5%8A%83%E7%9A%84%E5%A4%A7%E5%BB%88%E5%90%8D%E5%96%AE31-3-2026.pdf#page=12"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "A座 金康閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "B座 金麗閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "C座 金祥閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "D座 金華閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "E座 金輝閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第1期",
+        "building": "F座 金豐閣",
+        "street": "翠田街",
+        "numbers": "5-7",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "A座 金富閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "B座 金貴閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "C座 金安閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "D座 金寧閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "E座 金福閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "F座 金滿閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      },
+      {
+        "phase": "第2期",
+        "building": "G座 金冠閣",
+        "street": "隔田街",
+        "numbers": "1-3",
+        "net": "88"
+      }
+    ],
+    "relatedSlugs": [
+      "the-riverpark",
+      "festival-city",
+      "the-pavilia-farm"
+    ]
+  },
+  {
+    "slug": "royal-ascot",
+    "checkedOn": "2026-12-15",
+    "name": "駿景園",
+    "english": "Royal Ascot",
+    "area": "沙田區火炭",
+    "nets": [
+      "91"
+    ],
+    "summary": "火炭駿景園兩期十座住宅共用駿景路1號，屬91校網。第7座在第1期，第8座起屬第2期。",
+    "note": "政府地址服務另列駿景廣場。核對住宅請按座號查。若同時考慮樂景街28號御龍山，兩個屋苑可以共用91網的官津小學名單。",
+    "gap": "地政總署列明第1期有第1、2、3、5、6及7座，第2期有第8至11座。沒有第4座。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第233頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=233"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第21頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=21"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第22頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=22"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "5座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "6座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "7座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "9座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "10座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "11座",
+        "street": "駿景路",
+        "numbers": "1",
+        "net": "91"
+      }
+    ],
+    "relatedSlugs": [
+      "the-palazzo",
+      "city-one-shatin",
+      "garden-vista"
+    ]
+  },
+  {
+    "slug": "new-town-plaza",
+    "checkedOn": "2026-12-15",
+    "name": "新城市廣場",
+    "english": "New Town Plaza",
+    "area": "沙田區沙田市中心",
+    "nets": [
+      "91"
+    ],
+    "summary": "沙田新城市廣場第3期五座住宅屬91校網。住宅門牌是沙田正街2至8號，查住址時別選沙田正街18號。",
+    "note": "第3期的「3」和樓座分開看。住紫藤閣要查第2座，蕙蘭閣才是第3座。同一條街還有沙田廣場，該屋苑用英文字母編座。",
+    "gap": "政府地址服務在沙田正街18號另列巴士總站。下表只收錄第3期五座住宅，2至8號是共用地址範圍，未查到每座獨立門牌。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第196頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=196"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第3期",
+        "building": "1座 海桐閣",
+        "street": "沙田正街",
+        "numbers": "2-8",
+        "net": "91"
+      },
+      {
+        "phase": "第3期",
+        "building": "2座 紫藤閣",
+        "street": "沙田正街",
+        "numbers": "2-8",
+        "net": "91"
+      },
+      {
+        "phase": "第3期",
+        "building": "3座 蕙蘭閣",
+        "street": "沙田正街",
+        "numbers": "2-8",
+        "net": "91"
+      },
+      {
+        "phase": "第3期",
+        "building": "4座 銀樺閣",
+        "street": "沙田正街",
+        "numbers": "2-8",
+        "net": "91"
+      },
+      {
+        "phase": "第3期",
+        "building": "5座 紅棉閣",
+        "street": "沙田正街",
+        "numbers": "2-8",
+        "net": "91"
+      }
+    ],
+    "relatedSlugs": [
+      "shatin-plaza",
+      "golden-lion-garden",
+      "city-one-shatin"
+    ]
+  },
+  {
+    "slug": "shatin-plaza",
+    "checkedOn": "2026-12-15",
+    "name": "沙田廣場",
+    "english": "Sha Tin Plaza",
+    "area": "沙田區沙田市中心",
+    "nets": [
+      "91"
+    ],
+    "summary": "沙田廣場A至D座在沙田正街21至27號，屬91校網。新城市廣場第3期也在91網，住宅地址是沙田正街2至8號。",
+    "note": "兩個屋苑都有「銀」字開頭的閣名。銀星閣是沙田廣場B座，銀樺閣是新城市廣場第3期第4座。",
+    "gap": "差餉物業估價署寫作「21/27號」，政府地址服務列起訖門牌21和27。四座共用這組門牌，未見逐座門牌或分期對照。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第246頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=246"
+      },
+      {
+        "label": "地政總署沙田區早期公契及同意書第26頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/before1994/pdf/st%28pre1994%29.pdf#page=26"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "A座 金星閣",
+        "street": "沙田正街",
+        "numbers": "21-27",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "B座 銀星閣",
+        "street": "沙田正街",
+        "numbers": "21-27",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "C座 華星閣",
+        "street": "沙田正街",
+        "numbers": "21-27",
+        "net": "91"
+      },
+      {
+        "phase": "住宅",
+        "building": "D座 寶星閣",
+        "street": "沙田正街",
+        "numbers": "21-27",
+        "net": "91"
+      }
+    ],
+    "relatedSlugs": [
+      "new-town-plaza",
+      "royal-ascot",
+      "the-riverpark"
+    ]
+  },
+  {
+    "slug": "the-riverpark",
+    "checkedOn": "2026-12-15",
+    "name": "溱岸8號",
+    "english": "The Riverpark",
+    "area": "沙田區大圍",
+    "nets": [
+      "88"
+    ],
+    "summary": "溱岸8號在大圍車公廟路8號，四座住宅都屬88校網。屋苑名中的8是門牌，住宅座號是1、2、3和5。",
+    "note": "同一條路的18號是柏傲莊。兩個屋苑都可參考88網名單，若也考慮沙田市中心的新城市廣場第3期，就要另看91網。",
+    "gap": "政府地址服務在車公廟路8號另有會所和平台紀錄。下表只列住宅，地政總署的公契和住宅同意書未列分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第301頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=301"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第30頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=30"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "車公廟路",
+        "numbers": "8",
+        "net": "88"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "車公廟路",
+        "numbers": "8",
+        "net": "88"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "車公廟路",
+        "numbers": "8",
+        "net": "88"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "車公廟路",
+        "numbers": "8",
+        "net": "88"
+      }
+    ],
+    "relatedSlugs": [
+      "the-pavilia-farm",
+      "golden-lion-garden",
+      "new-town-plaza"
+    ]
+  },
+  {
+    "slug": "garden-vista",
+    "checkedOn": "2026-12-15",
+    "name": "翠湖花園",
+    "english": "Garden Vista",
+    "area": "沙田區安景街",
+    "nets": [
+      "91"
+    ],
+    "summary": "沙田翠湖花園六座住宅屬91校網。安景街11至13號為第1期A至C座，15至17號為第2期D至F座。",
+    "note": "若正在比較翠湖花園和翠擁華庭，先把兩份小學名單分開。安景街的翠湖花園在91網，馬鞍山沙安街的翠擁華庭在89網。",
+    "gap": "政府地址服務逐座標明期數，差餉物業估價署也分兩組列出座號和門牌範圍，未將每座分配到單一門牌。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第87頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=87"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "A座",
+        "street": "安景街",
+        "numbers": "11-13",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "B座",
+        "street": "安景街",
+        "numbers": "11-13",
+        "net": "91"
+      },
+      {
+        "phase": "第1期",
+        "building": "C座",
+        "street": "安景街",
+        "numbers": "11-13",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "D座",
+        "street": "安景街",
+        "numbers": "15-17",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "E座",
+        "street": "安景街",
+        "numbers": "15-17",
+        "net": "91"
+      },
+      {
+        "phase": "第2期",
+        "building": "F座",
+        "street": "安景街",
+        "numbers": "15-17",
+        "net": "91"
+      }
+    ],
+    "relatedSlugs": [
+      "monte-vista",
+      "city-one-shatin",
+      "royal-ascot"
+    ]
+  },
+  {
+    "slug": "vista-paradiso",
+    "checkedOn": "2026-12-15",
+    "name": "聽濤雅苑",
+    "english": "Vista Paradiso",
+    "area": "沙田區馬鞍山",
+    "nets": [
+      "89"
+    ],
+    "summary": "馬鞍山聽濤雅苑兩期共11座住宅，全部在恆明街2號，屬89校網。第8座在第2期，第9座卻在第1期。",
+    "note": "要找第1期，除了第1至3座，還要看第9至11座。若住址寫「海濤居」，請改查新港城第5期，門牌是西沙路628號。",
+    "gap": "地政總署按兩期列出住宅座號，另列幼稚園用途的同意書。下表只列住宅，兩期共用門牌。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第335頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=335"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第31頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=31"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第32頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=32"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "第1期",
+        "building": "1座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "2座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "3座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "9座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "10座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第1期",
+        "building": "11座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "4座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "5座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "6座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "7座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      },
+      {
+        "phase": "第2期",
+        "building": "8座",
+        "street": "恆明街",
+        "numbers": "2",
+        "net": "89"
+      }
+    ],
+    "relatedSlugs": [
+      "sunshine-city",
+      "bayshore-towers",
+      "monte-vista"
+    ]
+  },
+  {
+    "slug": "bayshore-towers",
+    "checkedOn": "2026-12-15",
+    "name": "海栢花園",
+    "english": "Bayshore Towers",
+    "area": "沙田區馬鞍山",
+    "nets": [
+      "89"
+    ],
+    "summary": "海栢花園第1至6座在馬鞍山西沙路608號，屬89校網。教育局校網表寫作「海柏花園」。",
+    "note": "查西沙路608號時，政府地址服務也列出馬鞍山廣場。若住址是628號，那是新港城海濤居，兩個屋苑都有第1至4座。",
+    "gap": "差餉物業估價署和政府地址服務用「海栢」，地政總署用「海柏」。住宅按座號列出，未見分期對照。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第14頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=14"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第1頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=1"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "4座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "西沙路",
+        "numbers": "608",
+        "net": "89"
+      }
+    ],
+    "relatedSlugs": [
+      "sunshine-city",
+      "lake-silver",
+      "vista-paradiso"
+    ]
+  },
+  {
+    "slug": "monte-vista",
+    "checkedOn": "2026-12-15",
+    "name": "翠擁華庭",
+    "english": "Monte Vista",
+    "area": "沙田區馬鞍山",
+    "nets": [
+      "89"
+    ],
+    "summary": "馬鞍山沙安街9號翠擁華庭屬89校網。政府地址服務列出12個住宅座號，最後一座編為第15座。",
+    "note": "第12座之後直接到第15座，查第15座可輸入「15座」。若看到安景街的翠湖花園，該屋苑在91網。",
+    "gap": "住宅座號跳過4、13和14。沙安街9號另列住客會所，表內只計住宅。地政總署的同意書未列住宅分期。",
+    "sources": [
+      {
+        "label": "差餉物業估價署《樓宇名稱》新界冊第192頁",
+        "url": "https://www.rvd.gov.hk/doc/tc/nt.pdf#page=192"
+      },
+      {
+        "label": "地政總署沙田區公契及同意書第18頁",
+        "url": "https://www.landsd.gov.hk/doc/en/consent/district/since1994/pdf/Shatin%5Bfrom%201994%5D.pdf#page=18"
+      }
+    ],
+    "addresses": [
+      {
+        "phase": "住宅",
+        "building": "1座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "2座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "3座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "5座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "6座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "7座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "8座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "9座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "10座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "11座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "12座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      },
+      {
+        "phase": "住宅",
+        "building": "15座",
+        "street": "沙安街",
+        "numbers": "9",
+        "net": "89"
+      }
+    ],
+    "relatedSlugs": [
+      "garden-vista",
+      "lake-silver",
+      "vista-paradiso"
+    ]
+  },
+  {
     "slug": "metro-city",
     "checkedOn": "2026-12-13",
     "name": "新都城",

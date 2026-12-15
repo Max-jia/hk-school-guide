@@ -19,6 +19,10 @@ function normalize(value: string) {
 
 function matches(row: Row, query: string) {
   const terms = [row.phase, row.building, row.street, row.address];
+  const block = query.match(/^第?([A-Z0-9]+)座$/);
+  if (block) {
+    return new RegExp(`(?:^|[^0-9A-Z])${block[1]}座`).test(normalize(row.building));
+  }
   const houseNumber = query.match(/^(.*?)(\d+[A-Z]?)(?:號|号)?$/);
   if (houseNumber) {
     const [, street, number] = houseNumber;
