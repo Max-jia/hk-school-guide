@@ -1,3 +1,4 @@
+import PrimaryFeeReport, { feeIntro } from "@/components/PrimaryFeeReport";
 import { ListEvidence } from "@/components/SelectionEvidence";
 import ParentFaq from "@/components/ParentFaq";
 import type { Metadata } from "next";
@@ -58,6 +59,7 @@ function words(locale: Locale) {
 function data(slug: string) {
   if (!slug) return hub;
   if (slug === "primary-pairs") return pairs;
+  if (slug === "primary-fee-changes") return feeIntro;
   if (slug === "p1-allocation-2025") return paper;
   return listBySlug.get(slug) ?? notFound();
 }
@@ -128,6 +130,7 @@ function Hub({ locale }: { locale: Locale }) {
       <nav className={panel + " flex flex-wrap gap-4"}>
         {go("/estates", "按屋苑查校網")}
         {go("/lists/primary-pairs", "同網兩校比較")}
+        {go("/lists/primary-fee-changes", "93所直資及私立小學歷年學費")}
         {go("/lists/p1-allocation-2025", "全港乙部派位數據")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
@@ -456,6 +459,8 @@ export function SelectionPage({ locale, slug = "" }: { locale: Locale; slug?: st
         <Hub locale={locale} />
       ) : slug === "primary-pairs" ? (
         <PairLinks locale={locale} />
+      ) : slug === "primary-fee-changes" ? (
+        <PrimaryFeeReport locale={locale} />
       ) : slug === "p1-allocation-2025" ? (
         <Allocation locale={locale} />
       ) : (

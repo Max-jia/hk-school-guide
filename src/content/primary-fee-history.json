@@ -1,0 +1,5664 @@
+{
+  "rows": [
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "569909",
+      "name": "地利亞(閩僑)英文小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "DELIA (MAN KIU) ENGLISH PRIMARY SCHOOL ",
+      "date": "01.09.2017",
+      "cert": 7370,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=162",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          7370,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          7370,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          7370,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          7370,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          7370,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/569909.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "567000",
+      "name": "保良局香港道教聯合會圓玄小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "PO LEUNG KUK HONG KONG TAOIST ASSOCIATION YUEN YUEN PRIMARY SCHOOL ",
+      "date": "01.09.2020",
+      "cert": 13150,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=333",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          13150,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          13150,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          13150,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          13150,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          13150,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/567000.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.plklht.edu.hk/upload/2025/11/81e7fb80047cfbb517017d1ee3c35f14.pdf#page=4",
+      "span": {
+        "delta": 1260,
+        "pct": 9.69,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 700,
+          "pct": 5.38,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 560,
+          "pct": 4.09,
+          "reference": false
+        }
+      ],
+      "id": "115207",
+      "name": "保良局陸慶濤小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "PO LEUNG KUK LUK HING TOO PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 14260,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=214",
+      "more": "",
+      "note": "2026年《概覽》仍列13,700元。直資表與證書均列14,260元。",
+      "cells": [
+        [
+          13000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          13000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          13700,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          13700,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          14260,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/115207.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=116",
+      "span": {
+        "delta": 1940,
+        "pct": 13.72,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 500,
+          "pct": 3.54,
+          "reference": false
+        },
+        {
+          "delta": 810,
+          "pct": 5.53,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 630,
+          "pct": 4.08,
+          "reference": false
+        }
+      ],
+      "id": "571504",
+      "name": "保良局林文燦英文小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "PO LEUNG KUK LAM MAN CHAN ENGLISH PRIMARY SCHOOL 林文燦 LMC",
+      "date": "01.09.2026",
+      "cert": 16080,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=116",
+      "more": "",
+      "note": "《概覽》列16,100元並註明待批。上年批核15,450元，本年證書及直資表均列16,080元。",
+      "cells": [
+        [
+          14140,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          14640,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          15450,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          15450,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          16080,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/571504.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "512079",
+      "name": "漢華中學（小學部）",
+      "unit": "",
+      "kind": "直資",
+      "search": "HON WAH COLLEGE ",
+      "date": "01.09.2020",
+      "cert": 17640,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=55",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          17640,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          17640,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          17640,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          17640,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          17640,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/512079.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 1000,
+        "pct": 5.75,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 1000,
+          "pct": 5.75,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "569895",
+      "name": "嶺南大學香港同學會小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "LINGNAN UNIVERSITY ALUMNI ASSOCIATION (HONG KONG) PRIMARY SCHOOL ",
+      "date": "01.09.2025",
+      "cert": 18380,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=286",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          17380,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          17380,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          17380,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          18380,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          18380,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/569895.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 1700,
+        "pct": 9.44,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 1000,
+          "pct": 5.56,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 700,
+          "pct": 3.68,
+          "reference": false
+        }
+      ],
+      "id": "550477",
+      "name": "英華小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "YING WA PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 19700,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=276",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          18000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          18000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          19000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          19000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          19700,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/550477.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 3300,
+        "pct": 19.64,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 800,
+          "pct": 4.76,
+          "reference": false
+        },
+        {
+          "delta": 800,
+          "pct": 4.55,
+          "reference": false
+        },
+        {
+          "delta": 900,
+          "pct": 4.89,
+          "reference": false
+        },
+        {
+          "delta": 800,
+          "pct": 4.15,
+          "reference": false
+        }
+      ],
+      "id": "539961",
+      "name": "和富慈善基金李宗德小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "W F JOSEPH LEE PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 20100,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=492",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          16800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          17600,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          18400,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          19300,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          20100,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/539961.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 700,
+        "pct": 3.54,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 700,
+          "pct": 3.54,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "529796",
+      "name": "保良局陳守仁小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "PO LEUNG KUK CAMÕES TAN SIU LIN PRIMARY SCHOOL ",
+      "date": "01.09.2023",
+      "cert": 20500,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=529",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          19800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          20500,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          20500,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          20500,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          20500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/529796.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.evangel.edu.hk/admission2627_p1_chi_Preview.html",
+      "span": {
+        "delta": 4200,
+        "pct": 19.27,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 700,
+          "pct": 3.21,
+          "reference": false
+        },
+        {
+          "delta": 1200,
+          "pct": 5.33,
+          "reference": false
+        },
+        {
+          "delta": 1300,
+          "pct": 5.49,
+          "reference": false
+        },
+        {
+          "delta": 1000,
+          "pct": 4.0,
+          "reference": false
+        }
+      ],
+      "id": "567337",
+      "name": "播道書院",
+      "unit": "",
+      "kind": "直資",
+      "search": "EVANGEL COLLEGE ",
+      "date": "01.09.2026",
+      "cert": 26000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=235",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          21800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          22500,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          23700,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          25000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          26000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/567337.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "543314",
+      "name": "香港華人基督教聯會真道書院",
+      "unit": "",
+      "kind": "直資",
+      "search": "THE HONG KONG CHINESE CHRISTIAN CHURCHES UNION LOGOS ACADEMY ",
+      "date": "01.09.2018",
+      "cert": 28600,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=230",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          28600,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          28600,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          28600,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          28600,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          28600,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/543314.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 5280,
+        "pct": 20.32,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 920,
+          "pct": 3.54,
+          "reference": false
+        },
+        {
+          "delta": 1500,
+          "pct": 5.58,
+          "reference": false
+        },
+        {
+          "delta": 1600,
+          "pct": 5.63,
+          "reference": false
+        },
+        {
+          "delta": 1260,
+          "pct": 4.2,
+          "reference": false
+        }
+      ],
+      "id": "560553",
+      "name": "培僑書院",
+      "unit": "",
+      "kind": "直資",
+      "search": "PUI KIU COLLEGE PKC",
+      "date": "01.09.2026",
+      "cert": 31260,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=327",
+      "more": "",
+      "note": "教育局年表列2023/24為26,900元，2024/25為28,400元，並非兩年均為31,000元。2025/26加至30,000元，本年每期3,126元，共10期。",
+      "cells": [
+        [
+          25980,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          26900,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          28400,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          30000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          31260,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/560553.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 2000,
+        "pct": 6.67,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 2000,
+          "pct": 6.67,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "170070",
+      "name": "聖保羅書院小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "ST. PAUL'S COLLEGE PRIMARY SCHOOL ",
+      "date": "01.09.2024",
+      "cert": 32000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=2",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          30000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          30000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          32000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          32000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          32000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/170070.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 1210,
+        "pct": 3.55,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 1210,
+          "pct": 3.55,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "543292",
+      "name": "優才(楊殷有娣)書院",
+      "unit": "",
+      "kind": "直資",
+      "search": "G.T. (ELLEN YEUNG) COLLEGE GT",
+      "date": "01.09.2023",
+      "cert": 35310,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=228",
+      "more": "",
+      "note": "本年一、二年級35,310元，三、四年級37,510元，五、六年級39,600元。2023年《概覽》列35,288元，按教育局2023/24直資表列35,310元。",
+      "cells": [
+        [
+          34100,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          35310,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          35310,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          35310,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          35310,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/543292.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 6000,
+        "pct": 17.65,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 2000,
+          "pct": 5.88,
+          "reference": true
+        },
+        {
+          "delta": 1000,
+          "pct": 2.78,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 8.11,
+          "reference": true
+        }
+      ],
+      "id": "216208",
+      "name": "地利亞英文小學暨幼稚園",
+      "unit": "",
+      "kind": "私立",
+      "search": "DELIA ENGLISH PRIMARY SCHOOL & KINDERGARTEN ",
+      "date": "01.09.2026",
+      "cert": 40000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=278",
+      "more": "",
+      "note": "2023/24以舊證小一36,000元取代《概覽》35,500元。同一證書的幼稚園收費另列。2025/26按《概覽》列作參考，未能核實最終收費。",
+      "cells": [
+        [
+          34000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          36000,
+          "舊證",
+          "https://web.archive.org/web/20240511183516id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/216208.pdf"
+        ],
+        [
+          37000,
+          "舊證",
+          "https://web.archive.org/web/20250708182152id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/216208.pdf"
+        ],
+        [
+          37000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          40000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/216208.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=51",
+      "span": {
+        "delta": 8840,
+        "pct": 26.96,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 1160,
+          "pct": 3.54,
+          "reference": false
+        },
+        {
+          "delta": 1880,
+          "pct": 5.54,
+          "reference": false
+        },
+        {
+          "delta": 2040,
+          "pct": 5.69,
+          "reference": false
+        },
+        {
+          "delta": 3760,
+          "pct": 9.93,
+          "reference": false
+        }
+      ],
+      "id": "540234",
+      "name": "港大同學會小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "HKUGA PRIMARY SCHOOL 港同 HKUGA",
+      "date": "01.09.2026",
+      "cert": 41630,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=51",
+      "more": "",
+      "note": "2025年《概覽》列37,880元。教育局2025/26直資表及校方翌年註明的上年批核學費均為37,870元，按此計算。",
+      "cells": [
+        [
+          32790,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          33950,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          35830,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          37870,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          41630,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/540234.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.fssas.edu.hk/attachment/upload/files/Admission/2627/Chn_FSSAS%202026-27%20P.1%20Note%20to%20Applicant%20%28Phase%202%29.pdf#page=1",
+      "span": {
+        "delta": 9100,
+        "pct": 24.8,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 2100,
+          "pct": 5.72,
+          "reference": false
+        },
+        {
+          "delta": 3200,
+          "pct": 8.25,
+          "reference": false
+        },
+        {
+          "delta": 2000,
+          "pct": 4.76,
+          "reference": false
+        },
+        {
+          "delta": 1800,
+          "pct": 4.09,
+          "reference": false
+        }
+      ],
+      "id": "579319",
+      "name": "福建中學附屬學校",
+      "unit": "",
+      "kind": "直資",
+      "search": "FUKIEN SECONDARY SCHOOL AFFILIATED SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 45800,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=150",
+      "more": "",
+      "note": "2024/25直資年表列42,000元，《概覽》列38,800元。2025/26校方文件及直資表均列44,000元。",
+      "cells": [
+        [
+          36700,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          38800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          42000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          44000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          45800,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/579319.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 5640,
+        "pct": 13.77,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 1470,
+          "pct": 3.59,
+          "reference": false
+        },
+        {
+          "delta": 2370,
+          "pct": 5.59,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 1800,
+          "pct": 4.02,
+          "reference": false
+        }
+      ],
+      "id": "567353",
+      "name": "香港浸會大學附屬學校王錦輝中小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "HONG KONG BAPTIST UNIVERSITY AFFILIATED SCHOOL WONG KAM FAI SECONDARY AND PRIMARY SCHOOL 王錦輝 WKF",
+      "date": "01.09.2026",
+      "cert": 46600,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=326",
+      "more": "",
+      "note": "2023/24直資年表列42,430元，2024/25及2025/26均為44,800元。本年46,600元。",
+      "cells": [
+        [
+          40960,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          42430,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          44800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          44800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          46600,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/567353.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.olps.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=8&pageId=9&nnnid=12",
+      "span": {
+        "delta": 8300,
+        "pct": 20.75,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 2000,
+          "pct": 5.0,
+          "reference": true
+        },
+        {
+          "delta": 2000,
+          "pct": 4.76,
+          "reference": false
+        },
+        {
+          "delta": 2000,
+          "pct": 4.55,
+          "reference": false
+        },
+        {
+          "delta": 2300,
+          "pct": 5.0,
+          "reference": false
+        }
+      ],
+      "id": "528617",
+      "name": "聖母小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "OUR LADY'S PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 48300,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=455",
+      "more": "",
+      "note": "校方2025年10月存檔列明2025/26小一至六每期4,600元，2026/27每期4,830元。兩年都分10期，全年多付2,300元。",
+      "cells": [
+        [
+          40000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          42000,
+          "舊證",
+          "https://web.archive.org/web/20240610213237id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/528617.pdf"
+        ],
+        [
+          44000,
+          "舊證",
+          "https://web.archive.org/web/20250214052131id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/528617.pdf"
+        ],
+        [
+          46000,
+          "校網存檔",
+          "https://web.archive.org/web/20251017170931id_/http://www.olps.edu.hk/CustomPage/paragraphGroup.aspx?ct=customPage&webPageId=8&pageId=9&nnnid=12"
+        ],
+        [
+          48300,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/528617.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 3000,
+        "pct": 6.25,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3000,
+          "pct": 6.25,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "210021",
+      "name": "聖嘉勒小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. CLARE'S PRIMARY SCHOOL ",
+      "date": "01.09.2023",
+      "cert": 51000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=23",
+      "more": "",
+      "note": "教育局證書自2023年生效。2025及2026年《概覽》均列小一全年51,000元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          48000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          51000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210021.pdf"
+        ],
+        [
+          51000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210021.pdf"
+        ],
+        [
+          51000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210021.pdf"
+        ],
+        [
+          51000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210021.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "542105",
+      "name": "聖瑪加利男女英文中小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "ST. MARGARET'S CO-EDUCATIONAL ENGLISH SECONDARY AND PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 53570,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=281",
+      "more": "",
+      "note": "只取本地生小一收費。非本地生另有費率。",
+      "cells": [
+        [
+          53570,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          53570,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          53570,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          53570,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          53570,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/542105.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 5680,
+        "pct": 11.83,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3120,
+          "pct": 6.5,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        {
+          "delta": 2560,
+          "pct": 5.01,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "210315",
+      "name": "嘉諾撒聖心學校私立部",
+      "unit": "",
+      "kind": "私立",
+      "search": "SACRED HEART CANOSSIAN SCHOOL, PRIVATE SECTION ",
+      "date": "01.09.2025",
+      "cert": 53680,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=10",
+      "more": "",
+      "note": "教育局證書自2025年生效。2025及2026年《概覽》均列小一全年53,680元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          48000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          51120,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          51120,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          53680,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210315.pdf"
+        ],
+        [
+          53680,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210315.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "212326",
+      "name": "聖保祿學校（小學部）",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. PAUL'S CONVENT SCHOOL (PRIMARY SECTION) ",
+      "date": "01.09.2021",
+      "cert": 55000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=425",
+      "more": "",
+      "note": "教育局證書自2021年生效。2025及2026年《概覽》均列小一全年55,000元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          55000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212326.pdf"
+        ],
+        [
+          55000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212326.pdf"
+        ],
+        [
+          55000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212326.pdf"
+        ],
+        [
+          55000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212326.pdf"
+        ],
+        [
+          55000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212326.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 4100,
+          "pct": 9.45,
+          "reference": true
+        },
+        {
+          "delta": 4500,
+          "pct": 9.47,
+          "reference": true
+        },
+        {
+          "delta": 4500,
+          "pct": 8.65,
+          "reference": false
+        }
+      ],
+      "id": "588130",
+      "name": "德望小學暨幼稚園",
+      "unit": "",
+      "kind": "私立",
+      "search": "GOOD HOPE PRIMARY SCHOOL CUM KINDERGARTEN ",
+      "date": "01.09.2026",
+      "cert": 56500,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=443",
+      "more": "",
+      "note": "2022/23只列範圍。2023/24舊證列小一至三43,400元。本年小一至三56,500元，57,500元是小四至六的收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          43400,
+          "舊證",
+          "https://web.archive.org/web/20240511133850id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/588130.pdf"
+        ],
+        [
+          47500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          52000,
+          "舊證",
+          "https://web.archive.org/web/20260211054343id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/588130.pdf"
+        ],
+        [
+          56500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/588130.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 11200,
+        "pct": 24.45,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3000,
+          "pct": 6.55,
+          "reference": true
+        },
+        {
+          "delta": 3200,
+          "pct": 6.56,
+          "reference": false
+        },
+        {
+          "delta": 3000,
+          "pct": 5.77,
+          "reference": false
+        },
+        {
+          "delta": 2000,
+          "pct": 3.64,
+          "reference": false
+        }
+      ],
+      "id": "591904",
+      "name": "聖類斯中學(小學部)",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. LOUIS SCHOOL (PRIMARY SECTION) ",
+      "date": "01.09.2026",
+      "cert": 57000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=18",
+      "more": "",
+      "note": "2024年9月生效的舊證列全年52,000元。2026/27招生簡章的「學費」一欄寫的是2025/26全年55,000元，分10期。今年按新證書每期5,700元計。",
+      "cells": [
+        [
+          45800,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          48800,
+          "舊證",
+          "https://web.archive.org/web/20240615074534id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/591904.pdf"
+        ],
+        [
+          52000,
+          "舊證",
+          "https://web.archive.org/web/20250709192913if_/https://applications.edb.gov.hk/schoolsearch/schoolfee/591904.pdf"
+        ],
+        [
+          55000,
+          "校網存檔",
+          "https://web.archive.org/web/20260515232400if_/https://stlouisps.edu.hk/sites/default/files/files/2627xiao_yi_xin_sheng_jian_jie_.pdf"
+        ],
+        [
+          57000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/591904.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.kcs.edu.hk/files/2024-2025/2025-2026_New_Student_ApplicationForm.pdf",
+      "span": {
+        "delta": 11500,
+        "pct": 24.73,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 4000,
+          "pct": 8.6,
+          "reference": true
+        },
+        {
+          "delta": 3500,
+          "pct": 6.93,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        {
+          "delta": 4000,
+          "pct": 7.41,
+          "reference": true
+        }
+      ],
+      "id": "132730",
+      "name": "蘇浙小學校",
+      "unit": "本地部",
+      "kind": "私立",
+      "search": "KIANGSU & CHEKIANG PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 58000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=53",
+      "more": "",
+      "note": "2024/25舊證列本地部54,000元，國際部98,500元。上年本地部申請表的100元是報名費，學費只查到《概覽》數字。",
+      "cells": [
+        [
+          46500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          50500,
+          "舊證",
+          "https://web.archive.org/web/20240610223903id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ],
+        [
+          54000,
+          "舊證",
+          "https://web.archive.org/web/20250708175324id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ],
+        [
+          54000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          58000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 9100,
+        "pct": 18.42,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3400,
+          "pct": 6.88,
+          "reference": true
+        },
+        {
+          "delta": 2100,
+          "pct": 3.98,
+          "reference": true
+        },
+        {
+          "delta": 2400,
+          "pct": 4.37,
+          "reference": false
+        },
+        {
+          "delta": 1200,
+          "pct": 2.09,
+          "reference": false
+        }
+      ],
+      "id": "133566",
+      "name": "聖方濟各英文小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. FRANCIS OF ASSISI'S ENGLISH PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 58500,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=256",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          49400,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          52800,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          54900,
+          "舊證",
+          "https://web.archive.org/web/20240617152029id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/133566.pdf"
+        ],
+        [
+          57300,
+          "舊證",
+          "https://web.archive.org/web/20250521172851id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/133566.pdf"
+        ],
+        [
+          58500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/133566.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20250912225843id_/https://www.sjacps.edu.hk/en/content.php?wid=21",
+      "span": {
+        "delta": 12700,
+        "pct": 27.61,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3800,
+          "pct": 8.26,
+          "reference": true
+        },
+        {
+          "delta": 3400,
+          "pct": 6.83,
+          "reference": false
+        },
+        {
+          "delta": 3100,
+          "pct": 5.83,
+          "reference": true
+        },
+        {
+          "delta": 2400,
+          "pct": 4.26,
+          "reference": true
+        }
+      ],
+      "id": "211303",
+      "name": "聖若瑟英文小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. JOSEPH'S ANGLO-CHINESE PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 58700,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=148",
+      "more": "",
+      "note": "校方上學年學校簡介提到學費減免，未列小一實收金額。2025/26按《概覽》列作參考，未能核實最終收費。",
+      "cells": [
+        [
+          46000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          49800,
+          "舊證",
+          "https://web.archive.org/web/20240511222928id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/211303.pdf"
+        ],
+        [
+          53200,
+          "舊證",
+          "https://web.archive.org/web/20250521175407id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/211303.pdf"
+        ],
+        [
+          56300,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          58700,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/211303.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 8500,
+        "pct": 16.5,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3500,
+          "pct": 6.8,
+          "reference": true
+        },
+        {
+          "delta": 2500,
+          "pct": 4.55,
+          "reference": true
+        },
+        {
+          "delta": 1300,
+          "pct": 2.26,
+          "reference": false
+        },
+        {
+          "delta": 1200,
+          "pct": 2.04,
+          "reference": false
+        }
+      ],
+      "id": "575240",
+      "name": "高主教書院小學部",
+      "unit": "",
+      "kind": "私立",
+      "search": "RAIMONDI COLLEGE PRIMARY SECTION ",
+      "date": "01.09.2026",
+      "cert": 60000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=409",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          51500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          55000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          57500,
+          "舊證",
+          "https://web.archive.org/web/20240615080321id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/575240.pdf"
+        ],
+        [
+          58800,
+          "舊證",
+          "https://web.archive.org/web/20251111074613id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/575240.pdf"
+        ],
+        [
+          60000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/575240.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.dbspd.edu.hk/node/416",
+      "span": {
+        "delta": 14420,
+        "pct": 31.21,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 6930,
+          "pct": 15.0,
+          "reference": false
+        },
+        {
+          "delta": 1860,
+          "pct": 3.5,
+          "reference": false
+        },
+        {
+          "delta": 3190,
+          "pct": 5.8,
+          "reference": false
+        },
+        {
+          "delta": 2440,
+          "pct": 4.19,
+          "reference": false
+        }
+      ],
+      "id": "510777",
+      "name": "拔萃男書院附屬小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "DIOCESAN BOYS' SCHOOL 男拔 DBS DBSPD",
+      "date": "01.09.2026",
+      "cert": 60630,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=78",
+      "more": "",
+      "note": "2025年《概覽》列55,000元，教育局年度表及校方通告均列58,190元。2023/24已按教育局年表核實。",
+      "cells": [
+        [
+          46210,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          53140,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          55000,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          58190,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          60630,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/510777.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 10640,
+        "pct": 20.86,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 4000,
+          "pct": 7.84,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 5000,
+          "pct": 9.09,
+          "reference": false
+        },
+        {
+          "delta": 1640,
+          "pct": 2.73,
+          "reference": false
+        }
+      ],
+      "id": "131350",
+      "name": "聖三一堂小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "HOLY TRINITY PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 61640,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=113",
+      "more": "",
+      "note": "2025年《概覽》列55,000元。校方中英文收費頁均列2025/26全年60,000元，分10期繳交。本年按證書61,640元計。",
+      "cells": [
+        [
+          51000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          55000,
+          "舊證",
+          "https://web.archive.org/web/20250720070641id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/131350.pdf"
+        ],
+        [
+          55000,
+          "舊證",
+          "https://web.archive.org/web/20250720070641id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/131350.pdf"
+        ],
+        [
+          60000,
+          "校網存檔",
+          "https://web.archive.org/web/20251030232049id_/https://www.htps.edu.hk/?page_id=8518&lang=zh"
+        ],
+        [
+          61640,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/131350.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 9400,
+        "pct": 17.8,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 2100,
+          "pct": 3.98,
+          "reference": true
+        },
+        {
+          "delta": 2900,
+          "pct": 5.28,
+          "reference": true
+        },
+        {
+          "delta": 2100,
+          "pct": 3.63,
+          "reference": true
+        },
+        {
+          "delta": 2300,
+          "pct": 3.84,
+          "reference": false
+        }
+      ],
+      "id": "138177",
+      "name": "九龍禮賢學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "KOWLOON RHENISH SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 62200,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=279",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          52800,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          54900,
+          "舊證",
+          "https://web.archive.org/web/20240610155214id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/138177.pdf"
+        ],
+        [
+          57800,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          59900,
+          "舊證",
+          "https://web.archive.org/web/20251229195510id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/138177.pdf"
+        ],
+        [
+          62200,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/138177.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 6700,
+        "pct": 11.65,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 2450,
+          "pct": 4.26,
+          "reference": true
+        },
+        {
+          "delta": 1850,
+          "pct": 3.09,
+          "reference": false
+        },
+        {
+          "delta": 1200,
+          "pct": 1.94,
+          "reference": false
+        },
+        {
+          "delta": 1200,
+          "pct": 1.9,
+          "reference": false
+        }
+      ],
+      "id": "575399",
+      "name": "民生書院小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "MUNSANG COLLEGE PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 64200,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=104",
+      "more": "",
+      "note": "校方英文簡介列明2025/26小一至小六每月6,300元，分10期。今年每期6,420元，多付120元，全年多1,200元。",
+      "cells": [
+        [
+          57500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          59950,
+          "舊證",
+          "https://web.archive.org/web/20240615202402id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/575399.pdf"
+        ],
+        [
+          61800,
+          "舊證",
+          "https://web.archive.org/web/20250207233037id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/575399.pdf"
+        ],
+        [
+          63000,
+          "校網存檔",
+          "https://web.archive.org/web/20260119223821id_/https://primary.munsang.edu.hk/primary/php/webcms/public/index.php3?refid=1373&mode=published&nocache1747144661"
+        ],
+        [
+          64200,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/575399.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 4800,
+        "pct": 8.07,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        {
+          "delta": 2900,
+          "pct": 4.88,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 1900,
+          "pct": 3.05,
+          "reference": false
+        }
+      ],
+      "id": "133442",
+      "name": "九龍塘宣道小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ALLIANCE PRIMARY SCHOOL KOWLOON TONG ",
+      "date": "01.09.2026",
+      "cert": 64250,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=89",
+      "more": "",
+      "note": "2026年1月校方網站列每月6,235元，9月至6月共10個月，與2025年《概覽》一致。網頁未另列學年。",
+      "cells": [
+        [
+          59450,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          59450,
+          "舊證",
+          "https://web.archive.org/web/20240610073456id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/133442.pdf"
+        ],
+        [
+          62350,
+          "舊證",
+          "https://web.archive.org/web/20250421012611id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/133442.pdf"
+        ],
+        [
+          62350,
+          "校網及概覽",
+          "https://web.archive.org/web/20260104215434id_/https://www.apskt.edu.hk/apskt.php"
+        ],
+        [
+          64250,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/133442.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 13016,
+        "pct": 25.04,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3116,
+          "pct": 5.99,
+          "reference": true
+        },
+        {
+          "delta": 4400,
+          "pct": 7.99,
+          "reference": true
+        },
+        {
+          "delta": 2700,
+          "pct": 4.54,
+          "reference": true
+        },
+        {
+          "delta": 2800,
+          "pct": 4.5,
+          "reference": false
+        }
+      ],
+      "id": "324477",
+      "name": "香港培道小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "POOI TO PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 65000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=92",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          51984,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          55100,
+          "舊證",
+          "https://web.archive.org/web/20240615103821id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/324477.pdf"
+        ],
+        [
+          59500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          62200,
+          "舊證",
+          "https://web.archive.org/web/20260128050459id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/324477.pdf"
+        ],
+        [
+          65000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/324477.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 9910,
+        "pct": 17.99,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 4910,
+          "pct": 8.91,
+          "reference": true
+        },
+        {
+          "delta": 1800,
+          "pct": 3.0,
+          "reference": false
+        },
+        {
+          "delta": 1850,
+          "pct": 2.99,
+          "reference": false
+        },
+        {
+          "delta": 1350,
+          "pct": 2.12,
+          "reference": false
+        }
+      ],
+      "id": "132047",
+      "name": "香港真光中學附屬小學暨幼稚園",
+      "unit": "",
+      "kind": "私立",
+      "search": "THE TRUE LIGHT SCHOOL OF HONG KONG, PRIMARY AND KINDERGARTEN SECTION ",
+      "date": "01.09.2026",
+      "cert": 65000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=420",
+      "more": "",
+      "note": "首兩年按同址香港真光中學（小學部）查核。2024/25小學部證書列61,800元，2025/26為63,650元，同證幼稚園收費另列。",
+      "cells": [
+        [
+          55090,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          60000,
+          "舊證",
+          "https://web.archive.org/web/20240610061327id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf"
+        ],
+        [
+          61800,
+          "舊證",
+          "https://web.archive.org/web/20241203195756id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf"
+        ],
+        [
+          63650,
+          "舊證",
+          "https://web.archive.org/web/20251217100517id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf"
+        ],
+        [
+          65000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/132047.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 7000,
+        "pct": 11.67,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 5.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 4000,
+          "pct": 6.35,
+          "reference": false
+        }
+      ],
+      "id": "553867",
+      "name": "國際基督教優質音樂中學暨小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "INTERNATIONAL CHRISTIAN QUALITY MUSIC SECONDARY AND PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 67000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=454",
+      "more": "",
+      "note": "2025/26插班文件的全年學費表列明小一至三63,000元，分10期。小四至六另計。",
+      "cells": [
+        [
+          60000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          60000,
+          "舊證",
+          "https://web.archive.org/web/20240608041406id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/553867.pdf"
+        ],
+        [
+          63000,
+          "舊證",
+          "https://web.archive.org/web/20250316033017id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/553867.pdf"
+        ],
+        [
+          63000,
+          "校方",
+          "https://icqm.edu.hk/admission/2526_admission_notice.pdf"
+        ],
+        [
+          67000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/553867.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251215053649id_/https://www.ktlsps.edu.hk/2026-2026-p1-admission/",
+      "span": {
+        "delta": 11043,
+        "pct": 19.3,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 4063,
+          "pct": 7.1,
+          "reference": true
+        },
+        {
+          "delta": 2450,
+          "pct": 4.0,
+          "reference": false
+        },
+        {
+          "delta": 1910,
+          "pct": 3.0,
+          "reference": true
+        },
+        {
+          "delta": 2620,
+          "pct": 3.99,
+          "reference": true
+        }
+      ],
+      "id": "594792",
+      "name": "九龍真光中學（小學部）",
+      "unit": "",
+      "kind": "私立",
+      "search": "KOWLOON TRUE LIGHT SCHOOL (PRIMARY SECTION) ",
+      "date": "01.09.2026",
+      "cert": 68270,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=91",
+      "more": "",
+      "note": "上屆公開招生頁列面試結果，未列全年收費。2025/26按《概覽》列作參考，未能核實最終收費。",
+      "cells": [
+        [
+          57227,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          61290,
+          "舊證",
+          "https://web.archive.org/web/20240611173555id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/594792.pdf"
+        ],
+        [
+          63740,
+          "舊證",
+          "https://web.archive.org/web/20250521164542id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/594792.pdf"
+        ],
+        [
+          65650,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          68270,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/594792.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 6270,
+          "pct": 10.04,
+          "reference": false
+        },
+        null,
+        null
+      ],
+      "id": "608327",
+      "name": "示昕學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "SHEMA ACADEMY ",
+      "date": "01.09.2024",
+      "cert": 68750,
+      "profile": "",
+      "more": "",
+      "note": "小一68,750元的證書於2024年9月生效。未能分別核實2025/26及2026/27收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          62480,
+          "舊證",
+          "https://web.archive.org/web/20240423091416id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/608327.pdf"
+        ],
+        [
+          68750,
+          "舊證",
+          "https://web.archive.org/web/20250521170852id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/608327.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 8000,
+        "pct": 13.11,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3000,
+          "pct": 4.92,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 4.69,
+          "reference": true
+        },
+        {
+          "delta": 2000,
+          "pct": 2.99,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "512516",
+      "name": "九龍塘學校（小學部）",
+      "unit": "",
+      "kind": "私立",
+      "search": "KOWLOON TONG SCHOOL ",
+      "date": "01.09.2025",
+      "cert": 69000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=114",
+      "more": "https://www.ktsps.edu.hk/1/02_7.html",
+      "note": "教育局證書自2025年生效。2025及2026年《概覽》均列小一全年69,000元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          61000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          64000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          67000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          69000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/512516.pdf"
+        ],
+        [
+          69000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/512516.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.ttpskg.edu.hk/primary-school/tc/content.php?wid=59",
+      "span": {
+        "delta": 9580,
+        "pct": 16.12,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 1780,
+          "pct": 3.0,
+          "reference": true
+        },
+        {
+          "delta": 3060,
+          "pct": 5.0,
+          "reference": false
+        },
+        {
+          "delta": 1740,
+          "pct": 2.71,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 4.55,
+          "reference": true
+        }
+      ],
+      "id": "514659",
+      "name": "崇真小學暨幼稚園",
+      "unit": "英文小學部",
+      "kind": "私立",
+      "search": "TSUNG TSIN PRIMARY SCHOOL AND KINDERGARTEN ",
+      "date": "01.09.2026",
+      "cert": 69000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=283",
+      "more": "",
+      "note": "上年《概覽》列英文小學部66,000元，國際小學部另計。未找到上年最終收費表。",
+      "cells": [
+        [
+          59420,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          61200,
+          "舊證",
+          "https://web.archive.org/web/20240610153454id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ],
+        [
+          64260,
+          "舊證",
+          "https://web.archive.org/web/20250316035452id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ],
+        [
+          66000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          69000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 11000,
+        "pct": 18.8,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 2900,
+          "pct": 4.96,
+          "reference": true
+        },
+        {
+          "delta": 3070,
+          "pct": 5.0,
+          "reference": false
+        },
+        {
+          "delta": 1930,
+          "pct": 2.99,
+          "reference": false
+        },
+        {
+          "delta": 3100,
+          "pct": 4.67,
+          "reference": false
+        }
+      ],
+      "id": "513350",
+      "name": "香港培正小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "PUI CHING PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 69500,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=79",
+      "more": "",
+      "note": "2025年12月校方網站列全年66,400元，與2025年《概覽》一致。該頁未另列學年。",
+      "cells": [
+        [
+          58500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          61400,
+          "舊證",
+          "https://web.archive.org/web/20240611143443id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/513350.pdf"
+        ],
+        [
+          64470,
+          "舊證",
+          "https://web.archive.org/web/20241203213711id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/513350.pdf"
+        ],
+        [
+          66400,
+          "校網及概覽",
+          "https://web.archive.org/web/20251208191240id_/https://www.pcps.edu.hk/tc/school-information"
+        ],
+        [
+          69500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/513350.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260306180712id_/https://ccs.edu.hk/tc/webpage.php?cid=566&fid=562&&ffid=8",
+      "span": {
+        "delta": 10012,
+        "pct": 15.39,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3302,
+          "pct": 5.08,
+          "reference": true
+        },
+        {
+          "delta": 1452,
+          "pct": 2.12,
+          "reference": true
+        },
+        {
+          "delta": 2720,
+          "pct": 3.9,
+          "reference": false
+        },
+        {
+          "delta": 2538,
+          "pct": 3.5,
+          "reference": false
+        }
+      ],
+      "id": "517100",
+      "name": "啓基學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "CHAN'S CREATIVE SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 75058,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=277",
+      "more": "",
+      "note": "校方簡章第1頁列2025/26全年72,520元，分11期，另列的雜費不計。本年證書列首期6,808元，另10期各6,825元，合共75,058元。",
+      "cells": [
+        [
+          65046,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          68348,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          69800,
+          "舊證",
+          "https://web.archive.org/web/20250316032040id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/517100.pdf"
+        ],
+        [
+          72520,
+          "校方",
+          "https://drive.google.com/file/d/1aq4fRMKo0SF9bsk9wMsjlm4QWXac6crW/view?usp=sharing"
+        ],
+        [
+          75058,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/517100.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://kauyan.edu.hk/primary/wp-content/uploads/2025/06/%E5%A0%B1%E8%AE%80-2026-2027-%E5%B9%B4%E5%BA%A6%E5%B0%8F%E4%B8%80%E9%A0%88%E7%9F%A5.pdf",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 3200,
+          "pct": 5.0,
+          "reference": false
+        },
+        {
+          "delta": 3400,
+          "pct": 5.06,
+          "reference": true
+        },
+        {
+          "delta": 4950,
+          "pct": 7.01,
+          "reference": true
+        }
+      ],
+      "id": "512273",
+      "name": "救恩學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "KAU YAN SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 75550,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=19",
+      "more": "",
+      "note": "2022/23原表待定。2023/24及2024/25分別以舊證64,000元及67,200元取代待定金額。校方小一須知未列上年收費，70,600元按《概覽》列作參考。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          64000,
+          "舊證",
+          "https://web.archive.org/web/20240610221455id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/512273.pdf"
+        ],
+        [
+          67200,
+          "舊證",
+          "https://web.archive.org/web/20250720055803id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/512273.pdf"
+        ],
+        [
+          70600,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          75550,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/512273.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260116001821id_/https://www.elchkls.edu.hk/admission",
+      "span": {
+        "delta": 15000,
+        "pct": 23.44,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 5000,
+          "pct": 7.81,
+          "reference": true
+        },
+        {
+          "delta": 4000,
+          "pct": 5.8,
+          "reference": false
+        },
+        {
+          "delta": 3000,
+          "pct": 4.11,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 3.95,
+          "reference": true
+        }
+      ],
+      "id": "151262",
+      "name": "基督教香港信義會啟信學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "ELCHK LUTHERAN SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 79000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=543",
+      "more": "",
+      "note": "2023/24學費按舊證改為69,000元，《概覽》當時列64,000元。2025/26按《概覽》列作參考，未能核實最終收費。",
+      "cells": [
+        [
+          64000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          69000,
+          "舊證",
+          "https://web.archive.org/web/20240615022438id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/151262.pdf"
+        ],
+        [
+          73000,
+          "舊證",
+          "https://web.archive.org/web/20250521174430id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/151262.pdf"
+        ],
+        [
+          76000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          79000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/151262.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260124200810id_/https://www.gaiaschool.edu.hk/%E5%85%A5%E5%AD%B8%E9%A0%88%E7%9F%A5",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "112720",
+      "name": "鄉師自然學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "R.T.C. GAIA SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 80000,
+      "profile": "",
+      "more": "",
+      "note": "校方入學須知提及試讀收費，未列2025/26小一全年學費。不能把2024/25的70,000元當作上年收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          70000,
+          "舊證",
+          "https://web.archive.org/web/20250521170444id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/112720.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          80000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/112720.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20250906094803id_/https://st-johannes.edu.hk/tuition/",
+      "span": {
+        "delta": 11600,
+        "pct": 16.57,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 3000,
+          "pct": 4.29,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 4.11,
+          "reference": false
+        },
+        {
+          "delta": 2000,
+          "pct": 2.63,
+          "reference": true
+        },
+        {
+          "delta": 3600,
+          "pct": 4.62,
+          "reference": true
+        }
+      ],
+      "id": "212466",
+      "name": "聖若望英文書院（小學部）",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. JOHANNES COLLEGE ",
+      "date": "01.09.2026",
+      "cert": 81600,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=115",
+      "more": "",
+      "note": "舊證第2頁列2023/24小一73,000元、2024/25小一76,000元。2025/26校方網站列小一每月7,800元，共10個月，與《概覽》一致。該頁同時提及須經批核，暫作參考。",
+      "cells": [
+        [
+          70000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          73000,
+          "舊證",
+          "https://web.archive.org/web/20240511163903if_/https://applications.edb.gov.hk/schoolsearch/schoolfee/212466.pdf"
+        ],
+        [
+          76000,
+          "舊證",
+          "https://web.archive.org/web/20250421014959if_/https://applications.edb.gov.hk/schoolsearch/schoolfee/212466.pdf"
+        ],
+        [
+          78000,
+          "存檔參考",
+          "https://web.archive.org/web/20251114050834id_/https://st-johannes.edu.hk/tuition/"
+        ],
+        [
+          81600,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/212466.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 21400,
+        "pct": 33.28,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 6400,
+          "pct": 9.95,
+          "reference": false
+        },
+        {
+          "delta": 7100,
+          "pct": 10.04,
+          "reference": false
+        },
+        {
+          "delta": 4500,
+          "pct": 5.78,
+          "reference": false
+        },
+        {
+          "delta": 3400,
+          "pct": 4.13,
+          "reference": false
+        }
+      ],
+      "id": "514187",
+      "name": "聖保羅男女中學附屬小學",
+      "unit": "",
+      "kind": "直資",
+      "search": "ST. PAUL'S CO-EDUCATIONAL COLLEGE PRIMARY SCHOOL 聖保羅男女附小 SPCCPS",
+      "date": "01.09.2026",
+      "cert": 85700,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=246",
+      "more": "https://www.spcc.edu.hk/chi/page/detail/1085",
+      "note": "2023/24取小一70,700元。2026/27小一至三85,700元，小四82,200元，小五至六77,300元。",
+      "cells": [
+        [
+          64300,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          70700,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          77800,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          82300,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          85700,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/514187.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 0,
+        "pct": 0.0,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "598062",
+      "name": "英藝英文小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ZENITH ENGLISH PRIMARY SCHOOL ",
+      "date": "01.09.2020",
+      "cert": 85800,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=542",
+      "more": "",
+      "note": "首兩年按同址的英藝小學暨幼稚園查核。教育局證書自2020年生效。2025及2026年《概覽》均列小一全年85,800元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          85800,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/598062.pdf"
+        ],
+        [
+          85800,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/598062.pdf"
+        ],
+        [
+          85800,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/598062.pdf"
+        ],
+        [
+          85800,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/598062.pdf"
+        ],
+        [
+          85800,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/598062.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 10520,
+        "pct": 13.59,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 3480,
+          "pct": 4.5,
+          "reference": false
+        },
+        {
+          "delta": 3630,
+          "pct": 4.49,
+          "reference": false
+        },
+        {
+          "delta": 1690,
+          "pct": 2.0,
+          "reference": false
+        },
+        {
+          "delta": 1720,
+          "pct": 2.0,
+          "reference": false
+        }
+      ],
+      "id": "579530",
+      "name": "基督教香港信義會宏信書院",
+      "unit": "",
+      "kind": "直資",
+      "search": "ELCHK LUTHERAN ACADEMY ",
+      "date": "01.09.2026",
+      "cert": 87910,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=506",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          77390,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106"
+        ],
+        [
+          80870,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458"
+        ],
+        [
+          84500,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048"
+        ],
+        [
+          86190,
+          "直資表",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+        ],
+        [
+          87910,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/579530.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20250715005032id_/https://www.dgjs.edu.hk/?page_id=39",
+      "span": {
+        "delta": 24000,
+        "pct": 34.29,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": 5000,
+          "pct": 7.14,
+          "reference": true
+        },
+        {
+          "delta": 4000,
+          "pct": 5.33,
+          "reference": true
+        },
+        {
+          "delta": 7000,
+          "pct": 8.86,
+          "reference": true
+        },
+        {
+          "delta": 8000,
+          "pct": 9.3,
+          "reference": true
+        }
+      ],
+      "id": "210706",
+      "name": "拔萃女小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "DIOCESAN GIRLS' JUNIOR SCHOOL 女拔 DGJS",
+      "date": "01.09.2026",
+      "cert": 94000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=528",
+      "more": "https://web.archive.org/web/20251016035510id_/https://www.dgjs.edu.hk/?page_id=51",
+      "note": "校方2025年7月存檔仍列2024/25的79,000元，不能用於2025/26。上年86,000元來自《概覽》。",
+      "cells": [
+        [
+          70000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          75000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          79000,
+          "舊證",
+          "https://web.archive.org/web/20250316030200id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/210706.pdf"
+        ],
+        [
+          86000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+        ],
+        [
+          94000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/210706.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260614193315id_/https://sscps.edu.hk/zh/admission",
+      "span": null,
+      "changes": [
+        {
+          "delta": 3000,
+          "pct": 3.35,
+          "reference": true
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        null,
+        null
+      ],
+      "id": "517372",
+      "name": "聖士提反書院附屬小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. STEPHEN'S COLLEGE PREPARATORY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 97150,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=252",
+      "more": "https://web.archive.org/web/20250912002155id_/https://sscps.edu.hk/zh/admission",
+      "note": "2025年《概覽》列92,500元，校方小一簡章把這個金額列在2024/25。2025/26的94,350元見於小二至六插班欄，未能確認小一是否同價，故不計升幅。宿費另計。",
+      "cells": [
+        [
+          89500,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          92500,
+          "舊證",
+          "https://web.archive.org/web/20250210025731id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/517372.pdf"
+        ],
+        [
+          92500,
+          "舊證",
+          "https://web.archive.org/web/20250210025731id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/517372.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          97150,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/517372.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.ttpskg.edu.hk/primary-school/tc/content.php?wid=59",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 4420,
+          "pct": 5.0,
+          "reference": false
+        },
+        null,
+        null
+      ],
+      "id": "514659",
+      "name": "崇真小學暨幼稚園",
+      "unit": "國際小學部",
+      "kind": "私立",
+      "search": "TSUNG TSIN PRIMARY SCHOOL AND KINDERGARTEN ",
+      "date": "01.09.2026",
+      "cert": 99000,
+      "profile": "",
+      "more": "",
+      "note": "上年《概覽》屬另一校部。未查到國際部2025/26最終學費，未計算升跌。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          88420,
+          "舊證",
+          "https://web.archive.org/web/20240610153454id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ],
+        [
+          92840,
+          "舊證",
+          "https://web.archive.org/web/20250316035452id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          99000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/514659.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 3880,
+          "pct": 4.0,
+          "reference": false
+        }
+      ],
+      "id": "579009",
+      "name": "銀礦灣學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "SILVERMINE BAY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 100940,
+      "profile": "",
+      "more": "https://silverminebayschool.edu.hk/admissions/",
+      "note": "校方通告曾按加6%試算，最終小學收費100,940元。學前班另計。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          97060,
+          "校方",
+          "https://silverminebayschool.edu.hk/wp-content/uploads/Terms-Conditions-2026-27.pdf#page=1"
+        ],
+        [
+          97060,
+          "校方",
+          "https://silverminebayschool.edu.hk/wp-content/uploads/Terms-Conditions-2025-26.pdf#page=1"
+        ],
+        [
+          100940,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/579009.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "626902",
+      "name": "博睿學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "LINDEN SCHOOL ",
+      "date": "15.05.2025",
+      "cert": 102300,
+      "profile": "",
+      "more": "",
+      "note": "2026年4月存檔的證書列小一至二102,300元。未找到2026/27另行確認的文件。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          102300,
+          "舊證",
+          "https://web.archive.org/web/20260418190949id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/626902.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260216141508id_/https://www.fsris.edu.hk/en/school-fees.html",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "216232",
+      "name": "九龍塘方方樂趣英文小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "KLT FUNFUL ENGLISH PRIMARY SCHOOL ",
+      "date": "01.09.2024",
+      "cert": 104500,
+      "profile": "",
+      "more": "",
+      "note": "小學舊證於2024年9月生效，全年104,500元。2026年2月的校方收費頁仍標示2024/25，只列查詢方式。幼稚園收費不適用。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          104500,
+          "舊證",
+          "https://web.archive.org/web/20250521175606id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/216232.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 4000,
+          "pct": 4.23,
+          "reference": false
+        },
+        {
+          "delta": 3000,
+          "pct": 3.05,
+          "reference": true
+        },
+        {
+          "delta": 3000,
+          "pct": 2.96,
+          "reference": true
+        }
+      ],
+      "id": "132730",
+      "name": "蘇浙小學校",
+      "unit": "國際部",
+      "kind": "私立",
+      "search": "KIANGSU & CHEKIANG PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 104500,
+      "profile": "",
+      "more": "",
+      "note": "2026年5月國際部網站列小一至六全年101,500元，未寫適用學年，只作參考。本地部另計。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          94500,
+          "舊證",
+          "https://web.archive.org/web/20240610223903id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ],
+        [
+          98500,
+          "舊證",
+          "https://web.archive.org/web/20250708175324id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ],
+        [
+          101500,
+          "存檔參考",
+          "https://web.archive.org/web/20260518100608id_/https://www.kcis.edu.hk/registration.html"
+        ],
+        [
+          104500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 5819,
+          "pct": 5.8,
+          "reference": false
+        }
+      ],
+      "id": "603600",
+      "name": "德萃小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ST. HILARY'S PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 106128,
+      "profile": "",
+      "more": "",
+      "note": "大埔校2025年9月生效的舊證列小一至六每期9,119元，共11期。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          100309,
+          "舊證",
+          "https://web.archive.org/web/20251201123646id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/603600.pdf"
+        ],
+        [
+          106128,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/603600.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260609061906id_/https://vnsaasthilarys.edu.hk/admissions/school-fees/",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 5819,
+          "pct": 5.8,
+          "reference": true
+        }
+      ],
+      "id": "130060",
+      "name": "漢師德萃學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "VNSAA ST. HILARY'S SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 106128,
+      "profile": "",
+      "more": "https://web.archive.org/web/20250916203442id_/https://vnsaasthilarys.edu.hk/admissions/school-fees/",
+      "note": "旺角校舍2025年9月、12月及2026年6月的收費頁均列每期9,119元，共11期。三次存檔都未註明學年，暫作參考。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          100309,
+          "存檔參考",
+          "https://web.archive.org/web/20251214050840id_/https://vnsaasthilarys.edu.hk/admissions/school-fees/"
+        ],
+        [
+          106128,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/130060.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 5819,
+          "pct": 5.8,
+          "reference": false
+        }
+      ],
+      "id": "216224",
+      "name": "神召會德萃書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "AOG ST. HILARY'S COLLEGE ",
+      "date": "01.09.2026",
+      "cert": 106128,
+      "profile": "",
+      "more": "",
+      "note": "舊證第4頁列小一每期9,119元，共11期。不計同一證書的其他課程。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          100309,
+          "舊證",
+          "https://web.archive.org/web/20251027040433id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/216224.pdf"
+        ],
+        [
+          106128,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/216224.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 8976,
+          "pct": 8.99,
+          "reference": false
+        }
+      ],
+      "id": "543560",
+      "name": "保良局蔡繼有學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "PO LEUNG KUK CHOI KAI YAU SCHOOL CKY",
+      "date": "18.03.2026",
+      "cert": 108801,
+      "profile": "",
+      "more": "https://www.cky.edu.hk/en/site/view?name=School+Fees",
+      "note": "教育局證書在2026年3月生效。校方分學年列明一年級至五年級2025/26每期9,075元、2026/27每期9,891元，均分11期。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          99825,
+          "校方",
+          "https://www.cky.edu.hk/en/site/view?name=School+Fees"
+        ],
+        [
+          108801,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/543560.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "609498",
+      "name": "香港西班牙學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "SPANISH SCHOOL OF HONG KONG ",
+      "date": "03.10.2019",
+      "cert": 115000,
+      "profile": "",
+      "more": "https://sshk.edu.hk/admissions",
+      "note": "2026年4月舊證及本年更新的證書均列一至四年級115,000元。2026年9月新增的收費適用於中學，校方網站小學收費仍相同。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          115000,
+          "舊證",
+          "https://web.archive.org/web/20260418201657id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/609498.pdf"
+        ],
+        [
+          115000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/609498.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 1900,
+          "pct": 1.61,
+          "reference": false
+        }
+      ],
+      "id": "615285",
+      "name": "INVICTUS SCHOOL",
+      "unit": "",
+      "kind": "私立",
+      "search": "INVICTUS SCHOOL ",
+      "date": "01.08.2026",
+      "cert": 120000,
+      "profile": "",
+      "more": "",
+      "note": "2025/26校方學費表列小學10期，每期11,810元，不採用幼稚園或中學收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          110250,
+          "舊證",
+          "https://web.archive.org/web/20240609004315id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/615285.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          118100,
+          "校網存檔",
+          "https://web.archive.org/web/20251005230616id_/https://www.invictus.edu.hk/admissions/school-fee-structure-and-policy"
+        ],
+        [
+          120000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/615285.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 4000,
+          "pct": 3.4,
+          "reference": false
+        }
+      ],
+      "id": "513725",
+      "name": "香港復臨學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "HONG KONG ADVENTIST ACADEMY ",
+      "date": "01.08.2026",
+      "cert": 121500,
+      "profile": "",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          117500,
+          "舊證",
+          "https://web.archive.org/web/20251024212536id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/513725.pdf"
+        ],
+        [
+          121500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/513725.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20250328061754id_/https://www.plkis.edu.hk/our-fees-other-costs/",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 5900,
+          "pct": 4.95,
+          "reference": false
+        },
+        null
+      ],
+      "id": "607290",
+      "name": "保良局建造商會學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "HKCA PO LEUNG KUK SCHOOL ",
+      "date": "16.08.2025",
+      "cert": 125000,
+      "profile": "",
+      "more": "https://www.plkis.edu.hk/our-fees-other-costs/",
+      "note": "2024/25已找到當年證書，列119,100元。2025年8月起125,000元。校方網站同額，未標明新學年。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          119100,
+          "舊證",
+          "https://web.archive.org/web/20250521180905id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/607290.pdf"
+        ],
+        [
+          119100,
+          "舊證",
+          "https://web.archive.org/web/20250521180905id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/607290.pdf"
+        ],
+        [
+          125000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/607290.pdf"
+        ],
+        [
+          125000,
+          "現行價",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/607290.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 20900,
+        "pct": 19.79,
+        "reference": true
+      },
+      "changes": [
+        {
+          "delta": -4600,
+          "pct": -4.36,
+          "reference": true
+        },
+        {
+          "delta": 15600,
+          "pct": 15.45,
+          "reference": true
+        },
+        {
+          "delta": 4400,
+          "pct": 3.77,
+          "reference": false
+        },
+        {
+          "delta": 5500,
+          "pct": 4.55,
+          "reference": false
+        }
+      ],
+      "id": "534285",
+      "name": "激活英文小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "GIGAMIND ENGLISH PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 126500,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=504",
+      "more": "https://www.gigamind.edu.hk/en/primary/contact-us/admission",
+      "note": "校方2025/26列每期11,000元，全年11期。2023年《概覽》金額較低，未找到該年最終通告。",
+      "cells": [
+        [
+          105600,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          101000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+        ],
+        [
+          116600,
+          "舊證",
+          "https://web.archive.org/web/20250614054250id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/534285.pdf"
+        ],
+        [
+          121000,
+          "校網存檔",
+          "https://web.archive.org/web/20251114235953id_/https://www.gigamind.edu.hk/en/primary/contact-us/admission"
+        ],
+        [
+          126500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/534285.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 6490,
+          "pct": 4.97,
+          "reference": false
+        }
+      ],
+      "id": "590371",
+      "name": "弘志學校",
+      "unit": "非本地課程",
+      "kind": "私立",
+      "search": "DISCOVERY MIND PRIMARY SCHOOL ",
+      "date": "01.08.2026",
+      "cert": 136950,
+      "profile": "",
+      "more": "",
+      "note": "兩年均取證書所列小一至六非本地課程收費。每期由11,860元增至12,450元，兩年均收11期。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          130460,
+          "舊證",
+          "https://web.archive.org/web/20250811210532id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/590371.pdf"
+        ],
+        [
+          136950,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/590371.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "617334",
+      "name": "劍津英國學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "OXBRIDGE BRITISH SCHOOL ",
+      "date": "21.08.2023",
+      "cert": 141120,
+      "profile": "",
+      "more": "https://www.oxbridgeschool.hk/admissions/fees/",
+      "note": "校方2025/26及2026/27收費頁均列小學每期14,112元，共10期。年級較高的中學收費另計。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          141120,
+          "舊證",
+          "https://web.archive.org/web/20250521180652id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/617334.pdf"
+        ],
+        [
+          141120,
+          "舊證",
+          "https://web.archive.org/web/20250521180652id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/617334.pdf"
+        ],
+        [
+          141120,
+          "校網存檔",
+          "https://web.archive.org/web/20260208233409id_/https://www.oxbridgeschool.hk/admissions/fees/"
+        ],
+        [
+          141120,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/617334.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "581259",
+      "name": "培生學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "GRACE CHRISTIAN ACADEMY ",
+      "date": "01.09.2026",
+      "cert": 145000,
+      "profile": "",
+      "more": "",
+      "note": "今年小一證書列145,000元。未找到2025/26同級收費證明書或正式收費表。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          145000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/581259.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://www.cs.edu.hk/en/site/view?name=School+Fee_2627",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "592188",
+      "name": "新會商會港青基信學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "SAN WUI COMMERCIAL SOCIETY YMCA OF HONG KONG CHRISTIAN SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 147000,
+      "profile": "",
+      "more": "",
+      "note": "現行證書中2025年9月生效的128,400元只適用於四年級。未找到同年一年級原件。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          147000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/592188.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251018100432id_/https://yca.edu.hk/tuition-and-other-fees/",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "589055",
+      "name": "中華基督教青年會基雋小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "YMCA CHRISTIAN ACADEMY ",
+      "date": "01.08.2026",
+      "cert": 148800,
+      "profile": "",
+      "more": "https://web.archive.org/web/20260612232243id_/https://yca.edu.hk/tuition-and-other-fees/",
+      "note": "2025年10月校方列144,470元，當時仍待批。翌年6月校方確認調整收費結構已獲批，但未重列2025/26最終金額，未用作比較。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          133560,
+          "舊證",
+          "https://web.archive.org/web/20250521172714id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/589055.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          148800,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/589055.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 6380,
+          "pct": 4.76,
+          "reference": true
+        },
+        {
+          "delta": 5610,
+          "pct": 4.0,
+          "reference": true
+        },
+        {
+          "delta": 5610,
+          "pct": 3.84,
+          "reference": false
+        }
+      ],
+      "id": "325279",
+      "name": "啓思小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "CREATIVE PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 151580,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=111",
+      "more": "",
+      "note": "2022/23只列範圍。2023/24已查到小一證書。校方2025/26列一至三年級每期13,270元，共11期。本年按證書151,580元計。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          133980,
+          "舊證",
+          "https://web.archive.org/web/20240713160241id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/325279.pdf"
+        ],
+        [
+          140360,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+        ],
+        [
+          145970,
+          "校網存檔",
+          "https://web.archive.org/web/20251108194428id_/https://www.creativeprisch.edu.hk/%E5%AD%B8%E6%A0%A1%E8%B3%87%E6%96%99"
+        ],
+        [
+          151580,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/325279.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "622079",
+      "name": "安基司學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "ANCHORS ACADEMY ",
+      "date": "01.09.2025",
+      "cert": 154000,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=551",
+      "more": "",
+      "note": "教育局證書自2025年生效。2025及2026年《概覽》均列小一全年154,000元，與證書相符，兩屆收費持平。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          154000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/622079.pdf"
+        ],
+        [
+          154000,
+          "概覽及證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/622079.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 6800,
+          "pct": 4.81,
+          "reference": false
+        },
+        {
+          "delta": 6100,
+          "pct": 4.12,
+          "reference": false
+        }
+      ],
+      "id": "567485",
+      "name": "啓新書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "RENAISSANCE COLLEGE RCHK",
+      "date": "01.09.2026",
+      "cert": 154200,
+      "profile": "",
+      "more": "",
+      "note": "採用一年級學費，不計建校費。往年取次年通告中的原收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          141300,
+          "校方",
+          "https://www.esf.edu.hk/fee-levels-for-academic-year-2025-26-esf-rc/"
+        ],
+        [
+          148100,
+          "校方",
+          "https://www.esf.edu.hk/fee-levels-for-academic-year-2026-27-esf-rc/"
+        ],
+        [
+          154200,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/567485.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 13300,
+          "pct": 9.43,
+          "reference": false
+        },
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        }
+      ],
+      "id": "596140",
+      "name": "樹宏學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "FOREST HOUSE WALDORF SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 154300,
+      "profile": "",
+      "more": "",
+      "note": "校方2025/26列一至六年級154,300元。2026/27教育局證書金額相同。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          141000,
+          "舊證",
+          "https://web.archive.org/web/20250521171409id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/596140.pdf"
+        ],
+        [
+          154300,
+          "校方",
+          "https://foresthouse.edu.hk/zh/tuition-fee"
+        ],
+        [
+          154300,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/596140.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20250717051927id_/https://iws.edu.hk/admissions/tuition-fees/",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "608319",
+      "name": "香島華德福學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "ISLAND WALDORF SCHOOL ",
+      "date": "05.10.2026",
+      "cert": 154300,
+      "profile": "",
+      "more": "",
+      "note": "校方2025/26每期14,600元標明仍待教育局批准，未用作計算。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          141000,
+          "舊證",
+          "https://web.archive.org/web/20250521180538id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/608319.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          154300,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/608319.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://limai.com.hk/wp-content/uploads/2025/09/fee-bilingual.pdf#page=1",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "609781",
+      "name": "香港力邁學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "HONGKONG LIMAI SCHOOL ",
+      "date": "15.01.2018",
+      "cert": 154990,
+      "profile": "",
+      "more": "",
+      "note": "校方2025/26收費表只列中學。舊證小一至二收費2018年生效，未按此推算新學年。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260218145722id_/https://www.gardenhouse.edu.hk/tuitions",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "620548",
+      "name": "花園華德福學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "GARDEN HOUSE WALDORF SCHOOL ",
+      "date": "01.08.2026",
+      "cert": 155100,
+      "profile": "",
+      "more": "https://www.gardenhouse.edu.hk/tuitions",
+      "note": "校方網站列每期13,000元、11期，未見學年，與舊證金額不符。本年採用2026年8月生效的證書。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          149050,
+          "舊證",
+          "https://web.archive.org/web/20250521184222id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/620548.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          155100,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/620548.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 8100,
+          "pct": 5.46,
+          "reference": false
+        }
+      ],
+      "id": "569836",
+      "name": "基督教國際學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "INTERNATIONAL CHRISTIAN SCHOOL ",
+      "date": "01.08.2026",
+      "cert": 156500,
+      "profile": "",
+      "more": "",
+      "note": "",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          148400,
+          "舊證",
+          "https://web.archive.org/web/20260204140956id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/569836.pdf"
+        ],
+        [
+          156500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/569836.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251211182348id_/https://aiprimary.hk/admissions/school-fees/",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        null,
+        null
+      ],
+      "id": "606812",
+      "name": "禮仁小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "ACADEMY OF INNOVATION PRIMARY SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 157500,
+      "profile": "",
+      "more": "https://aiprimary.hk/admissions/school-fees/",
+      "note": "校方2025/26列低小每月15,500元。今年證書列每期15,750元，按月多250元（1.61%）。上年校方提及學年長11個月，未寫收費期數，故不計全年升幅。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          152000,
+          "舊證",
+          "https://web.archive.org/web/20250521182137id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/606812.pdf"
+        ],
+        [
+          152000,
+          "舊證",
+          "https://web.archive.org/web/20250521182137id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/606812.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          157500,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/606812.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 4400,
+          "pct": 2.72,
+          "reference": false
+        }
+      ],
+      "id": "600814",
+      "name": "DISCOVERY MONTESSORI ACADEMY",
+      "unit": "",
+      "kind": "私立",
+      "search": "DISCOVERY MONTESSORI ACADEMY ",
+      "date": "01.08.2026",
+      "cert": 165880,
+      "profile": "",
+      "more": "",
+      "note": "只比較全日制一至三年級課程，兩年分別為每期14,680元及15,080元，均分11期。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          161480,
+          "舊證",
+          "https://web.archive.org/web/20251015091020id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/600814.pdf"
+        ],
+        [
+          165880,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/600814.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 9000,
+          "pct": 5.88,
+          "reference": false
+        },
+        {
+          "delta": 7800,
+          "pct": 4.81,
+          "reference": false
+        }
+      ],
+      "id": "569747",
+      "name": "智新書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "DISCOVERY COLLEGE DC",
+      "date": "01.09.2026",
+      "cert": 169900,
+      "profile": "",
+      "more": "",
+      "note": "採用一年級學費，不計建校費。往年取次年通告中的原收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          153100,
+          "校方",
+          "https://www.esf.edu.hk/fee-levels-for-academic-year-2025-26-esf-dc/"
+        ],
+        [
+          162100,
+          "校方",
+          "https://www.esf.edu.hk/fee-levels-for-academic-year-2026-27-esf-dc/"
+        ],
+        [
+          169900,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/569747.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251201030551id_/https://anfield.edu.hk/tai-wai-campus-fees/",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "587567",
+      "name": "安菲爾學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "ANFIELD SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 173000,
+      "profile": "",
+      "more": "https://web.archive.org/web/20260521142126id_/https://anfield.edu.hk/tai-wai-campus-fees/",
+      "note": "大圍校舍2025年12月及2026年5月的收費頁均列165,000元，未標明學年且註明須經教育局批核。未用作比較。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          158000,
+          "舊證",
+          "https://web.archive.org/web/20250521184706id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/587567.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          173000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/587567.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        null
+      ],
+      "id": "611751",
+      "name": "香港威雅學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "WYCOMBE ABBEY SCHOOL HONG KONG ",
+      "date": "18.02.2019",
+      "cert": 188000,
+      "profile": "",
+      "more": "https://was.edu.hk/fees-information/",
+      "note": "2025年5月及本年證書均列188,000元，2026年4月校方網站也列此金額，惟校方網站沒有標明學年。未確認兩年各自收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          188000,
+          "舊證",
+          "https://web.archive.org/web/20250521174637id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/611751.pdf"
+        ],
+        [
+          188000,
+          "存檔參考",
+          "https://web.archive.org/web/20260421101052id_/https://was.edu.hk/fees-information/"
+        ],
+        [
+          188000,
+          "現行價",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/611751.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 10500,
+          "pct": 5.79,
+          "reference": false
+        }
+      ],
+      "id": "560138",
+      "name": "滬江維多利亞學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "VICTORIA SHANGHAI ACADEMY VSA",
+      "date": "01.09.2026",
+      "cert": 191700,
+      "profile": "",
+      "more": "",
+      "note": "校方2025/26的Year 1學費181,200元。2026年6月存檔的證書載有9月才生效的新價，不用作上年基數。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          181200,
+          "校網存檔",
+          "https://web.archive.org/web/20251106233132id_/https://www.vsa.edu.hk/admissions/school-fees"
+        ],
+        [
+          191700,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/560138.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251014124753id_/https://www.hanacademy.edu.hk/sc/admission?tab=fee",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": true
+        },
+        null
+      ],
+      "id": "607819",
+      "name": "漢鼎書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "HAN ACADEMY ",
+      "date": "03.07.2017",
+      "cert": 198000,
+      "profile": "",
+      "more": "https://www.hanacademy.edu.hk/en/admission",
+      "note": "2025年5月的舊證、同年10月和2026年6月的校方網站均列小學全年198,000元。校方未標明學年，不能據此判斷兩年都收相同學費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          198000,
+          "舊證",
+          "https://web.archive.org/web/20250521173645id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/607819.pdf"
+        ],
+        [
+          198000,
+          "存檔參考",
+          "https://web.archive.org/web/20260614190606id_/https://www.hanacademy.edu.hk/en/admission?tab=fees"
+        ],
+        [
+          198000,
+          "現行價",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/607819.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20251211185557id_/https://bloom.edu.hk/admissions/tuition-financial-aid",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 7260,
+          "pct": 3.79,
+          "reference": false
+        }
+      ],
+      "id": "617393",
+      "name": "百卉九江書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "BLOOM KKCA ACADEMY ",
+      "date": "01.08.2026",
+      "cert": 198770,
+      "profile": "",
+      "more": "",
+      "note": "2025年5月存檔的證書列明新費用於同年8月生效。一年級191,510元，小六另計。",
+      "cells": [
+        [
+          175010,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          191510,
+          "舊證",
+          "https://web.archive.org/web/20250521184721id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/617393.pdf"
+        ],
+        [
+          198770,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/617393.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://dshk.edu.hk/admissions-international-program/",
+      "span": null,
+      "changes": [
+        null,
+        {
+          "delta": 0,
+          "pct": 0.0,
+          "reference": false
+        },
+        {
+          "delta": 9680,
+          "pct": 4.94,
+          "reference": true
+        },
+        {
+          "delta": 9900,
+          "pct": 4.82,
+          "reference": true
+        }
+      ],
+      "id": "607371",
+      "name": "香港道爾頓學校",
+      "unit": "G1–6 課程",
+      "kind": "私立",
+      "search": "DALTON SCHOOL HONG KONG ",
+      "date": "01.08.2026",
+      "cert": 215380,
+      "profile": "",
+      "more": "",
+      "note": "只比較國際課程一年級。2024/25本地課程的78,000元不適用。2025/26校方列每期18,680元，共11期，並註明調費須經教育局批准。上年全年205,480元及按年差額僅供參考，不含建校費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          195800,
+          "舊證",
+          "https://web.archive.org/web/20250521173358id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/607371.pdf"
+        ],
+        [
+          195800,
+          "舊證",
+          "https://web.archive.org/web/20250521173358id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/607371.pdf"
+        ],
+        [
+          205480,
+          "存檔參考",
+          "https://web.archive.org/web/20250907023634id_/https://dshk.edu.hk/admissions-international-program/"
+        ],
+        [
+          215380,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/607371.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        {
+          "delta": 2800,
+          "pct": 1.29,
+          "reference": false
+        }
+      ],
+      "id": "605638",
+      "name": "STAMFORD AMERICAN SCHOOL HONG KONG",
+      "unit": "",
+      "kind": "私立",
+      "search": "STAMFORD AMERICAN SCHOOL HONG KONG ",
+      "date": "13.08.2026",
+      "cert": 219900,
+      "profile": "",
+      "more": "",
+      "note": "2025年8月14日生效的舊證列學前至二年級217,100元。已核對一年級，沒有採用招生冊預算。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          217100,
+          "舊證",
+          "https://web.archive.org/web/20260825130634id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/605638.pdf"
+        ],
+        [
+          219900,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/605638.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": {
+        "delta": 39520,
+        "pct": 18.68,
+        "reference": false
+      },
+      "changes": [
+        {
+          "delta": 9520,
+          "pct": 4.5,
+          "reference": false
+        },
+        {
+          "delta": 9950,
+          "pct": 4.5,
+          "reference": false
+        },
+        {
+          "delta": 9240,
+          "pct": 4.0,
+          "reference": false
+        },
+        {
+          "delta": 10810,
+          "pct": 4.5,
+          "reference": false
+        }
+      ],
+      "id": "553190",
+      "name": "弘立書院",
+      "unit": "",
+      "kind": "私立",
+      "search": "THE INDEPENDENT SCHOOLS FOUNDATION ACADEMY ISF",
+      "date": "01.09.2026",
+      "cert": 251130,
+      "profile": "",
+      "more": "",
+      "note": "招生冊內列的是上一學年的實收學費。取一年級，不計建校費。",
+      "cells": [
+        [
+          211610,
+          "校方",
+          "https://academy.isf.edu.hk/wp-content/uploads/Admissions-Booklet_2023-24_C.pdf#page=10"
+        ],
+        [
+          221130,
+          "校方",
+          "https://academy.isf.edu.hk/wp-content/uploads/ISF_Admissions_2024-25_eng.pdf#page=10"
+        ],
+        [
+          231080,
+          "校方",
+          "https://academy.isf.edu.hk/wp-content/uploads/2025-26-Chi-Admissions-Brochure.pdf#page=11"
+        ],
+        [
+          240320,
+          "校方",
+          "https://academy.isf.edu.hk/wp-content/uploads/Admissions-Information-2026-27_CHI.pdf#page=11"
+        ],
+        [
+          251130,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/553190.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "571130",
+      "name": "愛培學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "AOI PUI SCHOOL ",
+      "date": "01.03.2019",
+      "cert": 305460,
+      "profile": "",
+      "more": "",
+      "note": "證書於2019年3月生效，未能確認兩個學年的小一實際收費。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260613184707id_/https://anfield.edu.hk/sbky-campus-fees/",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "620785",
+      "name": "安菲爾聖鮑思高冠英學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "ANFIELD ST. BOSCO KOON YING SCHOOL ",
+      "date": "01.09.2026",
+      "cert": 315000,
+      "profile": "",
+      "more": "https://web.archive.org/web/20260216054132id_/https://anfield.edu.hk/sbky-campus-fees/",
+      "note": "2026年2月和6月校方網站均列304,500元。未標明適用學年且列明須經批核，不作上年基數。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          290000,
+          "舊證",
+          "https://web.archive.org/web/20250521184633id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/620785.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          315000,
+          "證書",
+          "https://applications.edb.gov.hk/schoolsearch/schoolfee/620785.pdf"
+        ]
+      ]
+    },
+    {
+      "extra": "https://web.archive.org/web/20260511154612id_/https://www.apschoolhk.edu.hk/en/tuition-fee",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "619957",
+      "name": "奧柏學校",
+      "unit": "",
+      "kind": "私立",
+      "search": "AP SCHOOL ",
+      "date": "01.09.2025",
+      "cert": 352800,
+      "profile": "",
+      "more": "",
+      "note": "2025/26校方列每月29,400元，證書列12期。未核實新學年。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          352800,
+          "校方",
+          "https://www.apschoolhk.edu.hk/tuition-fee"
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        {
+          "delta": 2000,
+          "pct": 4.76,
+          "reference": true
+        },
+        null,
+        null,
+        null
+      ],
+      "id": "324434",
+      "name": "德雅小學",
+      "unit": "",
+      "kind": "私立",
+      "search": "TAK NGA PRIMARY SCHOOL ",
+      "date": "",
+      "cert": null,
+      "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=282",
+      "more": "",
+      "note": "2024至2026年《概覽》均列小一零班。本年46,000元是小六收費，沒有小一可比。",
+      "cells": [
+        [
+          42000,
+          "概覽",
+          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+        ],
+        [
+          44000,
+          "舊證",
+          "https://web.archive.org/web/20250210023920id_/https://applications.edb.gov.hk/schoolsearch/schoolfee/324434.pdf"
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "extra": "",
+      "span": null,
+      "changes": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "id": "289515",
+      "name": "CALIFORNIA SCHOOL",
+      "unit": "",
+      "kind": "私立",
+      "search": "CALIFORNIA SCHOOL ",
+      "date": "",
+      "cert": null,
+      "profile": "",
+      "more": "",
+      "note": "2021年9月生效的證書只列小學課程每期2,250元、11期共24,750元。未分年級，兩學年小一收費均待核。",
+      "cells": [
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ],
+        [
+          null,
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "annual": {
+    "2022": "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20221008-1106",
+    "2023": "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20231117-1458",
+    "2024": "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20241119-1048",
+    "2025": "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"
+  },
+  "roster": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.csv",
+  "dss": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/applicable-to-primary-secondary/direct-subsidy-scheme/schlist%28fees%29_e_c.pdf",
+  "profiles": [
+    "https://www.chsc.hk/datagovhk/psp_2022_tc.csv",
+    "https://www.chsc.hk/datagovhk/psp_2023_tc.csv",
+    "https://www.chsc.hk/datagovhk/psp_2024_tc.csv",
+    "https://www.chsc.hk/datagovhk/psp_2025_tc.csv",
+    "https://www.chsc.hk/datagovhk/psp_2026_tc.csv"
+  ]
+}

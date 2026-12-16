@@ -130,6 +130,11 @@ export default async function BlogPostPage({
                     {L(BLOG_STAGE_LABELS[stage], locale)} · {L(BLOG_TOPIC_LABELS[topic], locale)}
                   </p>
                   <h1>{L(post.title, locale)}</h1>
+                  {slug === "hong-kong-primary-school-fees-2026-27" && (
+                    <a className="mb-2 inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={localeHref("/lists/primary-fee-changes", locale)}>
+                      {L("查93所小學歷年學費，看看今年多付多少", locale)} →
+                    </a>
+                  )}
                   {post.schoolReport && <a className="mb-2 inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={localeHref(`/reports/${post.schoolReport.slug}`, locale)}>{L(post.schoolReport.label, locale)} →</a>}
                   <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-[var(--p-secondary)]">
                     <span>{L("编辑：港学荟", locale)}</span>
