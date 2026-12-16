@@ -1,5 +1,7 @@
+import { EstateEvidence } from "@/components/SelectionEvidence";
 import Link from "next/link";
 import type { Metadata } from "next";
+import SchoolListSearch from "@/components/SchoolListSearch";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
@@ -67,7 +69,12 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L("按屋苑查小一校網", locale)}</h1>
         <p className={`mt-4 leading-relaxed ${muted}`}>{L("選屋苑後，用住址證明上的期數、樓座和門牌核對。每頁附已核地址、校網攻略、官津小學名單和乙部填表入口。兩個屋苑即使同用一個港鐵站作地標，所屬校網也可能不同。", locale)}</p>
       </header>
-      <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+      <SchoolListSearch columns label={L("輸入屋苑、街道或門牌", locale)} all={L("全部校網",locale)}
+        reset={L("重設",locale)} empty={L("沒有相符記錄，請減少搜尋字。",locale)} unit={L("個屋苑",locale)}
+        entries={estates.map(e => {
+          const line = [e.name, e.area, ...new Set(e.addresses.map(a => a.street + a.numbers + (a.numbers ? "號" : "")))].join("｜");
+          return { text: [line, L(line,"sc"), e.english, e.nets.join("｜")].join("｜"), group: e.nets.map(n => L(n + "校網", locale)).join("/") };
+        })}>
         {estates.map(estate => (
           <li key={estate.slug}>
             <Link href={localeHref(`${estatePath}/${estate.slug}`, locale)} className={`${card} group block h-full hover:border-[var(--p-purple)]`}>
@@ -80,7 +87,7 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
             </Link>
           </li>
         ))}
-      </ul>
+      </SchoolListSearch>
     </main>
     <SiteFooter locale={locale} />
     </>
@@ -125,6 +132,7 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
         <p className={`mt-2 text-sm leading-relaxed ${muted}`}>{L("乙部是統一派位按住址校網填報的部分。先用名單和攻略挑選學校，再用工具練習排志願。正式可填的學校及編號以當屆教育局統一派位選校名冊為準。", locale)}</p>
         {estate.nets.map(net => (
           <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium" key={net}>
+            <li><Link className={prominent} href={localeHref(`/lists/primary-net-${net}`, locale)}>{L("比較測考與升中關係", locale)}</Link></li>
             <li><Link className={prominent} href={localeHref(`/blog/${primaryNetArticles[net]}`, locale)}>{L(`${net}校網攻略`, locale)}</Link></li>
             <li><Link className={prominent} href={localeHref(`/tools/p1-school-net#net-${net}`, locale)}>{L(`${net}校網官津小學名單`, locale)}</Link></li>
           </ul>
@@ -153,6 +161,7 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
         />
       </section>
 
+      <EstateEvidence estate={estate} locale={locale}/>
       <section className={`mt-8 ${card}`} aria-labelledby="estate-sources">
         <h2 id="estate-sources" className="text-lg font-semibold">{L("未列地址怎麼查", locale)}</h2>
         <p className="mt-2 text-sm leading-relaxed">{L("本頁把政府地址查詢服務的樓座和門牌，與教育局公開的小一校網界線逐項比對。地址找不到或有出入，可用孩子的實際居住地址，在地理資訊地圖的「教育 → 小學」選2027年度小一校網圖層，或致電教育局學位分配組 2832 7700 核實。", locale)}</p>

@@ -9,6 +9,7 @@ import SiteFooter from "@/components/SiteFooter";
 import ShortlistButton from "@/components/ShortlistButton";
 import ReportVerificationPanel from "@/components/ReportVerificationPanel";
 import ReportActionTimeline from "@/components/ReportActionTimeline";
+import ReportFeedback from "@/components/ReportFeedback";
 import ReportParentQuestions from "@/components/ReportParentQuestions";
 import ReportCommutePanel from "@/components/ReportCommutePanel";
 import ReportSourcePanel from "@/components/ReportSourcePanel";
@@ -35,6 +36,7 @@ export default function ReportViewer({
   commuteInfo,
   sourceReferences = [],
   schoolProfiles = [],
+  quickFacts,
   faq,
   editorialDates,
 }: {
@@ -50,6 +52,7 @@ export default function ReportViewer({
   commuteInfo: ReportCommuteInfo;
   sourceReferences?: ReportSourceReference[];
   schoolProfiles?: ReportSchoolProfileLink[];
+  quickFacts?: React.ReactNode;
   faq?: React.ReactNode;
   editorialDates?: { publishedAt?: string; updatedAt?: string };
 }) {
@@ -169,6 +172,7 @@ export default function ReportViewer({
       </nav>}
       <ReportVerificationPanel body={localizedBody} kind={shortlistKind} locale={locale} />
       <ReportActionTimeline body={localizedBody} locale={locale} />
+      {gradeScope==="school"&&<ReportFeedback slug={slug} locale={locale}/>}
       <ReportParentQuestions schoolName={schoolName} locale={locale} />
       <ReportCommutePanel info={commuteInfo} locale={locale} />
     </div>
@@ -187,6 +191,7 @@ export default function ReportViewer({
               {shortcuts.map(({ id, label }) => <a key={id} href={`#${id}`}>{z(label)} <span aria-hidden="true">↓</span></a>)}
             </nav>}
             <SchoolDecisionSummary slug={slug} locale={locale} />
+            {quickFacts}
             {cover.factsRibbon && <div id="report-key-facts" dangerouslySetInnerHTML={{ __html: cover.factsRibbon }} />}
           </section>
         </div>

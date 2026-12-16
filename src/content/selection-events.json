@@ -1,0 +1,202 @@
+[
+  {
+    "id": "evangel-college-0109",
+    "school": "播道書院",
+    "start": "2027-01-09",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.evangel.edu.hk/admission2627_s1_eng.html",
+    "note": "依面試信核對應帶文件及時間。",
+    "guide": "evangel-college-s1-interview-2027"
+  },
+  {
+    "id": "wls-09-09",
+    "school": "基督教香港信義會睿信學校",
+    "start": "2027-01-09T09:00",
+    "finish": "2027-01-09T12:30",
+    "what": "開放日暨嘉年華會",
+    "source": "https://wls.edu.hk/tc/node/829",
+    "note": "同日分兩場，按報名場次到校。",
+    "guide": ""
+  },
+  {
+    "id": "wls-09-13",
+    "school": "基督教香港信義會睿信學校",
+    "start": "2027-01-09T13:30",
+    "finish": "2027-01-09T16:30",
+    "what": "開放日暨嘉年華會",
+    "source": "https://wls.edu.hk/tc/node/829",
+    "note": "同日分兩場，按報名場次到校。",
+    "guide": ""
+  },
+  {
+    "id": "ying-wa-college-0116",
+    "school": "英華書院",
+    "start": "2027-01-16",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://yingwa.edu.hk/index.php?s=3_48",
+    "note": "1月17日是後備日，並非另一次面試。",
+    "guide": "ying-wa-college-s1-interview-2027"
+  },
+  {
+    "id": "cpcyd-16-13",
+    "school": "金巴崙長老會耀道小學",
+    "start": "2027-01-16T13:30",
+    "finish": "2027-01-16T17:00",
+    "what": "開放日暨航天嘉年華",
+    "source": "https://www.cpcyd.edu.hk/tc/",
+    "note": "對象為K2、K3學童，課程體驗須入場時取籌。",
+    "guide": ""
+  },
+  {
+    "id": "cpcyd-17-13",
+    "school": "金巴崙長老會耀道小學",
+    "start": "2027-01-17T13:30",
+    "finish": "2027-01-17T17:00",
+    "what": "開放日暨航天嘉年華",
+    "source": "https://www.cpcyd.edu.hk/tc/",
+    "note": "對象為K2、K3學童，課程體驗須入場時取籌。",
+    "guide": ""
+  },
+  {
+    "id": "hkuga-college-0130",
+    "school": "港大同學會書院",
+    "start": "2027-01-30",
+    "finish": "",
+    "what": "中一首輪面試",
+    "source": "https://www.hkugac.edu.hk/tc/engage/as-a-student/application-guidelines",
+    "note": "所有申請者獲邀，留意電郵通知。",
+    "guide": "hkuga-college-s1-interview-2027"
+  },
+  {
+    "id": "skh-lam-woo-0130",
+    "school": "聖公會林護紀念中學",
+    "start": "2027-01-30",
+    "finish": "",
+    "what": "中一首輪面試",
+    "source": "https://www.lamwoo.edu.hk/attachment/upload/files/Form%201/2027-2028/Application%20Schedule%20for%20Form%201%20Admission%20%28Chinese%20and%20English%29%20%282027-2028%29.pdf",
+    "note": "次輪另列3月6日、13日或15日，個人日期待通知。",
+    "guide": "skh-lam-woo-s1-interview-2027"
+  },
+  {
+    "id": "sacred-heart-canossian-college-0213",
+    "school": "嘉諾撒聖心書院",
+    "start": "2027-02-13",
+    "finish": "",
+    "what": "專項才能面試",
+    "source": "https://shcc.edu.hk/Admission/s1a_application_2728/",
+    "note": "只限經甄選獲邀的申請人。一般面試另在3月6日。",
+    "guide": "sacred-heart-canossian-college-s1-interview-2027"
+  },
+  {
+    "id": "hoi-ping-chamber-of-commerce-0227",
+    "school": "旅港開平商會中學",
+    "start": "2027-02-27",
+    "finish": "",
+    "what": "中一首輪網上面試",
+    "source": "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+    "note": "先查邀請電郵及登入安排，次輪須另獲通知。",
+    "guide": "hoi-ping-chamber-of-commerce-s1-interview-2027"
+  },
+  {
+    "id": "kwun-tong-maryknoll-college-0227",
+    "school": "觀塘瑪利諾書院",
+    "start": "2027-02-27",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.ktmc.edu.hk/sites/default/files/S1DP/KTMC_S1_Application_Guideline_2027-28.pdf",
+    "note": "全體申請人按校方安排出席。",
+    "guide": "kwun-tong-maryknoll-college-s1-interview-2027"
+  },
+  {
+    "id": "st-joseph-s-college-0227",
+    "school": "聖若瑟書院",
+    "start": "2027-02-27",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.sjc.edu.hk/admission/",
+    "note": "全體申請人獲邀，按通知核對報到時間。",
+    "guide": "st-joseph-s-college-s1-interview-2027"
+  },
+  {
+    "id": "maryknoll-convent-school-0306",
+    "school": "瑪利諾修院學校（中學部）",
+    "start": "2027-03-06",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.mcs.edu.hk/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+    "note": "獲邀者出席。校方不接受因個人理由要求改時。",
+    "guide": "maryknoll-convent-school-s1-interview-2027"
+  },
+  {
+    "id": "carmel-secondary-school-0306",
+    "school": "迦密中學",
+    "start": "2027-03-06",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.carmelss.edu.hk/site/about-school/s1admission_eng/",
+    "note": "按個人通知核對面試及家長安排。",
+    "guide": "carmel-secondary-school-s1-interview-2027"
+  },
+  {
+    "id": "skh-tsang-shiu-tim-0306",
+    "school": "聖公會曾肇添中學",
+    "start": "2027-03-06",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.skhtst.edu.hk/download/download/F1AdmissionForm_2728.pdf",
+    "note": "準備粵語及英語小組面試。",
+    "guide": "skh-tsang-shiu-tim-s1-interview-2027"
+  },
+  {
+    "id": "sacred-heart-canossian-college-0306",
+    "school": "嘉諾撒聖心書院",
+    "start": "2027-03-06",
+    "finish": "",
+    "what": "中一自行面試",
+    "source": "https://shcc.edu.hk/Admission/s1a_application_2728/",
+    "note": "依校方信件報到，與專項才能面試分開。",
+    "guide": "sacred-heart-canossian-college-s1-interview-2027"
+  },
+  {
+    "id": "belilios-public-school-0313",
+    "school": "庇理羅士女子中學",
+    "start": "2027-03-13",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.bps.hk/admission",
+    "note": "經甄選獲邀者出席。",
+    "guide": "belilios-public-school-s1-interview-2027"
+  },
+  {
+    "id": "hoi-ping-chamber-of-commerce-0313",
+    "school": "旅港開平商會中學",
+    "start": "2027-03-13",
+    "finish": "",
+    "what": "中一次輪實體面試",
+    "source": "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+    "note": "按次輪通知到校，首輪在網上進行。",
+    "guide": "hoi-ping-chamber-of-commerce-s1-interview-2027"
+  },
+  {
+    "id": "munsang-college-0313",
+    "school": "民生書院",
+    "start": "2027-03-13",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.munsang.edu.hk/secondary/pdf/info_for_public/Admission/S1_DP_Application_Procedure_2026_27.pdf",
+    "note": "入圍者按邀請信出席。",
+    "guide": "munsang-college-s1-interview-2027"
+  },
+  {
+    "id": "st-clares-girls-school-0313",
+    "school": "聖嘉勒女書院",
+    "start": "2027-03-13",
+    "finish": "",
+    "what": "中一面試",
+    "source": "https://www.stclare.edu.hk/storage/documents/2026-10-26/2c9f49b8-fd1d-4c74-87c4-511767832b4a.pdf",
+    "note": "校方列全體申請人獲邀，3月3日或以前寄信。",
+    "guide": "st-clares-girls-school-s1-interview-2027"
+  }
+]

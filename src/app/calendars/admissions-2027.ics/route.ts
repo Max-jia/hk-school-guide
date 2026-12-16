@@ -1,3 +1,4 @@
+import visits from "@/content/selection-events.json";
 import { createHash } from "node:crypto";
 import { calendarRows, hongKongMinute, type CalendarQuery } from "@/lib/admissions-calendar";
 import { L } from "@/lib/i18n";
@@ -39,7 +40,21 @@ export function GET(request: Request) {
   const query: CalendarQuery = { stage: selection("stage"), intake: selection("intake"), status: selection("status") };
   const now = new Date();
   const { entries } = calendarRows(query, hongKongMinute(now));
-  const events = entries.filter(entry => entry.end && entry.status !== "closed").flatMap(entry => {
+  const activity = selection("activity");
+  const visit = visits.find(v=>v.id===activity);
+  if (search.has("activity") && !visit) return new Response(null, {status:404});
+  const localTime=(value:string)=>compactTime(new Date(value+":00+08:00"));
+  const events = visit ? [
+    "BEGIN:VEVENT",
+    "UID:school-visit-"+visit.id+"@hkschool.guide",
+    "DTSTAMP:"+compactTime(now),
+    ...(visit.finish ? ["DTSTART:"+localTime(visit.start),"DTEND:"+localTime(visit.finish)] :
+      ["DTSTART;VALUE=DATE:"+visit.start.replaceAll("-",""),"TRANSP:TRANSPARENT"]),
+    "SUMMARY:"+escapeText(L(visit.school+"｜"+visit.what,locale)),
+    "DESCRIPTION:"+escapeText(L(visit.note+(visit.finish?"":" 個人報到時間以通知為準。"),locale)+"\n"+visit.source),
+    "URL:"+visit.source,
+    "END:VEVENT",
+  ] : entries.filter(entry => entry.end && entry.status !== "closed").flatMap(entry => {
     const dateOnly = entry.end.length === 10;
     // Keep date-only deadlines all-day. A timed Hong Kong deadline has UTC+8.
     const start = dateOnly

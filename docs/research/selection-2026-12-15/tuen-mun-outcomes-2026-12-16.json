@@ -1,0 +1,930 @@
+[
+  {
+    "校號": 103,
+    "校名": "佛教沈香林紀念中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.bsc.edu.hk/wp-content/uploads/2026/11/%E5%A0%B1%E5%91%8A01-2526.pdf#page=36",
+        "標題": "文憑試及推薦取錄",
+        "SHA256": "1a69c02f02ec595c2ffd810e0253d59a672b7c9b933b69866ba4723ee117cb42"
+      },
+      {
+        "原件": "https://www.bsc.edu.hk/wp-content/uploads/2026/11/%E5%A0%B1%E5%91%8A01-2526.pdf#page=37",
+        "標題": "三班畢業生出路",
+        "SHA256": "1a69c02f02ec595c2ffd810e0253d59a672b7c9b933b69866ba4723ee117cb42"
+      }
+    ],
+    "待查": "向學校查明95%與出路表78/83的差距",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=103",
+      "SHA256": "63c1a0f45fb23727ff4795df1539300bfc4a9aea6e9423f1a2a1c97b75a3d0f0",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 451,
+    "校名": "中華基督教會譚李麗芬紀念中學",
+    "年份": "2025/26學年",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.tllf.edu.hk/upload/2026/11/0ff9c99fb1a222164023fc87330fe4a1.pdf#page=14",
+        "標題": "核心科及畢業生出路圖",
+        "SHA256": "76e36cc82dfd3e0aa0abad4055121f518fa3410fc287a57e5c416b48e6a987ba"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=451",
+      "SHA256": "4ed60ea7ea22100a47f98e25a7709fc0d301ec52736af067c8460e3ec33aaa92",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 407,
+    "校名": "新生命教育協會平安福音中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://web.nlsipess.edu.hk/it-school/php/webcms/files/upload/tinymce///202526__1793084876.pdf#page=13",
+        "標題": "學業表現及升學統計",
+        "SHA256": "ca2202a5821e29d1eea7b1e351297f5582bb16c5161f35b9240610aed617bcf6"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=407",
+      "SHA256": "2762d6b4d0348763d973eb180316b078d77637f8805e6489aef4fd23a4bd61d9",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 77,
+    "校名": "東華三院辛亥年總理中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.shd.edu.hk/CustomPage/1/IMC26-27%2011_%E9%97%9C%E6%96%BC2025-26%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A%E4%BA%8B%E5%AE%9C.pdf#page=22",
+        "標題": "文憑試成績",
+        "SHA256": "b22351cd7648aed14feb3f938573abee31750a3ab3a6273ebe4f1335a816149d"
+      },
+      {
+        "原件": "https://www.shd.edu.hk/CustomPage/1/IMC26-27%2011_%E9%97%9C%E6%96%BC2025-26%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A%E4%BA%8B%E5%AE%9C.pdf#page=6",
+        "標題": "8月10日出路表",
+        "SHA256": "b22351cd7648aed14feb3f938573abee31750a3ab3a6273ebe4f1335a816149d"
+      }
+    ],
+    "待查": "查考生111人與出路表113人的統計對象",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=77",
+      "SHA256": "dc06b1ab5984218fa067650affa8e344e0f3f8ec7f964c9baa0f0699e9342573",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 396,
+    "校名": "香海正覺蓮社佛教梁植偉中學",
+    "年份": "2025/26學年",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.blcwc.edu.hk/wp-content/uploads/2026/11/2.2_2526schoolreport.pdf#page=33",
+        "標題": "三年文憑試門檻",
+        "SHA256": "bc3ff5d340c9a998f4e2f70bf42bc1e23cbce6a72016a1d2b59ba6b376de875d"
+      },
+      {
+        "原件": "https://www.blcwc.edu.hk/wp-content/uploads/2026/11/2.2_2526schoolreport.pdf#page=8",
+        "標題": "三年畢業去向",
+        "SHA256": "bc3ff5d340c9a998f4e2f70bf42bc1e23cbce6a72016a1d2b59ba6b376de875d"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=396",
+      "SHA256": "388481849ccca780021632a9b3f431b970b277fe5f73951e5d0d9d5b17448613",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 401,
+    "校名": "新會商會中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.swcs.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E6%94%BF%E7%AD%96/%E6%A0%A1%E6%9C%AC%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86/2025-2026_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=15",
+        "標題": "各科成績圖",
+        "SHA256": "bc8fc62931858b8a0024bf19fda83f896cf06dd5896cdbc21c47443a40ddf711"
+      },
+      {
+        "原件": "https://www.swcs.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E6%94%BF%E7%AD%96/%E6%A0%A1%E6%9C%AC%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86/2025-2026_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=16",
+        "標題": "學校檢討",
+        "SHA256": "bc8fc62931858b8a0024bf19fda83f896cf06dd5896cdbc21c47443a40ddf711"
+      },
+      {
+        "原件": "https://www.swcs.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E6%94%BF%E7%AD%96/%E6%A0%A1%E6%9C%AC%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86/2025-2026_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=20",
+        "標題": "畢業生出路調查",
+        "SHA256": "bc8fc62931858b8a0024bf19fda83f896cf06dd5896cdbc21c47443a40ddf711"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=401",
+      "SHA256": "b26db2911ba8e7d779f937b76fcb5db26949b259779b2a04721dee09514f7743",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 147,
+    "校名": "迦密唐賓南紀念中學",
+    "年份": "2025屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.cbtmss.edu.hk/upload/2025/11/ac5d7fbc8718e85a04c63e3f07d5b5c3.pdf#page=11",
+        "標題": "文憑試及畢業出路",
+        "SHA256": "09cdd0a8ad9baccf9425661087e143e88aaef6cd763d21bcb26c8d5df45721c9"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=147",
+      "SHA256": "7d1fd8111014a9cd39d3c320ae5c39eea1898bde96ead89984e4acf173b47c9f",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 458,
+    "校名": "鐘聲慈善社胡陳金枝中學",
+    "年份": "2025屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.csbs.edu.hk/article/185",
+        "標題": "校方歷年文憑試及出路",
+        "SHA256": "70f1bf926d048a50f9efb2544bbfa7607e89e3b744a1a1a8831b0024fc3a5d51"
+      }
+    ],
+    "待查": "補查不同地區及資助類別人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=458",
+      "SHA256": "e779ed0161b2d0f453b5638eb4105269df7bf7fa402007354058ee621e6e4b8c",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 376,
+    "校名": "香港九龍塘基督教中華宣道會陳瑞芝紀念中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.scc.edu.hk/sites/default/files/download/2026%20DSE%20%26%20JUPAS%20info_website.pdf#page=1",
+        "標題": "校方文憑試及聯招表",
+        "SHA256": "0a2839a28f3932975bacf917411a5a2aa2679d96b0af6cfa8c0654d0b07b2971"
+      },
+      {
+        "原件": "https://www.scc.edu.hk/sites/default/files/download/%28website%29%20Annual%20School%20Report_25-26_compiled.pdf#page=16",
+        "標題": "年報分科及取錄",
+        "SHA256": "d00ad3e234be410eb19c5802873e183e6e00fb4e02d2ee328b39372b58dee0d5"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=376",
+      "SHA256": "fdb147e286b21e07580c449ae5ce34b8bf20d8af53a754eb44d5e950a52f9368",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 250,
+    "校名": "仁愛堂田家炳中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.yottkp.edu.hk/download/document/8d673230a0f64244bf45228c1847ba6b.pdf#page=1",
+        "標題": "文憑試成績",
+        "SHA256": "676e32d4fd8d7918792c13e9b0ce1e01e9d35c46d318f3fc9af75f422be165d8"
+      },
+      {
+        "原件": "https://www.yottkp.edu.hk/download/document/8d673230a0f64244bf45228c1847ba6b.pdf#page=3",
+        "標題": "聯招主輪取錄",
+        "SHA256": "676e32d4fd8d7918792c13e9b0ce1e01e9d35c46d318f3fc9af75f422be165d8"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=250",
+      "SHA256": "f643ecb7bbcaa710f863d2f431c503a84d38f2bb7f28909f90da92435fe7301d",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 218,
+    "校名": "妙法寺劉金龍中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.lkl.edu.hk/it-school/php/webcms/files/upload/tinymce//2627doc/annual_school_report_202526_public_ver_25112026_1795768140.pdf#page=19",
+        "標題": "文憑試門檻",
+        "SHA256": "e5389d0c835026c5b070f481a9c2619ce262c8beee465465b776112b46fb3b2d"
+      },
+      {
+        "原件": "https://www.lkl.edu.hk/it-school/php/webcms/files/upload/tinymce//2627doc/annual_school_report_202526_public_ver_25112026_1795768140.pdf#page=22",
+        "標題": "中六去向調查",
+        "SHA256": "e5389d0c835026c5b070f481a9c2619ce262c8beee465465b776112b46fb3b2d"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=218",
+      "SHA256": "123233b90afe9a30f79bf79e14b13529f8b3bddaea168f098b23052f13c21f2b",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 244,
+    "校名": "裘錦秋中學（屯門）",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.jcctm.edu.hk/wp-content/uploads/2025-2026%E5%B9%B4%E5%BA%A6%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A_final.pdf#page=31",
+        "標題": "六年分科成績",
+        "SHA256": "21990eedf7acdd13e3d6fa7f861584987f5d83e6f77d470c4f8dfd0111712fae"
+      },
+      {
+        "原件": "https://www.jcctm.edu.hk/wp-content/uploads/2025-2026%E5%B9%B4%E5%BA%A6%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A_final.pdf#page=8",
+        "標題": "中六畢業生出路圖",
+        "SHA256": "21990eedf7acdd13e3d6fa7f861584987f5d83e6f77d470c4f8dfd0111712fae"
+      }
+    ],
+    "待查": "查本地大學課程中的學士與副學士人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=244",
+      "SHA256": "832b2273ba57eb439f4c00bcdbdf04bf926873d7e290ee7a18a01d825def8dbf",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 38,
+    "校名": "廠商會蔡章閣中學",
+    "年份": "2025/26學年",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://drive.google.com/file/d/1Yk3-Wlra6CPb_J3AasWUS8GIxMTTKcL1/view?usp=sharing#page=23",
+        "標題": "三年公開試表",
+        "SHA256": "0938c8888e7d593964f73671ab006b867a739b893fb83b6d6c44e9def201eda9"
+      },
+      {
+        "原件": "https://drive.google.com/file/d/1Yk3-Wlra6CPb_J3AasWUS8GIxMTTKcL1/view?usp=sharing#page=18",
+        "標題": "三年出路圖",
+        "SHA256": "0938c8888e7d593964f73671ab006b867a739b893fb83b6d6c44e9def201eda9"
+      }
+    ],
+    "待查": "查圖中各項確實人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=38",
+      "SHA256": "fe1f9b941237875ef7a14390c574a218bf8273fdbf16792b1e0512998648c868",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 67,
+    "校名": "東華三院鄺錫坤伉儷中學",
+    "年份": "2025/26學年",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.twghsksk.edu.hk/attachment/upload/files/2025-2026%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf#page=5",
+        "標題": "中六畢業生出路",
+        "SHA256": "8a8d04a8be37650150459c4f78b5834996538eccd35cb649be8f2a238731206c"
+      },
+      {
+        "原件": "https://www.twghsksk.edu.hk/attachment/upload/files/2025-2026%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf#page=15",
+        "標題": "離校安排及證書",
+        "SHA256": "8a8d04a8be37650150459c4f78b5834996538eccd35cb649be8f2a238731206c"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=67",
+      "SHA256": "4a53d651edb6c8e8ca8042f24a3a955aaa81f915d853d650a797a38d35f5a0e4",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 241,
+    "校名": "青松侯寶垣中學",
+    "年份": "2025/26學年",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.cchpwss.edu.hk/info/program_plan/e/2025-2026/01_%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=11",
+        "標題": "校方學生出路",
+        "SHA256": "89a14d1d6ab8e3e9b6fa5d0a41595bad1116a826ec98fd49464dab878e560164"
+      }
+    ],
+    "待查": "查三項出路是否重疊及人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=241",
+      "SHA256": "570b4a1b655627281c08e30f9bf6ffd3af4639410c0a188655e72a99997e9847",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 410,
+    "校名": "宣道中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.cactm.edu.hk/~home/recent/report/AnnualReport2526.pdf#page=27",
+        "標題": "年報公開試及學士取錄",
+        "SHA256": "21eaf5d0e537da9dec529571a6ec679ef9e37ddfe88d4220826e555037c5e2d1"
+      },
+      {
+        "原件": "https://www.cactm.edu.hk/~home/recent/report/AnnualReport2526.pdf#page=21",
+        "標題": "核心科檢討",
+        "SHA256": "21eaf5d0e537da9dec529571a6ec679ef9e37ddfe88d4220826e555037c5e2d1"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=410",
+      "SHA256": "b2d0aa67bf2e342de382e922eb1ebd6e7db836a31a8971d8e9ab0ec9ec35c2e0",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 440,
+    "校名": "中華基督教會何福堂書院",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.hftc.edu.hk/attachment/album/albumPdf/17937535186qgUY.pdf#page=27",
+        "標題": "年報公開試表現",
+        "SHA256": "e3d737ebf149844acbc24aed0f926e37498f6285471b7555985f122c3a8dfb00"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=440",
+      "SHA256": "1ace84ede47aa7225a85f87d554b0199bce19248860040f3a78c38dcb24466c3",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 249,
+    "校名": "仁愛堂陳黃淑芳紀念中學",
+    "年份": "2025/26學年",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://yotcwsf.edu.hk/download/document/67bee7b876104650861511eb7996d33f.pdf#page=23",
+        "標題": "健康管理與社會關懷科",
+        "SHA256": "e9490a53f10fddff83c72c9efcbf927cc6b695f09015abc5383c421e855ee336"
+      },
+      {
+        "原件": "https://yotcwsf.edu.hk/download/document/67bee7b876104650861511eb7996d33f.pdf#page=16",
+        "標題": "校友升學經歷",
+        "SHA256": "e9490a53f10fddff83c72c9efcbf927cc6b695f09015abc5383c421e855ee336"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=249",
+      "SHA256": "abdc3f0f5c061cb49cf8873bdc4ace6cf42db33bbed567808adac0bfa71aca2b",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 251,
+    "校名": "仁濟醫院第二中學",
+    "年份": "2025/26學年",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.ych2ss.edu.hk/attachment/upload/files/school_info/document/2026-2027/1_annual_school%20report_2526.pdf#page=54",
+        "標題": "公開試及取錄例子",
+        "SHA256": "9bf677d661ad391763dcd6191b91123b42096666f5847870c323fa8bea5c00f4"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=251",
+      "SHA256": "f87f75ac7219f2a3eb68053df773b270620f1f743724b09c304f030f4e125b32",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 346,
+    "校名": "屯門天主教中學",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.tmcss.edu.hk/tmcss/?lang=en&page_id=14446",
+        "標題": "校方三年文憑試原表",
+        "核對方式": "校方英文原頁三年成績表，經網頁閱讀工具核對。直接連線時憑證過期，未存原始檔案。"
+      }
+    ],
+    "待查": "校網憑證恢復後再查去向",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=346",
+      "SHA256": "b978ab8cb4a2e6919fd5a1115702bd5237a81a7b6bce138617819fe7f78ec665",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 81,
+    "校名": "恩平工商會李琳明中學",
+    "年份": "2025/26學年",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://drive.google.com/file/d/1EKhR6hC1s5kfRNFrC0tGijKNg5K_aTEo/view?usp=sharing#page=17",
+        "標題": "年報公開試及取錄",
+        "SHA256": "84d78dae4777b54ca8a8ba0221a7f4df9981e8326e79456eea2231113ca4aaf8"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=81",
+      "SHA256": "ab1590a88f8acb971a925b6cb9eb2be043b27d079054747156aa43abe09660c3",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 74,
+    "校名": "東華三院邱子田紀念中學",
+    "年份": "2025/26學年",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.ytt.edu.hk/sites/default/files/files/school_report_2526.pdf#page=6",
+        "標題": "主科支援與公開試",
+        "SHA256": "1f6feca7df69af6262e75a7d47f187380b78a0614c14108669008b2cc29e0e60"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=74",
+      "SHA256": "0435ee0f15260a3c629267cf92d036d8e8c9fa299dd74adc9347240fb4c58adb",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 162,
+    "校名": "浸信會永隆中學",
+    "年份": "2026年考試、2025年取錄",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.bwlss.edu.hk/CustomPage/117/2025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A_%E7%B6%B2%E4%B8%8A%E7%89%88.pdf#page=20",
+        "標題": "英文科表現",
+        "SHA256": "336ea13a8b5a2e6d217008a5d851808444bd8187b1f0ecee22a6c1c4feaa2ea8"
+      },
+      {
+        "原件": "https://www.bwlss.edu.hk/CustomPage/117/2025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A_%E7%B6%B2%E4%B8%8A%E7%89%88.pdf#page=21",
+        "標題": "聆聽卷檢討",
+        "SHA256": "336ea13a8b5a2e6d217008a5d851808444bd8187b1f0ecee22a6c1c4feaa2ea8"
+      },
+      {
+        "原件": "https://www.bwlss.edu.hk/CP/pG/170/1410/304",
+        "標題": "歷年公開試及校友去向",
+        "SHA256": "5801849d67f54ff9ac8867a727c6f6617aa6f3997417fbbe2499d894190a2086"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=162",
+      "SHA256": "4bc09aa7182af0d24fc76c861c895ff2959397ae0a36f96d483c84815ddb96eb",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 202,
+    "校名": "路德會呂祥光中學",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.lck.edu.hk/attachment/upload/files/School_Report/2026-27/2025-2026%20%E5%91%A8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A_merge.pdf#page=7",
+        "標題": "核心科檢討",
+        "SHA256": "f8b698edcc5ef72de9432fe680aca2aee8dad80286dde4e0c049fce367988406"
+      },
+      {
+        "原件": "https://www.lck.edu.hk/attachment/upload/files/School_Report/2026-27/2025-2026%20%E5%91%A8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A_merge.pdf#page=16",
+        "標題": "文憑試分科成績",
+        "SHA256": "f8b698edcc5ef72de9432fe680aca2aee8dad80286dde4e0c049fce367988406"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=202",
+      "SHA256": "44a2cdd55cadf5f9cabfa0b4e1db4d9d9ea20706c23f83ff5b7deda4a1fee74e",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 295,
+    "校名": "聖公會聖西門呂明才中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.skhsslmc.edu.hk/wp-content/uploads/2026/11/2526%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14",
+        "標題": "學業表現與拔尖計劃",
+        "SHA256": "a42b6c44ed030dd715683a5f03e817649bdb815af7e39550b1b812c4adb01a5b"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=295",
+      "SHA256": "3e5f6ae913e66f33b1df7a90301d9889652549f80b8410c00d56e47a36b017a4",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 260,
+    "校名": "嗇色園主辦可藝中學",
+    "年份": "2026年報、2025屆校友",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.hongai.edu.hk/attachment/upload/files/%E5%88%8A%E7%89%A9%E5%8F%8A%E6%96%87%E4%BB%B6/%E6%A0%A1%E5%8B%99%E8%A8%88%E5%8A%83%E6%9B%B8%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A/2526sr.pdf#page=14",
+        "標題": "年報公開試欄",
+        "SHA256": "c3bf6e4cbefb9a207dcb817368aeec9011f6a9cf3d87427257e6f55a1615c20c"
+      },
+      {
+        "原件": "https://www.hongai.edu.hk/attachment/upload/files/%E5%88%8A%E7%89%A9%E5%8F%8A%E6%96%87%E4%BB%B6/%E5%AD%B8%E6%A0%A1%E5%88%8A%E7%89%A9/%E7%AC%AC1%E9%A0%81/school_newsletter_2025NOV.pdf#page=4",
+        "標題": "校訊大學專訪",
+        "SHA256": "d49289378f893c7234ea008cc29bbf0ecbe9598ce30e3454ff1805e1dda38db2"
+      },
+      {
+        "原件": "https://www.hongai.edu.hk/attachment/upload/files/%E5%88%8A%E7%89%A9%E5%8F%8A%E6%96%87%E4%BB%B6/%E5%AD%B8%E6%A0%A1%E5%88%8A%E7%89%A9/%E7%AC%AC1%E9%A0%81/school_newsletter_2025NOV.pdf#page=6",
+        "標題": "中大理學",
+        "SHA256": "d49289378f893c7234ea008cc29bbf0ecbe9598ce30e3454ff1805e1dda38db2"
+      },
+      {
+        "原件": "https://www.hongai.edu.hk/attachment/upload/files/%E5%88%8A%E7%89%A9%E5%8F%8A%E6%96%87%E4%BB%B6/%E5%AD%B8%E6%A0%A1%E5%88%8A%E7%89%A9/%E7%AC%AC1%E9%A0%81/school_newsletter_2025NOV.pdf#page=7",
+        "標題": "港大理學",
+        "SHA256": "d49289378f893c7234ea008cc29bbf0ecbe9598ce30e3454ff1805e1dda38db2"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=260",
+      "SHA256": "0912c50870dc59070e6e731bafe8a1a480f58c828b36388f03acb1408701d9c8",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 227,
+    "校名": "明愛屯門馬登基金中學",
+    "年份": "校方個案未標年份、2025/26年報",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.tmmarden.edu.hk/academic/highlights-of-hkdse",
+        "標題": "校方公開試成績及取錄圖",
+        "SHA256": "b9e38c65c5099a7f0b267ca9bcd96cc0d3375dba13608daf54f5675926441e17"
+      },
+      {
+        "原件": "https://www.tmmarden.edu.hk/images/pdf/2627/2025-26nian%20du%20xue%20xiao%20bao%20gao%20xiao%20wang%20gao.pdf#page=16",
+        "標題": "年報升學途徑",
+        "SHA256": "959650d5c668e7352fb0df92923c1ae76c68d900b8c93ff2febe8a732bad3c7f"
+      },
+      {
+        "原件": "https://www.tmmarden.edu.hk/images/y4mfZqOORrBcsvsAlZPqmJzBAvn57fo96h1eiHpo2fvy8oNb5op0pLZIP-wqc3zqnVgiCz4ZwsQqe4GGRkPNFRKFEjoiJa8wiq--_6XgcF0VLVHJIT1BUjfoaz1sekEnEfztzybLJtosZsLAlVoK1jY6UF9UQDib737bMcg0gDVeEktzhv9yYzjEEaRQ5n6ThyX.jpeg",
+        "標題": "校方公開試成績附圖",
+        "SHA256": "65b0a9d6bc5efd9498d61add715a3602aa5dc1d846cd5a97891186f54c560891"
+      },
+      {
+        "原件": "https://www.tmmarden.edu.hk/images/y4m0xQ--oGuRBd-wW1WhWGUGci-49Rx884gb78Aug0kchrJnxhMv7qGtxWih6_jsrL3PwUkg8H9cqFABXU75GzaSnQayYHJEmGpWCOv5ayobaiMbAJrvyzd2-zVwKhHXDegPoj7G1oQu0vmYO5YawGrnd-VBhdLoUbT4sNz3nbHGi6qGatqddMB4ipSrfLYLEZ0.jpeg",
+        "標題": "校方公開試成績附圖",
+        "SHA256": "50fc18a719d70380dfef82daf1c4caaec9de3f5df3b02f8074cab6deaa8a2882"
+      }
+    ],
+    "待查": "查個案年份及全屆人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=227",
+      "SHA256": "46fb7183221a2500610857543f42a1912d921668071fc9c1b531d9f879da69b9",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 143,
+    "校名": "加拿大神召會嘉智中學",
+    "年份": "2022/23學年去向、2025/26年報",
+    "資料範圍": "較早屆別",
+    "核對原件": [
+      {
+        "原件": "https://www.kachi.edu.hk/uploads/file/202508/report-2223.pdf#page=5",
+        "標題": "舊屆出路人數表",
+        "SHA256": "5bfacd11e40f749d51b311cf88a9401415b310b6dda6f387b3f816f802f1657a"
+      },
+      {
+        "原件": "https://drive.google.com/file/d/1Bqn4FOZUno5uM3Dci1Sv2wL5b5oq0vKe/view#page=4",
+        "標題": "近屆英文科支援",
+        "SHA256": "ba7a6b1a0145de20d9c8aafdd0021c8bc587afcd25b606e1ee46bf52780f4654"
+      }
+    ],
+    "待查": "補查最近一屆應考人數、畢業人數及實際註冊分項",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=143",
+      "SHA256": "3d56efc71750ed3171c45136d0cdbaf3be6e3a2ed7213f118b616c6888080af6",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 270,
+    "校名": "深培中學",
+    "年份": "待複核",
+    "資料範圍": "尚待補證",
+    "核對原件": [
+      {
+        "原件": "https://www.semple.edu.hk/Content/02_school_life/02_Activity/style04/singleActivity.aspx?activityId=887&ct=activity&styleId=5&nnnid=33",
+        "標題": "2026年放榜消息",
+        "SHA256": "249cec0f8aca9fc0c1e216863607c09319ab2d111e6a3cb3e85a470787e613ba"
+      },
+      {
+        "原件": "https://www.semple.edu.hk/download/document/8ddd632ef6f44a2a9b687ad7a7e6e87e.pdf#page=15",
+        "標題": "年報學生表現",
+        "SHA256": "29a49325ec152cb72d9ebea15a9266e72a4d92b695786bf6d1519a6c5b662d2c"
+      },
+      {
+        "原件": "https://semple.edu.hk/CustomPage/9/2324%E5%90%8C%E5%BF%83%E5%90%8C%E8%A1%8C50%E6%9C%9F.pdf#page=1",
+        "標題": "2023年校訊",
+        "SHA256": "4650d57da3740fb04ef2d674252b30309e5afd34cf6059f70480674770af5152"
+      }
+    ],
+    "待查": "查2026年應考、達標及實際入讀人數",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=270",
+      "SHA256": "f056e13fed7b4d6b0c1983ece5a37010e4ac3c1b2b8d602ed343b638ba1a89a9",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 5,
+    "校名": "保良局百周年李兆忠紀念中學",
+    "年份": "2026屆",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.plkc.edu.hk/centenarian/results-of-public-examination-2026/",
+        "標題": "2026公開試",
+        "SHA256": "6dbfd34576f73de45bb68c9af31f151aa29b638e354d035357ef52391c59d355"
+      },
+      {
+        "原件": "https://www.plkc.edu.hk/centenary/principals-message-2026/",
+        "標題": "校長報告及畢業出口",
+        "SHA256": "ccb6375317a3a0a1ccd420a4452030d7209dcfe3c59146daead3dec916023ce9"
+      }
+    ],
+    "待查": "補查2026屆實際註冊人數及學士、副學位分項",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=5",
+      "SHA256": "ee17613a02c7edeeb34e072fb7504f70be9c06226c353dc4894440332c262f3d",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 8,
+    "校名": "保良局董玉娣中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.plktytc.edu.hk/CustomPage/573/2026_DSE_leaflet_with_jupas_0820version_%E9%A0%81%E9%9D%A2_2.jpg",
+        "標題": "2026覆核後DSE",
+        "SHA256": "9201f1ce249980f9ffeec107b5fb00718ba80a0a38c9dc918b0be510857ea790"
+      },
+      {
+        "原件": "https://www.plktytc.edu.hk/CustomPage/573/2026_DSE_leaflet_with_jupas_0820version_%E9%A0%81%E9%9D%A2_3.jpg",
+        "標題": "升學原表",
+        "SHA256": "87ba4a65d162b96acb8356b9b8a9a56580d5995efaf3f196b75340129ae8dd93"
+      },
+      {
+        "原件": "https://www.plktytc.edu.hk/CustomPage/573/2026_DSE_leaflet_with_jupas_0820version_%E9%A0%81%E9%9D%A2_4.jpg",
+        "標題": "課程例子",
+        "SHA256": "e2bfbad6a690acbed00b448f69fc7c270f5ca04a5fb1a941c9c2aa3871d58553"
+      }
+    ],
+    "待查": "查按院校分組的110人中學士人數",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=8",
+      "SHA256": "9afff7b0050ddf909646f71d75214a8241dad7372e11672c1a1d42a1a059216c",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 231,
+    "校名": "南屯門官立中學",
+    "年份": "2026年考試、2025屆取錄",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://stmgss.edu.hk/attachment/upload/files/Notice/25-26/eN180_%E6%9C%89%E9%97%9C2026%E5%B9%B4%E5%BA%A6%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%96%87%E6%86%91%E8%80%83%E8%A9%A6%EF%BC%88DSE%EF%BC%89%E6%88%90%E7%B8%BE%E5%96%9C%E8%A8%8A.pdf",
+        "標題": "2026年7月放榜通告",
+        "SHA256": "90c3cfc559070b74970486eb5cc7b3a113806eecfe0b916652c7c4e209635593"
+      },
+      {
+        "原件": "https://www.stmgss.edu.hk/attachment/upload/files/A03%20STMGSS%20Annual%20School%20Report%202024-2025.pdf#page=38",
+        "標題": "2024/25年報升學頁",
+        "SHA256": "a0c9ab243f2beedadd1d7d7463a67e6086b1055b20d6ad05dc62ae2a985488db"
+      },
+      {
+        "原件": "https://stmgss.edu.hk/tc/content.php?wid=58",
+        "標題": "校方年報索引",
+        "SHA256": "71a4b53aedaa5b01994980c867f605d868220ca5c0b1c81e08d98db1e8975568"
+      }
+    ],
+    "待查": "補查2026屆實際註冊人數及學士、副學位分項",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=231",
+      "SHA256": "bd5419c3ca3201baf3fd7de89d39bfb86dacf52aac1f75107ad3e1d912167755",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 345,
+    "校名": "屯門官立中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://tmgss.edu.hk/tc/content.php?wid=559",
+        "標題": "2026成績與聯招原表",
+        "SHA256": "7acec04b3c5f48917f4dd5b91d85a1233a3552d8e22bb19fb1ce78a1b422d3c8"
+      }
+    ],
+    "待查": "補查2026屆實際註冊人數及學士、副學位分項",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=345",
+      "SHA256": "993f2c7ae0ca85caedf3b4f550e4eaa6ec81c4ab2ccb6ec780842b30d344109d",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 44,
+    "校名": "崇真書院",
+    "年份": "2025/26學年",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.ttc.edu.hk/uploads/pages/1/files/%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A(2025-26)%20_v3.pdf#page=24",
+        "標題": "2025/26年報學生表現",
+        "SHA256": "8249a1063b27752199ffb10f903b772fd79f8ebcb696079e1c610dfd3f3fdfee"
+      },
+      {
+        "原件": "https://www.ttc.edu.hk/uploads/pages/1/files/%E5%85%AC%E5%91%8A2024%EF%BC%88%E6%96%B0%E9%AB%98%E4%B8%AD%E8%AA%B2%E7%A8%8B%E5%8F%8A%E5%88%9D%E4%B8%AD%E8%8B%B1%E6%96%87%E7%8F%AD%EF%BC%89.pdf",
+        "標題": "校方教學語言政策",
+        "SHA256": "ebcd930a9bff3496a3448a54f797640c8e80f81406557416b2e7fdd19fcfdbef"
+      }
+    ],
+    "待查": "補查2026屆實際註冊人數及學士、副學位分項",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=44",
+      "SHA256": "f5e73e2bdecadc21419754d01636a844e82bbfc3a75f08eb865104bf2a7faa79",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 324,
+    "校名": "順德聯誼總會梁銶琚中學",
+    "年份": "2026屆取錄、2024屆去向",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.lkkc.edu.hk/wp-content/uploads/schoolReports/Monthly/2026-07_LKKC_upload.pdf#page=1",
+        "標題": "2026年7月成績原表",
+        "SHA256": "4dd051b9001cf84da927d61a6202fefddf4acf2c4b18d8a3c325f3034b45d700"
+      },
+      {
+        "原件": "https://www.lkkc.edu.hk/wp-content/uploads/schoolReports/Monthly/2026-09-upload.pdf#page=1",
+        "標題": "2026年9月取錄表",
+        "SHA256": "a807cd4c3cb80a7f2b547e154e24cb9876c2d0b7fdd0d3b360526bae33491e6b"
+      },
+      {
+        "原件": "https://www.lkkc.edu.hk/wp-content/uploads/2025/03/24-25_Final_combined.pdf#page=7",
+        "標題": "2024屆實際入讀",
+        "SHA256": "e157cebd0f1c23ed7fb19bbe09696da655a853f20bc94b3f41b4316e039dd8e3"
+      }
+    ],
+    "待查": "核實高級文憑與學位分類",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=324",
+      "SHA256": "4a6a566e52a2cac58430ff3b24013b24a546a9b28d6413685d872ba50942a274",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 325,
+    "校名": "順德聯誼總會譚伯羽中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://tpyc.edu.hk/sites/default/files/files/2026dse_homepage.pdf#page=1",
+        "標題": "2026成績原表",
+        "SHA256": "80b631b40e86f09848d8e2adf476334d3ddeed57801b27855c3b838c09c7e2ba"
+      },
+      {
+        "原件": "https://tpyc.edu.hk/sites/default/files/files/2026dse_homepage.pdf#page=3",
+        "標題": "2026獲派學位圖",
+        "SHA256": "80b631b40e86f09848d8e2adf476334d3ddeed57801b27855c3b838c09c7e2ba"
+      }
+    ],
+    "待查": "補查2026屆實際註冊人數及學士、副學位分項",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=325",
+      "SHA256": "507ee7ea41643254b70138a2df922dd09159bd58f87a084b0f76564c01b4446e",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  },
+  {
+    "校號": 210,
+    "校名": "馬錦明慈善基金馬可賓紀念中學",
+    "年份": "2026屆及2025年對照",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://makopan.edu.hk/download/directLinkFile/202610051451110803344-754564196.pdf?v=202612160049&nnnid=526#page=22",
+        "標題": "2025/26年報學生表現",
+        "SHA256": "33d52529ffd5f54b15bcef85dea8a4d66d3348abc10d7398bc9e0bcc2b669bfb"
+      },
+      {
+        "原件": "https://makopan.edu.hk/download/directLinkFile/2025101010494379051361507342029.pdf?v=202612160049&nnnid=520#page=21",
+        "標題": "2024/25年報學生表現",
+        "SHA256": "2a6a6edb4d56e0b49344388d7fe4b51087156d62ae166d488f80662e1d64ef9e"
+      },
+      {
+        "原件": "https://makopan.edu.hk/download/directLinkFile/202509041436414500787-1734068519.pdf?nnnid=96&v=202602240840",
+        "標題": "校方2025放榜簡報",
+        "SHA256": "ff1091b9e0a53383136dd1443c2d8a9797842f2b35a02621213b4383b2cbc235"
+      }
+    ],
+    "待查": "查兩屆最終入讀表及課程級別",
+    "複查範圍": "原有名單的出路分類及引用連結",
+    "初中授課語言": {
+      "學年": "2027/28擬開設科目",
+      "網址": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=210",
+      "SHA256": "ecc765e87471817998db130caf56522e7837d56b3b6d6bf87cf296993dae3064",
+      "比對": "中文、英文及按班別／組別或校本課程三欄與名單一致"
+    }
+  }
+]

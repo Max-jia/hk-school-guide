@@ -1,3 +1,4 @@
+import visits from "@/content/selection-events.json";
 import type { Metadata } from "next";
 import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
@@ -7,8 +8,8 @@ import { calendarPath, calendarRows, checkedOn, hongKongMinute, intakes, stages,
 import { breadcrumbJsonLd, serializeJsonLd } from "@/lib/structured-data";
 import { SITE_URL } from "@/lib/seo";
 
-const title = "2027 香港入學報名截止日曆";
-const description = "按學段和入學學年查 PN、K1、小一、中一及插班收表日期。逐項列出香港截止時間、交表方式與學校或教育局公告。";
+const title = "2027 香港入學日曆｜報名截止、面試與開放日";
+const description = "按學段和入學學年查 PN、K1、小一、中一及插班收表日期。另列中一面試與小學開放日，可按場次下載日曆。";
 export function calendarMetadata(locale: Locale): Metadata {
   const url = localeHref(calendarPath, locale);
   return { title: L(title, locale), description: L(description, locale), alternates: { canonical: url, languages: languageAlternates(calendarPath) },
@@ -55,7 +56,13 @@ export default async function AdmissionsCalendarPage({ locale, searchParams }: {
       <h1 className="mt-4 font-serif text-3xl font-bold leading-tight sm:text-5xl">{t(title)}</h1>
       <p className="mt-4 max-w-3xl leading-7">{t("準備2027年9月入學，部分學校在2026年12月就會截止收表。這裏選錄已核實的校本報名、教育局申請及學期中插班日期。點開官方公告可查交表手續。")}</p>
       <p className="mt-2 text-sm text-stone-600">{t("公告核對")} {dateLabel(checkedOn)} · {t("所有時間均為香港時間")}</p>
+      <nav className="mt-4 flex flex-wrap gap-5 text-sm underline underline-offset-4">
+        <a href="#calendar-results">{t("查收表截止日期")}</a>
+        <a href="#interviews">{t("中一面試")}</a>
+        <a href="#open-days">{t("小學開放日")}</a>
+      </nav>
     </header>
+    <p className="mt-4 text-sm">{t("以下篩選只適用於報名截止日期。面試和開放日可在各場次旁單獨下載。")}</p>
     <form action={path+"#calendar-results"} method="get" className="my-6 grid items-end gap-3 rounded-lg border border-stone-300 bg-stone-50 p-4 sm:grid-cols-2 lg:grid-cols-[1fr_1.3fr_1fr_auto]">
       {filters.map(f=><label className="grid gap-1 text-sm font-semibold" key={f.name}>{t(f.label)}
         <select name={f.name} defaultValue={f.value} className="min-h-11 w-full rounded border border-stone-400 bg-white px-2 text-base font-normal">
@@ -95,6 +102,22 @@ export default async function AdmissionsCalendarPage({ locale, searchParams }: {
         </section>;
       })}
     </section>
+    {[true,false].map(interview=><section key={String(interview)} id={interview?"interviews":"open-days"} className="my-8 scroll-mt-20">
+      <h2 className="font-serif text-2xl font-bold">{t(interview?"中一面試日期":"小學開放日時段")}</h2>
+      <p className="mt-2 text-sm">{t("2026年12月15日核對選錄場次。")}{t(interview?"面試日按全天提醒，請另看個人邀請信。":"時間為香港時間，匯入日曆不等於已報名。")}</p>
+      <ul>{visits.filter(v=>Boolean(v.guide)===interview).map(v=>{
+        const past=v.finish?v.finish<=now:v.start<now.slice(0,10);
+        return <li key={v.id} className="border-b border-stone-300 py-4">
+          <p className="font-bold tabular-nums">{t(dateLabel(v.start))}{v.finish?"–"+v.finish.slice(11):""}</p>
+          <h3 className="mt-1 text-lg">{t(v.school+" · "+v.what)}</h3><p>{t(v.note)}</p>
+          <div className="mt-2 flex flex-wrap gap-4 text-sm underline underline-offset-4">
+            <a href={v.source}>{t("校方公告")}</a>
+            {v.guide&&<a href={localeHref("/blog/"+v.guide,locale)}>{t("面試指南")}</a>}
+            {past?t("場次已過"):<a href={`/calendars/admissions-2027.ics?lang=${locale}&activity=${v.id}`} download={v.id+".ics"}>{t("加入日曆（.ics）")}</a>}
+          </div>
+        </li>;
+      })}</ul>
+    </section>)}
     <section className="my-8"><h2 className="font-serif text-xl font-bold">{t("交表之後怎樣跟進？")}</h2>
       <p className="mt-2 leading-7">{t("只列日期的學校可能按校務處辦公時間收件。遞交後保留確認電郵或收據；等候面試、查榜及註冊的家庭可按學段查看下一步。")}</p>
       <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2">{related.map(([slug,label])=><li key={slug}><a className="underline" href={localeHref("/blog/"+slug,locale)}>{t(label)}</a></li>)}</ul>

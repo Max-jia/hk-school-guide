@@ -1,0 +1,642 @@
+[
+  {
+    "校號": 302,
+    "校名": "聖羅撒書院",
+    "年份": "2026年考試、2025屆去向",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.hksrl.edu.hk/en/content.php?wid=149",
+        "標題": "2026年各科成績",
+        "SHA256": "8c05331fc2c0d4fa482b09500d64e3f16abdaded320420b48a243b2041e598a3"
+      },
+      {
+        "原件": "https://www.hksrl.edu.hk/attachment/upload/files/admin_plan/2526/AnnualSchoolReport_2024-2025.pdf#page=17",
+        "標題": "2025屆畢業去向",
+        "SHA256": "ccc4fd0ec8f319ba7d9f88d31ac74969e0f51c73f0c7b4e8951a025e1be11268"
+      }
+    ],
+    "待查": "原表本地學位74人配兩個比例，沿用人數。補2026屆出路"
+  },
+  {
+    "校號": 289,
+    "校名": "聖公會林裘謀中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.skhlkmss.edu.hk/en/site/view?name=HKDSE+RESULTS",
+        "標題": "校方三屆文憑試",
+        "SHA256": "0c4d819fef2851b5f91b8ea178c0e60b349f62d48d24c11e5105cfa526f4f871"
+      },
+      {
+        "原件": "https://www.skhlkmss.edu.hk/en/site/view?name=JUPAS",
+        "標題": "校方三屆聯招取錄",
+        "SHA256": "31fc8cbce748d574448e348daf40b569d1ad3d120ecf68cc82b887452ef91c89"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 236,
+    "校名": "培僑書院",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.puikiu.edu.hk/attachment/achievementCover/1794192457lDaXu.pdf#page=35",
+        "標題": "年報文憑試及聯招",
+        "SHA256": "da29413ac9e6c5c6524ea8891f08f31220db97b7be0dbc6543ee39d9c74d4a8a"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 336,
+    "校名": "天主教郭得勝中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.ktscss.edu.hk/hkdse-2026-results",
+        "標題": "校方成績及升學圖",
+        "SHA256": "91de0e195261c4eb66164281926d89ffdb60dd2bd03bc0c268221750812358ba"
+      },
+      {
+        "原件": "https://www.ktscss.edu.hk/sites/default/files/_Students%E2%80%99%20Achievements%20in%20HKDSE%202026_0.png",
+        "標題": "校方原圖",
+        "SHA256": "645bf2eee0f573442fffe2c706320d75e5ff670950bbedf3d6c169a1ac96e31f"
+      }
+    ],
+    "待查": "查下一屆同口徑人數及課程範圍"
+  },
+  {
+    "校號": 377,
+    "校名": "香港九龍塘基督教中華宣道會鄭榮之中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.cwgc.edu.hk/sites/default/files/Annual%20School%20Report/01_overall_school_report_2526_overall.pdf#page=27",
+        "標題": "年報成績及去向表",
+        "SHA256": "417d46d2df344e947567f80ef40704f4c60bc7024a96df62287eb4fc2903e974"
+      },
+      {
+        "原件": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=377",
+        "標題": "中學概覽",
+        "SHA256": "31b19a37c63184138d44a78d742c279a606dca1b9ad7d1b9378f6f9fa1be8998"
+      }
+    ],
+    "待查": "向校方查詢年報與概覽的統計差別"
+  },
+  {
+    "校號": 207,
+    "校名": "馬鞍山崇真中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.mosttss.edu.hk/tc/content.php?wid=20",
+        "標題": "校方年報目錄",
+        "SHA256": "90910eb69712655979451f9223d83d81d37e7c6c917ce84c306c2afffe95d56c"
+      },
+      {
+        "原件": "https://drive.google.com/file/d/1qESf-_BvrJzijcdpAnwnlsIOKYvymeaZ/view",
+        "標題": "2025/26年報第12頁",
+        "SHA256": "95a3d70eac9ee23a6e3d88877458aeb69a9559b0f222d470e75b9af3a0a17f53"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 10,
+    "校名": "保良局胡忠中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.plkwcc.edu.hk/reports",
+        "標題": "校方年報目錄",
+        "SHA256": "18e6ea723f66a0e188bdff21ae1add18b8907f593d816674a6767372082a8f15"
+      },
+      {
+        "原件": "https://drive.google.com/file/d/1Cqy-3E49_Rr-uVS0WEojn5nvhi7wbmOL/view?usp=drive_link",
+        "標題": "2025/26年報第22頁",
+        "SHA256": "1d8d709d9ed42e5658c436f6ce01371cf532701bc1f7804c4ecb403d67c3b69e"
+      }
+    ],
+    "待查": "查下一屆同口徑人數及課程範圍"
+  },
+  {
+    "校號": 20,
+    "校名": "保良局朱敬文中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.plkcwc.edu.hk/it-school/php/webcms/files/upload/tinymce//annual_report/202526__v2_1_1795575730.pdf#page=15",
+        "標題": "年報公開試及表8",
+        "SHA256": "e4a553723f08d493bc533e7b8d1ed5d7b4bd4294fd6ef42d69bfb4fefbba0c48"
+      }
+    ],
+    "待查": "出路表合計100.25%，核對人數及實際註冊"
+  },
+  {
+    "校號": 51,
+    "校名": "德信中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.tsss.edu.hk/aboutus/Annual%20School%20Report%202025-26%20v3.pdf#page=14",
+        "標題": "年報成績及畢業去向圖",
+        "SHA256": "c2fdedc4958f132dcafa434e241cefdaa4cc0c76b765e490621e57a4f0cefb80"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 185,
+    "校名": "樂善堂楊葛小琳中學",
+    "年份": "2026屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.lstyoungkhl.edu.hk/sites/default/files/download/2._xue_xiao_zhou_nian_bao_gao_2025-2026.pdf#page=5",
+        "標題": "年報分科成績及中六出路",
+        "SHA256": "732176b8c76a0eb26b935c68f5967556c481252259c6f8924d3409c09926cc86"
+      }
+    ],
+    "待查": "查下一屆同口徑人數及課程範圍"
+  },
+  {
+    "校號": 64,
+    "校名": "東華三院黃鳳翎中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.twghwflc.edu.hk/attachment/upload/files/pdf/%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8%E5%8F%8A%E7%AF%84%E5%9C%8D/2627/%E8%A8%88%E5%8A%83%E5%A0%B1%E5%91%8A/9%20%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=15",
+        "標題": "年報成績及升學",
+        "SHA256": "f5ce08256f8ea6807604054b0688afe6c34bb07dc87ae7ff25bba49634b8acf9"
+      },
+      {
+        "原件": "https://www.twghwflc.edu.hk/attachment/upload/files/pdf/%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8%E5%8F%8A%E7%AF%84%E5%9C%8D/2627/%E8%A8%88%E5%8A%83%E5%A0%B1%E5%91%8A/9%20%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A.pdf#page=13",
+        "標題": "兩屆升學比例",
+        "SHA256": "f5ce08256f8ea6807604054b0688afe6c34bb07dc87ae7ff25bba49634b8acf9"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 62,
+    "校名": "東華三院馮黃鳳亭中學",
+    "年份": "2025屆",
+    "資料範圍": "學士入讀人數或比例",
+    "核對原件": [
+      {
+        "原件": "https://www.twghfwfts.edu.hk/sites/default/files/files/8fu_jian_imc25-26108xue_xiao_zhou_nian_bao_gao_shi_yi__0.pdf#page=14",
+        "標題": "2024/25年報升學表",
+        "SHA256": "59dd2379a95b6d24948b8f1d2458c7f495592fe2d853317ae14a98ae864830a4"
+      }
+    ],
+    "待查": "查下一屆同口徑人數及課程範圍"
+  },
+  {
+    "校號": 73,
+    "校名": "東華三院邱金元中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.twyky.edu.hk/uploads/files/2025-26%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf#page=27",
+        "標題": "兩屆學位達標表",
+        "SHA256": "d61098b5b6eecc975ed065d96288f519045249357e9ca725bd808d8d50299df8"
+      },
+      {
+        "原件": "https://www.twyky.edu.hk/uploads/files/2025-26%20%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8A.pdf#page=5",
+        "標題": "中六出路表",
+        "SHA256": "d61098b5b6eecc975ed065d96288f519045249357e9ca725bd808d8d50299df8"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 427,
+    "校名": "曾璧山（崇蘭）中學",
+    "年份": "2026屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.tpsslss.edu.hk/sites/default/files/files/a_zhou_nian_bao_gao_2025-2026_full.pdf#page=5",
+        "標題": "年報文憑試及畢業出路",
+        "SHA256": "c76592102d7f1049866d1967f3d8e00016d8bbb3f93c7597b71a36bb3220ceb8"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 40,
+    "校名": "潮州會館中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://ccass.edu.hk/wp-content/uploads/2026/11/2025-2026%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8Anew.pdf#page=29",
+        "標題": "年報整體成績及取錄",
+        "SHA256": "e848a06308c2cd321c683f8a4faaaae9f5eacf629d21040dd15cd266c88b8af8"
+      },
+      {
+        "原件": "https://ccass.edu.hk/wp-content/uploads/2026/11/2025-2026%E5%AD%B8%E6%A0%A1%E5%91%A8%E5%B9%B4%E5%A0%B1%E5%91%8Anew.pdf#page=12",
+        "標題": "分科合格率",
+        "SHA256": "e848a06308c2cd321c683f8a4faaaae9f5eacf629d21040dd15cd266c88b8af8"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 352,
+    "校名": "五旬節林漢光中學",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.plhks.edu.hk/en/content.php?wid=103",
+        "標題": "校方文憑試成績",
+        "SHA256": "cfa89255c8b440c7e1207333dacf2e32345fd6932b2fdb569dad0078767ebed4"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 307,
+    "校名": "聖母無玷聖心書院",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.ihmc.edu.hk/school-news/performance-in-hkdse-2026/",
+        "標題": "校方放榜公告",
+        "SHA256": "89988c38cedee92bf5d7e411755404654a405da96fc06b07383a3b7d084769f4"
+      },
+      {
+        "原件": "https://www.ihmc.edu.hk/wp-content/uploads/2026/11/School_Report_2025-2026.pdf#page=12",
+        "標題": "年報學業表現",
+        "SHA256": "c9b542bb1eac4e414e2abf417fcdf111ce6526ed4398dde021b495ae328b522e"
+      }
+    ],
+    "待查": "校方兩處2級比例不一，核對口徑及升學表"
+  },
+  {
+    "校號": 266,
+    "校名": "沙田循道衞理中學",
+    "年份": "2025屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.stmc.edu.hk/attachment/upload/files/2025-26_School%20Report_STMC_compress.pdf#page=23",
+        "標題": "年報成績及聯招表",
+        "SHA256": "7d6d5aeb1aae461d870156f294bdb33a8848124fc007fc5838fce4b5f924927d"
+      },
+      {
+        "原件": "https://www.stmc.edu.hk/attachment/upload/files/2025-26_School%20Report_STMC_compress.pdf#page=24",
+        "標題": "聯招取錄圖",
+        "SHA256": "7d6d5aeb1aae461d870156f294bdb33a8848124fc007fc5838fce4b5f924927d"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 142,
+    "校名": "基督書院",
+    "年份": "2026屆",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.ccst.edu.hk/%e9%a6%99%e6%b8%af%e4%b8%ad%e5%ad%b8%e6%96%87%e6%86%91%e8%a9%a6%e6%88%90%e7%b8%be%e5%8f%8a%e5%8d%87%e5%ad%b8/",
+        "標題": "校方成績及升學圖表",
+        "SHA256": "71a45a200756843259f14b253d99b14295bbd794a98e62e1ecf129f93d08dba3"
+      },
+      {
+        "原件": "https://www.ccst.edu.hk/wp-content/uploads/2026/11/1-768x1024.jpg",
+        "標題": "校方成績頁附圖",
+        "SHA256": "3b9ae28e7aa7164c6d9e466e1713111d68ebde253213eb923a0e9390865a5470"
+      },
+      {
+        "原件": "https://www.ccst.edu.hk/wp-content/uploads/2026/11/2-768x1024.jpg",
+        "標題": "校方成績頁附圖",
+        "SHA256": "0b1c49b8cd7cef4ea0c8b08334ef2404cb3c11c9b04039985053c4fd23ea8bf5"
+      },
+      {
+        "原件": "https://www.ccst.edu.hk/wp-content/uploads/2026/11/3-768x1024.jpg",
+        "標題": "校方成績頁附圖",
+        "SHA256": "f874b94d11ff0029c40255efe81aa074690b164f99fa2d4941feb9e1791050dc"
+      },
+      {
+        "原件": "https://www.ccst.edu.hk/wp-content/uploads/2026/11/6-768x1024.jpg",
+        "標題": "校方成績頁附圖",
+        "SHA256": "edce005606273b1ffc6970757ab04aaf51128a61d5a27ff71ccf2bdc60894f14"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 99,
+    "校名": "佛教覺光法師中學",
+    "年份": "2025/26學年",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.bkkss.edu.hk/datastore/upload/pdf/report/2526/r2526.pdf#page=13",
+        "標題": "校務報告文憑試",
+        "SHA256": "05b11f24ea19358095f2c31a498d48f522f90b66203c119b8fc5b167d6bd5669"
+      },
+      {
+        "原件": "https://www.bkkss.edu.hk/datastore/upload/pdf/report/2526/r2526.pdf#page=14",
+        "標題": "學業增值",
+        "SHA256": "05b11f24ea19358095f2c31a498d48f522f90b66203c119b8fc5b167d6bd5669"
+      },
+      {
+        "原件": "https://www.chsc.hk/ssp2026/sch_detail.php?lang_id=2&sch_id=99",
+        "標題": "中學概覽",
+        "SHA256": "8155493dddf5ca058fdb6b08db1f6417d9ff4d40a3852681a2781c71f7af87d5"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 192,
+    "校名": "梁文燕紀念中學（沙田）",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.hlmssst.edu.hk/download/document/8fcba42960fe4e1992f5f49018f15686.pdf#page=26",
+        "標題": "年報公開考試及升學概況",
+        "SHA256": "4e22c09c2cad761086570b65b21c984a3b114af99b76a144a5159ae8c2ad94ab"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 240,
+    "校名": "青年會書院",
+    "年份": "2025/26學年",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.cymcac.edu.hk/annual_report/2526/202526.pdf#page=10",
+        "標題": "年報文憑試表",
+        "SHA256": "2f3bed43cb5d7e7fc85fac0179a7e3e9edc71b79d180d2d3b04b446c3507207a"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 392,
+    "校名": "香港中文大學校友會聯會陳震夏中學",
+    "年份": "2025屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.cch.edu.hk/school-report-documents/",
+        "標題": "校方報告目錄",
+        "SHA256": "a61ef7a976edb5d58c1852611adfe08b37e029879f51138483f93bdd61ff56e4"
+      },
+      {
+        "原件": "https://cchwww.b-cdn.net/wp-content/uploads/2026/10/SR_2526_%E6%A0%A1%E7%B6%B2.pdf#page=11",
+        "標題": "年報公開考試成績",
+        "SHA256": "8af904abc8dd59f941c0b876c3def1ec74960dc8dc6462f6e69cc189fb3ff337"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 79,
+    "校名": "東莞工商總會劉百樂中學",
+    "年份": "2025/26學年",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://lplss.edu.hk/sites/default/files/files/xue_xiao_bao_gao_sr2025-26.pdf#page=13",
+        "標題": "年報畢業生出路",
+        "SHA256": "119e2172d0c214ad55de067aefca5cdb9241832b40f47419ad16d67e128ea9b4"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 330,
+    "校名": "台山商會中學",
+    "年份": "2024/25學年",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://www.tsac.edu.hk/school-report",
+        "標題": "校方報告目錄",
+        "SHA256": "d5be0a02baae63beb6b75a7c4ee0f82bae24a31798991d4470db63a827972698"
+      },
+      {
+        "原件": "https://23bcc237-8a0a-4163-91ff-189c7f98d393.filesusr.com/ugd/9b57dc_aa4d5ecde1c140e396d4a9c6737ba5c1.pdf#page=21",
+        "標題": "年報升學概況",
+        "SHA256": "718fe3c812f64ab8421df23b7e30dd94cf527e499fc47431ce8692d8a489dba2"
+      },
+      {
+        "原件": "https://23bcc237-8a0a-4163-91ff-189c7f98d393.filesusr.com/ugd/9b57dc_aa4d5ecde1c140e396d4a9c6737ba5c1.pdf#page=22",
+        "標題": "數學延伸部分",
+        "SHA256": "718fe3c812f64ab8421df23b7e30dd94cf527e499fc47431ce8692d8a489dba2"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 356,
+    "校名": "五育中學",
+    "年份": "2026屆",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.nyss.edu.hk/sites/default/files/2627_2526_xue_xiao_zhou_nian_bao_gao_20261120.pdf#page=14",
+        "標題": "校方增值及升學例子",
+        "SHA256": "e85a5be23122cdb78703a2001b0e8fc6d1128b425a5c768294864b789bf4583a"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 208,
+    "校名": "馬鞍山聖若瑟中學",
+    "年份": "2026屆",
+    "資料範圍": "分科成績或達標率",
+    "核對原件": [
+      {
+        "原件": "https://www.mossjss.edu.hk/tc/learning/academic-results",
+        "標題": "校方學業成績",
+        "SHA256": "6131334be1dde41e761681387cf1f64a2fcfff4de4e4f74625900e86b9c09460"
+      },
+      {
+        "原件": "https://r2.mossjss.edu.hk/2026_DSE_Level4.jpg",
+        "標題": "4級或以上分科圖",
+        "SHA256": "353737ba823333010322e2830469541b412550aaa0d3f6c04ba376f04aff039b"
+      },
+      {
+        "原件": "https://r2.mossjss.edu.hk/2026DSE.jpg",
+        "標題": "校方成績頁附圖",
+        "SHA256": "41156a926b9b00e2c39a2cd689c1c6d7ccf87868a5de6d8a8f5e33b91f203e07"
+      }
+    ],
+    "待查": "物理重複列兩組數字，核對分組及去向"
+  },
+  {
+    "校號": 252,
+    "校名": "仁濟醫院董之英紀念中學",
+    "年份": "2026屆",
+    "資料範圍": "取錄或升學意向",
+    "核對原件": [
+      {
+        "原件": "https://www.ychtcy.edu.hk/sites/default/files/notice/er_ling_er_wu_zhi_er_ling_er_liu_nian_du_xue_xiao_zhou_nian_bao_gao_.pdf#page=48",
+        "標題": "年報分科合格率",
+        "SHA256": "b23555166650368bd2adfa587e040ea1c97d78b417412a77cc600762c30693c6"
+      },
+      {
+        "原件": "https://www.ychtcy.edu.hk/sites/default/files/notice/er_ling_er_wu_zhi_er_ling_er_liu_nian_du_xue_xiao_zhou_nian_bao_gao_.pdf#page=3",
+        "標題": "升大學直通車取錄",
+        "SHA256": "b23555166650368bd2adfa587e040ea1c97d78b417412a77cc600762c30693c6"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 390,
+    "校名": "香港中國婦女會馮堯敬紀念中學",
+    "年份": "2025屆",
+    "資料範圍": "畢業去向分布",
+    "核對原件": [
+      {
+        "原件": "https://fyk.friendlyportalsystem.com/Document1/List/document/1/81",
+        "標題": "學校文件",
+        "SHA256": "bad7c82ef0aa266049e38eb1040b46d4e785d9529fa4a037b70dd1ecae55052b"
+      },
+      {
+        "原件": "https://fyk.friendlyportalsystem.com/download/document/f0bdc321b84a4b618723d8cf60210f64.pdf#page=22",
+        "標題": "年報中六畢業生出路",
+        "SHA256": "79e4b7a5b0b1988d9e68538a1b6e4b2c66ce03bc0d6210e6e782508a49a73a9a"
+      },
+      {
+        "原件": "https://fyk.friendlyportalsystem.com/download/document/c9f7c6c022734e308221102954cb5ea8.pdf#page=10",
+        "標題": "校長校務報告",
+        "SHA256": "381eb5348dfe1b8e8593e917295f733e316c8d4a6961e4bf57c1e4e8f5699b22"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 180,
+    "校名": "樂道中學",
+    "年份": "2024屆舊資料",
+    "資料範圍": "較早屆別",
+    "核對原件": [
+      {
+        "原件": "https://www.locktao.edu.hk/web/uploader/upload/file/Locktaoian_Achievement.pdf#page=10",
+        "標題": "校方2023/24成績及升學表",
+        "SHA256": "673ecaf5ad3cb5a51789426031eab1157754de08e303d5f244f8518bc6a752c8"
+      },
+      {
+        "原件": "https://www.locktao.edu.hk/web/uploader/upload/file/report/2526.pdf#page=28",
+        "標題": "2025/26年報學生表現",
+        "SHA256": "ce44ddc49a7464b76a3b45b3ba42eda47e7552c389a2ee50089c4fad5ed80708"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 225,
+    "校名": "明愛馬鞍山中學",
+    "年份": "2023年舊資料",
+    "資料範圍": "較早屆別",
+    "核對原件": [
+      {
+        "原件": "https://cmos.edu.hk/sites/default/files/download/%E5%9C%96%E6%9B%B8%E9%A4%A8%E9%80%9A%E8%A8%8A.pdf#page=2",
+        "標題": "校方圖書館通訊",
+        "SHA256": "d4e7bbacab792907c2a29c1502875079daec1b123e0845d5bdf2a928388150e0"
+      },
+      {
+        "原件": "https://www.cmos.edu.hk/sites/default/files/download/3.%202025-2026%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E5%A0%B1%E5%91%8A%28%E7%AC%AC3%E5%B9%B4%29_0.pdf#page=22",
+        "標題": "2025/26年報學生表現",
+        "SHA256": "de4153599c5f6dbfea87d1a1f233f725bc8874346f99fec355b6f50a14e09f11"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 96,
+    "校名": "佛教黃允畋中學",
+    "年份": "2022屆舊資料",
+    "資料範圍": "較早屆別",
+    "核對原件": [
+      {
+        "原件": "https://www.bwwtc.edu.hk/attachment/upload/files/%E8%BF%91%E5%B9%B4%E7%95%8B%E5%9C%92%E5%96%9C%E8%A8%8A_new.pdf#page=1",
+        "標題": "校方歷年成績回顧",
+        "SHA256": "2f3b4f9939e8fb2c48fc048d39fea6a97e9122cfae7efaea63da9db72fafc2ed"
+      },
+      {
+        "原件": "https://www.bwwtc.edu.hk/attachment/upload/files/Data/bwwtc_annual_report2025-2026.pdf#page=39",
+        "標題": "2025/26年報學業表現",
+        "SHA256": "b96a50ce9a6e233d9b3b4f7c62cb83b1adcab54e4a7efc1bdde48a5e44c1d2bf"
+      },
+      {
+        "原件": "https://www.bwwtc.edu.hk/tc/content.php?wid=97",
+        "標題": "校方升讀大學名單",
+        "SHA256": "8d468657e89ac4ba84e15e5c9bb0a70f89799bab1e1946ba28745337b690d830"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 32,
+    "校名": "博愛醫院陳楷紀念中學",
+    "年份": "2025/26學年",
+    "資料範圍": "個別例子或跨屆資料",
+    "核對原件": [
+      {
+        "原件": "https://www.pohck.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E8%B3%87%E8%A8%8A/%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E8%88%87%E8%A8%88%E5%8A%83/2026-2027/2025-26%E5%B9%B4%E5%BA%A6%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A(30.11.2026)__compressed.pdf#page=5",
+        "標題": "年報升學輔導及取錄",
+        "SHA256": "5429aa17856fed7f1711aca52f8947df7b1250445996fb3876391e95b0c1b829"
+      },
+      {
+        "原件": "https://www.pohck.edu.hk/attachment/upload/files/%E5%AD%B8%E6%A0%A1%E8%B3%87%E8%A8%8A/%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E8%88%87%E8%A8%88%E5%8A%83/2026-2027/2025-26%E5%B9%B4%E5%BA%A6%E5%91%A8%E5%B9%B4%E6%A0%A1%E5%8B%99%E5%A0%B1%E5%91%8A(30.11.2026)__compressed.pdf#page=19",
+        "標題": "年報學生表現",
+        "SHA256": "5429aa17856fed7f1711aca52f8947df7b1250445996fb3876391e95b0c1b829"
+      }
+    ],
+    "待查": "補查2026屆畢業總數、學士實際註冊及課程分布"
+  },
+  {
+    "校號": 194,
+    "校名": "林大輝中學",
+    "年份": "待複核",
+    "資料範圍": "尚待補證",
+    "核對原件": [
+      {
+        "原件": "https://www.ltfc.edu.hk/Website/images/stories/aboutLTFC/PlansReport/AnnualSchoolReport2526v1.8.pdf#page=20",
+        "標題": "校方年報第20頁",
+        "SHA256": "0b934cfbacd9282adb1960cbc857cc7103e0f329d95bad1479dea9120f355d30"
+      }
+    ],
+    "待查": "查全級成績及實際入讀人數"
+  },
+  {
+    "校號": 258,
+    "校名": "賽馬會體藝中學",
+    "年份": "待複核",
+    "資料範圍": "尚待補證",
+    "核對原件": [
+      {
+        "原件": "https://www.tic.edu.hk/uploads/files/Annual_School_Report_2425.pdf#page=16",
+        "標題": "2024/25校方年報（原件待複核）",
+        "狀態": "校網回應403，僅有搜尋摘錄，未引用任何數字"
+      }
+    ],
+    "待查": "再查原件，未列摘錄數字"
+  }
+]

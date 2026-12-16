@@ -1,0 +1,16 @@
+import { SelectionPage, selectionMeta } from "@/components/SelectionPages";
+import { lists } from "@/lib/school-lists";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export function generateStaticParams() {
+  return [...lists, { slug: "primary-pairs" }, { slug: "p1-allocation-2025" }].map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props) {
+  return selectionMeta("sc", (await params).slug, false);
+}
+
+export default async function Page({ params }: Props) {
+  return <SelectionPage locale="sc" slug={(await params).slug} />;
+}

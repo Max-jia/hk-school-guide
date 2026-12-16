@@ -1,3 +1,5 @@
+import { guides, arrivalRoot } from "@/lib/arrival-guides";
+import { listPaths } from "@/lib/school-lists";
 import type { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
@@ -186,9 +188,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.5,
     },
+    ...listPaths.map(path => ({ url: SITE_URL + path, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...posts,
     ...blogClusters,
     ...reportSitemap(),
   ];
-  return withLocales(base);
+  return [...withLocales(base), ...[arrivalRoot, ...guides.map(g=>arrivalRoot+"/"+g.slug)].map(path=>({
+    url:SITE_URL+path, changeFrequency:"monthly" as const, priority:0.7,
+  }))];
 }

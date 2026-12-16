@@ -517,7 +517,7 @@ function getReportFacts(body: string): { label: string; value: string }[] {
     /地區|地区|校網|校网|地址|校址/,
     /類型|类型|性別|性别|辦學類別|办学类别/,
     /學費|学费|收費|收费/,
-    /創校年份|创校年份|創立年份|创立年份|成立年份/,
+    /^(?:教學語言|教学语言|授課語言|授课语言|課程語言|课程语言|語言|语言)/,
   ];
   const selected = wanted.flatMap((pattern) => {
     const row = rows.find((item) => pattern.test(cleanText(item[1])));
@@ -527,6 +527,7 @@ function getReportFacts(body: string): { label: string; value: string }[] {
   // Keep the hero ribbon school-specific: the rating and full name already
   // appear elsewhere in the hero, so prefer distinct facts from the source table.
   const fallbackPriorities = [
+    /創校年份|创校年份|創立年份|创立年份|成立年份/,
     /學段|学段/,
     /師生比|师生比|班師比|班师比/,
     /升中|聯繫|联系|一條龍|一条龙|附屬中學|附属中学|關聯中學|关联中学|關聯小學|关联小学|直属中学|直屬中學/,
@@ -557,7 +558,8 @@ function getEditorialFactValue(fact: { label: string; value: string }): string {
     return firstSegment;
   }
   if (/學費|学费|收費|收费/.test(fact.label)) {
-    return firstSegment.replace(/[（(][^）)]*[）)]/g, "").trim();
+    // Year, branch and session qualifications can change the amount.
+    return plainValue;
   }
   if (/類型|类型|性別|性别|辦學類別|办学类别/.test(fact.label)) {
     return segments.slice(0, 3).join(" · ");

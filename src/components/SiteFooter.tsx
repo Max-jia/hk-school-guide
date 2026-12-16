@@ -9,6 +9,9 @@ const ADMISSION_LINKS = [
 ];
 
 const PLANNING_LINKS = [
+  { label: "按地区和学段查学校", href: "/lists" },
+  { label: "初中授课语言与DSE去向", href: "/lists/secondary-dse-english" },
+  { label: "屋苑及门牌查校网", href: "/estates" },
   { label: "2026/27 香港学校学费总览", href: "/blog/topics/school-fees-2026-27" },
   { label: "小一志愿结构模拟器", href: "/tools/p1-simulator" },
   { label: "全港36个小一校网查询", href: "/tools/p1-school-net" },
@@ -121,6 +124,7 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
             <div className="w-1/2">
               <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("选校与预算", locale)}</h4>
               <ul className="m-0 mt-2 list-none p-0">
+                {locale === "sc" && <li><a className="hover:underline" href="/cn/new-arrivals">内地家庭来港入学与租房选校</a></li>}
                 {PLANNING_LINKS.map((l) => (
                   <li key={l.href} className="mb-1.5">
                     <a

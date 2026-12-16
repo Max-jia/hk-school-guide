@@ -52,7 +52,8 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
   const basePath = pathname.replace(/^\/cn(?=\/|$)/, "") || "/";
   const target = otherLocale(locale);
   const locationSuffix = useLocationSuffix();
-  const switchHref = localeHref(basePath, target) + locationSuffix;
+  const originalSimplified = /^\/new-arrivals(?:\/|$)/.test(basePath);
+  const switchHref = originalSimplified ? "/lists" : localeHref(basePath, target) + locationSuffix;
 
   useEffect(() => {
     if (!open) return;
@@ -137,7 +138,7 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
             {L("香港学校资料与升学规划", locale)}
           </span>
         </a>
-        <nav className="flex items-center gap-2 md:flex-wrap md:gap-3" aria-label={L("主要服務", locale)}>
+        <nav className="flex items-center gap-1 md:flex-wrap md:gap-3" aria-label={L("主要服務", locale)}>
           {NAV.map((n) => (
             <a
               key={n.href}
@@ -148,12 +149,20 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
             </a>
           ))}
           <a
+            href="/lessons/reading-1"
+            className="group inline-flex min-h-11 shrink-0 items-center whitespace-nowrap rounded-lg text-sm font-bold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#185748]"
+          >
+            <span className="rounded-md bg-[#185748] px-2 py-2 text-white group-hover:bg-[#103e34] md:px-3">
+              {L("學漢字", locale)}
+            </span>
+          </a>
+          <a
             href={switchHref}
             hrefLang={LOCALE_META[target].hreflang}
-            aria-label={`${L("切换到", locale)}${LOCALE_META[target].label}`}
+            aria-label={originalSimplified ? "前往繁体选校名单" : `${L("切换到", locale)}${LOCALE_META[target].label}`}
             className="inline-flex min-h-11 items-center whitespace-nowrap rounded-[8px] border-2 border-dashed border-[var(--p-fg)] bg-transparent px-2.5 py-2 text-xs font-bold text-[var(--p-fg)] no-underline transition-transform duration-100 hover:scale-105 md:text-sm"
           >
-            {LOCALE_META[target].label}
+            {originalSimplified ? "繁體名單" : LOCALE_META[target].label}
           </a>
           <button
             ref={menuTriggerRef}
