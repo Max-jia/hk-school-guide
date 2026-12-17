@@ -109,6 +109,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: `${SITE_URL}/tools/school-net-map`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/tools/s1-discretionary-matcher`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}${estatePath}`,
       lastModified: estates.reduce((latest, estate) => {
         const date = estate.checkedOn ?? checkedOn;

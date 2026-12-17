@@ -130,11 +130,13 @@ function Hub({ locale }: { locale: Locale }) {
   return (
     <>
       <nav className={panel + " flex flex-wrap gap-4"}>
+        {go("/tools/school-net-map", "地址查校網與36網地圖")}
         {go("/estates", "按屋苑查校網")}
         {go("/lists/primary-pairs", "同網兩校比較")}
         {go("/lists/primary-fee-changes", "93所直資及私立小學歷年學費")}
         {go("/lists/p1-allocation-2025", "36網乙部首三志願及兩年比較")}
         {go("/lists/kg-closures-vacancies", "幼稚園停辦與18區學位空缺")}
+        {go("/tools/s1-discretionary-matcher", "中一自行兩校配對器")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
       <div className={nav + " mt-6"}>

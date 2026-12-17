@@ -68,6 +68,14 @@ export function EstateNetIndex({ locale }: { locale: Locale }) {
         <p className="text-sm font-semibold">{schoolYear} {L("學年", locale)}</p>
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-5xl">{L("按屋苑查小一校網", locale)}</h1>
         <p className={`mt-4 leading-relaxed ${muted}`}>{L("選屋苑後，用住址證明上的期數、樓座和門牌核對。每頁附已核地址、校網攻略、官津小學名單和乙部填表入口。兩個屋苑即使同用一個港鐵站作地標，所屬校網也可能不同。", locale)}</p>
+        <div className="mt-4">
+          <a
+            href={localeHref("/tools/school-net-map", locale)}
+            className="inline-block rounded-lg border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-4 py-2 text-sm font-semibold underline"
+          >
+            {L("找不到屋苑？改用「香港地址一鍵查校網與 36 校網互動地圖」即時定位 →", locale)}
+          </a>
+        </div>
       </header>
       <SchoolListSearch columns label={L("輸入屋苑、街道或門牌", locale)} all={L("全部校網",locale)}
         reset={L("重設",locale)} empty={L("沒有相符記錄，請減少搜尋字。",locale)} unit={L("個屋苑",locale)}

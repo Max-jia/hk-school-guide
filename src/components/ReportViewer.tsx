@@ -198,7 +198,10 @@ export default function ReportViewer({
       ) : (
         <>
           <div className="report-article" dangerouslySetInnerHTML={{ __html: z(hero) }} />
-          <div className="mx-auto max-w-[960px] px-4">{actions}</div>
+          <div className="mx-auto max-w-[960px] px-4">
+            {actions}
+            {quickFacts}
+          </div>
         </>
       )}
         <div className={`report-page__content mx-auto max-w-[960px] px-4 pb-24${editorialReport ? " report-editorial__content" : ""}`}>

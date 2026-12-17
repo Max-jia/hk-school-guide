@@ -21,7 +21,7 @@ const rows = [];
 const slugs = new Set(meta.map((row) => row.slug));
 const clusterSource = fs.readFileSync(path.join(root, "src/lib/blog-clusters.ts"), "utf8");
 const topicIds = new Set([...clusterSource.matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
-const allowedActions = new Set(["/lists/p1-allocation-2025", "/lists/kg-closures-vacancies", "/schools", "/planning", "/shortlist", "/tools/p1-school-net", "/tools/p1-discretionary", "/tools/p1-simulator"]);
+const allowedActions = new Set(["/lists/p1-allocation-2025", "/lists/kg-closures-vacancies", "/tools/s1-discretionary-matcher", "/tools/school-net-map", "/schools", "/planning", "/shortlist", "/tools/p1-school-net", "/tools/p1-discretionary", "/tools/p1-simulator"]);
 
 for (const article of meta) {
   const config = configs[article.slug];
