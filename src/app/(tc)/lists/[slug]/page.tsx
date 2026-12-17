@@ -4,7 +4,13 @@ import { lists } from "@/lib/school-lists";
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return [...lists, { slug: "primary-pairs" }, { slug: "p1-allocation-2025" }, { slug: "primary-fee-changes" }].map(({ slug }) => ({ slug }));
+  return [
+    ...lists,
+    { slug: "primary-pairs" },
+    { slug: "p1-allocation-2025" },
+    { slug: "primary-fee-changes" },
+    { slug: "kg-closures-vacancies" },
+  ].map(({ slug }) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props) {

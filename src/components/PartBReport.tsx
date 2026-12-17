@@ -105,8 +105,9 @@ export default function PartBReport({ locale }: { locale: Locale }) {
             ["pdf", "一頁報告 PDF"],
             ["png", "分享圖 PNG"],
             ["csv", "36網兩年數據 CSV"],
+            ["press.md", "媒體資料（Markdown）"],
           ].map(([ext, label]) => (
-            <a key={ext} href={asset + "." + ext} download className={link}>
+            <a key={ext} href={asset + (ext === "press.md" ? "-press.md" : "." + ext)} download className={link}>
               {t(label)}
             </a>
           ))}

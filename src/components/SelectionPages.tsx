@@ -1,5 +1,6 @@
 import PrimaryFeeReport, { feeIntro } from "@/components/PrimaryFeeReport";
 import PartBReport from "@/components/PartBReport";
+import KgVacancyReport, { kgVacancyIntro } from "@/components/KgVacancyReport";
 import { ListEvidence } from "@/components/SelectionEvidence";
 import ParentFaq from "@/components/ParentFaq";
 import type { Metadata } from "next";
@@ -61,6 +62,7 @@ function data(slug: string) {
   if (slug === "primary-pairs") return pairs;
   if (slug === "primary-fee-changes") return feeIntro;
   if (slug === "p1-allocation-2025") return paper;
+  if (slug === "kg-closures-vacancies") return kgVacancyIntro;
   return listBySlug.get(slug) ?? notFound();
 }
 function pair(slug: string) {
@@ -132,6 +134,7 @@ function Hub({ locale }: { locale: Locale }) {
         {go("/lists/primary-pairs", "同網兩校比較")}
         {go("/lists/primary-fee-changes", "93所直資及私立小學歷年學費")}
         {go("/lists/p1-allocation-2025", "36網乙部首三志願及兩年比較")}
+        {go("/lists/kg-closures-vacancies", "幼稚園停辦與18區學位空缺")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
       <div className={nav + " mt-6"}>
@@ -463,6 +466,8 @@ export function SelectionPage({ locale, slug = "" }: { locale: Locale; slug?: st
         <PrimaryFeeReport locale={locale} />
       ) : slug === "p1-allocation-2025" ? (
         <PartBReport locale={locale} />
+      ) : slug === "kg-closures-vacancies" ? (
+        <KgVacancyReport locale={locale} />
       ) : (
         <FilterPage slug={slug} locale={locale} />
       )}
