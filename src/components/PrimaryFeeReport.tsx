@@ -1,5 +1,13 @@
 import data from "@/content/primary-fee-history.json";
 import { L, localeHref, type Locale } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/seo";
+import {
+  breadcrumbJsonLd,
+  datasetJsonLd,
+  jsonLdGraph,
+  serializeJsonLd,
+  webPageJsonLd,
+} from "@/lib/structured-data";
 import ParentFaq from "@/components/ParentFaq";
 import PrimaryFeeTable from "@/components/PrimaryFeeTable";
 
@@ -318,6 +326,68 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
               "2026/27只供下一屆家庭編預算。繳費前請核對入學年份、學生類別、每期金額及期數。若通知寫明待批，請校務處提供最新收費證明書。",
           },
         ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            jsonLdGraph(locale, [
+              webPageJsonLd({
+                path,
+                title: feeIntro.title,
+                description: feeIntro.intro,
+                locale,
+                type: "CollectionPage",
+                mainEntity: {
+                  "@id": `${SITE_URL}${localeHref(path, locale)}#dataset`,
+                },
+              }),
+              breadcrumbJsonLd(
+                path,
+                [
+                  { name: "選校名單", path: "/lists" },
+                  { name: "93所直資及私立小學歷年學費", path },
+                ],
+                locale,
+              ),
+              datasetJsonLd({
+                path,
+                name: feeIntro.title,
+                description: feeIntro.intro,
+                locale,
+                dateModified: "2026-12-16",
+                temporalCoverage: "2022/2023–2026/2027",
+                variableMeasured: [
+                  "直資與私立小學小一全年學費",
+                  "2025/26與2026/27學年按年加幅",
+                  "五年小學學費趨勢",
+                ],
+                distributions: [
+                  {
+                    name: "93所直資及私立小學小一學費變化明細表 (CSV)",
+                    contentUrl: `${assets}.csv`,
+                    encodingFormat: "text/csv",
+                  },
+                  {
+                    name: "一頁數據圖表摘要 (PDF)",
+                    contentUrl: `${assets}.pdf`,
+                    encodingFormat: "application/pdf",
+                  },
+                  {
+                    name: "分享資訊圖 (PNG)",
+                    contentUrl: `${assets}.png`,
+                    encodingFormat: "image/png",
+                  },
+                  {
+                    name: "數據摘要與引用口徑說明 (Markdown)",
+                    contentUrl: `${assets}-press.md`,
+                    encodingFormat: "text/markdown",
+                  },
+                ],
+              }),
+            ]),
+          ),
+        }}
       />
     </div>
   );

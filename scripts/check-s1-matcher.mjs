@@ -9,7 +9,7 @@ const matcherSource = fs.readFileSync(path.join(root, "src/lib/s1-matcher-data.t
 
 assert.equal(secondary.length, 439);
 assert.equal(secondary.filter((s) => s.dp === "接受自行分配申請").length, 392);
-assert.equal(secondary.filter((s) => s.outcomeScope === "學士入讀人數或比例").length, 80);
+assert.equal(secondary.filter((s) => s.outcomeScope === "學士入讀人數或比例").length, 82);
 
 const ids = new Set(secondary.map((s) => s.id));
 assert.equal(ids.size, 439);
@@ -31,7 +31,7 @@ for (const ev of s1Events) {
 console.log(JSON.stringify({
   secondary: secondary.length,
   participatingDp: 392,
-  degreeEnrolled: 80,
+  degreeEnrolled: 82,
   interviewGuides: 40,
   s1Events: s1Events.length,
 }));

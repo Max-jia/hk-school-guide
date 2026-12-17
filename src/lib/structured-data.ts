@@ -7,7 +7,15 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
 /** Use the existing platform identity; do not invent individual authors or credentials. */
+export function orgSameAsUrls(): string[] {
+  return (process.env.NEXT_PUBLIC_ORG_SAME_AS ?? "")
+    .split(",")
+    .map((u) => u.trim())
+    .filter((u) => u.startsWith("https://"));
+}
+
 export function siteEntityNodes(locale: Locale): JsonLdNode[] {
+  const sameAs = orgSameAsUrls();
   return [
     {
       "@type": "Organization",
@@ -16,6 +24,7 @@ export function siteEntityNodes(locale: Locale): JsonLdNode[] {
       alternateName: locale === "tc" ? "港学荟" : "港學薈",
       url: SITE_URL,
       publishingPrinciples: `${SITE_URL}${localeHref("/about/data-methodology", locale)}`,
+      ...(sameAs.length ? { sameAs } : {}),
       logo: {
         "@type": "ImageObject",
         "@id": `${SITE_URL}/#logo`,
@@ -92,6 +101,59 @@ export function webPageJsonLd({
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity,
     ...(path !== "/" ? { breadcrumb: { "@id": `${pageUrl}#breadcrumb` } } : {}),
+  };
+}
+
+export function datasetJsonLd({
+  path,
+  name,
+  description,
+  locale,
+  dateModified,
+  temporalCoverage,
+  variableMeasured,
+  distributions,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  locale: Locale;
+  dateModified: string;
+  temporalCoverage: string;
+  variableMeasured?: string[];
+  distributions: {
+    name: string;
+    contentUrl: string;
+    encodingFormat: string;
+  }[];
+}): JsonLdNode {
+  const pageUrl = `${SITE_URL}${localeHref(path, locale)}`;
+  return {
+    "@type": "Dataset",
+    "@id": `${pageUrl}#dataset`,
+    url: pageUrl,
+    name: L(name, locale),
+    description: L(description, locale),
+    inLanguage: LOCALE_META[locale].htmlLang,
+    isAccessibleForFree: true,
+    license: "https://creativecommons.org/licenses/by-nc/4.0/",
+    dateModified,
+    temporalCoverage,
+    spatialCoverage: {
+      "@type": "Place",
+      name: L("香港特別行政區", locale),
+    },
+    creator: { "@id": ORGANIZATION_ID },
+    publisher: { "@id": ORGANIZATION_ID },
+    ...(variableMeasured?.length
+      ? { variableMeasured: variableMeasured.map((item) => L(item, locale)) }
+      : {}),
+    distribution: distributions.map((item) => ({
+      "@type": "DataDownload",
+      name: L(item.name, locale),
+      encodingFormat: item.encodingFormat,
+      contentUrl: `${SITE_URL}${item.contentUrl}`,
+    })),
   };
 }
 

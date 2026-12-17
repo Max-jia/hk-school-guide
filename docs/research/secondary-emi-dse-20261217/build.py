@@ -181,21 +181,21 @@ def main() -> None:
     assert kind_counts["直資"] == 56
     assert kind_counts["官立"] == 29
     assert kind_counts["按位津貼"] == 2
-    assert scope_counts["學士入讀人數或比例"] == 80
+    assert scope_counts["學士入讀人數或比例"] == 82
     assert scope_counts["取錄或升學意向"] == 98
-    assert scope_counts["分科成績或達標率"] == 84
-    assert scope_counts["畢業去向分布"] == 78
+    assert scope_counts["分科成績或達標率"] == 85
+    assert scope_counts["畢業去向分布"] == 79
     assert scope_counts["個別例子或跨屆資料"] == 39
-    assert scope_counts["較早屆別"] == 29
-    assert scope_counts["尚待補證"] == 31
-    assert has_exam_total == 408
+    assert scope_counts["較早屆別"] == 30
+    assert scope_counts["尚待補證"] == 26
+    assert has_exam_total == 413
     assert sum(d["total"] for d in districts_out) == total_schools
     assert sum(d["s1Classes"] for d in districts_out) == total_classes
     assert sum(d["emiMath"] for d in districts_out) == 227
     assert sum(d["mixMath"] for d in districts_out) == 113
     assert sum(d["cmiMath"] for d in districts_out) == 99
-    assert sum(d["degreeEnrolled"] for d in districts_out) == 80
-    assert sum(d["pending"] for d in districts_out) == 31
+    assert sum(d["degreeEnrolled"] for d in districts_out) == 82
+    assert sum(d["pending"] for d in districts_out) == 26
 
     scope_breakdown = [
         {
@@ -223,8 +223,8 @@ def main() -> None:
             ],
             "limitations": [
                 "授課語言分類依據《中學概覽》「以英文為教學語言」及「按班別／組別訂定教學語言」兩欄逐科核對；多所學校在非英文授課科目亦設英語延展教學活動或部分班組以英語授課。",
-                "公開試與升學資料按校方實際公布口徑分成七類（outcomeScope）；「取錄或升學意向」（98 所）不等同於「學士入讀人數或比例」（80 所），統計時嚴格分開計算。",
-                "本數據專題不設民間「Band 1/2/3」標籤，31 所列為「尚待補證」的學校多為新開辦未有中六畢業生、只設特定課程或未於公開年報列出當屆整體數字。",
+                "公開試與升學資料按校方實際公布口徑分成七類（outcomeScope）；「取錄或升學意向」（98 所）不等同於「學士入讀人數或比例」（82 所），統計時嚴格分開計算。",
+                "本數據專題不設民間「Band 1/2/3」標籤，26 所列為「尚待補證」的學校多為新開辦未有中六畢業生、只設特定課程、未於公開年報列出當屆整體數字或官網受技術攔截。",
             ],
         },
         "summary": {

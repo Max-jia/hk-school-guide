@@ -1,5 +1,13 @@
 import data from "@/content/kg-closures-vacancies.json";
 import { L, localeHref, type Locale } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/seo";
+import {
+  breadcrumbJsonLd,
+  datasetJsonLd,
+  jsonLdGraph,
+  serializeJsonLd,
+  webPageJsonLd,
+} from "@/lib/structured-data";
 import ParentFaq from "@/components/ParentFaq";
 import KgVacancyTable, {
   type KgDistrictRow,
@@ -262,6 +270,73 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
               "「P」代表校方正處理候補名單上的申請，可致電學校查詢是否仍接受補交資料。若心儀學校沒有出現在名單內，通常是私立獨立或國際幼稚園（未參加K1收生安排統一公布），又或屬於並無公開空缺資料的個別校舍，須直接向學校招生處查詢。",
           },
         ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            jsonLdGraph(locale, [
+              webPageJsonLd({
+                path,
+                title: kgVacancyIntro.title,
+                description: kgVacancyIntro.intro,
+                locale,
+                type: "CollectionPage",
+                mainEntity: {
+                  "@id": `${SITE_URL}${localeHref(path, locale)}#dataset`,
+                },
+              }),
+              breadcrumbJsonLd(
+                path,
+                [
+                  { name: "選校名單", path: "/lists" },
+                  { name: "幼稚園停辦與18區學位空缺", path },
+                ],
+                locale,
+              ),
+              datasetJsonLd({
+                path,
+                name: kgVacancyIntro.title,
+                description: kgVacancyIntro.intro,
+                locale,
+                dateModified: "2026-12-17",
+                temporalCoverage: "2015–2026/2027",
+                variableMeasured: [
+                  "708所參加幼稚園教育計劃學校K1至K3空缺狀態",
+                  "18區停辦及新開幼稚園數目",
+                  "全港幼稚園在讀人數與學額十年變化",
+                ],
+                distributions: [
+                  {
+                    name: "18區幼稚園空缺與停辦統計匯總表 (CSV)",
+                    contentUrl: `/data/kg-closures-vacancies-districts-${locale}.csv`,
+                    encodingFormat: "text/csv",
+                  },
+                  {
+                    name: "708所參加計劃幼稚園空缺明細表 (CSV)",
+                    contentUrl: `/data/kg-closures-vacancies-schools-${locale}.csv`,
+                    encodingFormat: "text/csv",
+                  },
+                  {
+                    name: "一頁數據圖表摘要 (PDF)",
+                    contentUrl: `${assetBase}.pdf`,
+                    encodingFormat: "application/pdf",
+                  },
+                  {
+                    name: "分享資訊圖 (PNG)",
+                    contentUrl: `${assetBase}.png`,
+                    encodingFormat: "image/png",
+                  },
+                  {
+                    name: "數據摘要與引用口徑說明 (Markdown)",
+                    contentUrl: `${assetBase}-press.md`,
+                    encodingFormat: "text/markdown",
+                  },
+                ],
+              }),
+            ]),
+          ),
+        }}
       />
     </div>
   );

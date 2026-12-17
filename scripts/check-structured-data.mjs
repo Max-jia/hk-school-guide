@@ -1,0 +1,112 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
+
+// 1. Structured-data helper checks: Dataset JSON-LD builder + optional Organization.sameAs
+const sdSource = read("src/lib/structured-data.ts");
+assert.ok(sdSource.includes("export function datasetJsonLd("), "Missing datasetJsonLd export");
+assert.ok(sdSource.includes("NEXT_PUBLIC_ORG_SAME_AS"), "Missing NEXT_PUBLIC_ORG_SAME_AS env hook");
+assert.ok(sdSource.includes("orgSameAsUrls"), "Missing orgSameAsUrls helper");
+
+// 2. ToolGuide renders WebApplication + ParentFaq (FAQPage)
+const toolGuideSource = read("src/components/ToolGuide.tsx");
+assert.ok(toolGuideSource.includes('"@type": "WebApplication"'), "ToolGuide must emit WebApplication");
+assert.ok(toolGuideSource.includes("<ParentFaq"), "ToolGuide must delegate FAQPage to ParentFaq");
+
+// 3. All 11 tool routes (index + 10 dedicated tools) must emit WebApplication + FAQPage
+const toolChecks = [
+  { route: "/tools", file: "src/app/(tc)/tools/page.tsx", viaToolGuide: "school-match" },
+  { route: "/tools/p1-self-check", file: "src/app/(tc)/tools/p1-self-check/page.tsx", viaToolGuide: "p1-self-check" },
+  { route: "/tools/p1-school-net", file: "src/app/(tc)/tools/p1-school-net/page.tsx", viaToolGuide: "p1-school-net" },
+  { route: "/tools/p1-discretionary", file: "src/app/(tc)/tools/p1-discretionary/page.tsx", viaToolGuide: "p1-discretionary" },
+  { route: "/tools/p1-simulator", file: "src/app/(tc)/tools/p1-simulator/page.tsx", viaToolGuide: "p1-simulator" },
+  { route: "/tools/kg-subsidy-calculator", file: "src/components/KindergartenSubsidyPage.tsx", viaToolGuide: "kg-subsidy-calculator" },
+  { route: "/tools/s1-discretionary-matcher", file: "src/components/S1DiscretionaryMatcherPage.tsx", viaToolGuide: "s1-discretionary-matcher" },
+  { route: "/tools/school-net-map", file: "src/components/SchoolNetMapPage.tsx", viaToolGuide: "school-net-map" },
+  { route: "/tools/primary-to-secondary-pathways", file: "src/components/P2SPathwaysPage.tsx", viaToolGuide: "primary-to-secondary-pathways" },
+  { route: "/tools/hk-education-cost-calculator", file: "src/components/EducationCostCalculatorPage.tsx", viaToolGuide: "hk-education-cost-calculator" },
+  { route: "/tools/admissions-calendar-2027", file: "src/components/AdmissionsCalendarPage.tsx", viaDirect: true },
+];
+
+for (const item of toolChecks) {
+  const src = read(item.file);
+  if (item.viaToolGuide) {
+    assert.ok(src.includes(`slug="${item.viaToolGuide}"`) || src.includes(`slug='${item.viaToolGuide}'`), `${item.route}: expected ToolGuide slug="${item.viaToolGuide}"`);
+  } else {
+    assert.ok(src.includes('"@type": "WebApplication"'), `${item.route}: expected WebApplication JSON-LD`);
+    assert.ok(src.includes("<ParentFaq"), `${item.route}: expected ParentFaq (FAQPage)`);
+  }
+}
+
+// 4. All 4 flagship reports must emit Dataset JSON-LD and all tc/sc distribution assets must exist
+const flagshipReports = [
+  {
+    route: "/lists/primary-fee-changes",
+    file: "src/components/PrimaryFeeReport.tsx",
+    assets: (loc) => [
+      `public/data/primary-fee-changes-${loc}.csv`,
+      `public/data/primary-fee-changes-${loc}.pdf`,
+      `public/data/primary-fee-changes-${loc}.png`,
+      `public/data/primary-fee-changes-${loc}-press.md`,
+    ],
+  },
+  {
+    route: "/lists/p1-allocation-2025",
+    file: "src/components/PartBReport.tsx",
+    assets: (loc) => [
+      `public/data/p1-part-b-2024-25-${loc}.csv`,
+      `public/data/p1-part-b-2024-25-${loc}.pdf`,
+      `public/data/p1-part-b-2024-25-${loc}.png`,
+      `public/data/p1-part-b-2024-25-${loc}-press.md`,
+    ],
+  },
+  {
+    route: "/lists/kg-closures-vacancies",
+    file: "src/components/KgVacancyReport.tsx",
+    assets: (loc) => [
+      `public/data/kg-closures-vacancies-districts-${loc}.csv`,
+      `public/data/kg-closures-vacancies-schools-${loc}.csv`,
+      `public/data/kg-closures-vacancies-${loc}.pdf`,
+      `public/data/kg-closures-vacancies-${loc}.png`,
+      `public/data/kg-closures-vacancies-${loc}-press.md`,
+    ],
+  },
+  {
+    route: "/lists/secondary-emi-dse-2026",
+    file: "src/components/SecondaryEmiDseReport.tsx",
+    assets: (loc) => [
+      `public/data/secondary-emi-dse-2026-districts-${loc}.csv`,
+      `public/data/secondary-emi-dse-2026-schools-${loc}.csv`,
+      `public/data/secondary-emi-dse-2026-${loc}.pdf`,
+      `public/data/secondary-emi-dse-2026-${loc}.png`,
+      `public/data/secondary-emi-dse-2026-${loc}-press.md`,
+    ],
+  },
+];
+
+let assetCount = 0;
+for (const rep of flagshipReports) {
+  const src = read(rep.file);
+  assert.ok(src.includes("datasetJsonLd("), `${rep.route}: missing datasetJsonLd call`);
+  assert.ok(src.includes("application/ld+json"), `${rep.route}: missing ld+json script tag`);
+  for (const loc of ["tc", "sc"]) {
+    for (const rel of rep.assets(loc)) {
+      const full = path.join(ROOT, rel);
+      assert.ok(fs.existsSync(full), `${rep.route} (${loc}): missing asset ${rel}`);
+      assert.ok(fs.statSync(full).size > 0, `${rep.route} (${loc}): empty asset ${rel}`);
+      assetCount += 1;
+    }
+  }
+}
+
+console.log(
+  JSON.stringify({
+    ok: true,
+    toolRoutesChecked: toolChecks.length,
+    flagshipDatasetsChecked: flagshipReports.length,
+    distributionFilesVerified: assetCount,
+  }),
+);

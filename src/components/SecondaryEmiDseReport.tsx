@@ -1,5 +1,13 @@
 import data from "@/content/secondary-emi-dse-2026.json";
 import { L, localeHref, type Locale } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/seo";
+import {
+  breadcrumbJsonLd,
+  datasetJsonLd,
+  jsonLdGraph,
+  serializeJsonLd,
+  webPageJsonLd,
+} from "@/lib/structured-data";
 import ParentFaq, { type ParentQuestion } from "@/components/ParentFaq";
 import SecondaryEmiDseTable, {
   type DistrictTransparencyRow,
@@ -10,7 +18,7 @@ import SecondaryEmiDseTable, {
 export const secondaryEmiDseIntro = {
   title: "香港 18 區中學授課語言與升學資料透明度報告｜439 校實況",
   intro:
-    "逐校核對《中學概覽 2025/2026》及各校公開年報顯示：全港 439 所官津、直資及按位津貼中學合共開辦 1,733 班中一，51.7%（227 校）以英文授課數學；僅 80 校（18.2%）公開「學士實際入讀人數或比例」，98 校僅列取錄意向，另有 31 校尚待補證。",
+    "逐校核對《中學概覽 2025/2026》及各校公開年報顯示：全港 439 所官津、直資及按位津貼中學合共開辦 1,733 班中一，51.7%（227 校）以英文授課數學；僅 82 校（18.7%）公開「學士實際入讀人數或比例」，98 校僅列取錄意向，另有 26 校尚待補證。",
 };
 
 const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
@@ -148,7 +156,7 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
     {
       question: "為甚麼報告將「取錄或升學意向」與「學士實際入讀比例」分開統計？",
       answer:
-        "同一份年報或新聞稿中，「聯招或大學取錄（Offers）」、「升學意向」往往包含重複計算、有條件取錄或副學位課程，無法直接等同最終實際入讀本地或海外學士課程的人數佔全屆考生比例。目前全港 439 校中，僅 80 校（18.2%）明確列出學士實際入讀人數或比例。",
+        `同一份年報或新聞稿中，「聯招或大學取錄（Offers）」、「升學意向」往往包含重複計算、有條件取錄或副學位課程，無法直接等同最終實際入讀本地或海外學士課程的人數佔全屆考生比例。目前全港 ${summary.totalSchools} 校中，僅 ${summary.degreeEnrolled} 校（${summary.degreeEnrolledPct}%）明確列出學士實際入讀人數或比例。`,
     },
     {
       question: "如何判斷一所中學屬於「全英數學」還是「按班組英數」？",
@@ -254,7 +262,7 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         </h2>
         <p className="mt-1.5 text-sm text-[var(--p-secondary)]">
           {t(
-            "雖然 408 校（92.9%）備有公開試或升學紀錄，但各校披露口徑差異極大——切忌將「取錄或升學意向」直接當作「學士實際入讀比例」。",
+            `雖然 ${summary.hasExam} 校（${summary.hasExamPct}%）備有公開試或升學紀錄，但各校披露口徑差異極大——切忌將「取錄或升學意向」直接當作「學士實際入讀比例」。`,
           )}
         </p>
         <div className="mt-4 space-y-2.5 text-sm tabular-nums">
@@ -336,6 +344,74 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         locale={locale}
         path="/lists/secondary-emi-dse-2026"
         items={faqItems}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            jsonLdGraph(locale, [
+              webPageJsonLd({
+                path: "/lists/secondary-emi-dse-2026",
+                title: secondaryEmiDseIntro.title,
+                description: secondaryEmiDseIntro.intro,
+                locale,
+                type: "CollectionPage",
+                mainEntity: {
+                  "@id": `${SITE_URL}${localeHref("/lists/secondary-emi-dse-2026", locale)}#dataset`,
+                },
+              }),
+              breadcrumbJsonLd(
+                "/lists/secondary-emi-dse-2026",
+                [
+                  { name: "選校名單", path: "/lists" },
+                  { name: "439校中學授課語言與升學透明度", path: "/lists/secondary-emi-dse-2026" },
+                ],
+                locale,
+              ),
+              datasetJsonLd({
+                path: "/lists/secondary-emi-dse-2026",
+                name: secondaryEmiDseIntro.title,
+                description: secondaryEmiDseIntro.intro,
+                locale,
+                dateModified: meta.verifiedOn,
+                temporalCoverage: "2025/2026–2026/2027",
+                variableMeasured: [
+                  "中一班數",
+                  "全級英文授課數學比例",
+                  "公開試與升學資料七類口徑分佈",
+                  "學士實際入讀比例",
+                ],
+                distributions: [
+                  {
+                    name: "18 區中學語言與升學透明度匯總表 (CSV)",
+                    contentUrl: `/data/secondary-emi-dse-2026-districts-${locale}.csv`,
+                    encodingFormat: "text/csv",
+                  },
+                  {
+                    name: "全港 439 校明細表 (CSV)",
+                    contentUrl: `/data/secondary-emi-dse-2026-schools-${locale}.csv`,
+                    encodingFormat: "text/csv",
+                  },
+                  {
+                    name: "一頁數據圖表摘要 (PDF)",
+                    contentUrl: `${assetBase}.pdf`,
+                    encodingFormat: "application/pdf",
+                  },
+                  {
+                    name: "分享資訊圖 (PNG)",
+                    contentUrl: `${assetBase}.png`,
+                    encodingFormat: "image/png",
+                  },
+                  {
+                    name: "數據摘要與引用口徑說明 (Markdown)",
+                    contentUrl: `${assetBase}-press.md`,
+                    encodingFormat: "text/markdown",
+                  },
+                ],
+              }),
+            ]),
+          ),
+        }}
       />
     </div>
   );

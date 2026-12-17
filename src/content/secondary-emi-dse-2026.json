@@ -15,8 +15,8 @@
     ],
     "limitations": [
       "授課語言分類依據《中學概覽》「以英文為教學語言」及「按班別／組別訂定教學語言」兩欄逐科核對；多所學校在非英文授課科目亦設英語延展教學活動或部分班組以英語授課。",
-      "公開試與升學資料按校方實際公布口徑分成七類（outcomeScope）；「取錄或升學意向」（98 所）不等同於「學士入讀人數或比例」（80 所），統計時嚴格分開計算。",
-      "本數據專題不設民間「Band 1/2/3」標籤，31 所列為「尚待補證」的學校多為新開辦未有中六畢業生、只設特定課程或未於公開年報列出當屆整體數字。"
+      "公開試與升學資料按校方實際公布口徑分成七類（outcomeScope）；「取錄或升學意向」（98 所）不等同於「學士入讀人數或比例」（82 所），統計時嚴格分開計算。",
+      "本數據專題不設民間「Band 1/2/3」標籤，26 所列為「尚待補證」的學校多為新開辦未有中六畢業生、只設特定課程、未於公開年報列出當屆整體數字或官網受技術攔截。"
     ]
   },
   "summary": {
@@ -34,17 +34,17 @@
     "mixMathPct": 25.7,
     "cmiMath": 99,
     "cmiMathPct": 22.6,
-    "hasExam": 408,
-    "hasExamPct": 92.9,
-    "degreeEnrolled": 80,
-    "degreeEnrolledPct": 18.2,
+    "hasExam": 413,
+    "hasExamPct": 94.1,
+    "degreeEnrolled": 82,
+    "degreeEnrolledPct": 18.7,
     "offerOrIntent": 98,
-    "subjectRates": 84,
-    "destinationDist": 78,
+    "subjectRates": 85,
+    "destinationDist": 79,
     "examplesOrMulti": 39,
-    "earlierCohort": 29,
-    "pending": 31,
-    "pendingPct": 7.1,
+    "earlierCohort": 30,
+    "pending": 26,
+    "pendingPct": 5.9,
     "dpParticipating": 419,
     "nonCentral": 46,
     "districtsWithZeroDss": [
@@ -55,8 +55,8 @@
     "scopeBreakdown": [
       {
         "scope": "學士入讀人數或比例",
-        "count": 80,
-        "pct": 18.2
+        "count": 82,
+        "pct": 18.7
       },
       {
         "scope": "取錄或升學意向",
@@ -65,13 +65,13 @@
       },
       {
         "scope": "分科成績或達標率",
-        "count": 84,
-        "pct": 19.1
+        "count": 85,
+        "pct": 19.4
       },
       {
         "scope": "畢業去向分布",
-        "count": 78,
-        "pct": 17.8
+        "count": 79,
+        "pct": 18.0
       },
       {
         "scope": "個別例子或跨屆資料",
@@ -80,13 +80,13 @@
       },
       {
         "scope": "較早屆別",
-        "count": 29,
-        "pct": 6.6
+        "count": 30,
+        "pct": 6.8
       },
       {
         "scope": "尚待補證",
-        "count": 31,
-        "pct": 7.1
+        "count": 26,
+        "pct": 5.9
       }
     ]
   },
@@ -168,11 +168,11 @@
       "mixMath": 5,
       "cmiMath": 4,
       "emiOrMixPct": 71.4,
-      "hasExam": 11,
-      "hasExamPct": 78.6,
+      "hasExam": 12,
+      "hasExamPct": 85.7,
       "degreeEnrolled": 4,
       "degreeEnrolledPct": 28.6,
-      "pending": 3,
+      "pending": 2,
       "districtArticleSlug": "southern-secondary-dse-english-medium"
     },
     {
@@ -294,11 +294,11 @@
       "mixMath": 5,
       "cmiMath": 10,
       "emiOrMixPct": 67.7,
-      "hasExam": 27,
-      "hasExamPct": 87.1,
-      "degreeEnrolled": 7,
-      "degreeEnrolledPct": 22.6,
-      "pending": 4,
+      "hasExam": 29,
+      "hasExamPct": 93.5,
+      "degreeEnrolled": 9,
+      "degreeEnrolledPct": 29.0,
+      "pending": 2,
       "districtArticleSlug": "kwai-tsing-secondary-dse-english-medium"
     },
     {
@@ -315,11 +315,11 @@
       "mixMath": 2,
       "cmiMath": 3,
       "emiOrMixPct": 76.9,
-      "hasExam": 10,
-      "hasExamPct": 76.9,
+      "hasExam": 11,
+      "hasExamPct": 84.6,
       "degreeEnrolled": 1,
       "degreeEnrolledPct": 7.7,
-      "pending": 3,
+      "pending": 2,
       "districtArticleSlug": "tsuen-wan-secondary-dse-english-medium"
     },
     {
@@ -420,11 +420,11 @@
       "mixMath": 10,
       "cmiMath": 8,
       "emiOrMixPct": 81.4,
-      "hasExam": 41,
-      "hasExamPct": 95.3,
+      "hasExam": 42,
+      "hasExamPct": 97.7,
       "degreeEnrolled": 8,
       "degreeEnrolledPct": 18.6,
-      "pending": 2,
+      "pending": 1,
       "districtArticleSlug": "sha-tin-secondary-dse-english-medium"
     },
     {
@@ -2249,12 +2249,12 @@
       "mixNote": "-",
       "dp": "接受自行分配申請",
       "central": "參加統一派位",
-      "outcomeScope": "尚待補證",
-      "cohort": "",
+      "outcomeScope": "學士入讀人數或比例",
+      "cohort": "2025屆",
       "reportSlug": "",
-      "primaryRefUrl": "",
-      "primaryRefLabel": "",
-      "resultSummary": ""
+      "primaryRefUrl": "https://liymss.goodschool.hk/upload/2025/11/542ff9d79d021a60ac067cde8c77d681.pdf#page=25",
+      "primaryRefLabel": "2024/25年報（印刷頁第24頁）",
+      "resultSummary": "2025年DSE整體合格率91%，五科合格率（包括中、英）86.6%；中國語文、生物、健懷（健康管理與社會關懷）及數學延伸部分（M2）達4級比率均超過40%。"
     },
     {
       "id": 450,
@@ -2795,12 +2795,12 @@
       "mixNote": "-",
       "dp": "接受自行分配申請",
       "central": "參加統一派位",
-      "outcomeScope": "尚待補證",
-      "cohort": "",
+      "outcomeScope": "學士入讀人數或比例",
+      "cohort": "2026屆",
       "reportSlug": "carmel-alison-lam-foundation-secondary",
-      "primaryRefUrl": "",
-      "primaryRefLabel": "",
-      "resultSummary": ""
+      "primaryRefUrl": "https://drive.google.com/file/d/1hu3onhBBs0gkWHOmYRkU_761zkDav5Va/view?usp=sharing",
+      "primaryRefLabel": "2025/26周年報告（印刷頁第11頁）",
+      "resultSummary": "2025/26年報指2026屆考獲332A2（本地學士資格）人數較上屆增幅近50%，符合副學位資格（22222）比例亦輕微提升；最佳五科26分1位、25分1位、21至24分6位。"
     },
     {
       "id": 323,
@@ -5252,12 +5252,12 @@
       "mixNote": "-",
       "dp": "校方列100%自行分配，另看校本安排",
       "central": "",
-      "outcomeScope": "尚待補證",
-      "cohort": "",
+      "outcomeScope": "畢業去向分布",
+      "cohort": "2025屆",
       "reportSlug": "",
-      "primaryRefUrl": "",
-      "primaryRefLabel": "",
-      "resultSummary": ""
+      "primaryRefUrl": "https://www.tic.edu.hk/uploads/files/Annual_School_Report_2425.pdf#page=15",
+      "primaryRefLabel": "2024/25年報（PDF第15頁）",
+      "resultSummary": "2025年DSE考獲核心「332A或以上」為73.8%，五科達2級或以上（包括中、英）為99.0%。"
     },
     {
       "id": 240,
@@ -6197,12 +6197,12 @@
       "mixNote": "科學（中一、中二）、科學（中三物理）、科學（中三化學）",
       "dp": "接受自行分配申請",
       "central": "參加統一派位",
-      "outcomeScope": "尚待補證",
-      "cohort": "",
+      "outcomeScope": "分科成績或達標率",
+      "cohort": "2026屆",
       "reportSlug": "",
-      "primaryRefUrl": "",
-      "primaryRefLabel": "",
-      "resultSummary": ""
+      "primaryRefUrl": "https://www.ablmcc.edu.hk/sites/default/files/download/school_report_2025-2026.pdf#page=15",
+      "primaryRefLabel": "2025/26年報（印刷頁第14頁）",
+      "resultSummary": "2026年DSE符合本地學士學位課程入學要求為30.7%（全港日校40.8%），符合本地副學位課程入學要求為79.5%（全港日校73.2%）。"
     },
     {
       "id": 388,
@@ -6680,12 +6680,12 @@
       "mixNote": "科學科（一班以英語授課） 數學科（一班以英語授課）",
       "dp": "接受自行分配申請",
       "central": "參加統一派位",
-      "outcomeScope": "尚待補證",
-      "cohort": "",
+      "outcomeScope": "較早屆別",
+      "cohort": "2023/24學年",
       "reportSlug": "",
-      "primaryRefUrl": "",
-      "primaryRefLabel": "",
-      "resultSummary": ""
+      "primaryRefUrl": "https://www.ychlpyss.edu.hk/~lpy/report/2023-2024/lpy_annualreport2324.pdf#page=18",
+      "primaryRefLabel": "2023/24周年檢討報告（第18至19頁）",
+      "resultSummary": "2023/24年報列五科或以上達2級逾70%、符合副學位資格（含中英）58.6%、考獲大學入學資格（原件標註33222）達20.7%；截至2026年12月校網未檢得2025或2026屆同口徑周年檢討報告。"
     },
     {
       "id": 19,
