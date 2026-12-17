@@ -10,6 +10,7 @@ export function generateStaticParams() {
     { slug: "p1-allocation-2025" },
     { slug: "primary-fee-changes" },
     { slug: "kg-closures-vacancies" },
+    { slug: "secondary-emi-dse-2026" },
   ].map(({ slug }) => ({ slug }));
 }
 

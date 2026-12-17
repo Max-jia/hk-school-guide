@@ -1,6 +1,7 @@
 import PrimaryFeeReport, { feeIntro } from "@/components/PrimaryFeeReport";
 import PartBReport from "@/components/PartBReport";
 import KgVacancyReport, { kgVacancyIntro } from "@/components/KgVacancyReport";
+import SecondaryEmiDseReport, { secondaryEmiDseIntro } from "@/components/SecondaryEmiDseReport";
 import { ListEvidence } from "@/components/SelectionEvidence";
 import ParentFaq from "@/components/ParentFaq";
 import type { Metadata } from "next";
@@ -63,6 +64,7 @@ function data(slug: string) {
   if (slug === "primary-fee-changes") return feeIntro;
   if (slug === "p1-allocation-2025") return paper;
   if (slug === "kg-closures-vacancies") return kgVacancyIntro;
+  if (slug === "secondary-emi-dse-2026") return secondaryEmiDseIntro;
   return listBySlug.get(slug) ?? notFound();
 }
 function pair(slug: string) {
@@ -136,6 +138,9 @@ function Hub({ locale }: { locale: Locale }) {
         {go("/lists/primary-fee-changes", "93所直資及私立小學歷年學費")}
         {go("/lists/p1-allocation-2025", "36網乙部首三志願及兩年比較")}
         {go("/lists/kg-closures-vacancies", "幼稚園停辦與18區學位空缺")}
+        {go("/lists/secondary-emi-dse-2026", "439校中學授課語言與升學透明度")}
+        {go("/tools/primary-to-secondary-pathways", "一條龍／直屬／聯繫升中圖譜")}
+        {go("/tools/hk-education-cost-calculator", "15年K1-S6學費總帳計算機")}
         {go("/tools/s1-discretionary-matcher", "中一自行兩校配對器")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
@@ -470,6 +475,8 @@ export function SelectionPage({ locale, slug = "" }: { locale: Locale; slug?: st
         <PartBReport locale={locale} />
       ) : slug === "kg-closures-vacancies" ? (
         <KgVacancyReport locale={locale} />
+      ) : slug === "secondary-emi-dse-2026" ? (
+        <SecondaryEmiDseReport locale={locale} />
       ) : (
         <FilterPage slug={slug} locale={locale} />
       )}

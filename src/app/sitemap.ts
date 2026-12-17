@@ -119,6 +119,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/tools/primary-to-secondary-pathways`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/tools/hk-education-cost-calculator`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}${estatePath}`,
       lastModified: estates.reduce((latest, estate) => {
         const date = estate.checkedOn ?? checkedOn;

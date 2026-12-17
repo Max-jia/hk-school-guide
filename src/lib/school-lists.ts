@@ -178,6 +178,7 @@ export const listPaths = [
   "/lists/p1-allocation-2025",
   "/lists/primary-fee-changes",
   "/lists/kg-closures-vacancies",
+  "/lists/secondary-emi-dse-2026",
   ...lists.map((s) => listPath(s.slug)),
   ...schoolPairs.map((s) => pairPath(s.slug)),
 ];
