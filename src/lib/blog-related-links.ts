@@ -97,6 +97,7 @@ const A = {
   plan: action("/planning", "制定升学规划"),
   shortlist: action("/shortlist", "整理候选学校"),
   score: action("/tools/p1-discretionary", "核对自行分配计分"),
+  partB: action("/lists/p1-allocation-2025", "查36网乙部首三及后续志愿"),
   net: action("/tools/p1-school-net", "查询小一校网"),
   simulator: action("/tools/p1-simulator", "试排小一派位志愿"),
 };
@@ -218,6 +219,10 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "plk-centenary-li-shiu-chung-s1-interview-2027": entry("secondary", "保良局百周年李兆忠紀念中學中一自行", [G.sSelf, G.sCentral], [profile("po-leung-kuk-centenary-li-shiu-chung-memorial-college-230774", "保良局百周年李兆忠紀念中學名錄", "secondary"), G.sInterviewSeries], "學校與面試日程"),
   "carmel-pak-u-secondary-s1-interview-2027": entry("secondary", "迦密柏雨中學中一自行", [G.sSelf, G.sCentral], [profile("carmel-pak-u-secondary-school-230880", "迦密柏雨中學名錄", "secondary"), G.sInterviewSeries], "學校與面試日程"),
   "skh-tsang-shiu-tim-s1-interview-2027": entry("secondary", "聖公會曾肇添中學中一自行", [G.sSelf, G.sCentral], [profile("sheng-kung-hui-tsang-shiu-tim-secondary-school-230790", "聖公會曾肇添中學名錄", "secondary"), G.sInterviewSeries], "學校與面試日程"),
+  "p1-missed-application-deadline-2027": entry("primary", "补申请与选校", [G.p1, G.net], [G.pApplyTopic, G.pOffer], "申请与注册", [A.partB, A.simulator]),
+  "p1-discretionary-results-2027": entry("primary", "自行结果与统派", [G.pOffer, G.p1], [G.net, G.nets], "核对住址及选择范围", [A.partB, A.simulator]),
+  "hk-primary-terminology-system": entry("primary", "学校类别及衔接", [G.pTypes, G.through], [G.p1, G.psp], "申请与学校资料", [A.net, A.partB]),
+  "hk-primary-terminology-admissions": entry("primary", "计分与派位", [G.score, G.net], [G.pInterview, G.pOffer], "面试与取录", [A.partB, A.simulator]),
   "p1-central-allocation-form-2027": entry("primary", "甲乙部填表", [G.p1, G.knock], [
     guide("primary-net-41-analysis", "41網乙部往績", "九龍塘家庭怎樣排志願"),
     guide("primary-net-12-analysis", "12網乙部往績", "灣仔家庭怎樣排志願"),

@@ -134,7 +134,7 @@ export default function SiteHeader({ locale = "tc", compact = false }: { locale?
           <span className="inline-block -rotate-3 text-2xl font-bold tracking-tight text-[var(--p-fg)] transition-transform duration-100 group-hover:-rotate-1 group-hover:scale-105 md:text-3xl lg:text-4xl">
             {L("港学荟", locale)}
           </span>
-          <span className="mt-1 whitespace-nowrap text-xs font-bold tracking-[0.08em] text-[var(--p-secondary)]">
+          <span className="mt-1 max-[370px]:max-w-[6.6em] min-[370px]:whitespace-nowrap text-xs font-bold tracking-[0.08em] text-[var(--p-secondary)]">
             {L("香港学校资料与升学规划", locale)}
           </span>
         </a>

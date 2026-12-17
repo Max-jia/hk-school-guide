@@ -66,6 +66,9 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
         <a className={link} href={assets + ".png"}>
           {t("分享圖")}
         </a>
+        <a className={link} href={assets + "-press.md"} download>
+          {t("媒體資料")}（Markdown）
+        </a>
       </nav>
       <section>
         <h2 className={title}>{t("加幅接近，每年要多留多少錢？")}</h2>

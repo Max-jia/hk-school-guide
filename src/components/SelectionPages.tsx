@@ -1,4 +1,5 @@
 import PrimaryFeeReport, { feeIntro } from "@/components/PrimaryFeeReport";
+import PartBReport from "@/components/PartBReport";
 import { ListEvidence } from "@/components/SelectionEvidence";
 import ParentFaq from "@/components/ParentFaq";
 import type { Metadata } from "next";
@@ -15,7 +16,6 @@ import {
   listPath,
   pairPath,
   schoolPairs,
-  netHistory,
   assessment,
   divided,
   math,
@@ -43,9 +43,9 @@ const pairs = {
     "按小一校網找兩所學校，並排看上放學時間、課節、評估和升中關係。配對按同網及條件差異選取，沒有排名次序。",
 };
 const paper = {
-  title: "全港36校網小一乙部派位結果｜2025年數據表",
+  title: "小一統一派位｜36校網乙部首三志願比例",
   intro:
-    "按教育局2025年度小一入學報告書，逐網比較獲派首三、第四至第十及第十一或以後志願的人數，分母只計在乙部獲派的兒童。",
+    "2025年，36個住址校網有17,088名兒童經乙部獲派小一學位，77.4%獲派首三志願。輸入校網或地名，比較2024、2025兩年第四至十及第十一及以後的人數和比例。",
 };
 function words(locale: Locale) {
   const t = (s: string) => (locale === "tc" ? s : L(s, locale));
@@ -113,7 +113,7 @@ export function SelectionFrame({
           </a>
         </nav>
         <header className="my-7 max-w-3xl">
-          <h1 className="font-serif text-3xl font-bold leading-tight md:text-4xl">{t(title)}</h1>
+          <h1 className="font-serif text-balance text-3xl font-bold leading-tight md:text-4xl">{t(title)}</h1>
           <p className="mt-4 text-lg">{t(intro)}</p>
         </header>
         {children}
@@ -131,7 +131,7 @@ function Hub({ locale }: { locale: Locale }) {
         {go("/estates", "按屋苑查校網")}
         {go("/lists/primary-pairs", "同網兩校比較")}
         {go("/lists/primary-fee-changes", "93所直資及私立小學歷年學費")}
-        {go("/lists/p1-allocation-2025", "全港乙部派位數據")}
+        {go("/lists/p1-allocation-2025", "36網乙部首三志願及兩年比較")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
       <div className={nav + " mt-6"}>
@@ -462,75 +462,11 @@ export function SelectionPage({ locale, slug = "" }: { locale: Locale; slug?: st
       ) : slug === "primary-fee-changes" ? (
         <PrimaryFeeReport locale={locale} />
       ) : slug === "p1-allocation-2025" ? (
-        <Allocation locale={locale} />
+        <PartBReport locale={locale} />
       ) : (
         <FilterPage slug={slug} locale={locale} />
       )}
     </SelectionFrame>
-  );
-}
-function Allocation({ locale }: { locale: Locale }) {
-  const { t, go } = words(locale);
-  const sum = (key: "top" | "mid" | "late" | "total") => netHistory.reduce((n, x) => n + x[key], 0);
-  const total = sum("total");
-  return (
-    <>
-      <section className={panel}>
-        <h2 className={heading}>{t("全港乙部獲派 " + total.toLocaleString("en") + " 人")}</h2>
-        <div className="mt-4 grid grid-cols-3 gap-3">
-          {(["top", "mid", "late"] as const).map((key, i) => (
-            <div key={key}>
-              <span className={muted}>{t(["首三志願", "第四至十", "第十一及後"][i])}</span>
-              <p className="font-serif text-2xl font-bold">{((100 * sum(key)) / total).toFixed(1)}%</p>
-              <p>
-                {sum(key)} {t("人")}
-              </p>
-            </div>
-          ))}
-        </div>
-        <p className="mt-4">
-          {t(
-            "把36網的人數相加後再計比例，沒有把小網與大網等權平均。乙部首三包含首一、首二、首三，無法從這張表單獨算出首選命中率。",
-          )}
-        </p>
-      </section>
-      <figure className="my-6">
-        <figcaption className="my-4">{t("各網乙部獲派人數及首三佔比 · 港學薈 hkschool.guide")}</figcaption>
-        <table className="w-full table-fixed text-right text-sm tabular-nums">
-          <thead>
-            <tr>
-              {["校網", "首三", "4–10", "11+", "總數", "首三%"].map((c) => (
-                <th key={c} className="py-2" scope="col">
-                  {t(c)}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {netHistory.map((r) => (
-              <tr key={r.net} className="border-t border-[var(--p-gray-300)]">
-                <th className="py-2" scope="row">
-                  {go("/lists/primary-net-" + r.net, r.net)}
-                </th>
-                <td>{r.top}</td>
-                <td>{r.mid}</td>
-                <td>{r.late}</td>
-                <td>{r.total}</td>
-                <td style={{ background: "linear-gradient(90deg, #9579df38 " + r.pct + "%, transparent 0)" }}>
-                  {r.pct}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <p className="mt-3">{go(historySource, "教育局《2025年度小一入學報告書》附錄五")}</p>
-      </figure>
-      <p>
-        {t(
-          "選區前先點入校網，圈出願意入讀的學校。若全家只接受一兩所，區內其他家庭拿到第三志願的比率再高，也不能代表你能拿到這兩所。",
-        )}
-      </p>
-    </>
   );
 }
 function clock(time: string) {
