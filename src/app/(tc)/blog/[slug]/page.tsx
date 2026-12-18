@@ -27,6 +27,8 @@ import KindergartenFeeLookup from "@/components/blog/KindergartenFeeLookup";
 import BlogNextStepBar from "@/components/blog/BlogNextStepBar";
 import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 import BlogRelatedLinksAnalytics from "@/components/blog/BlogRelatedLinksAnalytics";
+import AdSlot from "@/components/ads/AdSlot";
+import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
 import relatedStyles from "@/components/blog/BlogRelatedLinks.module.css";
 
 function readableDate(iso: string): string {
@@ -209,6 +211,48 @@ export default async function BlogPostPage({
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}
                 <div className="pt-6" dangerouslySetInnerHTML={{ __html: blogBodyContent(L(post.body, locale), locale) }} />
+                {slug.endsWith("-s1-interview-2027") && (
+                  <>
+                    <section
+                      aria-labelledby="s1-official-timeline-heading"
+                      className="my-8 rounded-2xl border border-[var(--p-gray-300)] bg-[var(--p-bg)] p-5 sm:p-6"
+                    >
+                      <h2 id="s1-official-timeline-heading" className="!m-0 !border-0 !p-0 font-serif text-xl font-bold text-[var(--p-fg)]">
+                        {L("2027/28 中一自行分配官方關鍵節點與面試撞期核查", locale)}
+                      </h2>
+                      <p className="mb-0 mt-2 text-sm leading-6 text-[var(--p-secondary)]">
+                        {L("以下為香港教育局全港統一中一派位法定時間表（單校面試安排及能否改期，以校方最新公告及面試通知書為準）：", locale)}
+                      </p>
+                      <ul className="mb-0 mt-3 space-y-1.5 pl-5 text-sm leading-6 text-[var(--p-fg)]">
+                        <li><strong>{L("2027 年 1 月 4–18 日：", locale)}</strong>{L("遞交中一自行分配學位申請（全港最多只可報 2 所參加派位中學）。", locale)}</li>
+                        <li><strong>{L("2027 年 3 月 31 日：", locale)}</strong>{L("校方通知列入自行分配正取名單之學生家長。", locale)}</li>
+                        <li><strong>{L("2027 年 7 月 6 日：", locale)}</strong>{L("教育局公布自行分配及統一派位正式結果。", locale)}</li>
+                        <li><strong>{L("2027 年 7 月 8–9 日：", locale)}</strong>{L("往獲派中學辦理入學註冊手續。", locale)}</li>
+                      </ul>
+                      <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+                        <a
+                          href={localeHref("/tools/s1-discretionary-matcher", locale)}
+                          className="underline underline-offset-4 decoration-[var(--p-purple)]"
+                        >
+                          {L("用 439 校中一自行分配配對器核對面試會否撞期 →", locale)}
+                        </a>
+                        <a
+                          href={localeHref("/tools/admissions-calendar-2027", locale)}
+                          className="underline underline-offset-4 decoration-[var(--p-purple)]"
+                        >
+                          {L("匯出 2027/28 升中面試與截止日曆 (.ics) →", locale)}
+                        </a>
+                      </div>
+                    </section>
+                    <AdmissionsAlertBox
+                      locale={locale}
+                      defaultStage="secondary"
+                      placement="s1_interview_blog"
+                      entryPage={localeHref(`/blog/${slug}`, locale)}
+                    />
+                  </>
+                )}
+                <AdSlot placement="blog_after_article" locale={locale} />
                 <ParentFaq items={faq} locale={locale} path={"/blog/" + slug} alreadyVisible={existing} />
                 {slug === "hong-kong-kindergarten-fees-2026-27" && <KindergartenFeeLookup locale={locale} />}
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="bottom" />}

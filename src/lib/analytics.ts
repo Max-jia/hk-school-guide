@@ -17,6 +17,12 @@ export type PlanningAnalyticsEvent =
 
 export type ToolAnalyticsEvent = "calendar_ics_download";
 
+export type MonetizationAnalyticsEvent =
+  | "affiliate_click"
+  | "sponsor_inquiry_click"
+  | "alert_subscribe_submit"
+  | "alert_subscribe_success";
+
 type AnalyticsParams = Record<string, string | number | boolean | undefined>;
 
 export const PRODUCTION_ANALYTICS_HOSTS = new Set(["hkschool.guide", "www.hkschool.guide"]);
@@ -62,6 +68,10 @@ export function trackBlogRelatedEvent(event: "blog_related_view" | "blog_related
 }
 
 export function trackToolEvent(event: ToolAnalyticsEvent, params: AnalyticsParams = {}): void {
+  trackEvent(event, params);
+}
+
+export function trackMonetizationEvent(event: MonetizationAnalyticsEvent, params: AnalyticsParams = {}): void {
   trackEvent(event, params);
 }
 

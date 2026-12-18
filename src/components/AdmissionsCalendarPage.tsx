@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
 import ParentFaq from "./ParentFaq";
+import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
 import AdmissionsCalendarClient, {
   type CalendarClientEntry,
   type CalendarClientLabels,
@@ -167,6 +168,12 @@ export default function AdmissionsCalendarPage({ locale }: { locale: Locale }) {
       <p className="mt-2 leading-7">{t("只列日期的學校可能按校務處辦公時間收件。遞交後保留確認電郵或收據；等候面試、查榜及註冊的家庭可按學段查看下一步。")}</p>
       <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2">{related.map(([slug,label])=><li key={slug}><a className="underline" href={localeHref("/blog/"+slug,locale)}>{t(label)}</a></li>)}</ul>
     </section>
+    <AdmissionsAlertBox
+      locale={locale}
+      defaultStage="primary"
+      placement="admissions_calendar"
+      entryPage={path}
+    />
     <ParentFaq items={faq} locale={locale} path={calendarPath}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(graph)}}/>
   </main><SiteFooter locale={locale}/></>;

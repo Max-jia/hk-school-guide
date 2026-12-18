@@ -125,9 +125,10 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/planning`, lastModified: "2026-12-15", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/about/data-methodology`, lastModified: METHODOLOGY_UPDATED_AT, changeFrequency: "yearly", priority: 0.5 },
-    { url: `${SITE_URL}/contact`, lastModified: "2026-12-18", changeFrequency: "yearly", priority: 0.5 },
-    { url: `${SITE_URL}/privacy`, lastModified: "2026-12-18", changeFrequency: "yearly", priority: 0.4 },
-    { url: `${SITE_URL}/terms`, lastModified: "2026-12-18", changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE_URL}/contact`, lastModified: "2026-12-19", changeFrequency: "yearly", priority: 0.5 },
+    { url: `${SITE_URL}/partners`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/privacy`, lastModified: "2026-12-19", changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE_URL}/terms`, lastModified: "2026-12-19", changeFrequency: "yearly", priority: 0.4 },
     ...listPaths.map((itemPath) => ({
       url: SITE_URL + itemPath,
       lastModified:

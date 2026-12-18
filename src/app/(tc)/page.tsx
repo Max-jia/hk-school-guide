@@ -44,6 +44,7 @@ export default function Home({ locale = "tc" }: { locale?: Locale }) {
         <a href={localeHref("/about", locale)}>{L("关于港学荟", locale)}</a>
         <a href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评级方法", locale)}</a>
         <a href={localeHref("/contact", locale)}>{L("联络与更正", locale)}</a>
+        <a href={localeHref("/partners", locale)}>{L("商务合作", locale)}</a>
         <a href={localeHref("/privacy", locale)}>{L("隐私说明", locale)}</a>
         <a href={localeHref("/terms", locale)}>{L("使用与引用条款", locale)}</a>
       </footer>

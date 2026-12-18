@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import ToolGuide from "@/components/ToolGuide";
+import AdSlot from "@/components/ads/AdSlot";
+import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
 import EducationCostCalculatorClient, {
   type EducationCostLabels,
 } from "@/components/EducationCostCalculatorClient";
@@ -193,6 +195,13 @@ export default function EducationCostCalculatorPage({
           labels={labels}
         />
 
+        <AdSlot placement="tool_after_result" locale={locale} />
+        <AdmissionsAlertBox
+          locale={locale}
+          defaultStage="primary"
+          placement="education_cost_calculator"
+          entryPage={localeHref(path, locale)}
+        />
         <ToolGuide slug="hk-education-cost-calculator" locale={locale} />
       </main>
       <SiteFooter locale={locale} />

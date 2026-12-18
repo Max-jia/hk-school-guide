@@ -5,6 +5,7 @@ import SchoolListSearch from "@/components/SchoolListSearch";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
+import AdSlot from "@/components/ads/AdSlot";
 import p1NetsJson from "@/content/p1-nets.json";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import { profileReports } from "@/lib/directory-search";
@@ -433,6 +434,8 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
           {L("口徑說明：上述名冊僅收錄當屆開辦小一的官立及資助小學，不含直資、私立、英基及國際學校；升中「一條龍／直屬／聯繫」關係以教育局及中學最新官方名冊為準。", locale)}
         </p>
       </section>
+
+      <AdSlot placement="estate_mid" locale={locale} />
 
       <section id="address-lookup" className="mt-8 scroll-mt-24" aria-labelledby="address-heading">
         <h2 id="address-heading" className="text-xl font-semibold">{L("核對期數、樓座和門牌", locale)}</h2>

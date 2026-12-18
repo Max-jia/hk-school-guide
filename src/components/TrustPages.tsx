@@ -147,6 +147,9 @@ function TrustShell({
             <a href={localeHref("/contact", locale)} className={linkCls}>
               {t("聯絡與資料更正")}
             </a>
+            <a href={localeHref("/partners", locale)} className={linkCls}>
+              {t("商務合作與 Media Kit")}
+            </a>
             <a href={localeHref("/privacy", locale)} className={linkCls}>
               {t("隱私與匿名回饋說明")}
             </a>
@@ -384,6 +387,13 @@ export function PrivacyPage({ locale }: { locale: Locale }) {
           body: [
             "部分延伸工具頁或升學資源指南中可能附有明確標示的第三方教育課程、升學諮詢或家庭財務方案之聯盟（Affiliate）或贊助（Sponsored）連結。當閣下點擊並於合作方完成預約或購買時，本站可能獲得合規推廣佣金，但不會增加閣下的額外費用。",
             "所有商業合作外鏈均會在頁面鄰近位置以清晰文字說明並標註 rel=\"sponsored\" 屬性；本站所有學校官方事實、公開試統計與平台條件式評級均獨立整理，絕不因任何廣告投放或商業贊助而更改。",
+          ],
+        },
+        {
+          title: "2027/28 報名截止與放榜提醒訂閱資料",
+          body: [
+            "當閣下主動於「2027/28 重要報名截止與放榜提醒」表單（/api/alerts/subscribe）提交電郵地址及關注學段時，該資料僅用於發送所選學段之官方截止日、放榜註冊提醒及公開研究更新，並儲存於加密託管鍵值儲存服務中。",
+            "本站絕不向任何第三方出售訂閱名單。閣下可隨時寄信至 jiayongchun001@gmail.com 要求立即停發及刪除相關電郵紀錄。",
           ],
         },
       ]}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "../globals.css";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { GoogleAdSense } from "@/components/GoogleAdSense";
 import { SITE_URL } from "@/lib/seo";
 
 /**
@@ -46,6 +47,7 @@ export default function EnRootLayout({
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         <GoogleAnalytics />
+        <GoogleAdSense />
         {children}
       </body>
     </html>

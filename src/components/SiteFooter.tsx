@@ -156,6 +156,7 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
             <a className="underline" href={localeHref("/about", locale)}>{L("关于港学荟", locale)}</a>{" · "}
             <a className="underline" href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评估方法", locale)}</a>{" · "}
             <a className="underline" href={localeHref("/contact", locale)}>{L("联络与更正", locale)}</a>{" · "}
+            <a className="underline" href={localeHref("/partners", locale)}>{L("商务合作", locale)}</a>{" · "}
             <a className="underline" href={localeHref("/privacy", locale)}>{L("隐私说明", locale)}</a>{" · "}
             <a className="underline" href={localeHref("/terms", locale)}>{L("使用与引用条款", locale)}</a>{" · "}
             <Link className="underline" href="/en">English Hub (/en)</Link>
