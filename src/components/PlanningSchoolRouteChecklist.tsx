@@ -97,7 +97,7 @@ export default function PlanningSchoolRouteChecklist({
         // The checklist remains available for this session if storage is blocked.
       }
       if (!currentChecks.includes(check.id)) {
-        trackPlanningEvent("planning_school_check_completed", { stage, route, school: entry.id, check: check.id, source: "planning" });
+        trackPlanningEvent("planning_school_check_completed", { stage, route, school: entry.id, check: check.id, entry_source: "planning" });
       }
       return next;
     });

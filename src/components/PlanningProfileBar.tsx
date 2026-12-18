@@ -58,7 +58,7 @@ export default function PlanningProfileBar({
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(current));
       setSaved(current);
-      trackPlanningEvent("planning_profile_saved", { stage, route, source: "planning" });
+      trackPlanningEvent("planning_profile_saved", { stage, route, entry_source: "planning" });
     } catch {
       // Local-only saving is optional; private browsing may disable storage.
     }
@@ -77,7 +77,7 @@ export default function PlanningProfileBar({
           </div>
           <a
             href={profileHref(locale, saved)}
-            onClick={() => trackPlanningEvent("planning_profile_resumed", { stage: saved.stage, route: saved.route, source: "planning" })}
+            onClick={() => trackPlanningEvent("planning_profile_resumed", { stage: saved.stage, route: saved.route, entry_source: "planning" })}
             className="inline-flex min-h-10 items-center border-2 border-[var(--p-fg)] px-4 py-2 font-mono text-xs font-bold text-[var(--p-fg)] no-underline transition-colors duration-100 hover:bg-[var(--p-fg)] hover:text-[var(--p-bg)]"
           >
             {L("继续上次规划", locale)} →

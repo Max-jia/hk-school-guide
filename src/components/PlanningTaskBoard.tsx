@@ -106,7 +106,7 @@ export default function PlanningTaskBoard({
         // Progress remains available for this session if storage is blocked.
       }
       if (!current.includes(task.id)) {
-        trackPlanningEvent("planning_task_completed", { stage, route, task: task.id, source: "planning" });
+        trackPlanningEvent("planning_task_completed", { stage, route, task: task.id, entry_source: "planning" });
       }
       return next;
     });

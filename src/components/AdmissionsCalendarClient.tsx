@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useSyncExternalStore } from "react";
+import { trackToolEvent } from "@/lib/analytics";
 import { localeHref, type Locale } from "@/lib/locale";
 
 export type CalendarClientEntry = {
@@ -272,6 +273,15 @@ export default function AdmissionsCalendarClient({
               className="font-semibold underline underline-offset-4"
               href={`/calendars/admissions-2027.ics?${download}`}
               download
+              onClick={() =>
+                trackToolEvent("calendar_ics_download", {
+                  locale,
+                  scope: "filtered",
+                  stage: stage || "all",
+                  intake: intake || "all",
+                  status: status || "all",
+                })
+              }
             >
               {ui.downloadFiltered}
             </a>
@@ -376,6 +386,14 @@ export default function AdmissionsCalendarClient({
                         <a
                           href={`/calendars/admissions-2027.ics?lang=${locale}&activity=${v.id}`}
                           download={`${v.id}.ics`}
+                          onClick={() =>
+                            trackToolEvent("calendar_ics_download", {
+                              locale,
+                              scope: "single",
+                              activity_id: v.id,
+                              activity_type: interview ? "interview" : "open_day",
+                            })
+                          }
                         >
                           {ui.addToCalendar}
                         </a>

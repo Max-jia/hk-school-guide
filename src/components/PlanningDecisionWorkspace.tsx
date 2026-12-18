@@ -55,7 +55,7 @@ export default function PlanningDecisionWorkspace({
 
   const save = () => {
     saveProfile();
-    trackPlanningEvent("planning_workspace_completed", { stage, route, source: "planning" });
+    trackPlanningEvent("planning_workspace_completed", { stage, route, entry_source: "planning" });
   };
 
   return (

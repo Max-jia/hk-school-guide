@@ -1,0 +1,162 @@
+.bar {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--p-fg) 14%, var(--p-bg));
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--p-bg-yellow) 36%, var(--p-bg));
+  font-family: var(--p-sans);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-bottom: 10px;
+}
+
+.bar h2.heading {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--p-serif);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--p-fg);
+}
+
+.bar p.sub {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--p-secondary);
+}
+
+.bar ul.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bar li.item {
+  margin: 0;
+  padding: 0;
+}
+
+.bar a.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 56px;
+  height: 100%;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--p-fg) 16%, var(--p-bg));
+  border-radius: 10px;
+  background: var(--p-bg);
+  color: var(--p-fg);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.bar a.card:hover {
+  border-color: var(--p-fg);
+  text-decoration: none;
+}
+
+.bar a.primary {
+  background: #155a4f;
+  border-color: #155a4f;
+  color: #ffffff;
+}
+
+.bar a.primary:hover {
+  background: #114940;
+  border-color: #114940;
+}
+
+.cardBody {
+  min-width: 0;
+}
+
+.cardLabel {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cardHint {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--p-secondary);
+}
+
+.bar a.primary .cardHint {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.arrow {
+  flex: none;
+  font-size: 15px;
+  line-height: 1;
+  color: inherit;
+  transition: transform 0.15s ease;
+}
+
+.bar a.card:hover .arrow {
+  transform: translateX(2px);
+}
+
+.bar a.card:focus-visible {
+  outline: 2px solid var(--p-fg);
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  .bar {
+    padding: 16px;
+  }
+
+  .bar ul.grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .bar a.card {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .bar a.card {
+    background: color-mix(in srgb, var(--p-bg) 92%, #ffffff);
+    border-color: rgba(255, 255, 255, 0.18);
+    color: var(--p-fg);
+  }
+
+  .bar a.primary {
+    background: #155a4f;
+    border-color: #24786a;
+    color: #ffffff;
+  }
+
+  .bar a.primary:hover {
+    background: #196b5e;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar a.card,
+  .arrow {
+    transition: none;
+  }
+}

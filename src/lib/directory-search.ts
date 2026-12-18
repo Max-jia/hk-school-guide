@@ -25,6 +25,8 @@ function net(school: PilotSchool) {
 
 export function directorySearchCopy(school: PilotSchool) {
   const { name, district, stage } = school;
+  const summary = schoolProfileSummary(school);
+  if (school.profileTitle) return { title: school.profileTitle, description: summary };
   const reports = profileReports(school);
   if (reports.length) {
     const number = school.schoolNumber?.match(/^\d{6}/)?.[0];
@@ -36,8 +38,6 @@ export function directorySearchCopy(school: PilotSchool) {
       description: `${name}學校檔案：${fields.join("，")}。查閱登記資料及來源，或前往相關深度報告了解收生及升學安排。`,
     };
   }
-  const summary = schoolProfileSummary(school);
-  if (school.profileTitle) return { title: school.profileTitle, description: summary };
   if (/校方已公告停辦|停收小一及插班/.test(summary))
     return { title: `${name}｜${district}・停辦及登記資料`, description: summary };
   if (school.registrationStatus?.includes("不代表已確認現行收生"))

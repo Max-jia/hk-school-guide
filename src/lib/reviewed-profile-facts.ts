@@ -96,8 +96,8 @@ export function applyReviewedProfileFacts(school: PilotSchool): PilotSchool {
     school = {
       ...school,
       shortName: "CBLMC",
-      profileTitle: "浸信宣道會呂明才小學 CBLMC｜九龍灣46校網、地址及小一入學",
-      profileIntro: "CBLMC 是九龍灣彩霞道78號的浸信宣道會呂明才小學，屬46校網，男女兼收，小一參加教育局派位。若你找的是沙田第一城得榮街2號，那所是91網的浸信會呂明才小學。",
+      profileTitle: "浸信宣道會呂明才小學（CBLMC）｜九龍灣46校網、校址電話與學校檔案",
+      profileIntro: "CBLMC 是九龍灣彩霞道78號的浸信宣道會呂明才小學，屬46校網資助全日男女校（電話27547024），小一參加教育局派位；查升中及選校分析可往深度報告。若找沙田第一城得榮街2號，那所是91網的浸信會呂明才小學。",
       website: "https://www.lmc.edu.hk/",
       sources: [...school.sources,
         { label: "校方學校簡介", scope: "英文簡稱 CBLMC 及校址", url: schoolIntro },

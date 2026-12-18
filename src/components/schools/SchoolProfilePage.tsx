@@ -139,7 +139,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
               <span className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(school.district, locale)}</span>
               {(school.schoolCategories || [school.schoolType]).map((category) => <span key={category} className="rounded-full border border-black/15 px-3 py-1.5 dark:border-white/15">{L(category, locale)}</span>)}
             </div>
-            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}{!reportSlugs.length && school.shortName && `（${school.shortName}）`}</h1>
+            <h1 className="mt-4 font-serif text-3xl font-bold leading-tight tracking-tight text-[var(--p-fg)] sm:text-4xl">{L(school.name, locale)}{school.shortName && `（${school.shortName}）`}</h1>
             {reportSlugs.length > 0 && <aside className="mt-3 rounded-xl bg-[#155a4f] px-4 py-2 text-white" aria-label={L("相關深度報告", locale)}>
               <p className="my-1 text-sm">{L(stage === "kindergarten" ? "想看學費、面見安排和升小去向？" : stage === "primary" ? "想看小一收生、學費和升中去向？" : "想看中一收生、高中課程和畢業去向？", locale)}</p>
               {reportSlugs.map(id => <a key={id} href={localeHref(`/reports/${id}`, locale)} className="flex min-h-11 items-center font-bold text-white underline underline-offset-4">{L(`閱讀《${reportIndex[id].name}》深度報告`, locale)} →</a>)}

@@ -29,7 +29,7 @@ export default function PlanningAnalytics({
         stage: target.dataset.planningStage,
         route: target.dataset.planningRoute,
         sourceId: target.dataset.planningSourceId,
-        source: surface,
+        entry_source: surface,
       });
     };
 

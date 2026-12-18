@@ -22,7 +22,9 @@ import { blogStage, blogTopic, BLOG_STAGE_LABELS, BLOG_TOPIC_LABELS } from "@/li
 import { blogClustersForArticle, clusterArticles, clusterCoreArticle } from "@/lib/blog-clusters";
 import { serializeJsonLd } from "@/lib/structured-data";
 import { blogRelatedLinks } from "@/lib/blog-related-links";
+import { buildBlogNextStepActions } from "@/lib/blog-next-steps";
 import KindergartenFeeLookup from "@/components/blog/KindergartenFeeLookup";
+import BlogNextStepBar from "@/components/blog/BlogNextStepBar";
 import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 import BlogRelatedLinksAnalytics from "@/components/blog/BlogRelatedLinksAnalytics";
 import relatedStyles from "@/components/blog/BlogRelatedLinks.module.css";
@@ -98,6 +100,13 @@ export default async function BlogPostPage({
     .slice(0, 3);
 
   const articleLead = blogDescription(post, locale);
+  const nextStepActions = buildBlogNextStepActions({
+    slug,
+    stage,
+    topic,
+    schoolReport: post.schoolReport,
+    sidebarGroups,
+  });
 
   return (
     <Localize locale={locale}>
@@ -196,6 +205,7 @@ export default async function BlogPostPage({
                     )}
                   </div>
                 </section>
+                <BlogNextStepBar slug={slug} locale={locale} actions={nextStepActions} />
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}
                 <div className="pt-6" dangerouslySetInnerHTML={{ __html: blogBodyContent(L(post.body, locale), locale) }} />
@@ -221,7 +231,7 @@ export default async function BlogPostPage({
             </div>
             {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} />}
           </div>
-          {sidebarGroups && <BlogRelatedLinksAnalytics slug={slug} />}
+          {(sidebarGroups || nextStepActions.length > 0) && <BlogRelatedLinksAnalytics slug={slug} />}
         </div>
         <SiteFooter locale={locale} />
       </main>
