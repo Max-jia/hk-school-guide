@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useMemo, useRef, useState } from "react";
 import { localeHref, type Locale } from "@/lib/i18n";
 
 export type DistrictTransparencyRow = {
@@ -97,17 +97,28 @@ export type SecondaryEmiDseLabels = {
 
 type SortKey = "emi" | "total" | "degree" | "classes";
 
+const PAGE_SIZE = 24;
+
 export default function SecondaryEmiDseTable({
   districts,
-  schools,
+  initialSchools,
+  totalSchools,
+  schoolsDataUrl,
   locale,
   labels,
 }: {
   districts: DistrictTransparencyRow[];
-  schools: SecondaryTransparencyRow[];
+  initialSchools: SecondaryTransparencyRow[];
+  totalSchools: number;
+  schoolsDataUrl: string;
   locale: Locale;
   labels: SecondaryEmiDseLabels;
 }) {
+  const [allSchools, setAllSchools] = useState<SecondaryTransparencyRow[] | null>(null);
+  const [loadingAll, setLoadingAll] = useState(false);
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
+
   const [sortBy, setSortBy] = useState<SortKey>("emi");
   const [search, setSearch] = useState("");
   const [selectedDistrict, setSelectedDistrict] = useState("all");
@@ -115,6 +126,29 @@ export default function SecondaryEmiDseTable({
   const [selectedMoi, setSelectedMoi] = useState("all");
   const [selectedScope, setSelectedScope] = useState("all");
   const [onlyDp, setOnlyDp] = useState(false);
+
+  const ensureAllSchools = () => {
+    if (allSchools) return;
+    if (!fetchPromiseRef.current) {
+      setLoadingAll(true);
+      fetchPromiseRef.current = fetch(schoolsDataUrl, { cache: "force-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<SecondaryTransparencyRow[]>;
+        })
+        .then((rows) => {
+          setAllSchools(rows);
+        })
+        .catch(() => {
+          fetchPromiseRef.current = null;
+        })
+        .finally(() => {
+          setLoadingAll(false);
+        });
+    }
+  };
+
+  const schools = allSchools ?? initialSchools;
 
   const sortedDistricts = useMemo(() => {
     const arr = [...districts];
@@ -127,6 +161,14 @@ export default function SecondaryEmiDseTable({
     });
     return arr;
   }, [districts, sortBy]);
+
+  const isFiltered =
+    search.trim().length > 0 ||
+    selectedDistrict !== "all" ||
+    selectedKind !== "all" ||
+    selectedMoi !== "all" ||
+    selectedScope !== "all" ||
+    onlyDp;
 
   const filteredSchools = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -145,8 +187,16 @@ export default function SecondaryEmiDseTable({
     });
   }, [schools, search, selectedDistrict, selectedKind, selectedMoi, selectedScope, onlyDp]);
 
+  const visibleSchools = useMemo(
+    () => filteredSchools.slice(0, visibleLimit),
+    [filteredSchools, visibleLimit],
+  );
+  const displayMatchedTotal = !allSchools && !isFiltered ? totalSchools : filteredSchools.length;
+
   const handleSelectDistrictFromTable = (slug: string) => {
+    ensureAllSchools();
     setSelectedDistrict(slug);
+    setVisibleLimit(PAGE_SIZE);
     const target = document.getElementById("schools");
     if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -158,6 +208,7 @@ export default function SecondaryEmiDseTable({
     setSelectedMoi("all");
     setSelectedScope("all");
     setOnlyDp(false);
+    setVisibleLimit(PAGE_SIZE);
   };
 
   const linkCls = "underline underline-offset-4 decoration-[var(--p-purple)]";
@@ -337,8 +388,11 @@ export default function SecondaryEmiDseTable({
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="font-serif text-2xl font-bold">{labels.schoolsHeading}</h2>
           <p className="text-sm font-semibold text-[var(--p-purple)] tabular-nums">
-            {labels.showingPrefix} {filteredSchools.length} {labels.showingMid}{" "}
-            {schools.length} {labels.showingSuffix}
+            {loadingAll
+              ? locale === "sc"
+                ? "正在载入全港 439 校…"
+                : "正在載入全港 439 校…"
+              : `${labels.showingPrefix} ${displayMatchedTotal} ${labels.showingMid} ${totalSchools} ${labels.showingSuffix}`}
           </p>
         </div>
 
@@ -348,14 +402,23 @@ export default function SecondaryEmiDseTable({
             <input
               type="search"
               value={search}
-              onChange={(e) => setSearch(e.target.value)}
+              onFocus={ensureAllSchools}
+              onChange={(e) => {
+                ensureAllSchools();
+                setSearch(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               placeholder={labels.searchPlaceholder}
               aria-label={labels.searchPlaceholder}
               className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)] focus:border-[var(--p-purple)] focus:outline-none"
             />
             <select
               value={selectedDistrict}
-              onChange={(e) => setSelectedDistrict(e.target.value)}
+              onChange={(e) => {
+                ensureAllSchools();
+                setSelectedDistrict(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               aria-label={labels.allDistricts}
               className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
             >
@@ -368,7 +431,11 @@ export default function SecondaryEmiDseTable({
             </select>
             <select
               value={selectedKind}
-              onChange={(e) => setSelectedKind(e.target.value)}
+              onChange={(e) => {
+                ensureAllSchools();
+                setSelectedKind(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               aria-label={labels.allKinds}
               className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
             >
@@ -381,7 +448,11 @@ export default function SecondaryEmiDseTable({
             </select>
             <select
               value={selectedMoi}
-              onChange={(e) => setSelectedMoi(e.target.value)}
+              onChange={(e) => {
+                ensureAllSchools();
+                setSelectedMoi(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               aria-label={labels.allMoi}
               className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
             >
@@ -400,7 +471,11 @@ export default function SecondaryEmiDseTable({
                 <button
                   key={opt.value}
                   type="button"
-                  onClick={() => setSelectedScope(opt.value)}
+                  onClick={() => {
+                    ensureAllSchools();
+                    setSelectedScope(opt.value);
+                    setVisibleLimit(PAGE_SIZE);
+                  }}
                   className={`rounded-full border px-3 py-1 font-semibold transition ${
                     selectedScope === opt.value
                       ? "border-[var(--p-fg)] bg-[var(--p-fg)] text-white"
@@ -417,7 +492,11 @@ export default function SecondaryEmiDseTable({
                 <input
                   type="checkbox"
                   checked={onlyDp}
-                  onChange={(e) => setOnlyDp(e.target.checked)}
+                  onChange={(e) => {
+                    ensureAllSchools();
+                    setOnlyDp(e.target.checked);
+                    setVisibleLimit(PAGE_SIZE);
+                  }}
                   className="h-4 w-4 accent-[var(--p-purple)]"
                 />
                 {labels.onlyDpLabel}
@@ -439,8 +518,9 @@ export default function SecondaryEmiDseTable({
             {labels.emptyState}
           </p>
         ) : (
+          <>
           <div className="grid gap-3 md:grid-cols-2">
-            {filteredSchools.map((sch) => {
+            {visibleSchools.map((sch) => {
               const moiBadgeCls =
                 sch.moiTier === "emi"
                   ? "bg-purple-100 text-purple-900 border-purple-300"
@@ -540,6 +620,28 @@ export default function SecondaryEmiDseTable({
               );
             })}
           </div>
+          {(!allSchools || visibleLimit < filteredSchools.length) && (
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <button
+                type="button"
+                disabled={loadingAll}
+                onClick={() => {
+                  ensureAllSchools();
+                  setVisibleLimit((v) => v + PAGE_SIZE);
+                }}
+                className="rounded-xl border border-[var(--p-fg)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--p-fg)] transition hover:bg-stone-50 disabled:opacity-60"
+              >
+                {loadingAll
+                  ? locale === "sc"
+                    ? "正在载入其余学校…"
+                    : "正在載入其餘學校…"
+                  : locale === "sc"
+                    ? `加载更多学校（当前显示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`
+                    : `載入更多學校（目前顯示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`}
+              </button>
+            </div>
+          )}
+          </>
         )}
       </section>
     </div>

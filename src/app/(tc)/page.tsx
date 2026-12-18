@@ -1,3 +1,4 @@
+import Link from "next/link";
 import StoryGrid from "@/components/StoryGrid";
 import SiteHeader from "@/components/SiteHeader";
 import Localize from "@/components/Localize";
@@ -35,8 +36,16 @@ export default function Home({ locale = "tc" }: { locale?: Locale }) {
       <footer className={styles.footer}>
         <strong>{L("港学荟", locale)}</strong>
         <p>{L("平台评级供家长选校参考。招生安排以学校当届公告为准。", locale)}</p>
-        <a href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评级方法", locale)} →</a>
-        <a href={localeHref("/questions", locale)}>{L("面试题库", locale)} →</a>
+        <a href={localeHref("/schools", locale)}>{L("三学段名录", locale)}</a>
+        <a href={localeHref("/lists", locale)}>{L("公开数据专题", locale)}</a>
+        <a href={localeHref("/estates", locale)}>{L("屋苑校网", locale)}</a>
+        <a href={localeHref("/questions", locale)}>{L("面试题库", locale)}</a>
+        {locale === "sc" && <Link href="/cn/new-arrivals">{L("内地家庭来港问答", locale)}</Link>}
+        <a href={localeHref("/about", locale)}>{L("关于港学荟", locale)}</a>
+        <a href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评级方法", locale)}</a>
+        <a href={localeHref("/contact", locale)}>{L("联络与更正", locale)}</a>
+        <a href={localeHref("/privacy", locale)}>{L("隐私说明", locale)}</a>
+        <a href={localeHref("/terms", locale)}>{L("使用与引用条款", locale)}</a>
       </footer>
     </main>
     </Localize>

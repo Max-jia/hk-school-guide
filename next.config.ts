@@ -46,6 +46,8 @@ const legacyRedirects = [
   { source: "/index-tc.html", destination: "/", permanent: true },
   { source: "/reports.html", destination: "/reports", permanent: true },
   { source: "/explore.html", destination: "/tools", permanent: true },
+  { source: "/new-arrivals", destination: "/cn/new-arrivals", permanent: true },
+  { source: "/new-arrivals/:slug", destination: "/cn/new-arrivals/:slug", permanent: true },
   { source: "/primary.html", destination: "/tools", permanent: true },
   { source: "/kindergarten.html", destination: "/tools", permanent: true },
   { source: "/interview-questions.html", destination: "/questions", permanent: true },
@@ -68,7 +70,39 @@ const nextConfig: NextConfig = {
   // are rejected as cross-origin when opened via 127.0.0.1.
   allowedDevOrigins: ["127.0.0.1", "localhost"],
   async headers() {
-    return [{ source: "/blog-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }, { source: "/directory-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }];
+    const isDev = process.env.NODE_ENV !== "production";
+    const scriptSrc = [
+      "'self'",
+      "'unsafe-inline'",
+      ...(isDev ? ["'unsafe-eval'"] : []),
+      "https://www.googletagmanager.com",
+      "https://www.google-analytics.com",
+    ].join(" ");
+    const securityHeaders = [
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "X-Frame-Options", value: "SAMEORIGIN" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+      {
+        key: "Content-Security-Policy",
+        value: [
+          "default-src 'self'",
+          `script-src ${scriptSrc}`,
+          "style-src 'self' 'unsafe-inline'",
+          "img-src 'self' data: https:",
+          "font-src 'self' data:",
+          "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+          "frame-ancestors 'self'",
+          "base-uri 'self'",
+          "form-action 'self'",
+        ].join("; "),
+      },
+    ];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      { source: "/blog-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+      { source: "/directory-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+    ];
   },
   async redirects() {
     return [...skhylRedirects, ...legacyRedirects];

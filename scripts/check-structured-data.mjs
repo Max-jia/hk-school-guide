@@ -102,11 +102,41 @@ for (const rep of flagshipReports) {
   }
 }
 
+// 5. GEO & E-E-A-T guardrails: llms.txt, llms-full.txt, 4 trust routes, security headers, and clean sitemap
+assert.ok(read("public/llms.txt").includes("2026-12-18"), "public/llms.txt must reflect 2026-12-18 update");
+assert.ok(read("public/llms-full.txt").includes("secondary-emi-dse-2026"), "public/llms-full.txt missing benchmark datasets");
+
+for (const slug of ["about", "contact", "privacy", "terms"]) {
+  assert.ok(fs.existsSync(path.join(ROOT, `src/app/(tc)/${slug}/page.tsx`)), `Missing TC trust page /${slug}`);
+  assert.ok(fs.existsSync(path.join(ROOT, `src/app/(sc)/cn/${slug}/page.tsx`)), `Missing SC trust page /cn/${slug}`);
+}
+
+const nextCfg = read("next.config.ts");
+for (const h of ["X-Content-Type-Options", "X-Frame-Options", "Referrer-Policy", "Permissions-Policy", "Content-Security-Policy"]) {
+  assert.ok(nextCfg.includes(h), `next.config.ts missing security header ${h}`);
+}
+
+const sitemapSrc = read("src/app/sitemap.ts");
+assert.ok(!sitemapSrc.includes("directoryPagePath"), "src/app/sitemap.ts should not emit paginated /directory/page/N URLs");
+
+// 6. Report client split JSON data checks (439 secondary + 708 KG)
+for (const [rel, expectedLen] of [
+  ["public/directory-data/secondary-emi-dse-schools-tc.json", 439],
+  ["public/directory-data/secondary-emi-dse-schools-sc.json", 439],
+  ["public/directory-data/kg-vacancy-schools-tc.json", 708],
+  ["public/directory-data/kg-vacancy-schools-sc.json", 708],
+]) {
+  const rows = JSON.parse(read(rel));
+  assert.equal(rows.length, expectedLen, `${rel}: expected ${expectedLen} rows, got ${rows.length}`);
+}
+
 console.log(
   JSON.stringify({
     ok: true,
     toolRoutesChecked: toolChecks.length,
     flagshipDatasetsChecked: flagshipReports.length,
     distributionFilesVerified: assetCount,
+    trustPagesChecked: 8,
+    lazyClientFilesChecked: 4,
   }),
 );

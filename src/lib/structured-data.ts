@@ -34,6 +34,17 @@ export function siteEntityNodes(locale: Locale): JsonLdNode[] {
         caption: L("港学荟", locale),
       },
       description: L("整理香港学校资料、升学路线和择校工具，供家长核对公开信息和规划下一步。", locale),
+      areaServed: {
+        "@type": "Place",
+        name: L("香港特別行政區", locale),
+      },
+      correctionsPolicy: `${SITE_URL}${localeHref("/about/data-methodology#corrections", locale)}`,
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "editorial corrections",
+        url: `${SITE_URL}${localeHref("/contact", locale)}`,
+        availableLanguage: ["zh-Hant", "zh-Hans"],
+      },
       knowsAbout: [
         L("香港幼稚园、小学与中学资料", locale),
         "DSE",
@@ -51,6 +62,11 @@ export function siteEntityNodes(locale: Locale): JsonLdNode[] {
       description: L("把香港教育局公开数据做成看得懂的视觉内容：学校报告、择校工具、面试题库、热文与趋势。", locale),
       publisher: { "@id": ORGANIZATION_ID },
       inLanguage: [LOCALE_META.tc.htmlLang, LOCALE_META.sc.htmlLang],
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${SITE_URL}${localeHref("/schools/primary/directory", locale)}?q={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
     },
   ];
 }

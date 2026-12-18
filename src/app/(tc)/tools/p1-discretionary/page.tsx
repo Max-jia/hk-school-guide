@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     title: L("自行分配投表决策台 · 这一票投给谁", "tc"),
     description: L("计分防算错＋甲类必录取预检＋候选校对比＋投表决策报告。失败自动进统派，录取即锁定——这票投给谁要想清楚。", "tc"),
     url: "/tools/p1-discretionary",
+    images: [{ url: "/og-home.png", width: 1200, height: 630 }],
   },
+  twitter: { card: "summary_large_image", images: ["/og-home.png"] },
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {

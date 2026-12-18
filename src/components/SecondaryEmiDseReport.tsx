@@ -216,6 +216,19 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         </a>
       </nav>
 
+      {/* GEO 首屏直接結論卡 */}
+      <aside
+        aria-label={t("研究核心結論")}
+        className="rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{t("研究核心結論（2026/27 核驗）：")}</strong>
+          {t(
+            `全港 ${summary.totalSchools} 所中學開辦 ${n(summary.totalS1Classes)} 班中一，當中 ${summary.emiMath} 校（${summary.emiMathPct}%）全級英文教數學；僅 ${summary.degreeEnrolled} 校（${summary.degreeEnrolledPct}%）在官方年報明確公開學士實際入讀比例，另有 ${summary.pending} 校（${summary.pendingPct}%）尚待補證。`,
+          )}
+        </p>
+      </aside>
+
       {/* 4 格核心指標 */}
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4 tabular-nums">
         <div className="rounded-2xl border border-stone-300 bg-white p-4">
@@ -314,7 +327,9 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
       {/* 18 區對照 ＋ 439 校篩選明細 */}
       <SecondaryEmiDseTable
         districts={districtRows}
-        schools={schoolRows}
+        initialSchools={schoolRows.slice(0, 24)}
+        totalSchools={schoolRows.length}
+        schoolsDataUrl={`/directory-data/secondary-emi-dse-schools-${locale}.json`}
         locale={locale}
         labels={labels}
       />

@@ -48,6 +48,17 @@ export default function PartBReport({ locale }: { locale: Locale }) {
   const labels = ["首三志願", "第四至十", "第十一及後"];
   return (
     <>
+      <aside
+        aria-label={t("研究核心結論")}
+        className="mb-6 rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{t("研究核心結論（教育局年報附錄五實錄）：")}</strong>
+          {t(
+            "2025 年按住址校網經統一派位乙部獲派的 17,088 名學童中，77.4%（13,218 人）獲派首三志願、15.2%（2,597 人）獲派第四至十志願、7.4%（1,273 人）獲派第十一及後；全港 36 個小一校網兩年變化可於下表逐網核對。",
+          )}
+        </p>
+      </aside>
       <section className="rounded-2xl border border-stone-300 px-4 py-5 sm:p-6">
         <div className="flex items-baseline justify-between gap-2 flex-wrap">
           <h2 className={title}>{t("36網合計，多少人獲派首三？")}</h2>

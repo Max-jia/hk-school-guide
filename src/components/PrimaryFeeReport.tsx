@@ -78,6 +78,17 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
           {t("媒體資料")}（Markdown）
         </a>
       </nav>
+      <aside
+        aria-label={t("研究核心結論")}
+        className="rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{t("研究核心結論（2026 年 12 月 16 日收費證明核對）：")}</strong>
+          {t(
+            `覆蓋全港 ${data.rows.length} 所直資及私立小學（2025/26 與 2026/27 共 ${checked.length} 項可核對）；直資五年小一學費中位數連續兩年維持 28,600 元（共 21 項），已核對私立小學中有 ${increases} 項在 2026/27 上調學費，預算須按高小分級收費與校部課程分開計算。`,
+          )}
+        </p>
+      </aside>
       <section>
         <h2 className={title}>{t("加幅接近，每年要多留多少錢？")}</h2>
         <p>

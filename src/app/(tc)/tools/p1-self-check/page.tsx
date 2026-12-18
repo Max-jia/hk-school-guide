@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     description:
       L("交表前先做派位体检：算出乙类计分、过一遍5条自查清单，生成可分享的结果卡。", "tc"),
     url: "/tools/p1-self-check",
+    images: [{ url: "/og-home.png", width: 1200, height: 630 }],
   },
+  twitter: { card: "summary_large_image", images: ["/og-home.png"] },
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {

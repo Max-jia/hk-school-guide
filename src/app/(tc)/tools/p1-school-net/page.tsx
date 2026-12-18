@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     title: L("小一校网数据库：36 个校网 × 官立资助小学名单", "tc"),
     description: L("输入校网即可查看网内全部参加派位小学，数据来自教育局 2027/28 官方名册。", "tc"),
     url: "/tools/p1-school-net",
+    images: [{ url: "/og-home.png", width: 1200, height: 630 }],
   },
+  twitter: { card: "summary_large_image", images: ["/og-home.png"] },
 };
 
 export default function Page({ locale = "tc" }: { locale?: Locale }) {

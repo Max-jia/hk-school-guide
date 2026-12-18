@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { localeHref, type Locale } from "@/lib/locale";
 
 export type KgDistrictRow = {
@@ -93,22 +93,56 @@ function StatusBadge({
   );
 }
 
+const PAGE_SIZE = 24;
+
 export default function KgVacancyTable({
   districts,
-  schools,
+  initialSchools,
+  totalSchools,
+  schoolsDataUrl,
   locale,
 }: {
   districts: KgDistrictRow[];
-  schools: KgSchoolRow[];
+  initialSchools: KgSchoolRow[];
+  totalSchools: number;
+  schoolsDataUrl: string;
   locale: Locale;
 }) {
   const t = (tc: string, sc: string) => (locale === "tc" ? tc : sc);
   const href = (path: string) => localeHref(path, locale);
 
+  const [allSchools, setAllSchools] = useState<KgSchoolRow[] | null>(null);
+  const [loadingAll, setLoadingAll] = useState(false);
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
+
   const [order, setOrder] = useState<DistrictOrder>("k1YPct");
   const [selectedDistrict, setSelectedDistrict] = useState<string>("all");
   const [gradeFilter, setGradeFilter] = useState<GradeFilter>("all");
   const [q, setQ] = useState("");
+
+  const ensureAllSchools = () => {
+    if (allSchools) return;
+    if (!fetchPromiseRef.current) {
+      setLoadingAll(true);
+      fetchPromiseRef.current = fetch(schoolsDataUrl, { cache: "force-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<KgSchoolRow[]>;
+        })
+        .then((rows) => {
+          setAllSchools(rows);
+        })
+        .catch(() => {
+          fetchPromiseRef.current = null;
+        })
+        .finally(() => {
+          setLoadingAll(false);
+        });
+    }
+  };
+
+  const schools = allSchools ?? initialSchools;
 
   const sortedDistricts = [...districts].sort((a, b) => {
     if (order === "k1YPct") {
@@ -160,13 +194,19 @@ export default function KgVacancyTable({
     );
   });
 
+  const isFiltered = query.length > 0 || selectedDistrict !== "all" || gradeFilter !== "all";
+  const displayMatchedTotal = !allSchools && !isFiltered ? totalSchools : filteredSchools.length;
+  const visibleSchools = filteredSchools.slice(0, visibleLimit);
+
   const activeDistObj =
     selectedDistrict === "all"
       ? null
       : districts.find((d) => d.slug === selectedDistrict) ?? null;
 
   const chooseDistrict = (slug: string) => {
+    ensureAllSchools();
     setSelectedDistrict((prev) => (prev === slug ? "all" : slug));
+    setVisibleLimit(PAGE_SIZE);
   };
 
   return (
@@ -253,7 +293,15 @@ export default function KgVacancyTable({
                   <a className={link} href={href(`/lists/${d.slug}-kg-full-day`)}>
                     {t("全日班學費表", "全日班学费表")}
                   </a>
-                  <a className={link} href="#schools" onClick={() => setSelectedDistrict(d.slug)}>
+                  <a
+                    className={link}
+                    href="#schools"
+                    onClick={() => {
+                      ensureAllSchools();
+                      setSelectedDistrict(d.slug);
+                      setVisibleLimit(PAGE_SIZE);
+                    }}
+                  >
                     {t("查本區學校 ↓", "查本区学校 ↓")}
                   </a>
                 </div>
@@ -349,7 +397,12 @@ export default function KgVacancyTable({
             <input
               type="search"
               value={q}
-              onChange={(e) => setQ(e.target.value)}
+              onFocus={ensureAllSchools}
+              onChange={(e) => {
+                ensureAllSchools();
+                setQ(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               className={control}
               placeholder={t("例如 迦南、真光、東涌、619841", "例如 迦南、真光、东涌、619841")}
             />
@@ -358,7 +411,11 @@ export default function KgVacancyTable({
             {t("地區", "地区")}
             <select
               value={selectedDistrict}
-              onChange={(e) => setSelectedDistrict(e.target.value)}
+              onChange={(e) => {
+                ensureAllSchools();
+                setSelectedDistrict(e.target.value);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               className={control}
             >
               <option value="all">{t("全部 18 區（708 所）", "全部 18 区（708 所）")}</option>
@@ -373,7 +430,11 @@ export default function KgVacancyTable({
             {t("空缺狀態", "空缺状态")}
             <select
               value={gradeFilter}
-              onChange={(e) => setGradeFilter(e.target.value as GradeFilter)}
+              onChange={(e) => {
+                ensureAllSchools();
+                setGradeFilter(e.target.value as GradeFilter);
+                setVisibleLimit(PAGE_SIZE);
+              }}
               className={control}
             >
               <option value="all">{t("全部學校", "全部学校")}</option>
@@ -388,7 +449,9 @@ export default function KgVacancyTable({
 
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span role="status" className="font-medium">
-            {t("顯示", "显示")} {filteredSchools.length} / {schools.length} {t("所", "所")}
+            {loadingAll
+              ? t("正在載入 708 所幼稚園…", "正在载入 708 所幼稚园…")
+              : `${t("顯示", "显示")} ${displayMatchedTotal} / ${totalSchools} ${t("所", "所")}`}
             {activeDistObj
               ? ` · ${activeDistObj.zhLabel}（K1 ${activeDistObj.vacancy2026_27.k1Y}/${activeDistObj.vacancy2026_27.total} ${t("有空缺", "有空缺")}）`
               : ""}
@@ -400,6 +463,7 @@ export default function KgVacancyTable({
               setQ("");
               setSelectedDistrict("all");
               setGradeFilter("all");
+              setVisibleLimit(PAGE_SIZE);
             }}
           >
             {t("重設條件", "重设条件")}
@@ -411,8 +475,9 @@ export default function KgVacancyTable({
             {t("沒有相符幼稚園，請嘗試放寬地區或空缺篩選。", "没有相符幼稚园，请尝试放宽地区或空缺筛选。")}
           </p>
         ) : (
+          <>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {filteredSchools.map((s) => (
+            {visibleSchools.map((s) => (
               <li
                 key={s.scrn}
                 className="rounded-xl border border-stone-300 bg-[var(--p-card)] p-4 text-sm"
@@ -453,6 +518,27 @@ export default function KgVacancyTable({
               </li>
             ))}
           </ul>
+          {(!allSchools || visibleLimit < filteredSchools.length) && (
+            <div className="mt-5 flex justify-center">
+              <button
+                type="button"
+                disabled={loadingAll}
+                onClick={() => {
+                  ensureAllSchools();
+                  setVisibleLimit((v) => v + PAGE_SIZE);
+                }}
+                className="rounded-xl border border-[var(--p-fg)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--p-fg)] transition hover:bg-stone-50 disabled:opacity-60"
+              >
+                {loadingAll
+                  ? t("正在載入其餘幼稚園…", "正在载入其余幼稚园…")
+                  : t(
+                      `顯示更多幼稚園（目前顯示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`,
+                      `显示更多幼稚园（当前显示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`,
+                    )}
+              </button>
+            </div>
+          )}
+          </>
         )}
       </section>
     </>

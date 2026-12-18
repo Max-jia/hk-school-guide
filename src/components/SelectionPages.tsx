@@ -11,6 +11,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SchoolListSearch from "@/components/SchoolListSearch";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
+import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import {
   lists,
@@ -77,6 +78,13 @@ function pairInfo(slug: string) {
     intro: `一般上學時間分別為${l.start}和${r.start}。小一全年全科測考，${l.name}列${assessment(l)}，${r.name}列${assessment(r)}。下表另列高小安排、上課語言及升中關係。`,
   };
 }
+const DATASET_OG_IMAGE: Record<string, (locale: Locale) => string> = {
+  "primary-fee-changes": (loc) => `/data/primary-fee-changes-${loc}.png`,
+  "p1-allocation-2025": (loc) => `/data/p1-part-b-2024-25-${loc}.png`,
+  "kg-closures-vacancies": (loc) => `/data/kg-closures-vacancies-${loc}.png`,
+  "secondary-emi-dse-2026": (loc) => `/data/secondary-emi-dse-2026-${loc}.png`,
+};
+
 export function selectionMeta(locale: Locale, slug = "", vs = false): Metadata {
   const info = vs ? pairInfo(slug) : data(slug);
   const { t } = words(locale);
@@ -84,12 +92,19 @@ export function selectionMeta(locale: Locale, slug = "", vs = false): Metadata {
   const title = t(info.title),
     description = t(info.intro);
   const url = localeHref(path, locale);
+  const ogImage = !vs && DATASET_OG_IMAGE[slug] ? DATASET_OG_IMAGE[slug](locale) : "/og-home.png";
   return {
     title,
     description,
     alternates: { canonical: url, languages: languageAlternates(path) },
-    openGraph: { title, description, url },
-    twitter: { card: "summary", title, description },
+    openGraph: {
+      type: "website",
+      title,
+      description,
+      url,
+      images: [{ url: ogImage, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage] },
   };
 }
 export function SelectionFrame({
@@ -524,6 +539,17 @@ export function PairPage({ locale, slug }: { locale: Locale; slug: string }) {
   };
   return (
     <SelectionFrame locale={locale} path={pairPath(slug)} {...pairInfo(slug)}>
+      <aside
+        aria-label={t("核心結論")}
+        className="mb-4 rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{t("兩校對照核心結論（2026/27《小學概覽》核對）：")}</strong>
+          {t(
+            `${a.name}與${b.name}同屬小一 ${net} 校網。一般上課時間為 ${a.start} 對比 ${b.start}；小二至六全年全科測考為「${assessment(a, 2)}」對比「${assessment(b, 2)}」；升中關係為「${a.route || "概覽未列三類關係"}」對比「${b.route || "概覽未列三類關係"}」。`,
+          )}
+        </p>
+      </aside>
       <p className={panel}>{t(time)}</p>
       <table className="mt-6 w-full table-fixed text-left text-sm sm:text-base">
         <caption className="mb-4 text-left">{t("《小學概覽2026》兩校資料")}</caption>
@@ -556,7 +582,7 @@ export function PairPage({ locale, slug }: { locale: Locale; slug: string }) {
       </table>
       <p className={muted + " my-3"}>
         {t(
-          "測考次數只計全科，不包含所有功課及小測。兩校列在2027年度自行分配學位名冊，乙部須看當屆選校名冊。",
+          "資料依據 2026/27《小學概覽》及教育局 2027 年小一自行分配名冊核對（更新：2026-11-24）。測考次數只計全科，不包含所有功課及小測；乙部須看當屆選校名冊。",
         )}
       </p>
       <div className="my-6 grid gap-3 sm:grid-cols-2">
@@ -588,6 +614,33 @@ export function PairPage({ locale, slug }: { locale: Locale; slug: string }) {
             answer: `先在當屆${net}網選校名冊核對兩校和收生性別。若兩所都可填，請家人分開寫下哪所更願意讀，再比較接送、授課語言和升中條件。校網往績無法算出兩校各自的第二志願機會，第三志願也要選一家能接受的學校。`,
           },
         ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            jsonLdGraph(locale, [
+              {
+                ...webPageJsonLd({
+                  path: pairPath(slug),
+                  title: pairInfo(slug).title,
+                  description: pairInfo(slug).intro,
+                  locale,
+                }),
+                dateModified: "2026-11-24",
+              },
+              breadcrumbJsonLd(
+                pairPath(slug),
+                [
+                  { name: "首頁", path: "/" },
+                  { name: "同網兩校比較", path: "/lists/primary-pairs" },
+                  { name: `${a.name} vs ${b.name}`, path: pairPath(slug) },
+                ],
+                locale,
+              ),
+            ]),
+          ),
+        }}
       />
     </SelectionFrame>
   );

@@ -1,20 +1,26 @@
+import Link from "next/link";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import blogMeta from "@/content/blog-meta.json";
 
 const ADMISSION_LINKS = [
+  { label: "439校中学语言与DSE透明度", href: "/lists/secondary-emi-dse-2026" },
+  { label: "708校幼稚园停办与K1空缺", href: "/lists/kg-closures-vacancies" },
+  { label: "93所直私小学五年学费变化", href: "/lists/primary-fee-changes" },
+  { label: "36网小一乙部派位两年实录", href: "/lists/p1-allocation-2025" },
   { label: "小一校网逐网分析", href: "/blog/topics/school-net-primary" },
   { label: "2027/28 小一派位指南", href: "/blog/hk-p1-admission-guide-2027" },
   { label: "2027/28 中一自行分配指南", href: "/blog/secondary-discretionary-guide" },
-  { label: "幼稚园面试攻略", href: "/blog/topics/kindergarten-interviews" },
+  { label: "2027/28 入学报名日历 (.ics)", href: "/tools/admissions-calendar-2027" },
 ];
 
 const PLANNING_LINKS = [
-  { label: "按地区和学段查学校", href: "/lists" },
-  { label: "初中授课语言与DSE去向", href: "/lists/secondary-dse-english" },
-  { label: "屋苑及门牌查校网", href: "/estates" },
-  { label: "2026/27 香港学校学费总览", href: "/blog/topics/school-fees-2026-27" },
+  { label: "地址／屋苑查校网地图", href: "/tools/school-net-map" },
+  { label: "2027/28 中一自行分配配对器", href: "/tools/s1-discretionary-matcher" },
+  { label: "一条龙／直属／联系升中图谱", href: "/tools/primary-to-secondary-pathways" },
+  { label: "15年升学真实学费总账计算机", href: "/tools/hk-education-cost-calculator" },
   { label: "小一志愿结构模拟器", href: "/tools/p1-simulator" },
-  { label: "全港36个小一校网查询", href: "/tools/p1-school-net" },
+  { label: "屋苑及门牌查校网", href: "/estates" },
+  { label: "按地区和学段查学校与榜单", href: "/lists" },
   { label: "学校深度报告索引", href: "/reports" },
 ];
 
@@ -124,7 +130,7 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
             <div className="w-1/2">
               <h4 className="font-mono text-xs uppercase text-[var(--p-fg)]">{L("选校与预算", locale)}</h4>
               <ul className="m-0 mt-2 list-none p-0">
-                {locale === "sc" && <li><a className="hover:underline" href="/cn/new-arrivals">内地家庭来港入学与租房选校</a></li>}
+                {locale === "sc" && <li><Link className="hover:underline" href="/cn/new-arrivals">内地家庭来港入学与租房选校</Link></li>}
                 {PLANNING_LINKS.map((l) => (
                   <li key={l.href} className="mb-1.5">
                     <a
@@ -147,7 +153,11 @@ export default function SiteFooter({ locale = "tc" }: { locale?: Locale }) {
           </span>
           <p className="text-center text-sm text-[var(--p-secondary)]">
             {L("评级与数据为参考（非官方）· 数据来源：香港教育局 CHSC", locale)}{" · "}
-            <a className="underline" href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评估方法", locale)}</a>
+            <a className="underline" href={localeHref("/about", locale)}>{L("关于港学荟", locale)}</a>{" · "}
+            <a className="underline" href={localeHref("/about/data-methodology", locale)}>{L("资料来源与评估方法", locale)}</a>{" · "}
+            <a className="underline" href={localeHref("/contact", locale)}>{L("联络与更正", locale)}</a>{" · "}
+            <a className="underline" href={localeHref("/privacy", locale)}>{L("隐私说明", locale)}</a>{" · "}
+            <a className="underline" href={localeHref("/terms", locale)}>{L("使用与引用条款", locale)}</a>
           </p>
         </div>
       </div>

@@ -7,6 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
+import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import {
   checkedOn,
   estatePath,
@@ -50,14 +51,45 @@ export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
       description: addressText(description, locale),
       url: localeHref(path, locale),
       type: "website",
+      images: [{ url: "/og-home.png", width: 1200, height: 630 }],
     },
-    twitter: { card: "summary", title: addressText(title, locale), description: addressText(description, locale) },
+    twitter: {
+      card: "summary_large_image",
+      title: addressText(title, locale),
+      description: addressText(description, locale),
+      images: ["/og-home.png"],
+    },
   };
 }
 
 export function EstateNetIndex({ locale }: { locale: Locale }) {
+  const indexSchema = jsonLdGraph(locale, [
+    {
+      ...webPageJsonLd({
+        path: estatePath,
+        title: `香港熱門屋苑小一校網查詢｜${schoolYear}`,
+        description: `按香港屋苑、期數、樓座和門牌查 ${schoolYear} 小一校網。`,
+        locale,
+        type: "CollectionPage",
+      }),
+      dateModified: checkedOn,
+    },
+    breadcrumbJsonLd(
+      estatePath,
+      [
+        { name: "首頁", path: "/" },
+        { name: "按屋苑查小一校網", path: estatePath },
+      ],
+      locale,
+    ),
+  ]);
+
   return (
     <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: serializeJsonLd(indexSchema) }}
+    />
     <SiteHeader locale={locale} />
     <main className={frame}>
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
@@ -106,9 +138,33 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
   const path = `${estatePath}/${estate.slug}`;
   const netLabel = yearNetLabel(estate.nets, locale);
   const related = (estate.relatedSlugs ?? []).map(getEstate).filter(estate => estate !== undefined);
+  const detailSchema = jsonLdGraph(locale, [
+    {
+      ...webPageJsonLd({
+        path,
+        title: `${estate.name}小一校網`,
+        description: estate.summary,
+        locale,
+      }),
+      dateModified: estate.checkedOn ?? checkedOn,
+    },
+    breadcrumbJsonLd(
+      path,
+      [
+        { name: "首頁", path: "/" },
+        { name: "按屋苑查小一校網", path: estatePath },
+        { name: estate.name, path },
+      ],
+      locale,
+    ),
+  ]);
 
   return (
     <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: serializeJsonLd(detailSchema) }}
+    />
     <SiteHeader locale={locale} />
     <main className={frame}>
       <nav className="flex flex-wrap items-center justify-between gap-3 text-sm" aria-label={L("屋苑校網", locale)}>
@@ -134,6 +190,19 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
           </div>
         )}
       </header>
+
+      <aside
+        aria-label={L("核心結論", locale)}
+        className="mt-6 rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{L("核心結論：", locale)}</strong>
+          {L(
+            `依香港教育局 2027/28 官方校網界線與政府地址資料（核對日期 ${estate.checkedOn ?? checkedOn}），${estate.name}已核紀錄屬「${estate.nets.map((n) => `${n}校網`).join("、")}」（現列 ${estate.addresses.length} 條樓座／門牌）；小一統一派位乙部按實際住址門牌審核，中小學插班另查學校空缺。`,
+            locale,
+          )}
+        </p>
+      </aside>
 
       <section className={`mt-7 ${card}`} aria-labelledby="net-next">
         <h2 id="net-next" className="text-lg font-semibold">{L("查學校及排乙部志願", locale)}</h2>

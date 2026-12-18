@@ -34,8 +34,8 @@
     "typecheck": "tsc --noEmit",
     "check": "npm run lint && npm run typecheck && npm run build",
     "validate:p1-history": "node --experimental-strip-types scripts/validate-p1-allocation-history.mjs",
-    "predev": "node scripts/generate-directory-assets.cjs",
-    "prebuild": "node scripts/generate-directory-assets.cjs"
+    "predev": "node scripts/generate-directory-assets.cjs && node scripts/generate-report-client-data.mjs",
+    "prebuild": "node scripts/generate-directory-assets.cjs && node scripts/generate-report-client-data.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.3.0",

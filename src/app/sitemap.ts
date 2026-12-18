@@ -9,9 +9,8 @@ import { SITE_URL } from "@/lib/seo";
 import { LOCALES, localeHref, languageAlternates } from "@/lib/i18n";
 import { BLOG_CLUSTERS } from "@/lib/blog-clusters";
 import { DIRECTORY_SCHOOLS, SCHOOL_STAGES } from "@/lib/school-directory-pilot";
-import { directoryStaticPages } from "@/lib/school-directory-pages";
+import { METHODOLOGY_UPDATED_AT } from "@/lib/editorial-policy";
 import { directoryAlternates, directoryIndexable } from "@/lib/directory-search-policy";
-import { directoryPagePath } from "@/lib/school-directory-pagination";
 import { loadReport, reportRevisionDate } from "@/lib/reports";
 import { checkedOn, estatePath, estates } from "@/lib/estate-school-nets";
 
@@ -71,9 +70,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const datasetDates: Record<string, string> = {
+    "/lists": "2026-12-18",
+    "/lists/secondary-emi-dse-2026": "2026-12-17",
+    "/lists/kg-closures-vacancies": "2026-12-17",
+    "/lists/primary-fee-changes": "2026-12-16",
+    "/lists/p1-allocation-2025": "2026-12-16",
+  };
+
   const base: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
+      lastModified: "2026-12-18",
       changeFrequency: "weekly",
       priority: 1,
     },
@@ -89,42 +97,50 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/tools`,
+      lastModified: "2026-12-18",
       changeFrequency: "monthly",
       priority: 0.6,
     },
-    { url: `${SITE_URL}/tools/admissions-calendar-2027`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/tools/admissions-calendar-2027`, lastModified: "2026-12-09", changeFrequency: "weekly", priority: 0.7 },
     {
       url: `${SITE_URL}/tools/kg-subsidy-calculator`,
+      lastModified: "2026-12-09",
       changeFrequency: "yearly",
       priority: 0.7,
     },
     {
       url: `${SITE_URL}/tools/p1-self-check`,
+      lastModified: "2026-11-15",
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/tools/p1-school-net`,
+      lastModified: "2026-11-15",
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/tools/school-net-map`,
+      lastModified: "2026-12-17",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/tools/s1-discretionary-matcher`,
+      lastModified: "2026-12-17",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/tools/primary-to-secondary-pathways`,
+      lastModified: "2026-12-17",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/tools/hk-education-cost-calculator`,
+      lastModified: "2026-12-17",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -143,11 +159,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: `${SITE_URL}/tools/p1-simulator`,
+      lastModified: "2026-11-15",
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${SITE_URL}/tools/p1-discretionary`,
+      lastModified: "2026-11-15",
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -193,27 +211,52 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.65,
     })),
-    ...directoryStaticPages().filter(({ page }) => Number(page) > 1).map(({ stage, page }) => ({
-      url: `${SITE_URL}${directoryPagePath(stage, Number(page))}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
     {
       url: `${SITE_URL}/planning`,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/about`,
+      lastModified: "2026-12-18",
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: `${SITE_URL}/about/data-methodology`,
+      lastModified: METHODOLOGY_UPDATED_AT,
       changeFrequency: "yearly",
       priority: 0.5,
     },
-    ...listPaths.map(path => ({ url: SITE_URL + path, changeFrequency: "monthly" as const, priority: 0.7 })),
+    {
+      url: `${SITE_URL}/contact`,
+      lastModified: "2026-12-18",
+      changeFrequency: "yearly",
+      priority: 0.5,
+    },
+    {
+      url: `${SITE_URL}/privacy`,
+      lastModified: "2026-12-18",
+      changeFrequency: "yearly",
+      priority: 0.4,
+    },
+    {
+      url: `${SITE_URL}/terms`,
+      lastModified: "2026-12-18",
+      changeFrequency: "yearly",
+      priority: 0.4,
+    },
+    ...listPaths.map((itemPath) => ({
+      url: SITE_URL + itemPath,
+      lastModified: datasetDates[itemPath] ?? (itemPath.startsWith("/compare/") ? "2026-11-24" : undefined),
+      changeFrequency: "monthly" as const,
+      priority: datasetDates[itemPath] ? 0.85 : 0.7,
+    })),
     ...posts,
     ...blogClusters,
     ...reportSitemap(),
   ];
   return [...withLocales(base), ...[arrivalRoot, ...guides.map(g=>arrivalRoot+"/"+g.slug)].map(path=>({
-    url:SITE_URL+path, changeFrequency:"monthly" as const, priority:0.7,
+    url:SITE_URL+path, lastModified: "2026-12-15", changeFrequency:"monthly" as const, priority:0.7,
   }))];
 }

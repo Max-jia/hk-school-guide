@@ -105,6 +105,18 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         </a>
       </nav>
 
+      <aside
+        aria-label={t("研究核心結論")}
+        className="rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
+      >
+        <p className="m-0">
+          <strong>{t("研究核心結論（2026 年 11 月名單核對）：")}</strong>
+          {t(
+            `全港 ${v26.totalSchools} 所參加幼稚園教育計劃學校之中，${v26.k1YPct}%（${v26.k1Y} 校）列有 K1 學位空缺；結合教育局《2025/26 學生人數統計》，幼稚園在讀人數由 2015 年至 2025 年累計大幅回落，五年合計停辦 ${totalClosures} 所，選校更應重視同區班制與師生比。`,
+          )}
+        </p>
+      </aside>
+
       <section className="rounded-2xl border border-stone-300 px-4 py-5 sm:p-6">
         <h2 className={title}>{t("全港幼稚園規模與空缺現況")}</h2>
         <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4 tabular-nums">
@@ -219,7 +231,13 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <KgVacancyTable districts={districts} schools={schools} locale={locale} />
+      <KgVacancyTable
+        districts={districts}
+        initialSchools={schools.slice(0, 24)}
+        totalSchools={schools.length}
+        schoolsDataUrl={`/directory-data/kg-vacancy-schools-${locale}.json`}
+        locale={locale}
+      />
 
       <section className="space-y-3 scroll-mt-20" id="method">
         <h2 className={title}>{t("統計口徑與官方出處")}</h2>

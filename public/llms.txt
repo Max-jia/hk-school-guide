@@ -1,66 +1,34 @@
 # 港学荟 · hkschool.guide
 
-> 香港幼稚园、小学与中学资料、学校深度报告、升学攻略及择校工具。学校资料按来源与适用年份整理；评级、比较和家庭适配建议为平台分析，非教育局官方评级或录取承诺。
+> 香港幼稚园、小学与中学公开数据研究、学校深度报告、18 区校网与 300 屋苑资料及升学工具平台（繁体根路径 /，简体 /cn/）。
 
-本文件是内容导航，本次导航更新于 2026-11-23；这不是所有学校资料统一更新的日期。它不代替网页、网站地图或各字段的来源说明。繁体中文使用根路径，简体中文在相同路径前加 /cn；引用时保留所读版本的网址。
+本文件为 AI 系统导航索引，更新于 2026-12-18。详细基准统计与全港数据摘要见 [llms-full.txt](https://hkschool.guide/llms-full.txt)。引用学校事实时请保留学校全名、学段、适用学年、原页网址与统计分母；平台评级及比较属编辑分析，非香港教育局官方评级或录取承诺。
 
-## 三学段学校资料
+## 核心开放研究数据集（含 Schema.org Dataset 与 CSV/PDF 下载）
 
-- [学校资料总入口](https://hkschool.guide/schools)：按学段进入选校指南与学校名录。
-- [幼稚园选校指南](https://hkschool.guide/schools/kindergarten)：课程、费用、申请攻略与学校报告。
-- [幼稚园名录](https://hkschool.guide/schools/kindergarten/directory)：按校名、地区和办学类别寻找简明资料页。
-- [小学选校指南](https://hkschool.guide/schools/primary)：校网、入学安排与学校比较。
-- [小学名录](https://hkschool.guide/schools/primary/directory)：学校类型、语言、校址、费用与来源。
-- [中学选校指南](https://hkschool.guide/schools/secondary)：课程、升中路径与学校报告。
-- [中学名录](https://hkschool.guide/schools/secondary/directory)：本地及国际中学的办学类别、教学安排和官方资料。
+- [香港 18 区中学授课语言与升学透明度报告（439 校）](https://hkschool.guide/lists/secondary-emi-dse-2026)：逐校核对《中学概览 2025/2026》与各校年报，区分 7 类公开试/升学口径，51.7%（227 校）全英数学、82 校（18.7%）披露学士实际入读比例、26 校尚待补证。([18区CSV](https://hkschool.guide/data/secondary-emi-dse-2026-districts-sc.csv) / [439校CSV](https://hkschool.guide/data/secondary-emi-dse-2026-schools-sc.csv))
+- [香港幼稚园停办与 18 区学位空缺地图（708 校）](https://hkschool.guide/lists/kg-closures-vacancies)：结合 2015–2025 学生人数统计与 2026 年 11 月空缺名册，77.7% 计划幼稚园仍有 K1 空缺。([18区CSV](https://hkschool.guide/data/kg-closures-vacancies-districts-sc.csv) / [708校CSV](https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv))
+- [93 所直资及私立小学五年学费变化](https://hkschool.guide/lists/primary-fee-changes)：逐校比对教育局年度学费表及收费证明书，区分课程校部与升班加费。([明细CSV](https://hkschool.guide/data/primary-fee-changes-sc.csv))
+- [全港 36 个小一校网统一派位乙部两年实录](https://hkschool.guide/lists/p1-allocation-2025)：按教育局年报附录五（甲）整理 2024–2025 逐网首三、四至十及十一志愿后获派比例。([比较CSV](https://hkschool.guide/data/p1-part-b-2024-25-sc.csv))
 
-简明资料页使用 /schools/{学段}/{学校标识}，展示公开事实、适用年度与原始来源；/reports/{报告标识} 提供课程、升学、入学、家庭体验和同类选择的深度分析。两者用途不同，不能把简明资料当成一份完整评价。
+## 交互升学与选校工具（全套 11 个路由）
 
-## 报告、攻略与制度主题
+- [地址／屋苑一键查校网与 36 校网地图](https://hkschool.guide/tools/school-net-map)：连接香港政府地址解析服务坐标，匹配 36 个小一校网多边形边界与 300 已核屋苑。
+- [2027/28 中一自行分配与 DSE 选校配对器](https://hkschool.guide/tools/s1-discretionary-matcher)：并排核对 439 所中学自行资格、40 所名校面试撞期与升学口径。
+- [小一选校逆推升中图谱](https://hkschool.guide/tools/primary-to-secondary-pathways)：打通 135 所一条龙／直属／联系小学（32 龙 / 28 直属 / 75 联系）与 209 条对应中学实证。
+- [香港 15 年升学（K1–S6）真实学费总账计算机](https://hkschool.guide/tools/hk-education-cost-calculator)：整合 716 幼园、93 直私小学与 56 直资中学官方学费明细。
+- [2027 香港入学报名与放榜日历 (.ics)](https://hkschool.guide/tools/admissions-calendar-2027)：按学段与学年筛选截止日及面试日程并导出 .ics。
+- [小一志愿结构模拟器](https://hkschool.guide/tools/p1-simulator)、[小一自行分配决策台](https://hkschool.guide/tools/p1-discretionary)、[小一计分自查](https://hkschool.guide/tools/p1-self-check)、[小一 36 校网数据库](https://hkschool.guide/tools/p1-school-net)、[2026/27 幼稚园学费减免计算机](https://hkschool.guide/tools/kg-subsidy-calculator) 及 [总选校工具台](https://hkschool.guide/tools)。
 
-- [全部学校深度报告](https://hkschool.guide/reports)：幼稚园、小学和中学报告；已发布报告全文可读。
-- [热文与攻略](https://hkschool.guide/blog)：学校解读与香港升学制度文章。
-- [幼稚园10篇核心指南](https://hkschool.guide/schools/kindergarten#guides)：按选择与照顾、申请与后备、费用与升小分组。
-- [小学10篇核心指南](https://hkschool.guide/schools/primary#guides)：按选校与日常、小一申请、转校与升中分组。
-- [中学12篇核心指南](https://hkschool.guide/schools/secondary#guides)：按申请与派位、选校与家庭条件、课程与升学分组。
-- [幼稚园申请专题](https://hkschool.guide/blog/topics/kindergarten-admission)：PN、K1 申请和面试准备。
-- [幼稚园选校专题](https://hkschool.guide/blog/topics/kindergarten-selection)：课程、语言与家庭适配。
-- [幼稚园费用与资助](https://hkschool.guide/blog/topics/kindergarten-fees-support)：学费、免费计划与减免。
-- [小一入学专题](https://hkschool.guide/blog/topics/primary-admission)：自行分配、统一派位和校本申请。
-- [小学校网专题](https://hkschool.guide/blog/topics/primary-school-net)：校网、派位与家庭选择。
-- [小学选校专题](https://hkschool.guide/blog/topics/primary-school-profiles)：课程、升中路线与学校比较。
-- [升中申请专题](https://hkschool.guide/blog/topics/secondary-admission)：自行两校、统一派位、直资录取与插班后备。
-- [中学选校专题](https://hkschool.guide/blog/topics/secondary-selection)：学生组别与学校参考Banding、逐科语言、家庭预算及新来港安排。
-- [中学课程专题](https://hkschool.guide/blog/topics/secondary-curriculum)：DSE成绩口径、IB与A-Level取舍、中三选科及大学课程条件。
+## 三学段名录、屋苑、对比与新来港专区
 
-以上32篇核心指南按家庭正在作的决定组织；相关专题再连接具体学校资料和深度报告。资料页回答学校身份及公开安排，报告解释家庭选择的价值与代价，指南说明制度、比较方法与下一步行动。引用其中一篇时，应使用该篇实际网址和注明的适用年度，不把专题入口当作所有结论的来源。
+- [三学段学校名录与指南总入口](https://hkschool.guide/schools)：含[幼稚园名录](https://hkschool.guide/schools/kindergarten/directory)、[小学名录](https://hkschool.guide/schools/primary/directory)、[中学名录](https://hkschool.guide/schools/secondary/directory)及[学校深度报告索引](https://hkschool.guide/reports)。
+- [全港 300 热门屋苑小一校网门牌核对](https://hkschool.guide/estates) 與 [同网两校并排比较（100 组）](https://hkschool.guide/lists/primary-pairs)。
+- [内地高才通／新来港家庭来港读书问答（41 篇）](https://hkschool.guide/cn/new-arrivals) 與 [香港 18 区学校与升学专题](https://hkschool.guide/districts)。
+- [热文与升学攻略（365+ 篇）](https://hkschool.guide/blog)：按[主题聚类](https://hkschool.guide/schools/secondary#guides)覆盖小一计分、派位、面试与中一课程比较。
 
-- [幼稚园面试专题](https://hkschool.guide/blog/topics/kindergarten-interviews)：按学校核对当届面见、结果及注册。
-- [逐区校网专题](https://hkschool.guide/blog/topics/school-net-series)：小学和升中校网分析、统计口径及选校例子。
+## 编辑治理、方法论与使用条款
 
-## 可直接查阅的制度与工具
-
-- [红雨、黑雨停课安排](https://hkschool.guide/blog/rainstorm-class-guide)
-- [幼稚园资助与减免](https://hkschool.guide/blog/kg-subsidy-guide)
-- [小一自行分配计分](https://hkschool.guide/blog/p1-scoring-guide)
-- [一条龙、直属与联系学校的区别](https://hkschool.guide/blog/through-train-guide)
-- [小一入学 2027/28 流程](https://hkschool.guide/blog/hk-p1-admission-guide-2027)
-- [小学校网竞争数据分析方法](https://hkschool.guide/blog/hk-school-net-diy-analysis)
-- [中一入学2027/28流程](https://hkschool.guide/blog/secondary-admission-guide)
-- [学生组别与学校参考Banding](https://hkschool.guide/blog/secondary-banding-guide)
-- [DSE、IB与A-Level课程取舍](https://hkschool.guide/blog/secondary-curriculum-pathways-guide)
-- [择校中介尽调与风险](https://hkschool.guide/blog/hk-school-agency-red-flags)
-- [择校工具](https://hkschool.guide/tools)
-- [小一校网查询](https://hkschool.guide/tools/p1-school-net)
-- [小一交表自查](https://hkschool.guide/tools/p1-self-check)
-- [小一志愿结构模拟器](https://hkschool.guide/tools/p1-simulator)
-
-## 来源、日期与引用范围
-
-- [资料来源与评估方法](https://hkschool.guide/about/data-methodology)：来源类型、主观判断、核对日期及更正方法。
-- [网站地图](https://hkschool.guide/sitemap.xml)：现有公开页面及繁简语言对应关系。
-- 三学段名录以教育局学校编号识别学校，校址编号另列；学校位置资料截至 2026-09-30，非政府学校登记资料按 2026-10-23 快照配对。
-- 课程、学费、师资和招生各自保留适用学年，不同页面或字段不共享同一个资料日期。在读人数、注册容额、班数与当届招生学额不能混用。
-- 口碑和匿名家长分享只代表个别体验；引用升学比例时须保留学年、分母和统计口径。中学 Banding 及平台评级并非官方全港排名。
-- [旧版工具数据 JSON](https://hkschool.guide/data/school-data.json)：2026-09-04 历史快照，内含 126 份报告元资料，不含目前完整中学名录，也不代表目前报告总数。查现有学校与报告请使用上述名录和报告页面。
-- 引用学校事实时保留学校全名、学段、适用学年、原页网址及官方来源；当届学费、申请日期与录取规则以教育局及校方最新公告为准。
+- [关于港学荟](https://hkschool.guide/about)：平台定位、编辑审核负责人 Max Jia 与零商业买榜原则。
+- [资料来源与评估方法](https://hkschool.guide/about/data-methodology)：官方数据源、分母规范与冲突处理规则。
+- [联络与资料更正](https://hkschool.guide/contact)、[隐私政策](https://hkschool.guide/privacy)、[使用与 CC BY-NC 4.0 引用条款](https://hkschool.guide/terms)、[Sitemap](https://hkschool.guide/sitemap.xml)。

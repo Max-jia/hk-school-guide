@@ -30,6 +30,13 @@ export function s1MatcherMetadata(locale: Locale): Metadata {
       title: localizedTitle,
       description: localizedDesc,
       url,
+      images: [{ url: "/og-home.png", width: 1200, height: 630, alt: localizedTitle }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: localizedTitle,
+      description: localizedDesc,
+      images: ["/og-home.png"],
     },
   };
 }

@@ -10,7 +10,20 @@ const title = "2026/27 幼稚園學費減免計算機";
 const desc = "選半日或全日 K1、全日 N 班，按家庭收入或已知減免幅度，試算每月學費、膳費減免和家庭實付。";
 export function subsidyMetadata(locale: Locale): Metadata {
   const url = localeHref(path, locale);
-  return { title: L(title,locale), description: L(desc,locale), alternates: {canonical:url,languages:languageAlternates(path)}, openGraph:{title:L(title,locale),description:L(desc,locale),url} };
+  const tTitle = L(title, locale);
+  const tDesc = L(desc, locale);
+  return {
+    title: tTitle,
+    description: tDesc,
+    alternates: { canonical: url, languages: languageAlternates(path) },
+    openGraph: {
+      title: tTitle,
+      description: tDesc,
+      url,
+      images: [{ url: "/og-home.png", width: 1200, height: 630, alt: tTitle }],
+    },
+    twitter: { card: "summary_large_image", title: tTitle, description: tDesc, images: ["/og-home.png"] },
+  };
 }
 export default function KindergartenSubsidyPage({ locale }: { locale: Locale }) {
   const t = (s: string) => L(s,locale);

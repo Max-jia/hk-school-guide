@@ -5,15 +5,27 @@ import SiteFooter from "./SiteFooter";
 import ParentFaq from "./ParentFaq";
 import { L, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { calendarPath, calendarRows, checkedOn, hongKongMinute, intakes, stages, statuses, type CalendarQuery } from "@/lib/admissions-calendar";
-import { breadcrumbJsonLd, serializeJsonLd } from "@/lib/structured-data";
+import { ORGANIZATION_ID, breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import { SITE_URL } from "@/lib/seo";
 
 const title = "2027 香港入學日曆｜報名截止、面試與開放日";
 const description = "按學段和入學學年查 PN、K1、小一、中一及插班收表日期。另列中一面試與小學開放日，可按場次下載日曆。";
 export function calendarMetadata(locale: Locale): Metadata {
   const url = localeHref(calendarPath, locale);
-  return { title: L(title, locale), description: L(description, locale), alternates: { canonical: url, languages: languageAlternates(calendarPath) },
-    openGraph: { title: L(title, locale), description: L(description, locale), url } };
+  const tTitle = L(title, locale);
+  const tDesc = L(description, locale);
+  return {
+    title: tTitle,
+    description: tDesc,
+    alternates: { canonical: url, languages: languageAlternates(calendarPath) },
+    openGraph: {
+      title: tTitle,
+      description: tDesc,
+      url,
+      images: [{ url: "/og-home.png", width: 1200, height: 630, alt: tTitle }],
+    },
+    twitter: { card: "summary_large_image", title: tTitle, description: tDesc, images: ["/og-home.png"] },
+  };
 }
 const faq = [
   { question: "錯過小一自行分配，還能辦理統派嗎？", answer: "之前沒有交過小一入學申請，可在2027年1月22日或以前向教育局補交。已經申請但沒有自行學位的家庭，等選校通知書再辦統派選校。兩項手續有各自的期限。" },
@@ -46,10 +58,31 @@ export default async function AdmissionsCalendarPage({ locale, searchParams }: {
     { name: "intake", label: "打算何時入學？", all: "全部入學時間", options: intakes, value: intake },
     { name: "status", label: "收表狀態", all: "全部狀態", options: statuses, value: status },
   ];
-  const graph = { "@context": "https://schema.org", "@graph": [
-    { "@type": "WebApplication", "@id": url+"#application", url, name:t(title), description:t(description), applicationCategory:"EducationalApplication", operatingSystem:"Web", inLanguage:locale === "tc" ? "zh-Hant-HK" : "zh-Hans" },
-    breadcrumbJsonLd(calendarPath, [{name:"選校工具",path:"/tools"},{name:title,path:calendarPath}],locale),
-  ] };
+  const graph = jsonLdGraph(locale, [
+    {
+      ...webPageJsonLd({
+        path: calendarPath,
+        title,
+        description,
+        locale,
+        mainEntity: { "@id": url + "#application" },
+      }),
+      dateModified: checkedOn,
+    },
+    {
+      "@type": "WebApplication",
+      "@id": url + "#application",
+      url,
+      name: t(title),
+      description: t(description),
+      applicationCategory: "EducationalApplication",
+      operatingSystem: "Web",
+      isAccessibleForFree: true,
+      provider: { "@id": ORGANIZATION_ID },
+      inLanguage: locale === "tc" ? "zh-Hant-HK" : "zh-Hans",
+    },
+    breadcrumbJsonLd(calendarPath, [{ name: "選校工具", path: "/tools" }, { name: title, path: calendarPath }], locale),
+  ]);
   return <><SiteHeader locale={locale}/><main className="mx-auto max-w-5xl px-4 pb-12 sm:px-8">
     <header className="border-b border-stone-300 py-7 sm:py-10">
       <a href={localeHref("/tools",locale)} className="text-sm underline underline-offset-4">{t("選校工具")}</a>

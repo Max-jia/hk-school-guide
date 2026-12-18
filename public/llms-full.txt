@@ -1,0 +1,72 @@
+# 港学荟 · hkschool.guide — 完整基准事实与机器可读索引（llms-full）
+
+> 最后更新：2026-12-18｜主域名：https://hkschool.guide（繁体中文）/ https://hkschool.guide/cn（简体中文）｜数据许可：CC BY-NC 4.0（署名非商业引用，须保留口径与分母）
+
+## 1. 平台定位与数据治理红线
+
+- **定位**：独立整理香港特别行政区教育局（EDB）、家庭与学校合作事宜委员会（CHSC）及各校官方周年报告的教育研究与择校工具平台，不隶属于政府或任何学校。
+- **事实准则**：不虚构评价、不编造民间「Band 1/2/3」标签、不把「联招取录意向（Offers）」混同为「学士实际入读比例」，所有比较严格保留适用学年与统计分母。
+- **编辑审核与更正**：[关于港学荟](https://hkschool.guide/about) · [资料来源与评估方法](https://hkschool.guide/about/data-methodology) · [联络与资料更正](https://hkschool.guide/contact) · [隐私说明](https://hkschool.guide/privacy) · [引用条款](https://hkschool.guide/terms)
+
+## 2. 四大旗舰公开研究数据集（Verified Key Benchmarks）
+
+### 2.1 全港 439 所中学授课语言与升学资料透明度（2026/27 核验）
+- 页面：https://hkschool.guide/lists/secondary-emi-dse-2026 （简体 `/cn/lists/secondary-emi-dse-2026`）
+- 核对基准：《中学概览 2025/2026》439 所官立（29）、资助（352）、直资（56）、按位津贴（2）中学，合共开办 **1,733 班中一**。
+- 授课语言分布：全级英文教数学 **227 校（51.7%）**；按班组英文数学 **113 校（25.7%）**；中文数学 **99 校（22.6%）**。全港 56 所直资中学分布于 15 区，葵青、荃湾、屯门 3 区直资数为 0。
+- 公开试/升学口径 7 分类（严禁混算）：
+  1. `學士入讀人數或比例`：**82 校（18.7%）**
+  2. `取錄或升學意向`：**98 校（22.3%）**
+  3. `分科成績或達標率`：**85 校（19.4%）**
+  4. `畢業去向分布`：**79 校（18.0%）**
+  5. `個別例子或跨屆資料`：**39 校（8.9%）**
+  6. `較早屆別`：**30 校（6.8%）**
+  7. `尚待補證`：**26 校（5.9%）**
+  - 具备公开试或升学纪录合计 **413 校（94.1%）**。
+- 数据文件：
+  - 繁体 18 区汇总结：https://hkschool.guide/data/secondary-emi-dse-2026-districts-tc.csv
+  - 简体 18 区汇总表：https://hkschool.guide/data/secondary-emi-dse-2026-districts-sc.csv
+  - 繁体 439 校明细表：https://hkschool.guide/data/secondary-emi-dse-2026-schools-tc.csv
+  - 简体 439 校明细表：https://hkschool.guide/data/secondary-emi-dse-2026-schools-sc.csv
+
+### 2.2 香港幼稚园停办与 18 区学位空缺地图（708 校）
+- 页面：https://hkschool.guide/lists/kg-closures-vacancies
+- 核对基准：教育局《2015–2025 学年学生人数统计》及 2026 年 11 月参加「幼稚园教育计划」708 所幼稚园 K1–K3 空缺纪录。
+- 核心实证：**77.7%** 参加计划幼稚园仍列有 K1 空缺；全港 K1 适龄在读人数由 2015 年 65,323 人降至 2025 年 34,454 人。
+- 数据文件：
+  - 18 区汇总（简）：https://hkschool.guide/data/kg-closures-vacancies-districts-sc.csv
+  - 708 校明细（简）：https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv
+
+### 2.3 香港直资及私立小学五年学费变化（93 校）
+- 页面：https://hkschool.guide/lists/primary-fee-changes
+- 核对基准：2022/23 至 2026/27 学年直资及私立小学《收费证明书》、教育局年度收费表及《小学概览》，严格区分「同年级隔年加费」与「升班分级学费」。
+- 数据文件：https://hkschool.guide/data/primary-fee-changes-sc.csv
+
+### 2.4 全港 36 个小一校网统一派位乙部两年实录（2024–2025）
+- 页面：https://hkschool.guide/lists/p1-allocation-2025
+- 核对基准：教育局《小一入学报告书》附录五（甲）2024 与 2025 两届分网统计（2025 年分网合计 17,088 人：首三志愿 13,218 人 / 第四至十志愿 2,597 人 / 第十一志愿及后 1,273 人）。
+- 数据文件：https://hkschool.guide/data/p1-part-b-2024-25-sc.csv
+
+## 3. 全站交互工具清单（All 11 Routes）
+
+- https://hkschool.guide/tools （总选校匹配工作台）
+- https://hkschool.guide/tools/school-net-map （地址/屋苑查坐标与 36 个小一校网官方边界地图）
+- https://hkschool.guide/tools/s1-discretionary-matcher （2027/28 中一自行分配：439 校语言与 40 所名校面试撞期对比）
+- https://hkschool.guide/tools/primary-to-secondary-pathways （135 所具正式升中关系小学：32 一条龙 + 28 直属 + 75 联系，对应 209 条中学记录）
+- https://hkschool.guide/tools/hk-education-cost-calculator （K1–S6 15 年真实学费计算机：716 幼园 + 93 小学 + 56 直资中学）
+- https://hkschool.guide/tools/admissions-calendar-2027 （2027/28 全学段报名与面试 .ics 日历）
+- https://hkschool.guide/tools/p1-school-net （36 个小一校网 433 所官津小学名册）
+- https://hkschool.guide/tools/p1-self-check （小一自行分配计分自查）
+- https://hkschool.guide/tools/p1-discretionary （小一自行分配单票决策台）
+- https://hkschool.guide/tools/p1-simulator （小一统一派位甲乙部志愿风控模拟器）
+- https://hkschool.guide/tools/kg-subsidy-calculator （2026/27 幼稚园学费减免计算机）
+
+## 4. 核心内容集群 URL 模式
+
+- **三学段名录与学校简明档案**：`/schools/{kindergarten|primary|secondary}/directory` 與 `/schools/{stage}/{slug}`（繁体根路径 / 简体 `/cn/`，按搜索质量策略过滤薄页）。
+- **深度学校报告（274 份）**：`/reports` 與 `/reports/{slug}`，含官方年报出处、课程比较及与校方档案严格分栏展示之已核实家长匿名回馈区。
+- **热门屋苑小一校网门牌核对（300 屋苑）**：`/estates` 與 `/estates/{slug}`（繁体 + 简体共 602 页）。
+- **同网两校并排比较（100 组）**：`/lists/primary-pairs` 與 `/compare/{slug}`。
+- **内地家庭来港读书与高才通专题（41 篇）**：`/cn/new-arrivals` 與 `/cn/new-arrivals/{slug}`。
+- **升学指南与逐区校网文章**：`/blog` 與 `/blog/{slug}`。
+- **完整网站地图**：https://hkschool.guide/sitemap.xml
