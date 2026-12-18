@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "hk-school-open-data: Verified Hong Kong School Admissions, EMI, Vacancy & Tuition Datasets"
+message: "If you use these CSV datasets in research, journalism, or analysis, please cite hkschool.guide and retain the cohort, statistical denominator, and primary EDB/CHSC source URLs."
+type: dataset
+authors:
+  - name: "Max Jia"
+    alias: "HK School Guide (hkschool.guide)"
+version: "2026.12.18"
+date-released: "2026-12-18"
+license: CC-BY-NC-4.0
+url: "https://hkschool.guide/en"
+repository-code: "https://hkschool.guide/lists"
+keywords:
+  - hong-kong
+  - education
+  - open-data
+  - secondary-emi
+  - primary-one-admission
+  - kindergarten-vacancies
+  - dss-tuition-fees

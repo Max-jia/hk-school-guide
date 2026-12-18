@@ -256,7 +256,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogClusters,
     ...reportSitemap(),
   ];
-  return [...withLocales(base), ...[arrivalRoot, ...guides.map(g=>arrivalRoot+"/"+g.slug)].map(path=>({
-    url:SITE_URL+path, lastModified: "2026-12-15", changeFrequency:"monthly" as const, priority:0.7,
-  }))];
+  const enStaticPaths = [
+    { path: "/en", priority: 0.85 },
+    { path: "/en/datasets/secondary-emi-dse-2026", priority: 0.8 },
+    { path: "/en/datasets/kg-closures-vacancies", priority: 0.8 },
+    { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
+    { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
+    { path: "/en/guides/primary-one-admission", priority: 0.75 },
+    { path: "/en/guides/secondary-school-places-allocation", priority: 0.75 },
+    { path: "/en/guides/dss-and-private-school-fees", priority: 0.75 },
+    ...DISTRICTS.map((d) => ({ path: `/en/districts/${d.slug}`, priority: 0.7 })),
+  ];
+
+  return [
+    ...withLocales(base),
+    ...[arrivalRoot, ...guides.map((g) => arrivalRoot + "/" + g.slug)].map((itemPath) => ({
+      url: SITE_URL + itemPath,
+      lastModified: "2026-12-15",
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    ...enStaticPaths.map((item) => ({
+      url: `${SITE_URL}${item.path}`,
+      lastModified: "2026-12-18",
+      changeFrequency: "monthly" as const,
+      priority: item.priority,
+    })),
+  ];
 }

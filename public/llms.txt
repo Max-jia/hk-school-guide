@@ -27,6 +27,13 @@
 - [内地高才通／新来港家庭来港读书问答（41 篇）](https://hkschool.guide/cn/new-arrivals) 與 [香港 18 区学校与升学专题](https://hkschool.guide/districts)。
 - [热文与升学攻略（365+ 篇）](https://hkschool.guide/blog)：按[主题聚类](https://hkschool.guide/schools/secondary#guides)覆盖小一计分、派位、面试与中一课程比较。
 
+## 英文开放数据与 18 区指南专区（English Open-Data Hub · 26 Pages）
+
+- [HK School Guide English Hub](https://hkschool.guide/en)：面向外籍、回流及国际家庭的英文总入口，零虚构 Band 标签，全部引用官方数据分母。
+- 4 份英文开放数据集摘要（含英文 Schema.org Dataset）：[Secondary EMI & DSE (439)](https://hkschool.guide/en/datasets/secondary-emi-dse-2026)、[Kindergarten Closures & Vacancies (708)](https://hkschool.guide/en/datasets/kg-closures-vacancies)、[Primary Fee Changes (93)](https://hkschool.guide/en/datasets/primary-fee-changes)、[POA Part B Results (36 Nets)](https://hkschool.guide/en/datasets/p1-allocation-2025)。
+- 3 篇英文制度与学费指南：[Primary One Admission (POA)](https://hkschool.guide/en/guides/primary-one-admission)、[SSPA & Verifying EMI Schools](https://hkschool.guide/en/guides/secondary-school-places-allocation)、[DSS & Private School Fees](https://hkschool.guide/en/guides/dss-and-private-school-fees)。
+- 18 区英文概览页：`/en/districts/{slug}`（例如 [Kowloon City](https://hkschool.guide/en/districts/kowloon-city)、[Sha Tin](https://hkschool.guide/en/districts/sha-tin)）。
+
 ## 编辑治理、方法论与使用条款
 
 - [关于港学荟](https://hkschool.guide/about)：平台定位、编辑审核负责人 Max Jia 与零商业买榜原则。

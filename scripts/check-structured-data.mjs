@@ -130,6 +130,38 @@ for (const [rel, expectedLen] of [
   assert.equal(rows.length, expectedLen, `${rel}: expected ${expectedLen} rows, got ${rows.length}`);
 }
 
+// 7. Phase 3 checks: 18 district Band/ranking capture + 26-page /en route cluster
+const districtPageSrc = read("src/app/(tc)/districts/[slug]/page.tsx");
+assert.ok(districtPageSrc.includes("<ParentFaq"), "District page must emit ParentFaq (FAQPage)");
+assert.ok(districtPageSrc.includes("district-secondary"), "District page must render secondary transparency summary");
+
+const enLayoutSrc = read("src/app/(en)/layout.tsx");
+assert.ok(enLayoutSrc.includes('lang="en"'), "src/app/(en)/layout.tsx must set lang=\"en\"");
+
+const enFiles = [
+  "src/app/(en)/en/page.tsx",
+  "src/app/(en)/en/datasets/secondary-emi-dse-2026/page.tsx",
+  "src/app/(en)/en/datasets/kg-closures-vacancies/page.tsx",
+  "src/app/(en)/en/datasets/primary-fee-changes/page.tsx",
+  "src/app/(en)/en/datasets/p1-allocation-2025/page.tsx",
+  "src/app/(en)/en/guides/primary-one-admission/page.tsx",
+  "src/app/(en)/en/guides/secondary-school-places-allocation/page.tsx",
+  "src/app/(en)/en/guides/dss-and-private-school-fees/page.tsx",
+  "src/app/(en)/en/districts/[slug]/page.tsx",
+];
+
+for (const rel of enFiles) {
+  assert.ok(fs.existsSync(path.join(ROOT, rel)), `Missing /en route file ${rel}`);
+  if (rel.includes("/en/datasets/")) {
+    assert.ok(read(rel).includes("enDatasetJsonLd("), `${rel}: missing enDatasetJsonLd call`);
+  }
+}
+
+assert.ok(sitemapSrc.includes("/en/datasets/secondary-emi-dse-2026"), "sitemap.ts missing /en dataset routes");
+assert.ok(sitemapSrc.includes("/en/districts/${d.slug}"), "sitemap.ts missing /en/districts/[slug]");
+assert.ok(read("public/llms.txt").includes("/en/datasets/secondary-emi-dse-2026"), "public/llms.txt missing /en cluster");
+assert.ok(read("public/llms-full.txt").includes("/en/datasets/secondary-emi-dse-2026"), "public/llms-full.txt missing /en cluster");
+
 console.log(
   JSON.stringify({
     ok: true,
@@ -138,5 +170,6 @@ console.log(
     distributionFilesVerified: assetCount,
     trustPagesChecked: 8,
     lazyClientFilesChecked: 4,
+    enFilesChecked: enFiles.length,
   }),
 );

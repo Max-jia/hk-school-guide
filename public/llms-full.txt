@@ -69,4 +69,19 @@
 - **同网两校并排比较（100 组）**：`/lists/primary-pairs` 與 `/compare/{slug}`。
 - **内地家庭来港读书与高才通专题（41 篇）**：`/cn/new-arrivals` 與 `/cn/new-arrivals/{slug}`。
 - **升学指南与逐区校网文章**：`/blog` 與 `/blog/{slug}`。
+## 5. 英文高价值开放数据专区（/en · 26 Static English Pages）
+
+- **总枢纽**：https://hkschool.guide/en （独立 `<html lang="en">` 路由组，不改变既有繁简互链）
+- **4 份英文 Dataset 摘要页（含 Schema.org Dataset JSON-LD）**：
+  - https://hkschool.guide/en/datasets/secondary-emi-dse-2026
+  - https://hkschool.guide/en/datasets/kg-closures-vacancies
+  - https://hkschool.guide/en/datasets/primary-fee-changes
+  - https://hkschool.guide/en/datasets/p1-allocation-2025
+- **3 篇英文系统制度指南（Article + FAQPage JSON-LD）**：
+  - https://hkschool.guide/en/guides/primary-one-admission
+  - https://hkschool.guide/en/guides/secondary-school-places-allocation
+  - https://hkschool.guide/en/guides/dss-and-private-school-fees
+- **18 区英文学校与校网总览（CollectionPage + FAQPage JSON-LD）**：
+  - `/en/districts/{slug}` 覆盖全港 18 区官方英文校名名录、小一/升中校网及中学/幼园统计（共 18 页）。
+
 - **完整网站地图**：https://hkschool.guide/sitemap.xml
