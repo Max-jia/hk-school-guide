@@ -1,7 +1,8 @@
 import AdmissionsCalendarPage, { calendarMetadata } from "@/components/AdmissionsCalendarPage";
-import type { CalendarQuery } from "@/lib/admissions-calendar";
 
+export const revalidate = 86400;
 export const metadata = calendarMetadata("sc");
-export default function Page({ searchParams }: { searchParams: Promise<CalendarQuery> }) {
-  return <AdmissionsCalendarPage locale="sc" searchParams={searchParams} />;
+
+export default function Page() {
+  return <AdmissionsCalendarPage locale="sc" />;
 }

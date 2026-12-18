@@ -116,8 +116,16 @@ for (const h of ["X-Content-Type-Options", "X-Frame-Options", "Referrer-Policy",
   assert.ok(nextCfg.includes(h), `next.config.ts missing security header ${h}`);
 }
 
-const sitemapSrc = read("src/app/sitemap.ts");
-assert.ok(!sitemapSrc.includes("directoryPagePath"), "src/app/sitemap.ts should not emit paginated /directory/page/N URLs");
+assert.ok(!fs.existsSync(path.join(ROOT, "src/app/sitemap.ts")), "src/app/sitemap.ts must be replaced by Sitemap Index + split routes");
+const sitemapSrc = read("src/lib/sitemaps.ts");
+assert.ok(!sitemapSrc.includes("directoryPagePath"), "src/lib/sitemaps.ts should not emit paginated /directory/page/N URLs");
+for (const section of ["core", "reports", "blog", "schools", "estates"]) {
+  assert.ok(sitemapSrc.includes(`"${section}"`), `src/lib/sitemaps.ts missing section ${section}`);
+}
+for (const rel of ["src/app/sitemap.xml/route.ts", "src/app/sitemaps/[section]/route.ts"]) {
+  assert.ok(fs.existsSync(path.join(ROOT, rel)), `Missing ${rel}`);
+  assert.ok(read(rel).includes('dynamic = "force-static"'), `${rel} must use force-static`);
+}
 
 // 6. Report client split JSON data checks (439 secondary + 708 KG)
 for (const [rel, expectedLen] of [
@@ -157,10 +165,38 @@ for (const rel of enFiles) {
   }
 }
 
-assert.ok(sitemapSrc.includes("/en/datasets/secondary-emi-dse-2026"), "sitemap.ts missing /en dataset routes");
-assert.ok(sitemapSrc.includes("/en/districts/${d.slug}"), "sitemap.ts missing /en/districts/[slug]");
+assert.ok(sitemapSrc.includes("/en/datasets/secondary-emi-dse-2026"), "sitemaps.ts missing /en dataset routes");
+assert.ok(sitemapSrc.includes("/en/districts/${d.slug}"), "sitemaps.ts missing /en/districts/[slug]");
 assert.ok(read("public/llms.txt").includes("/en/datasets/secondary-emi-dse-2026"), "public/llms.txt missing /en cluster");
 assert.ok(read("public/llms-full.txt").includes("/en/datasets/secondary-emi-dse-2026"), "public/llms-full.txt missing /en cluster");
+
+// 8. Tool-data static JSON route handler check
+const toolDataRouteRel = "src/app/api/tool-data/[tool]/[locale]/route.ts";
+assert.ok(fs.existsSync(path.join(ROOT, toolDataRouteRel)), `Missing ${toolDataRouteRel}`);
+const toolDataRouteSrc = read(toolDataRouteRel);
+assert.ok(toolDataRouteSrc.includes('dynamic = "force-static"'), "tool-data route must use force-static");
+for (const key of ["s1-matcher", "p2s-pathways", "education-cost"]) {
+  assert.ok(toolDataRouteSrc.includes(key), `tool-data route missing tool key ${key}`);
+}
+
+// 9. Admissions calendar ISR check (no server searchParams forcing dynamic MISS)
+for (const rel of [
+  "src/app/(tc)/tools/admissions-calendar-2027/page.tsx",
+  "src/app/(sc)/cn/tools/admissions-calendar-2027/page.tsx",
+]) {
+  const src = read(rel);
+  assert.ok(src.includes("revalidate = 86400"), `${rel}: expected revalidate = 86400 ISR config`);
+  assert.ok(!src.includes("searchParams"), `${rel}: must not read searchParams on server`);
+}
+
+// 10. Dynamic /og route + Blog/School Answer Capsules check
+assert.ok(fs.existsSync(path.join(ROOT, "src/app/og/route.tsx")), "Missing src/app/og/route.tsx");
+assert.ok(fs.existsSync(path.join(ROOT, "src/lib/og-image.ts")), "Missing src/lib/og-image.ts");
+assert.ok(read("src/lib/blog.ts").includes("buildOgImageUrl("), "blog.ts must fall back to dynamic /og for missing cover PNGs");
+assert.ok(read("src/app/(tc)/blog/[slug]/page.tsx").includes("article-answer-capsule"), "Blog post page missing article-answer-capsule");
+const schoolProfileSrc = read("src/components/schools/SchoolProfilePage.tsx");
+assert.ok(schoolProfileSrc.includes("school-answer-capsule"), "SchoolProfilePage missing school-answer-capsule");
+assert.ok(schoolProfileSrc.includes("buildOgImageUrl("), "SchoolProfilePage missing buildOgImageUrl");
 
 console.log(
   JSON.stringify({
@@ -171,5 +207,8 @@ console.log(
     trustPagesChecked: 8,
     lazyClientFilesChecked: 4,
     enFilesChecked: enFiles.length,
+    toolDataStaticApisChecked: 3,
+    calendarIsrChecked: 2,
+    ogAndCapsulesChecked: true,
   }),
 );

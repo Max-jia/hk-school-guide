@@ -127,6 +127,11 @@ function buildLabels(
 export default function P2SPathwaysPage({ locale }: { locale: Locale }) {
   const t = (s: string) => (locale === "tc" ? s : L(s, locale));
   const bundle = getPrimaryToSecondaryPathways(locale);
+  const initialBundle = {
+    summary: bundle.summary,
+    districts: bundle.districts,
+    items: bundle.items.slice(0, 24),
+  };
   const labels = buildLabels(locale, {
     emi: bundle.summary.hasEmiSecondaryCount,
     deg: bundle.summary.hasDegreeEvidenceCount,
@@ -138,7 +143,7 @@ export default function P2SPathwaysPage({ locale }: { locale: Locale }) {
   return (
     <>
       <SiteHeader locale={locale} />
-      <main className="mx-auto max-w-6xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
+      <main className="mx-auto w-full min-w-0 max-w-6xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
         <nav className="flex flex-wrap justify-between gap-4 text-sm">
           <div className="flex flex-wrap gap-4">
             <a className={link} href={localeHref("/tools", locale)}>
@@ -197,7 +202,12 @@ export default function P2SPathwaysPage({ locale }: { locale: Locale }) {
           </p>
         </section>
 
-        <P2SPathwaysClient bundle={bundle} locale={locale} labels={labels} />
+        <P2SPathwaysClient
+          bundle={initialBundle}
+          dataUrl={`/api/tool-data/p2s-pathways/${locale}`}
+          locale={locale}
+          labels={labels}
+        />
 
         <ToolGuide slug="primary-to-secondary-pathways" locale={locale} />
       </main>

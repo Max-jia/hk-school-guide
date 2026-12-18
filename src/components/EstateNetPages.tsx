@@ -7,6 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
+import { buildOgImageUrl } from "@/lib/og-image";
 import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import {
   checkedOn,
@@ -42,6 +43,21 @@ export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
   const description = estate
     ? `${estate.summary}${schoolYear} 小一選校可查已核地址、官立及資助小學名單、校網攻略和乙部填表工具。`
     : `按香港屋苑、期數、樓座和門牌查 ${schoolYear} 小一校網。可查看已核地址、官立及資助小學名單和統一派位乙部填表工具。`;
+  const ogImage = estate
+    ? buildOgImageUrl({
+        title: addressText(`${estate.name}小一校網`, locale),
+        badge: addressText(`${yearNetLabel(estate.nets, locale)} · ${estate.area}`, locale),
+        sub: estate.english || addressText(estate.summary, locale),
+        meta: addressText(`${schoolYear} 屋苑門牌核對 · ${estate.checkedOn ?? checkedOn}`, locale),
+        locale,
+      })
+    : buildOgImageUrl({
+        title: addressText("香港 300 熱門屋苑小一校網核對", locale),
+        badge: addressText(`${schoolYear} 門牌及樓座資料庫`, locale),
+        sub: addressText("按屋苑期數、街道與門牌查實小一校網與官津小學名單", locale),
+        meta: addressText(`官方資料核對 ${checkedOn}`, locale),
+        locale,
+      });
   return {
     title: addressText(title, locale),
     description: addressText(description, locale),
@@ -51,13 +67,13 @@ export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
       description: addressText(description, locale),
       url: localeHref(path, locale),
       type: "website",
-      images: [{ url: "/og-home.png", width: 1200, height: 630 }],
+      images: [{ url: ogImage, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: addressText(title, locale),
       description: addressText(description, locale),
-      images: ["/og-home.png"],
+      images: [ogImage],
     },
   };
 }

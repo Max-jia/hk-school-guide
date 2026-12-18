@@ -11,6 +11,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SchoolListSearch from "@/components/SchoolListSearch";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
+import { buildOgImageUrl } from "@/lib/og-image";
 import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import {
@@ -92,7 +93,16 @@ export function selectionMeta(locale: Locale, slug = "", vs = false): Metadata {
   const title = t(info.title),
     description = t(info.intro);
   const url = localeHref(path, locale);
-  const ogImage = !vs && DATASET_OG_IMAGE[slug] ? DATASET_OG_IMAGE[slug](locale) : "/og-home.png";
+  const ogImage =
+    !vs && DATASET_OG_IMAGE[slug]
+      ? DATASET_OG_IMAGE[slug](locale)
+      : buildOgImageUrl({
+          title,
+          badge: t(vs ? "同網兩校並排比較" : "港學薈官方校網與名單"),
+          sub: description,
+          meta: t("香港教育局公開資料核對"),
+          locale,
+        });
   return {
     title,
     description,
@@ -102,7 +112,7 @@ export function selectionMeta(locale: Locale, slug = "", vs = false): Metadata {
       title,
       description,
       url,
-      images: [{ url: ogImage, alt: title }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description, images: [ogImage] },
   };

@@ -10,17 +10,20 @@
 | 第2–9个月，资料发布与来源引用 | 4份旗舰公开研究专题及配套CSV/PDF/PNG/Press简报均已上线并挂载Schema.org `Dataset` 结构化数据（`primary-fee-changes`、`p1-allocation-2025`、`kg-closures-vacancies`、`secondary-emi-dse-2026`）；全部11个工具路由（含`/tools`及10个交互工具）已具备 `WebApplication` + `FAQPage`；`Organization` 已预留 `NEXT_PUBLIC_ORG_SAME_AS` 环境变量钩子。 | **站外运维待办**：建立并核实官方品牌社交账号后在生产环境配置 `NEXT_PUBLIC_ORG_SAME_AS`；向教育媒体与家长社群分发4份可引用的研究简报并记录外链引用。 |
 | 报告体验及家长回传 | 单校报告首屏速览、学校对比矩阵、`一条龙／直属／联系`升中图谱、教育成本计算器、2027中一自行匹配器及家长匿名提交API（`/api/parent-feedback`）已就位；并已建立 `src/content/parent-feedback-verified.json` 已核实库、`scripts/review-parent-feedback.mjs` 导出/校验脚本及 `ReportFeedback` 与校方官方档案分栏展示UI。 | 按运营节奏执行 `review-parent-feedback.mjs --export` 审核待审队列，经人工去重及脱敏后再合入 `parent-feedback-verified.json` 发布。 |
 
-## 2026-12-17 执行里程碑与当前基线
+## 2026-12-18 执行里程碑与当前基线
 
-- **Sitemap 规模**：正式站点 `https://hkschool.guide/sitemap.xml` 当前包含 **5,407 条 URL**（繁简双语报告、Blog、18区校网、学校档案、300屋苑、4大研究数据页及全套升学工具）。
-- **当日已上线能力**（`codex/school-net-humanizer-release-20261115` 等合并基线）：
+- **Sitemap Index 架构与规模**：`https://hkschool.guide/sitemap.xml` 已拆分为 **5 组静态子 Sitemap（`core` / `reports` / `blog` / `schools` / `estates`）**，合并去重后精准包含 **5,357 条 URL**（移除 84 条低效 `/directory/page/N` 分页路径，补齐学校档案/文章/工具真实 `<lastmod>`，新增 26 个 `/en` 英文着陆页）。
+- **已上线站点与数据能力**（`codex/school-net-humanizer-release-20261115` 等合并基线）：
   - `/lists/secondary-emi-dse-2026`（全港 439 校语言与升学透明度专题，含 10 份可下载资产；12月17日完成7所「尚待補證」官网覆核，将「學士入讀人數或比例」增至 **82 校 / 18.7%**、「尚待補證」降至 **26 校 / 5.9%**）
-  - `/lists/kg-closures-vacancies`、`/lists/primary-fee-changes`、`/lists/p1-allocation-2025`（三大公开研究专题及配套下载资产）
-  - `/tools/primary-to-secondary-pathways`、`/tools/hk-education-cost-calculator`、`/tools/s1-discretionary-matcher`、`/tools/school-net-map`、`/tools/admissions-calendar-2027` 等 10 项升学工具
-- **剩余 3 项站外运维待办**（不阻塞站内功能，由人工与生产环境运营推进）：
-  1. 配置生产环境变量 `INDEXNOW_KEY` 并执行 `submit-indexnow.mjs` / `publish-production.mjs` 推送流程；
-  2. 在 Google Search Console 與 Bing Webmaster Tools 持续观察 5,407 条 URL 收录、覆盖率及自然点击增长；
-  3. 官方品牌社交账号注册核实后启用 `NEXT_PUBLIC_ORG_SAME_AS`，并开展研究简报外部媒体引用外联。
+  - `/lists/kg-closures-vacancies`、`/lists/primary-fee-changes`、`/lists/p1-allocation-2025`（三大公开研究专题及配套下载资产，报告页按需分片载入压至 160–220 KB）
+  - `/tools/primary-to-secondary-pathways`、`/tools/hk-education-cost-calculator`、`/tools/s1-discretionary-matcher`、`/tools/school-net-map`、`/tools/admissions-calendar-2027`（ISR 24h 静态缓存）等全套 11 个升学工具路由（大工具页均已改为静态 JSON 懒加载瘦身）
+  - **E-E-A-T 与 GEO 体系**：繁简 `/about`、`/contact`、`/privacy`、`/terms` 信任页；全站 5 项 HTTP 安全头与 `og:image`；`/llms.txt` 与 `/llms-full.txt`；602 屋苑 + 202 对比页完整 JSON-LD 图谱与首屏结论卡；41 篇 `/cn/new-arrivals/*` 深度扩写；18 区页面合法承接 Band/排名搜索意图；独立 `/en` 26 页英文开放数据集群；以及 `docs/outreach/` 开源仓发布包与数字 PR 素材。
+- **剩余后台配置与站外运维待办**（不阻塞站内功能，由人工与控制台推进）：
+  1. 在 Vercel Domains 将 `www.hkschool.guide` 由 307 临时重定向改为 308 Permanent Redirect；
+  2. （按需）配置生产环境变量 `INDEXNOW_KEY` 并执行 `submit-indexnow.mjs` / `publish-production.mjs` 推送流程；
+  3. 在 Google Search Console 提交 `https://hkschool.guide/sitemap.xml` 分片索引监控收录率，并按「高曝光低 CTR / 排名 4–15 位」榜单滚动优化标题；
+  4. 按 `docs/outreach/` 清单发布 GitHub 开源仓与 Wikidata 实体条目，核实外链后启用 `NEXT_PUBLIC_ORG_SAME_AS`，并开展 4 份研究简报媒体投稿与社区分发；
+  5. 持续跟进余下 26 所「尚待補證」中学官网更新及运行 `review-parent-feedback.mjs` 审核家长回传。
 
 中学页把学校公开表现、派位组别和民间 Band 分类分开呈现。应届考生的332A达标占比和全级学生升读大学占比需要各自分母，不能混排。教学语言按年级和科目处理。屋苑页以当届教育局街道及门牌资料核对；地图定位只供初步查找。
 

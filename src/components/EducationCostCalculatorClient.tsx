@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import type {
   CostRoutePreset,
   EducationCostBundle,
@@ -91,13 +91,42 @@ const fmtHkd = (v: number) => `HK$${Math.round(v).toLocaleString("en-US")}`;
 
 export default function EducationCostCalculatorClient({
   bundle,
+  dataUrl,
   locale,
   labels,
 }: {
   bundle: EducationCostBundle;
+  dataUrl: string;
   locale: Locale;
   labels: EducationCostLabels;
 }) {
+  const [fullBundle, setFullBundle] = useState<EducationCostBundle | null>(null);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
+
+  const ensureFullBundle = () => {
+    if (fullBundle) return;
+    if (!fetchPromiseRef.current) {
+      fetchPromiseRef.current = fetch(dataUrl, { cache: "force-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<EducationCostBundle>;
+        })
+        .then((data) => {
+          setFullBundle(data);
+        })
+        .catch(() => {
+          fetchPromiseRef.current = null;
+        });
+    }
+  };
+
+  useEffect(() => {
+    ensureFullBundle();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dataUrl]);
+
+  const activeBundle = fullBundle ?? bundle;
+
   const [activePresetId, setActivePresetId] = useState<string>("dbs-through");
 
   const [kgMode, setKgMode] = useState<"free" | "school">("free");
@@ -123,36 +152,36 @@ export default function EducationCostCalculatorClient({
   const filteredKgs = useMemo(() => {
     const q = kgSearch.trim().toLowerCase();
     const list = q
-      ? bundle.kgs.filter((k) => k.searchKey.includes(q))
-      : bundle.kgs;
+      ? activeBundle.kgs.filter((k) => k.searchKey.includes(q))
+      : activeBundle.kgs;
     return list.slice(0, 120);
-  }, [bundle.kgs, kgSearch]);
+  }, [activeBundle.kgs, kgSearch]);
 
   const filteredPrimaries = useMemo(() => {
     const q = primarySearch.trim().toLowerCase();
     return q
-      ? bundle.primaries.filter((p) => p.searchKey.includes(q))
-      : bundle.primaries;
-  }, [bundle.primaries, primarySearch]);
+      ? activeBundle.primaries.filter((p) => p.searchKey.includes(q))
+      : activeBundle.primaries;
+  }, [activeBundle.primaries, primarySearch]);
 
   const filteredSecondaries = useMemo(() => {
     const q = secondarySearch.trim().toLowerCase();
     return q
-      ? bundle.secondaries.filter((s) => s.searchKey.includes(q))
-      : bundle.secondaries;
-  }, [bundle.secondaries, secondarySearch]);
+      ? activeBundle.secondaries.filter((s) => s.searchKey.includes(q))
+      : activeBundle.secondaries;
+  }, [activeBundle.secondaries, secondarySearch]);
 
   const selectedKg = useMemo(
-    () => bundle.kgs.find((k) => k.optionKey === kgSlug) ?? bundle.kgs[0] ?? null,
-    [bundle.kgs, kgSlug],
+    () => activeBundle.kgs.find((k) => k.optionKey === kgSlug) ?? activeBundle.kgs[0] ?? null,
+    [activeBundle.kgs, kgSlug],
   );
   const selectedPrimary = useMemo(
-    () => bundle.primaries.find((p) => p.optionKey === primaryId) ?? bundle.primaries[0] ?? null,
-    [bundle.primaries, primaryId],
+    () => activeBundle.primaries.find((p) => p.optionKey === primaryId) ?? activeBundle.primaries[0] ?? null,
+    [activeBundle.primaries, primaryId],
   );
   const selectedSecondary = useMemo(
-    () => bundle.secondaries.find((s) => s.id === secondaryId) ?? bundle.secondaries[0] ?? null,
-    [bundle.secondaries, secondaryId],
+    () => activeBundle.secondaries.find((s) => s.id === secondaryId) ?? activeBundle.secondaries[0] ?? null,
+    [activeBundle.secondaries, secondaryId],
   );
 
   const applyPreset = (p: CostRoutePreset) => {
@@ -246,7 +275,7 @@ export default function EducationCostCalculatorClient({
           {labels.presetsTitle}
         </p>
         <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          {bundle.presets.map((p) => {
+          {activeBundle.presets.map((p) => {
             const active = activePresetId === p.id;
             return (
               <button
@@ -315,7 +344,9 @@ export default function EducationCostCalculatorClient({
             <input
               type="search"
               value={kgSearch}
+              onFocus={ensureFullBundle}
               onChange={(e) => {
+                ensureFullBundle();
                 setKgSearch(e.target.value);
                 setKgMode("school");
                 setActivePresetId("");
@@ -414,7 +445,9 @@ export default function EducationCostCalculatorClient({
             <input
               type="search"
               value={primarySearch}
+              onFocus={ensureFullBundle}
               onChange={(e) => {
+                ensureFullBundle();
                 setPrimarySearch(e.target.value);
                 setPrimaryMode("school");
                 setActivePresetId("");
@@ -523,7 +556,9 @@ export default function EducationCostCalculatorClient({
             <input
               type="search"
               value={secondarySearch}
+              onFocus={ensureFullBundle}
               onChange={(e) => {
+                ensureFullBundle();
                 setSecondarySearch(e.target.value);
                 setSecondaryMode("school");
                 setActivePresetId("");

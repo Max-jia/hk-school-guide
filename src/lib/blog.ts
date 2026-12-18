@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import blogMeta from "@/content/blog-meta.json";
 import { SITE_URL, toISODate, trimTitle, makeDescription } from "./seo";
 import { L, LOCALE_META, localeHref, languageAlternates, type Locale } from "./i18n";
+import { buildOgImageUrl } from "./og-image";
+import { blogStage, blogTopic, BLOG_STAGE_LABELS, BLOG_TOPIC_LABELS } from "./blog-taxonomy";
 import { ORGANIZATION_ID, WEBSITE_ID, breadcrumbJsonLd, jsonLdGraph, webPageJsonLd } from "./structured-data";
 
 // 热文(blog)的数据访问与元数据。繁简两棵路由共用,避免两套逻辑漂移。
@@ -93,6 +95,31 @@ export function blogDescription(post: BlogPost, locale: Locale): string {
   return fromTease || L(makeDescription(post.body), locale);
 }
 
+export function blogOgImageUrl(
+  slug: string,
+  title: string,
+  description: string,
+  meta: BlogMetaEntry | undefined,
+  locale: Locale,
+): string {
+  const staticPngPath = path.join(process.cwd(), "public/covers/og", `${slug}.png`);
+  if (fs.existsSync(staticPngPath)) {
+    return `/covers/og/${slug}.png`;
+  }
+  const stageLabel = L(BLOG_STAGE_LABELS[blogStage(slug)], locale);
+  const topicLabel = L(BLOG_TOPIC_LABELS[blogTopic(slug)], locale);
+  const dateLabel = meta?.updatedAt || meta?.verifiedAt;
+  return buildOgImageUrl({
+    title,
+    badge: `${stageLabel} · ${topicLabel}`,
+    sub: description,
+    meta: dateLabel
+      ? L(`資料核對 ${dateLabel} · 零商業買榜`, locale)
+      : L("香港升學攻略與政策解讀", locale),
+    locale,
+  });
+}
+
 export function blogPostMetadata(slug: string, locale: Locale): Metadata {
   const post = getBlogPost(slug);
   if (!post) return {};
@@ -100,7 +127,8 @@ export function blogPostMetadata(slug: string, locale: Locale): Metadata {
   const title = blogTitle(post, locale);
   const description = blogDescription(post, locale);
   const url = localeHref(`/blog/${slug}`, locale);
-  const ogImage = `/covers/og/${slug}.png`;
+  const ogImage = blogOgImageUrl(slug, title, description, meta, locale);
+  const modifiedTime = meta?.updatedAt || meta?.verifiedAt;
 
   return {
     title,
@@ -113,7 +141,7 @@ export function blogPostMetadata(slug: string, locale: Locale): Metadata {
       description,
       url,
       publishedTime: blogPublishedAt(meta) || undefined,
-      modifiedTime: meta?.updatedAt,
+      modifiedTime,
       images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description, images: [ogImage] },
@@ -128,17 +156,19 @@ export function blogPostJsonLd(post: BlogPost, locale: Locale) {
   const articleId = `${pageUrl}#article`;
   const title = blogTitle(post, locale);
   const description = blogDescription(post, locale);
+  const ogImage = blogOgImageUrl(post.slug, title, description, meta, locale);
+  const dateModified = meta?.updatedAt || meta?.verifiedAt;
   return jsonLdGraph(locale, [{
     "@type": "Article",
     "@id": articleId,
     headline: title,
     description,
     datePublished: iso || undefined,
-    dateModified: meta?.updatedAt,
+    dateModified,
     author: { "@id": ORGANIZATION_ID },
     publisher: { "@id": ORGANIZATION_ID },
     mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-    image: `${SITE_URL}/covers/og/${post.slug}.png`,
+    image: `${SITE_URL}${ogImage}`,
     inLanguage: LOCALE_META[locale].htmlLang,
     isPartOf: { "@id": WEBSITE_ID },
   }, webPageJsonLd({ path, title, description, locale, mainEntity: { "@id": articleId } }),

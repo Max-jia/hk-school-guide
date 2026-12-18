@@ -8,6 +8,7 @@ type PageMetadataInput = {
   path: string;
   locale: Locale;
   indexable?: boolean;
+  ogImage?: string;
 };
 
 /** Build consistent page-specific metadata instead of inheriting the homepage tags. */
@@ -17,13 +18,14 @@ export function createPageMetadata({
   path,
   locale,
   indexable = true,
+  ogImage,
 }: PageMetadataInput): Metadata {
   const localizedTitle = L(title, locale);
   const localizedDescription = L(description, locale);
   const siteName = L("港学荟", locale);
   const url = localeHref(path, locale);
   const socialTitle = `${localizedTitle} | ${siteName}`;
-  const socialImage = "/og-home.png";
+  const socialImage = ogImage || "/og-home.png";
 
   return {
     title: localizedTitle,

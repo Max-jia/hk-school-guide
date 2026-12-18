@@ -20,7 +20,27 @@ export async function submitIndexNow(paths, { key, preview = false, request = fe
   });
   if (!sitemap.ok) throw new Error(`Production sitemap returned ${sitemap.status}.`);
   const xml = await sitemap.text();
-  const indexable = new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(match => new URL(match[1]).href));
+  const extractLocs = (doc) =>
+    [...doc.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((match) => new URL(match[1]).href);
+
+  let indexableUrls;
+  if (xml.includes("<sitemapindex")) {
+    const childUrls = extractLocs(xml);
+    const childLists = await Promise.all(
+      childUrls.map(async (childUrl) => {
+        const res = await request(childUrl, {
+          redirect: "error",
+          signal: AbortSignal.timeout(20_000),
+        });
+        if (!res.ok) throw new Error(`Child sitemap ${childUrl} returned ${res.status}.`);
+        return extractLocs(await res.text());
+      }),
+    );
+    indexableUrls = childLists.flat();
+  } else {
+    indexableUrls = extractLocs(xml);
+  }
+  const indexable = new Set(indexableUrls);
   const missing = urls.filter(url => !indexable.has(url));
   if (missing.length) throw new Error(`Missing from production sitemap: ${missing.join(", ")}`);
   if (preview) return { urls, status: "dry-run" };

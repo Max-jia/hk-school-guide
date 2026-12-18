@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { localeHref, type Locale } from "@/lib/locale";
 import type { S1MatcherDistrict, S1MatcherSchool } from "@/lib/s1-matcher-data";
 
@@ -45,16 +45,52 @@ function RuleBadge({
 }
 
 export default function S1DiscretionaryMatcher({
-  schools,
+  initialSchools,
+  totalSchools,
+  dataUrl,
   districts,
   locale,
 }: {
-  schools: S1MatcherSchool[];
+  initialSchools: S1MatcherSchool[];
+  totalSchools: number;
+  dataUrl: string;
   districts: S1MatcherDistrict[];
   locale: Locale;
 }) {
   const t = (tc: string, sc: string) => (locale === "tc" ? tc : sc);
   const href = (path: string) => localeHref(path, locale);
+
+  const [allSchools, setAllSchools] = useState<S1MatcherSchool[] | null>(null);
+  const [loadingAll, setLoadingAll] = useState(false);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
+
+  const ensureAllSchools = () => {
+    if (allSchools) return;
+    if (!fetchPromiseRef.current) {
+      setLoadingAll(true);
+      fetchPromiseRef.current = fetch(dataUrl, { cache: "force-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<S1MatcherSchool[]>;
+        })
+        .then((rows) => {
+          setAllSchools(rows);
+        })
+        .catch(() => {
+          fetchPromiseRef.current = null;
+        })
+        .finally(() => {
+          setLoadingAll(false);
+        });
+    }
+  };
+
+  useEffect(() => {
+    ensureAllSchools();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dataUrl]);
+
+  const schools = allSchools ?? initialSchools;
 
   const [choice1Id, setChoice1Id] = useState<number | null>(null);
   const [choice2Id, setChoice2Id] = useState<number | null>(null);
@@ -67,6 +103,15 @@ export default function S1DiscretionaryMatcher({
   const [langFilter, setLangFilter] = useState<LangFilter>("all");
   const [evidenceFilter, setEvidenceFilter] = useState<EvidenceFilter>("all");
   const [visibleCount, setVisibleCount] = useState(24);
+
+  const hasActiveFilter =
+    q.trim().length > 0 ||
+    studentSex !== "all" ||
+    districtSlug !== "all" ||
+    dpFilter !== "all" ||
+    kindFilter !== "all" ||
+    langFilter !== "all" ||
+    evidenceFilter !== "all";
 
   const byId = new Map(schools.map((s) => [s.id, s]));
   const c1 = choice1Id !== null ? byId.get(choice1Id) ?? null : null;
@@ -467,6 +512,7 @@ export default function S1DiscretionaryMatcher({
               type="search"
               value={q}
               onChange={(e) => {
+                ensureAllSchools();
                 setQ(e.target.value);
                 setVisibleCount(24);
               }}
@@ -479,6 +525,7 @@ export default function S1DiscretionaryMatcher({
             <select
               value={studentSex}
               onChange={(e) => {
+                ensureAllSchools();
                 setStudentSex(e.target.value as StudentSex);
                 setVisibleCount(24);
               }}
@@ -494,6 +541,7 @@ export default function S1DiscretionaryMatcher({
             <select
               value={districtSlug}
               onChange={(e) => {
+                ensureAllSchools();
                 setDistrictSlug(e.target.value);
                 setVisibleCount(24);
               }}
@@ -512,6 +560,7 @@ export default function S1DiscretionaryMatcher({
             <select
               value={dpFilter}
               onChange={(e) => {
+                ensureAllSchools();
                 setDpFilter(e.target.value as DpFilter);
                 setVisibleCount(24);
               }}
@@ -527,6 +576,7 @@ export default function S1DiscretionaryMatcher({
             <select
               value={kindFilter}
               onChange={(e) => {
+                ensureAllSchools();
                 setKindFilter(e.target.value);
                 setVisibleCount(24);
               }}
@@ -544,6 +594,7 @@ export default function S1DiscretionaryMatcher({
             <select
               value={langFilter}
               onChange={(e) => {
+                ensureAllSchools();
                 setLangFilter(e.target.value as LangFilter);
                 setVisibleCount(24);
               }}
@@ -559,13 +610,14 @@ export default function S1DiscretionaryMatcher({
             <select
               value={evidenceFilter}
               onChange={(e) => {
+                ensureAllSchools();
                 setEvidenceFilter(e.target.value as EvidenceFilter);
                 setVisibleCount(24);
               }}
               className={control}
             >
               <option value="all">{t("全部學校", "全部学校")}</option>
-              <option value="degree">{t("有近兩屆學士入讀（80所）", "有近两届学士入读（80所）")}</option>
+              <option value="degree">{t("有近兩屆學士入讀（82所）", "有近两届学士入读（82所）")}</option>
               <option value="guide">{t("有 2027 面試指南（40所）", "有 2027 面试指南（40所）")}</option>
               <option value="interview">{t("已錄 2027 面試日（14所/16場）", "已录 2027 面试日（14所/16场）")}</option>
             </select>
@@ -574,7 +626,10 @@ export default function S1DiscretionaryMatcher({
 
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span role="status" className="font-medium">
-            {t("符合條件", "符合条件")} {filtered.length} / {schools.length} {t("所中學", "所中学")}
+            {t("符合條件", "符合条件")}{" "}
+            {!allSchools && !hasActiveFilter ? totalSchools : filtered.length} / {totalSchools}{" "}
+            {t("所中學", "所中学")}
+            {loadingAll ? ` · ${t("載入完整名單中…", "载入完整名单中…")}` : ""}
           </span>
           <button
             type="button"
@@ -723,21 +778,30 @@ export default function S1DiscretionaryMatcher({
               })}
             </ul>
 
-            {filtered.length > shown.length && (
+            {(filtered.length > shown.length || (!allSchools && !hasActiveFilter && totalSchools > shown.length)) && (
               <div className="flex flex-wrap gap-3 pt-2 text-sm">
                 <button
                   type="button"
-                  onClick={() => setVisibleCount((n) => n + 30)}
+                  onClick={() => {
+                    ensureAllSchools();
+                    setVisibleCount((n) => n + 30);
+                  }}
                   className="cursor-pointer rounded-lg border border-stone-400 px-4 py-2 font-semibold hover:bg-stone-100"
                 >
                   {t("顯示更多（再載入 30 所）", "显示更多（再载入 30 所）")}
                 </button>
                 <button
                   type="button"
-                  onClick={() => setVisibleCount(filtered.length)}
+                  onClick={() => {
+                    ensureAllSchools();
+                    setVisibleCount(totalSchools);
+                  }}
                   className={`${link} cursor-pointer px-2 py-2`}
                 >
-                  {t(`展開全部 ${filtered.length} 所`, `展开全部 ${filtered.length} 所`)}
+                  {t(
+                    `展開全部 ${!allSchools && !hasActiveFilter ? totalSchools : filtered.length} 所`,
+                    `展开全部 ${!allSchools && !hasActiveFilter ? totalSchools : filtered.length} 所`,
+                  )}
                 </button>
               </div>
             )}

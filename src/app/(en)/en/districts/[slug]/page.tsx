@@ -12,6 +12,7 @@ import {
 } from "@/lib/en-data";
 import { SITE_URL } from "@/lib/seo";
 import { WEBSITE_ID, serializeJsonLd } from "@/lib/structured-data";
+import { buildOgImageUrl } from "@/lib/og-image";
 
 export function generateStaticParams() {
   return EN_DISTRICTS.map((d) => ({ slug: d.slug }));
@@ -27,10 +28,20 @@ export async function generateMetadata({
   if (!detail) return {};
   const { district, nets, sec, primarySchools } = detail;
   const emiPart = sec ? `, ${sec.emiMath}/${sec.total} full EMI math secondary schools` : "";
+  const ogImage = buildOgImageUrl({
+    title: `${district.en} Schools Guide`,
+    badge: `POA Net ${nets.p1Nets.join("/")} · SSPA ${nets.s1Net}`,
+    sub: sec
+      ? `${primarySchools.length} POA Primary · ${sec.emiMath}/${sec.total} Full EMI Math Secondary`
+      : `${primarySchools.length} Government & Aided Primary Schools`,
+    meta: "Official EDB & CHSC Data · Zero Band Labels",
+    locale: "en",
+  });
   return enPageMetadata({
     path: `/en/districts/${slug}`,
     title: `${district.en} Hong Kong Schools Guide: POA Nets ${nets.p1Nets.join("/")} & EMI Secondary`,
     description: `${district.en} (${district.zh}) school overview: POA Net ${nets.p1Nets.join(", ")} (${primarySchools.length} Government/Aided primary schools), SSPA Net ${nets.s1Net}${emiPart}, and kindergarten K1 vacancies.`,
+    ogImage,
   });
 }
 

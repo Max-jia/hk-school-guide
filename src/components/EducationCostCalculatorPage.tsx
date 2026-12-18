@@ -110,6 +110,17 @@ function buildLabels(locale: Locale): EducationCostLabels {
   };
 }
 
+function pickWithRequired<T>(
+  list: T[],
+  keyOf: (item: T) => string,
+  requiredKeys: Set<string>,
+  limit: number,
+): T[] {
+  const required = list.filter((item) => requiredKeys.has(keyOf(item)));
+  const rest = list.filter((item) => !requiredKeys.has(keyOf(item)));
+  return [...required, ...rest].slice(0, limit);
+}
+
 export default function EducationCostCalculatorPage({
   locale,
 }: {
@@ -117,13 +128,34 @@ export default function EducationCostCalculatorPage({
 }) {
   const t = (s: string) => (locale === "tc" ? s : L(s, locale));
   const bundle = getEducationCostBundle(locale);
+  const initialBundle = {
+    kgs: pickWithRequired(
+      bundle.kgs,
+      (k) => k.optionKey,
+      new Set(bundle.presets.map((p) => p.kgSlug).filter((v): v is string => Boolean(v))),
+      12,
+    ),
+    primaries: pickWithRequired(
+      bundle.primaries,
+      (p) => p.optionKey,
+      new Set(bundle.presets.map((p) => p.primaryId).filter((v): v is string => Boolean(v))),
+      12,
+    ),
+    secondaries: pickWithRequired(
+      bundle.secondaries,
+      (s) => s.id,
+      new Set(bundle.presets.map((p) => p.secondaryId).filter((v): v is string => Boolean(v))),
+      12,
+    ),
+    presets: bundle.presets,
+  };
   const labels = buildLabels(locale);
   const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
 
   return (
     <>
       <SiteHeader locale={locale} />
-      <main className="mx-auto max-w-6xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
+      <main className="mx-auto w-full min-w-0 max-w-6xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
         <nav className="flex flex-wrap justify-between gap-4 text-sm">
           <div className="flex flex-wrap gap-4">
             <a className={link} href={localeHref("/tools", locale)}>
@@ -155,7 +187,8 @@ export default function EducationCostCalculatorPage({
         </header>
 
         <EducationCostCalculatorClient
-          bundle={bundle}
+          bundle={initialBundle}
+          dataUrl={`/api/tool-data/education-cost/${locale}`}
           locale={locale}
           labels={labels}
         />

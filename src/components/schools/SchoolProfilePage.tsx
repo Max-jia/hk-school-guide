@@ -10,6 +10,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Localize from "@/components/Localize";
 import { createPageMetadata } from "@/lib/page-metadata";
+import { buildOgImageUrl } from "@/lib/og-image";
 import { directorySearchCopy, profileGuides, profileReading, profileReports } from "@/lib/directory-search";
 import { directoryAlternates, directoryIndexable } from "@/lib/directory-search-policy";
 import { registeredPhone, schoolProfileSummary } from "@/lib/school-profile-summary";
@@ -35,7 +36,21 @@ export function schoolProfileMetadata(stage: string, slug: string, locale: Local
   if (!school) return { title: L("找不到學校資料", locale), robots: { index: false, follow: false } };
   const key = `${stage}/${slug}`;
   const path = `/schools/${key}`;
-  const metadata = createPageMetadata({ ...directorySearchCopy(school), path, locale, indexable: directoryIndexable(key, locale) });
+  const stageLabel = SCHOOL_STAGES[stage as SchoolStage]?.label ?? stage;
+  const ogImage = buildOgImageUrl({
+    title: L(school.name, locale),
+    badge: L(`${stageLabel}名錄 · ${school.district}`, locale),
+    sub: school.nameEn || L(school.schoolType, locale),
+    meta: L(school.schoolNet ? `小一${school.schoolNet} · ${school.schoolType}` : school.schoolType, locale),
+    locale,
+  });
+  const metadata = createPageMetadata({
+    ...directorySearchCopy(school),
+    path,
+    locale,
+    indexable: directoryIndexable(key, locale),
+    ogImage,
+  });
   return { ...metadata, alternates: { canonical: localeHref(path, locale), languages: directoryAlternates(key) } };
 }
 
@@ -93,9 +108,22 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
     breadcrumbJsonLd(path, [{ name: "首頁", path: "/" }, { name: SCHOOL_STAGES[stage].label, path: `/schools/${stage}` }, { name: "學校名錄", path: `/schools/${stage}/directory` }, { name: school.name, path }], locale),
   ]);
 
+  const tuitionCapsule = stage === "primary"
+    ? school.tuition?.replace(/^"|"$/g, "")
+    : decision?.fee || school.tuition;
+  const shortLanguage = school.language && school.language.length > 42
+    ? `${school.language.slice(0, 40)}…（見下方詳情）`
+    : school.language;
+  const capsuleFacts: [string, string][] = [
+    ["地區與類別", [school.district, school.schoolType].filter(Boolean).join(" · ")],
+    [stage === "primary" && school.schoolNet ? "小一校網" : "課程與年級", (stage === "primary" && school.schoolNet) || school.curriculumType || school.gradeSpan || ""],
+    ["教學語言", shortLanguage || ""],
+    [tuitionCapsule ? "學費／費用" : "官方資料基準", tuitionCapsule || school.dataYear || ""],
+  ].filter((item): item is [string, string] => Boolean(item[1]));
+
   return (
     <Localize locale={locale}>
-      <main className="w-full">
+      <main className="w-full min-w-0 max-w-full">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(profileSchema) }} />
         <SiteHeader locale={locale} />
         <div className="mx-auto max-w-[1060px] px-4 pb-24">
@@ -117,7 +145,26 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
               {reportSlugs.map(id => <a key={id} href={localeHref(`/reports/${id}`, locale)} className="flex min-h-11 items-center font-bold text-white underline underline-offset-4">{L(`閱讀《${reportIndex[id].name}》深度報告`, locale)} →</a>)}
             </aside>}
             {school.nameEn && <p className="mt-2 text-sm text-[var(--p-secondary)]">{school.nameEn}</p>}
-            <p className="mt-5 max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(decision?.campus || summary, locale)}</p>
+            <section
+              id="school-answer-capsule"
+              aria-label={L("核心結論與官方檔案速查", locale)}
+              className="mt-5 rounded-2xl border border-black/10 bg-stone-50/85 p-4 dark:border-white/10 dark:bg-white/5"
+            >
+              <p className="max-w-3xl text-base leading-relaxed text-[var(--p-fg)]">{L(decision?.campus || summary, locale)}</p>
+              {capsuleFacts.length > 0 && (
+                <dl className="mt-3 grid gap-2 border-t border-black/10 pt-3 text-xs sm:grid-cols-2 dark:border-white/10">
+                  {capsuleFacts.map(([label, val]) => (
+                    <div key={label} className="min-w-0">
+                      <dt className="font-mono text-[var(--p-secondary)]">{label}</dt>
+                      <dd className="m-0 mt-0.5 font-medium text-[var(--p-fg)] break-words">{val}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              <p className="mb-0 mt-3 text-[11px] text-[var(--p-secondary)]">
+                整理自香港教育局及家校會公開檔案，不含民間 Band 分級或商業排名。
+              </p>
+            </section>
             <div className="mt-6 flex flex-wrap gap-3">
               <ShortlistButton name={school.name} kind={stage} href={path} locale={locale} />
               {school.website && <a href={school.website} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold text-[var(--p-fg)] underline underline-offset-4">{L("學校官方網站", locale)} <span aria-hidden="true" className="ml-2">↗</span></a>}

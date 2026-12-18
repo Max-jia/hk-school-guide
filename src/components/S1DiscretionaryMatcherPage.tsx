@@ -45,12 +45,18 @@ export default function S1DiscretionaryMatcherPage({ locale }: { locale: Locale 
   const t = (s: string) => (locale === "tc" ? s : L(s, locale));
   const schools = getS1MatcherSchools(locale);
   const districts = getS1MatcherDistricts(locale);
+  const presetIds = new Set([213, 154, 128, 309, 3, 399]);
+  const initialSchools = [
+    ...schools.filter((s) => presetIds.has(s.id)),
+    ...schools.filter((s) => !presetIds.has(s.id) && (s.interviewGuide || s.hasDegreeEnrolled)),
+    ...schools.filter((s) => !presetIds.has(s.id) && !s.interviewGuide && !s.hasDegreeEnrolled),
+  ].slice(0, 30);
   const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
 
   return (
     <>
       <SiteHeader locale={locale} />
-      <main className="mx-auto max-w-5xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
+      <main className="mx-auto w-full min-w-0 max-w-5xl space-y-6 px-4 pb-16 pt-8 leading-relaxed text-[var(--p-fg)] sm:px-8 [overflow-wrap:anywhere]">
         <nav className="flex flex-wrap justify-between gap-4 text-sm">
           <div className="flex flex-wrap gap-4">
             <a className={link} href={localeHref("/tools", locale)}>
@@ -102,7 +108,13 @@ export default function S1DiscretionaryMatcherPage({ locale }: { locale: Locale 
           </dl>
         </section>
 
-        <S1DiscretionaryMatcher schools={schools} districts={districts} locale={locale} />
+        <S1DiscretionaryMatcher
+          initialSchools={initialSchools}
+          totalSchools={schools.length}
+          dataUrl={`/api/tool-data/s1-matcher/${locale}`}
+          districts={districts}
+          locale={locale}
+        />
 
         <ToolGuide slug="s1-discretionary-matcher" locale={locale} />
       </main>

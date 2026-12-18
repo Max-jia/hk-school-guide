@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import type {
   LinkageType,
   P2SPathwaysBundle,
@@ -57,15 +57,50 @@ function getP1AssessSummary(item: PrimaryPathwayItem, labels: P2SPathwaysLabels)
   return `${labels.assessPrefix} ${item.assessP1Tests}${labels.assessTestUnit}${item.assessP1Exams}${labels.assessExamUnit}`;
 }
 
+const PAGE_SIZE = 24;
+
 export default function P2SPathwaysClient({
   bundle,
+  dataUrl,
   locale,
   labels,
 }: {
   bundle: P2SPathwaysBundle;
+  dataUrl: string;
   locale: Locale;
   labels: P2SPathwaysLabels;
 }) {
+  const [allItems, setAllItems] = useState<PrimaryPathwayItem[] | null>(null);
+  const [loadingAll, setLoadingAll] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
+
+  const ensureAllItems = () => {
+    if (allItems) return;
+    if (!fetchPromiseRef.current) {
+      setLoadingAll(true);
+      fetchPromiseRef.current = fetch(dataUrl, { cache: "force-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<PrimaryPathwayItem[]>;
+        })
+        .then((rows) => {
+          setAllItems(rows);
+        })
+        .catch(() => {
+          fetchPromiseRef.current = null;
+        })
+        .finally(() => {
+          setLoadingAll(false);
+        });
+    }
+  };
+
+  useEffect(() => {
+    ensureAllItems();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dataUrl]);
+
   const [selectedType, setSelectedType] = useState<LinkageType | "all">("all");
   const [search, setSearch] = useState("");
   const [financeFilter, setFinanceFilter] = useState("all");
@@ -77,9 +112,22 @@ export default function P2SPathwaysClient({
   const [onlyZeroExamP1, setOnlyZeroExamP1] = useState(false);
   const [sortBy, setSortBy] = useState<SortKey>("linkage");
 
+  const hasActiveFilter =
+    selectedType !== "all" ||
+    search.trim().length > 0 ||
+    financeFilter !== "all" ||
+    districtFilter !== "all" ||
+    sexFilter !== "all" ||
+    onlyEmiSec ||
+    onlyDegreeSec ||
+    onlyFreePrimary ||
+    onlyZeroExamP1;
+
+  const sourceItems = allItems ?? bundle.items;
+
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
-    const list = bundle.items.filter((item) => {
+    const list = sourceItems.filter((item) => {
       if (selectedType !== "all" && item.linkageType !== selectedType) return false;
       if (financeFilter === "gov-aided" && item.kindRaw !== "資助" && item.kindRaw !== "官立")
         return false;
@@ -118,7 +166,7 @@ export default function P2SPathwaysClient({
     });
     return sorted;
   }, [
-    bundle.items,
+    sourceItems,
     selectedType,
     search,
     financeFilter,
@@ -130,6 +178,8 @@ export default function P2SPathwaysClient({
     onlyZeroExamP1,
     sortBy,
   ]);
+
+  const shownItems = filtered.slice(0, visibleCount);
 
   const resetAll = () => {
     setSelectedType("all");
@@ -212,8 +262,10 @@ export default function P2SPathwaysClient({
             ))}
           </div>
           <p className="text-sm font-semibold text-[var(--p-purple)] tabular-nums">
-            {labels.showingPrefix} {filtered.length} {labels.showingMid}{" "}
-            {bundle.summary.totalPrimary} {labels.showingSuffix}
+            {labels.showingPrefix}{" "}
+            {!allItems && !hasActiveFilter ? bundle.summary.totalPrimary : filtered.length}{" "}
+            {labels.showingMid} {bundle.summary.totalPrimary} {labels.showingSuffix}
+            {loadingAll ? " …" : ""}
           </p>
         </div>
 
@@ -221,14 +273,22 @@ export default function P2SPathwaysClient({
           <input
             type="search"
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => {
+              ensureAllItems();
+              setSearch(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
             placeholder={labels.searchPlaceholder}
             aria-label={labels.searchPlaceholder}
             className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)] focus:border-[var(--p-purple)] focus:outline-none"
           />
           <select
             value={financeFilter}
-            onChange={(e) => setFinanceFilter(e.target.value)}
+            onChange={(e) => {
+              ensureAllItems();
+              setFinanceFilter(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
             aria-label={labels.allFinance}
             className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
           >
@@ -241,7 +301,11 @@ export default function P2SPathwaysClient({
           </select>
           <select
             value={districtFilter}
-            onChange={(e) => setDistrictFilter(e.target.value)}
+            onChange={(e) => {
+              ensureAllItems();
+              setDistrictFilter(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
             aria-label={labels.allDistricts}
             className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
           >
@@ -254,7 +318,11 @@ export default function P2SPathwaysClient({
           </select>
           <select
             value={sexFilter}
-            onChange={(e) => setSexFilter(e.target.value)}
+            onChange={(e) => {
+              ensureAllItems();
+              setSexFilter(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
             aria-label={labels.allSexes}
             className="min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm text-[var(--p-fg)]"
           >
@@ -273,7 +341,11 @@ export default function P2SPathwaysClient({
               <input
                 type="checkbox"
                 checked={onlyEmiSec}
-                onChange={(e) => setOnlyEmiSec(e.target.checked)}
+                onChange={(e) => {
+                  ensureAllItems();
+                  setOnlyEmiSec(e.target.checked);
+                  setVisibleCount(PAGE_SIZE);
+                }}
                 className="h-4 w-4 accent-[var(--p-purple)]"
               />
               {labels.toggleEmiSec}
@@ -282,7 +354,11 @@ export default function P2SPathwaysClient({
               <input
                 type="checkbox"
                 checked={onlyDegreeSec}
-                onChange={(e) => setOnlyDegreeSec(e.target.checked)}
+                onChange={(e) => {
+                  ensureAllItems();
+                  setOnlyDegreeSec(e.target.checked);
+                  setVisibleCount(PAGE_SIZE);
+                }}
                 className="h-4 w-4 accent-[var(--p-purple)]"
               />
               {labels.toggleDegreeSec}
@@ -291,7 +367,11 @@ export default function P2SPathwaysClient({
               <input
                 type="checkbox"
                 checked={onlyFreePrimary}
-                onChange={(e) => setOnlyFreePrimary(e.target.checked)}
+                onChange={(e) => {
+                  ensureAllItems();
+                  setOnlyFreePrimary(e.target.checked);
+                  setVisibleCount(PAGE_SIZE);
+                }}
                 className="h-4 w-4 accent-[var(--p-purple)]"
               />
               {labels.toggleFreePrimary}
@@ -300,7 +380,11 @@ export default function P2SPathwaysClient({
               <input
                 type="checkbox"
                 checked={onlyZeroExamP1}
-                onChange={(e) => setOnlyZeroExamP1(e.target.checked)}
+                onChange={(e) => {
+                  ensureAllItems();
+                  setOnlyZeroExamP1(e.target.checked);
+                  setVisibleCount(PAGE_SIZE);
+                }}
                 className="h-4 w-4 accent-[var(--p-purple)]"
               />
               {labels.toggleZeroExamP1}
@@ -311,7 +395,10 @@ export default function P2SPathwaysClient({
             <span className="text-[var(--p-secondary)]">{labels.sortLabel}</span>
             <select
               value={sortBy}
-              onChange={(e) => setSortBy(e.target.value as SortKey)}
+              onChange={(e) => {
+                ensureAllItems();
+                setSortBy(e.target.value as SortKey);
+              }}
               aria-label={labels.sortLabel}
               className="rounded-lg border border-stone-300 bg-white px-2.5 py-1 text-xs font-semibold"
             >
@@ -339,7 +426,7 @@ export default function P2SPathwaysClient({
         </p>
       ) : (
         <section id="pathway-list" className="space-y-4">
-          {filtered.map((item) => {
+          {shownItems.map((item) => {
             const typeBadgeCls =
               item.linkageType === "through-train"
                 ? "bg-purple-100 text-purple-900 border-purple-300"
@@ -500,6 +587,31 @@ export default function P2SPathwaysClient({
               </article>
             );
           })}
+          {(filtered.length > shownItems.length ||
+            (!allItems && !hasActiveFilter && bundle.summary.totalPrimary > shownItems.length)) && (
+            <div className="flex flex-wrap items-center gap-3 pt-2 text-sm">
+              <button
+                type="button"
+                onClick={() => {
+                  ensureAllItems();
+                  setVisibleCount((n) => n + PAGE_SIZE);
+                }}
+                className="cursor-pointer rounded-xl border border-stone-400 bg-white px-4 py-2 font-semibold hover:border-[var(--p-fg)]"
+              >
+                + {PAGE_SIZE} {labels.schoolsUnit}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  ensureAllItems();
+                  setVisibleCount(bundle.summary.totalPrimary);
+                }}
+                className="cursor-pointer px-2 py-2 font-semibold underline underline-offset-4 decoration-[var(--p-purple)]"
+              >
+                {labels.typeAllLabel} ({!allItems && !hasActiveFilter ? bundle.summary.totalPrimary : filtered.length})
+              </button>
+            </div>
+          )}
         </section>
       )}
     </div>

@@ -6,6 +6,7 @@ import ParentFaq, { type ParentQuestion } from "@/components/ParentFaq";
 import p1History from "@/content/p1-allocation-history.json";
 import secondaryEmiData from "@/content/secondary-emi-dse-2026.json";
 import { L } from "@/lib/i18n";
+import { buildOgImageUrl } from "@/lib/og-image";
 import { SITE_URL } from "@/lib/seo";
 import {
   ORGANIZATION_ID,
@@ -45,6 +46,13 @@ function find(slug: string) {
 export function arrivalMeta(slug = ""): Metadata {
   const { title, lead: description } = slug ? find(slug) : index;
   const url = arrivalRoot + (slug ? "/" + slug : "");
+  const ogImage = buildOgImageUrl({
+    title,
+    badge: "新来港读书问答 · 高才通／插班",
+    sub: description,
+    meta: `官方政策与校网核对 ${ARRIVAL_UPDATED_AT}`,
+    locale: "sc",
+  });
   return {
     title,
     description,
@@ -54,13 +62,13 @@ export function arrivalMeta(slug = ""): Metadata {
       description,
       url,
       type: slug ? "article" : "website",
-      images: [{ url: "/og-home.png", width: 1200, height: 630, alt: title }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/og-home.png"],
+      images: [ogImage],
     },
   };
 }
