@@ -5,6 +5,7 @@ type JsonLdNode = Record<string, unknown>;
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const SITE_CONTACT_EMAIL = "jiayongchun001@gmail.com";
 
 /** Use the existing platform identity; do not invent individual authors or credentials. */
 export function orgSameAsUrls(): string[] {
@@ -39,11 +40,13 @@ export function siteEntityNodes(locale: Locale): JsonLdNode[] {
         name: L("香港特別行政區", locale),
       },
       correctionsPolicy: `${SITE_URL}${localeHref("/about/data-methodology#corrections", locale)}`,
+      email: SITE_CONTACT_EMAIL,
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "editorial corrections",
+        email: SITE_CONTACT_EMAIL,
         url: `${SITE_URL}${localeHref("/contact", locale)}`,
-        availableLanguage: ["zh-Hant", "zh-Hans"],
+        availableLanguage: ["zh-Hant", "zh-Hans", "en"],
       },
       knowsAbout: [
         L("香港幼稚园、小学与中学资料", locale),
@@ -102,7 +105,7 @@ export function webPageJsonLd({
   title: string;
   description?: string;
   locale: Locale;
-  type?: "WebPage" | "CollectionPage" | "AboutPage";
+  type?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage";
   mainEntity?: { "@id": string };
 }): JsonLdNode {
   const pageUrl = `${SITE_URL}${localeHref(path, locale)}`;

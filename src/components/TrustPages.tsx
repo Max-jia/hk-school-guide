@@ -7,13 +7,14 @@ import { L, LOCALE_META, languageAlternates, localeHref, otherLocale, type Local
 import { REPORT_COUNT } from "@/lib/report-count";
 import {
   ORGANIZATION_ID,
+  SITE_CONTACT_EMAIL,
   breadcrumbJsonLd,
   jsonLdGraph,
   serializeJsonLd,
   webPageJsonLd,
 } from "@/lib/structured-data";
 
-const UPDATED_AT = "2026-12-18";
+const UPDATED_AT = "2026-12-19";
 
 type TrustSection = { title: string; body: string[] };
 
@@ -63,7 +64,7 @@ function TrustShell({
   title: string;
   lead: string;
   sections: TrustSection[];
-  pageType?: "WebPage" | "AboutPage";
+  pageType?: "WebPage" | "AboutPage" | "ContactPage";
   children?: React.ReactNode;
 }) {
   const t = (s: string) => L(s, locale);
@@ -237,7 +238,7 @@ export function contactMetadata(locale: Locale): Metadata {
     locale,
     "/contact",
     "聯絡港學薈｜資料更正、學校年報提交與媒體引用查詢",
-    "提供港學薈官方聯絡渠道（微信與 WhatsApp 二維碼）、學校最新周年報告或收費證明補件方式，以及媒體引用公開研究數據的聯絡指引。",
+    `提供港學薈官方聯絡電郵（${SITE_CONTACT_EMAIL}）、微信與 WhatsApp 二維碼、學校最新周年報告或收費證明補件方式，以及媒體引用與商務合作聯絡指引。`,
   );
 }
 
@@ -248,8 +249,9 @@ export function ContactPage({ locale }: { locale: Locale }) {
       locale={locale}
       path="/contact"
       crumbLabel="聯絡與資料更正"
+      pageType="ContactPage"
       title="聯絡我們與資料更正入口"
-      lead={`所有學校事實糾錯、校方補交最新周年報告及媒體引用查詢，均由編輯團隊（審核責任人：${EDITORIAL_REVIEWER}）對照官方原件後直接處理。`}
+      lead={`所有學校事實糾錯、校方補交最新周年報告、媒體引用及商務合作查詢，均由編輯與營運團隊（審核責任人：${EDITORIAL_REVIEWER}）透過官方電郵 ${SITE_CONTACT_EMAIL} 或以下渠道處理。`}
       sections={[
         {
           title: "讀者資料更正與勘誤",
@@ -272,6 +274,25 @@ export function ContactPage({ locale }: { locale: Locale }) {
         },
       ]}
     >
+      <section className={`mt-6 ${panel}`} aria-labelledby="contact-email-title">
+        <h2 id="contact-email-title" className="font-serif text-xl font-bold">
+          {t("官方電郵聯絡（推薦）")}
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--p-secondary)]">
+          {t("如需傳送學校官方 PDF、申請開放數據授權或洽談合規教育內容贊助與聯盟合作，請直接寄信至：")}
+        </p>
+        <p className="mt-3 text-base font-semibold">
+          <a href={`mailto:${SITE_CONTACT_EMAIL}`} className={linkCls}>
+            {SITE_CONTACT_EMAIL}
+          </a>
+        </p>
+        <ul className="mt-4 space-y-2 text-sm leading-6 text-[var(--p-secondary)]">
+          <li>{t("【資料更正】：學校事實勘誤、最新收費證明或周年報告 PDF 補件。")}</li>
+          <li>{t("【媒體引用】：開放研究數據集引用授權、圖表授權與新聞查證。")}</li>
+          <li>{t("【商務合作】：合規展示廣告、教育服務聯盟或品牌內容贊助查詢（本站維持編輯獨立原則，不接受付費修改學校評級或官方事實數據）。")}</li>
+        </ul>
+      </section>
+
       <section className={`mt-6 ${mutedBox}`} aria-labelledby="contact-qr-title">
         <h2 id="contact-qr-title" className="font-serif text-xl font-bold">
           {t("現有官方聯絡二維碼")}
@@ -316,19 +337,20 @@ export function privacyMetadata(locale: Locale): Metadata {
   return buildTrustMeta(
     locale,
     "/privacy",
-    "隱私政策與匿名家長回饋說明｜港學薈",
-    "說明港學薈如何使用匿名訪問統計、如何於瀏覽器本地保存候選學校清單，以及家長匿名回饋欄目的個資過濾與 90 天待審資料清理機制。",
+    "隱私政策、廣告 Cookie 與匿名家長回饋說明",
+    "說明港學薈如何使用 Google Analytics 4 匿名訪問統計、第三方廣告（Google AdSense）Cookie 管理與退訂方式、商業合作披露，以及瀏覽器本地儲存與家長回饋 90 天清理機制。",
   );
 }
 
 export function PrivacyPage({ locale }: { locale: Locale }) {
+  const t = (s: string) => L(s, locale);
   return (
     <TrustShell
       locale={locale}
       path="/privacy"
       crumbLabel="隱私說明"
       title="隱私政策與數據處理說明"
-      lead="港學薈預設不設會員註冊登入；家長查詢學校名錄、使用計算器與下載開放數據集時，母須提供姓名、電話或電郵等可識別個人資料。"
+      lead="港學薈預設不設會員註冊登入；家長查詢學校名錄、使用計算器與下載開放數據集時，毋須提供姓名、電話或電郵等可識別個人資料。"
       sections={[
         {
           title: "家長匿名回饋的過濾與保存上限",
@@ -349,8 +371,64 @@ export function PrivacyPage({ locale }: { locale: Locale }) {
             "本站使用 Google Analytics 4 統計匯總層級的頁面瀏覽量、工具使用次數與流量來源，以改善網站載入速度及工具實用性，不會主動收集可識別個別兒童或家長身分的追蹤數據。",
           ],
         },
+        {
+          title: "第三方廣告服務（Google AdSense）與 Cookie 說明",
+          body: [
+            "本站接入 Google AdSense 及合資格第三方廣告合作夥伴投放展示廣告，以支持公開教育研究數據與免費選校工具的長期維護。包括 Google 在內的第三方供應商可能會使用 Cookie 或類似技術，根據訪客先前瀏覽本站或其他網站的紀錄展示相關廣告。",
+            "Google 使用廣告 Cookie 後，Google 及其合作夥伴可按訪客瀏覽本站及互聯網其他網站的紀錄推送廣告。訪客可隨時透過下方「Google 廣告設定」停用個人化廣告，或前往第三方退訂平台選擇停用部分合作夥伴用於個人化廣告的 Cookie。",
+            "針對歐洲經濟區（EEA）、英國及瑞士地區的訪客，本站按 Google 同意管理要求（IAB TCF v2.2）在載入個人化廣告或非必要儲存權限前先行徵詢明確同意；如有任何隱私或資料存取查詢，亦可電郵聯絡 jiayongchun001@gmail.com。",
+          ],
+        },
+        {
+          title: "商業聯盟連結、贊助披露與編輯獨立性",
+          body: [
+            "部分延伸工具頁或升學資源指南中可能附有明確標示的第三方教育課程、升學諮詢或家庭財務方案之聯盟（Affiliate）或贊助（Sponsored）連結。當閣下點擊並於合作方完成預約或購買時，本站可能獲得合規推廣佣金，但不會增加閣下的額外費用。",
+            "所有商業合作外鏈均會在頁面鄰近位置以清晰文字說明並標註 rel=\"sponsored\" 屬性；本站所有學校官方事實、公開試統計與平台條件式評級均獨立整理，絕不因任何廣告投放或商業贊助而更改。",
+          ],
+        },
       ]}
-    />
+    >
+      <section className={`mt-6 ${mutedBox}`} aria-labelledby="ads-cookie-controls-title">
+        <h2 id="ads-cookie-controls-title" className="font-serif text-xl font-bold">
+          {t("廣告與 Cookie 偏好管理連結")}
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--p-secondary)]">
+          {t("閣下可隨時透過以下官方頁面查看廣告技術說明或管理個人化廣告偏好：")}
+        </p>
+        <ul className="mt-3 space-y-2 text-sm">
+          <li>
+            <a
+              href="https://adssettings.google.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkCls}
+            >
+              {t("Google 廣告設定（管理或停用個人化廣告）")}
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkCls}
+            >
+              {t("Google 廣告技術與隱私政策說明")}
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.aboutads.info/choices/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkCls}
+            >
+              {t("第三方個人化廣告退出入口（AboutAds / DAA）")}
+            </a>
+          </li>
+        </ul>
+      </section>
+    </TrustShell>
   );
 }
 
@@ -359,8 +437,8 @@ export function termsMetadata(locale: Locale): Metadata {
   return buildTrustMeta(
     locale,
     "/terms",
-    "使用條款與公開數據引用規範｜港學薈",
-    "說明港學薈公開研究數據集之 CC BY-NC 4.0 非商業署名使用規範、官方來源界線，以及平台選校評級與計算結果之免責說明。",
+    "使用條款、商業合作界線與公開數據引用規範",
+    "說明港學薈公開研究數據集之 CC BY-NC 4.0 非商業署名使用規範、官方來源界線、廣告與商業聯盟獨立性原則，以及平台選校評級免責說明。",
   );
 }
 
@@ -391,6 +469,13 @@ export function TermsPage({ locale }: { locale: Locale }) {
           title: "學校原件版權歸屬與更正通知",
           body: [
             "本站引用的官方文件、學校周年報告數據及網頁節錄，其原始版權仍歸屬原發布學校或香港政府相關部門。如任何學校代表認為摘錄存在過時或口徑誤讀，請透過聯絡頁面通知編輯更正組，我們將在核實原件後迅速更新或補充備註。",
+          ],
+        },
+        {
+          title: "商業廣告、聯盟連結與獨立編輯防火牆",
+          body: [
+            "站內刊登之第三方展示廣告（含 Google AdSense）、明確標示之聯盟推廣連結或合作品牌贊助內容，均與學校事實資料核對及平台評估口徑完全分離。任何合作機構或廣告主均不得干預學校數據、排名或比較結果。",
+            "閣下點擊商業合作連結跳轉至第三方網站後，相關服務合約、收費條款、個人資料收集與退費安排概由該第三方直接負責，港學薈不對第三方產品服務之履約或任何升學結果作擔保；若發現虛假或誤導陳述，歡迎電郵至 jiayongchun001@gmail.com 通知我們核查下架。",
           ],
         },
       ]}

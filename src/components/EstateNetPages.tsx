@@ -5,9 +5,13 @@ import SchoolListSearch from "@/components/SchoolListSearch";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
+import p1NetsJson from "@/content/p1-nets.json";
 import { primaryNetArticles } from "@/lib/blog-clusters";
+import { profileReports } from "@/lib/directory-search";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
 import { buildOgImageUrl } from "@/lib/og-image";
+import { getNetAllocationHistory } from "@/lib/p1-allocation-history";
+import { DIRECTORY_SCHOOLS } from "@/lib/school-directory-pilot";
 import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 import {
   checkedOn,
@@ -33,6 +37,50 @@ function addressText(value: string, locale: Locale) {
 
 function yearNetLabel(nets: string[], locale: Locale) {
   return L(nets.map(net => `${net}校網`).join("、"), locale);
+}
+
+type P1NetSchool = {
+  net: string;
+  no: string;
+  name: string;
+  name_en?: string;
+  type?: string;
+  finance?: string;
+  religion?: string;
+  simp?: string;
+  gender?: string;
+  through_train?: string;
+  language?: string;
+};
+
+type P1NetEntry = {
+  net: string;
+  area: string;
+  count: number;
+  schools: P1NetSchool[];
+};
+
+const p1NetByCode = new Map<string, P1NetEntry>(
+  (p1NetsJson.nets as P1NetEntry[]).map((entry) => [String(entry.net), entry]),
+);
+
+const primaryProfileByNo = new Map<string, { slug: string; reportSlug?: string }>();
+for (const school of DIRECTORY_SCHOOLS) {
+  if (school.stage !== "primary") continue;
+  const no =
+    school.registryKey?.match(/\/(\d{6})$/)?.[1] ||
+    school.schoolNumber?.match(/^(\d{6})(?:\b|$)/)?.[1];
+  if (no && !primaryProfileByNo.has(no)) {
+    primaryProfileByNo.set(no, {
+      slug: school.slug,
+      reportSlug: profileReports(school)[0],
+    });
+  }
+}
+
+function pctText(part: number, total: number): string {
+  if (!total) return "—";
+  return `${((part / total) * 100).toFixed(1)}%`;
 }
 
 export function estateMetadata(locale: Locale, estate?: Estate): Metadata {
@@ -231,6 +279,159 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
           </ul>
         ))}
         <Link className={`mt-3 inline-block text-sm font-medium ${prominent}`} href={localeHref("/tools/p1-simulator", locale)}>{L("打開乙部填表工具", locale)}</Link>
+      </section>
+
+      <section id="net-allocation-stats" className={`mt-8 scroll-mt-24 ${card}`} aria-labelledby="net-allocation-heading">
+        <h2 id="net-allocation-heading" className="text-xl font-semibold">
+          {L("所屬校網小一派位實況（2024–2025 教育局年報）", locale)}
+        </h2>
+        <p className={`mt-2 text-sm leading-relaxed ${muted}`}>
+          {L("以下數字摘自香港教育局《2024 及 2025 年度小一入學報告書》附錄 V。家長可用本網統一派位「首三志願」與「第 11 志願及以後」比例，評估只憑住址校網參加大抽獎的實際競爭密度與保底需要。", locale)}
+        </p>
+        <div className="mt-5 space-y-6">
+          {estate.nets.map((net) => {
+            const historyRows = getNetAllocationHistory(net);
+            if (!historyRows.length) return null;
+            const latest = historyRows[historyRows.length - 1];
+            const discretionaryShare = pctText(latest.discretionarySubtotal, latest.totalAllocated);
+            const top3Share = pctText(latest.homeNetTop3, latest.centralSubtotal);
+            const beyond10Share = pctText(latest.homeNetBeyond10, latest.centralSubtotal);
+            return (
+              <div key={net} className="rounded-xl border border-[var(--p-gray-300)] bg-[var(--p-bg)] p-4 sm:p-5">
+                <h3 className="text-base font-semibold">
+                  {L(`${net}校網（${latest.year} 年度小一派位實錄）`, locale)}
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-[var(--p-secondary)]">
+                  {L(
+                    `${latest.year} 年度 ${net}校網合共獲派 ${latest.totalAllocated} 名學生：自行分配階段錄取 ${latest.discretionarySubtotal} 人（佔總數 ${discretionaryShare}，其中世襲／必收甲類 ${latest.typeA} 人、計分乙類 ${latest.typeB} 人），餘下 ${latest.centralSubtotal} 人經統一派位分配。統一派位獲派本網首三志願共 ${latest.homeNetTop3} 人（佔統一派位 ${top3Share}），落入第 11 志願及以後共 ${latest.homeNetBeyond10} 人（佔 ${beyond10Share}）；若無兄姊世襲或 20 分以上把握，乙部第 1 至第 5 志願需預留合適保底學校。`,
+                    locale,
+                  )}
+                </p>
+                <div className="mt-3 overflow-x-auto">
+                  <table className="w-full min-w-[620px] border-collapse text-left text-xs sm:text-sm">
+                    <thead>
+                      <tr className="border-b border-[var(--p-gray-300)] text-[var(--p-secondary)]">
+                        <th className="py-2 pr-3 font-medium">{L("年度", locale)}</th>
+                        <th className="py-2 pr-3 font-medium">{L("總獲派", locale)}</th>
+                        <th className="py-2 pr-3 font-medium">{L("自行（甲／乙類）", locale)}</th>
+                        <th className="py-2 pr-3 font-medium">{L("統一派位", locale)}</th>
+                        <th className="py-2 pr-3 font-medium">{L("本網首三志願", locale)}</th>
+                        <th className="py-2 pr-3 font-medium">{L("第 4–10 志願", locale)}</th>
+                        <th className="py-2 font-medium">{L("第 11 志願及以後", locale)}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {historyRows.map((row) => (
+                        <tr key={row.year} className="border-b border-[var(--p-gray-200)] last:border-b-0">
+                          <td className="py-2 pr-3 font-semibold">{row.year}</td>
+                          <td className="py-2 pr-3">{row.totalAllocated}</td>
+                          <td className="py-2 pr-3">
+                            {row.discretionarySubtotal}（{row.typeA}/{row.typeB}）
+                          </td>
+                          <td className="py-2 pr-3">{row.centralSubtotal}</td>
+                          <td className="py-2 pr-3">
+                            {row.homeNetTop3}（{pctText(row.homeNetTop3, row.centralSubtotal)}）
+                          </td>
+                          <td className="py-2 pr-3">{row.homeNet4to10}</td>
+                          <td className="py-2">
+                            {row.homeNetBeyond10}（{pctText(row.homeNetBeyond10, row.centralSubtotal)}）
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <p className={`mt-4 text-xs leading-relaxed ${muted}`}>
+          {L("來源：香港教育局《2024 / 2025 年度小一入學報告書》附錄 V。", locale)}{" "}
+          <Link className={prominent} href={localeHref("/lists/p1-allocation-2025", locale)}>
+            {L("查看全港 36 個校網兩年派位完整對照 →", locale)}
+          </Link>
+        </p>
+      </section>
+
+      <section id="net-primary-schools" className={`mt-8 scroll-mt-24 ${card}`} aria-labelledby="net-schools-heading">
+        <h2 id="net-schools-heading" className="text-xl font-semibold">
+          {L(`本屋苑對應校網官立及資助小學名單（${schoolYear} 學年）`, locale)}
+        </h2>
+        <div className="mt-4 space-y-6">
+          {estate.nets.map((net) => {
+            const netEntry = p1NetByCode.get(net);
+            if (!netEntry) return null;
+            const pathwayCount = netEntry.schools.filter((s) => Boolean(s.through_train && s.through_train.trim())).length;
+            return (
+              <div key={net} className="space-y-3">
+                <p className="text-sm leading-7 text-[var(--p-secondary)]">
+                  {L(
+                    `依教育局 ${schoolYear} 年度名冊，${net}校網覆蓋範圍包括${netEntry.area}，共設 ${netEntry.schools.length} 所官立及資助小學（其中 ${pathwayCount} 所具正式「一條龍／直屬／聯繫」升中銜接紀錄）。點擊校名可直接查閱學校檔案與相關深度報告：`,
+                    locale,
+                  )}
+                </p>
+                <div className="overflow-x-auto rounded-xl border border-[var(--p-gray-300)] bg-[var(--p-bg)]">
+                  <table className="w-full min-w-[680px] border-collapse text-left text-xs sm:text-sm">
+                    <thead>
+                      <tr className="border-b border-[var(--p-gray-300)] bg-[var(--p-gray-100)] text-[var(--p-secondary)]">
+                        <th className="px-3 py-2.5 font-medium">{L("學校名稱", locale)}</th>
+                        <th className="px-3 py-2.5 font-medium">{L("資助／性別", locale)}</th>
+                        <th className="px-3 py-2.5 font-medium">{L("宗教", locale)}</th>
+                        <th className="px-3 py-2.5 font-medium">{L("教學語言", locale)}</th>
+                        <th className="px-3 py-2.5 font-medium">{L("升中銜接", locale)}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {netEntry.schools.map((sch) => {
+                        const match = primaryProfileByNo.get(String(sch.no));
+                        const displayName = locale === "sc" ? (sch.simp || L(sch.name, locale)) : sch.name;
+                        const typeGender = [sch.finance, sch.gender || sch.type].filter(Boolean).join(" · ");
+                        return (
+                          <tr key={sch.no} className="border-b border-[var(--p-gray-200)] last:border-b-0">
+                            <td className="px-3 py-2.5 font-medium">
+                              <div className="flex flex-wrap items-center gap-2">
+                                {match ? (
+                                  <Link className={prominent} href={localeHref(`/schools/primary/${match.slug}`, locale)}>
+                                    {displayName}
+                                  </Link>
+                                ) : (
+                                  <span>{displayName}</span>
+                                )}
+                                {match?.reportSlug && (
+                                  <Link
+                                    href={localeHref(`/reports/${match.reportSlug}`, locale)}
+                                    className="inline-block rounded border border-[var(--p-purple)] px-1.5 py-0.5 text-[11px] font-semibold text-[var(--p-fg)] no-underline hover:bg-[var(--p-gray-100)]"
+                                  >
+                                    {L("深度報告", locale)}
+                                  </Link>
+                                )}
+                              </div>
+                            </td>
+                            <td className="px-3 py-2.5 text-[var(--p-secondary)]">
+                              {L(typeGender || "—", locale)}
+                            </td>
+                            <td className="px-3 py-2.5 text-[var(--p-secondary)]">
+                              {L(sch.religion || "無", locale)}
+                            </td>
+                            <td className="px-3 py-2.5 text-[var(--p-secondary)]">
+                              {L(sch.language || "中文", locale)}
+                            </td>
+                            <td className="px-3 py-2.5 text-[var(--p-secondary)]">
+                              {L(sch.through_train || "無特定銜接中學", locale)}
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <p className={`mt-4 text-xs leading-relaxed ${muted}`}>
+          {L("口徑說明：上述名冊僅收錄當屆開辦小一的官立及資助小學，不含直資、私立、英基及國際學校；升中「一條龍／直屬／聯繫」關係以教育局及中學最新官方名冊為準。", locale)}
+        </p>
       </section>
 
       <section id="address-lookup" className="mt-8 scroll-mt-24" aria-labelledby="address-heading">
