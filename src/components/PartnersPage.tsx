@@ -84,10 +84,10 @@ export function PartnersPage({ locale }: { locale: Locale }) {
   const assetStats = [
     { value: String(REPORT_COUNT), label: "單校深度研究報告（8 章結構化）" },
     { value: String(blogCount), label: "入學、校網與面試長文指南" },
-    { value: "4 份", label: "原創公開數據專題（附 CSV / PDF）" },
+    { value: "5 份", label: "原創公開數據專題（附 CSV / PDF）" },
     { value: "10+", label: "互動選校與學費計算工具" },
     { value: "300 個", label: "熱門屋苑小一校網詳情頁" },
-    { value: "26 頁", label: "英文數據與地區指引中心（/en）" },
+    { value: "28 頁", label: "英文數據與地區指引中心（/en）" },
   ];
 
   const firewallRules = [

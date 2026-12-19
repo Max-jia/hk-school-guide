@@ -34,7 +34,7 @@ export const PARTNER_CATALOG: PartnerConfig[] = [
     disclosureLabel: "贊助合作",
     summary:
       "面向正試算 K1–S6 15 年學費總帳的高淨值家庭，提供合規香港持牌教育儲蓄、跨境繳費或醫療保障諮詢入口。",
-    recommendedPages: "15 年升學學費總帳計算機、93 所直私小學學費專題",
+    recommendedPages: "52 所國際學校學費對比器、15 年升學學費總帳計算機、93 所直私小學學費專題",
   },
   {
     id: "hk-interview-tutoring",
@@ -67,7 +67,7 @@ export const PARTNER_CATALOG: PartnerConfig[] = [
     disclosureLabel: "贊助合作",
     summary:
       "面向對比本地 DSE、IB 及英澳美大學／寄宿路線的中學家庭，提供合資格升學機構一對一路徑規劃。",
-    recommendedPages: "439 校中學 DSE 透明度專題、英文數據中心（/en）",
+    recommendedPages: "英文國際學校指南（/en/guides/international-schools-hong-kong）、439 校中學 DSE 透明度專題、英文數據中心（/en）",
   },
 ];
 
