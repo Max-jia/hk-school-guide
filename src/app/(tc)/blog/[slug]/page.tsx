@@ -29,6 +29,7 @@ import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 import BlogRelatedLinksAnalytics from "@/components/blog/BlogRelatedLinksAnalytics";
 import AdSlot from "@/components/ads/AdSlot";
 import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
+import PartnerScenarioCard from "@/components/monetization/PartnerScenarioCard";
 import relatedStyles from "@/components/blog/BlogRelatedLinks.module.css";
 
 function readableDate(iso: string): string {
@@ -249,6 +250,14 @@ export default async function BlogPostPage({
                       defaultStage="secondary"
                       placement="s1_interview_blog"
                       entryPage={localeHref(`/blog/${slug}`, locale)}
+                    />
+                    <PartnerScenarioCard
+                      partnerId="hk-interview-tutoring"
+                      placement="s1_interview_partner"
+                      pageType="blog"
+                      locale={locale}
+                      customHeadline={L("中一面試與英語表達補強合作席位", locale)}
+                      customSummary={L("預留予透明收費、非保錄承諾的香港英文或升中面試評估機構，為家長提供試聽與準備資源入口。", locale)}
                     />
                   </>
                 )}

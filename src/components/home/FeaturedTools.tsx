@@ -46,6 +46,11 @@ const tools = [
     "/tools/hk-education-cost-calculator",
   ],
   [
+    "2026/27 國際學校學費與債券對比器",
+    "覆蓋 52 所國際及英基學校、143 項年級收費，按 IB／A-Level／AP 並排對比。",
+    "/tools/international-school-fees",
+  ],
+  [
     "小一統一派位志願結構模擬器",
     "填表前推演甲乙部志願風險與保底結構，一鍵檢查有否重複或無效志願。",
     "/tools/p1-simulator",

@@ -111,6 +111,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/tools/s1-discretionary-matcher`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/primary-to-secondary-pathways`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/hk-education-cost-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/tools/international-school-fees`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/tools/p1-simulator`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/tools/p1-discretionary`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/compare`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
@@ -145,9 +146,11 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { path: "/en/datasets/kg-closures-vacancies", priority: 0.8 },
     { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
     { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
+    { path: "/en/datasets/international-school-fees-2026", priority: 0.85 },
     { path: "/en/guides/primary-one-admission", priority: 0.75 },
     { path: "/en/guides/secondary-school-places-allocation", priority: 0.75 },
     { path: "/en/guides/dss-and-private-school-fees", priority: 0.75 },
+    { path: "/en/guides/international-schools-hong-kong", priority: 0.8 },
     ...DISTRICTS.map((d) => ({ path: `/en/districts/${d.slug}`, priority: 0.7 })),
   ];
 

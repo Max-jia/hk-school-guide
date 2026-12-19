@@ -1,0 +1,2662 @@
+{
+  "checkedOn": "2026-12-09",
+  "csvTc": "/school-fees-data/hong-kong-international-school-fees-2026-27-tc.csv",
+  "csvSc": "/school-fees-data/hong-kong-international-school-fees-2026-27-sc.csv",
+  "schools": [
+    {
+      "id": "ais",
+      "nameTc": "美國國際學校（AIS，九龍塘）",
+      "nameSc": "美国国际学校（AIS，九龙塘）",
+      "nameEn": "American International School (AIS)",
+      "region": "kowloon",
+      "curricula": [
+        "AP",
+        "American"
+      ],
+      "curriculumTc": "美國高中及 AP，可選 AP Capstone。",
+      "curriculumSc": "美国高中及 AP，可选 AP Capstone。",
+      "curriculumEn": "US curriculum with AP and AP Capstone",
+      "levyNoteTc": "校方學費頁仍標 2025/26，表內 G1–12 金額為舊證參考。無債券，年度建校費首名子女12,000元、第二名8,000元。",
+      "levyNoteSc": "校方学费页仍标 2025/26，表内 G1–12 金额为旧证参考。无债券，年度建校费首名子女12,000元、第二名8,000元。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍塘窩打老道125號",
+      "addressSc": "九龙塘窝打老道125号",
+      "feeStatus": "previous_cert",
+      "minFee": 152800,
+      "maxFee": 180400,
+      "grades": [
+        {
+          "gradeTc": "G1–4",
+          "gradeSc": "G1–4",
+          "annualFee": 152800,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "G5–8",
+          "gradeSc": "G5–8",
+          "annualFee": 164400,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "G9–12",
+          "gradeSc": "G9–12",
+          "annualFee": 180400,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/287695.pdf",
+      "schoolFeesUrl": "https://www.ais.edu.hk/admissions/tuition-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/1.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "ashk",
+      "nameTc": "香港美國學校（ASHK，大埔）",
+      "nameSc": "香港美国学校（ASHK，大埔）",
+      "nameEn": "American School Hong Kong (ASHK)",
+      "region": "new_territories",
+      "curricula": [
+        "IB",
+        "American"
+      ],
+      "curriculumTc": "美式課程，高中可讀 IBDP。",
+      "curriculumSc": "美式课程，高中可读 IBDP。",
+      "curriculumEn": "US curriculum with IBDP option",
+      "levyNoteTc": "按年繳付建校費的新生首年45,000元，續讀29,500元；另有一次繳付及債券選項。",
+      "levyNoteSc": "按年缴付建校费的新生首年45,000元，续读29,500元；另有一次缴付及债券选项。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "新界大埔馬聰路6號",
+      "addressSc": "新界大埔马聪路6号",
+      "feeStatus": "2026/27",
+      "minFee": 196300,
+      "maxFee": 242700,
+      "grades": [
+        {
+          "gradeTc": "G1–4",
+          "gradeSc": "G1–4",
+          "annualFee": 196300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G5–6",
+          "gradeSc": "G5–6",
+          "annualFee": 208600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G7–8",
+          "gradeSc": "G7–8",
+          "annualFee": 218700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–10",
+          "gradeSc": "G9–10",
+          "annualFee": 231000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G11–12",
+          "gradeSc": "G11–12",
+          "annualFee": 242700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/603902.pdf",
+      "schoolFeesUrl": "https://www.ashk.edu.hk/tc/admissions/tuition-and-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/2.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "carmel",
+      "nameTc": "Carmel School",
+      "nameSc": "Carmel School",
+      "nameEn": "Carmel School (Elsa High School)",
+      "region": "hk_island",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "小學與中學分校舍，Elsa High School 提供 IB 中學及大學預科課程。",
+      "curriculumSc": "小学与中学分校舍，Elsa High School 提供 IB 中学及大学预科课程。",
+      "curriculumEn": "IB MYP and IBDP (Elsa High School)",
+      "levyNoteTc": "G6–12另收年度建校費18,520元。",
+      "levyNoteSc": "G6–12另收年度建校费18,520元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港筲箕灣道460號、香港半山波老道10至12號",
+      "addressSc": "香港筲箕湾道460号、香港半山波老道10至12号",
+      "feeStatus": "2026/27",
+      "minFee": 212700,
+      "maxFee": 249200,
+      "grades": [
+        {
+          "gradeTc": "G1 Junior 至 G5",
+          "gradeSc": "G1 Junior 至 G5",
+          "annualFee": 212700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6–12 Main Stream",
+          "gradeSc": "G6–12 Main Stream",
+          "annualFee": 212700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6–12 International Stream",
+          "gradeSc": "G6–12 International Stream",
+          "annualFee": 249200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216186.pdf",
+      "schoolFeesUrl": "https://www.carmel.edu.hk/admissions/tuition-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/5.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/55.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "cis",
+      "nameTc": "漢基國際學校（CIS）",
+      "nameSc": "汉基国际学校（CIS）",
+      "nameEn": "Chinese International School (CIS)",
+      "region": "hk_island",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "小學校本課程，Y7–9讀 IB MYP，Y10–11讀校本課程，Y12–13讀 IBDP。",
+      "curriculumSc": "小学校本课程，Y7–9读 IB MYP，Y10–11读校本课程，Y12–13读 IBDP。",
+      "curriculumEn": "School-based primary, IB MYP (Y7–9), IBDP (Y12–13)",
+      "levyNoteTc": "除學費外另有年度建校費；其他年費須按入讀年級核對。",
+      "levyNoteSc": "除学费外另有年度建校费；其他年费须按入读年级核对。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港北角寶馬山校園徑1號",
+      "addressSc": "香港北角宝马山校园径1号",
+      "feeStatus": "2026/27",
+      "minFee": 300300,
+      "maxFee": 359200,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 300300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 354500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 359200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215589.pdf",
+      "schoolFeesUrl": "https://www.cis.edu.hk/admissions/school-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/6.html"
+      ],
+      "reportSlugs": [
+        "cis-primary",
+        "cis-secondary"
+      ]
+    },
+    {
+      "id": "cais",
+      "nameTc": "宣道國際學校（CAIS）",
+      "nameSc": "宣道国际学校（CAIS）",
+      "nameEn": "Christian Alliance International School (CAIS)",
+      "region": "kowloon",
+      "curricula": [
+        "IB",
+        "AP",
+        "Canadian"
+      ],
+      "curriculumTc": "加拿大亞伯達省課程，另設 AP、IBDP。",
+      "curriculumSc": "加拿大亚伯达省课程，另设 AP、IBDP。",
+      "curriculumEn": "Alberta (Canada) curriculum, AP and IBDP",
+      "levyNoteTc": "年度建校費30,000元，亦有個人或公司資本票據。票據轉讓有條件。",
+      "levyNoteSc": "年度建校费30,000元，亦有个人或公司资本票据。票据转让有条件。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍荔枝角瓊林街33號",
+      "addressSc": "九龙荔枝角琼林街33号",
+      "feeStatus": "2026/27",
+      "minFee": 157600,
+      "maxFee": 237000,
+      "grades": [
+        {
+          "gradeTc": "G1–3",
+          "gradeSc": "G1–3",
+          "annualFee": 157600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G4",
+          "gradeSc": "G4",
+          "annualFee": 165700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G5",
+          "gradeSc": "G5",
+          "annualFee": 177700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6",
+          "gradeSc": "G6",
+          "annualFee": 190000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G7–9",
+          "gradeSc": "G7–9",
+          "annualFee": 205400,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G10–12 亞省課程",
+          "gradeSc": "G10–12 亚省课程",
+          "annualFee": 224600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "IBDP 一、二年",
+          "gradeSc": "IBDP 一、二年",
+          "annualFee": 237000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/605557.pdf",
+      "schoolFeesUrl": "https://www.caisbv.edu.hk/fees-capital-notes/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/7.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "capcl",
+      "nameTc": "宣道會劉平齋紀念國際學校（CAPCL）",
+      "nameSc": "宣道会刘平斋纪念国际学校（CAPCL）",
+      "nameEn": "Christian Alliance P.C. Lau Memorial International School (CAPCL)",
+      "region": "kowloon",
+      "curricula": [
+        "Canadian"
+      ],
+      "curriculumTc": "加拿大亞伯達省小學課程。",
+      "curriculumSc": "加拿大亚伯达省小学课程。",
+      "curriculumEn": "Alberta (Canada) primary curriculum",
+      "levyNoteTc": "未持有合資格個人票據者，每年建校費25,000元。",
+      "levyNoteSc": "未持有合资格个人票据者，每年建校费25,000元。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍城富寧街2號",
+      "addressSc": "九龙城富宁街2号",
+      "feeStatus": "2026/27",
+      "minFee": 151940,
+      "maxFee": 177540,
+      "grades": [
+        {
+          "gradeTc": "G1–5",
+          "gradeSc": "G1–5",
+          "annualFee": 151940,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6",
+          "gradeSc": "G6",
+          "annualFee": 177540,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216127.pdf",
+      "schoolFeesUrl": "https://capcl.edu.hk/fees-captial-note/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/8.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "concordia",
+      "nameTc": "協同國際學校",
+      "nameSc": "协同国际学校",
+      "nameEn": "Concordia International School",
+      "region": "kowloon",
+      "curricula": [
+        "American"
+      ],
+      "curriculumTc": "美式中學。",
+      "curriculumSc": "美式中学。",
+      "curriculumEn": "US secondary curriculum",
+      "levyNoteTc": "按校方分級費用頁查閱入學收費。",
+      "levyNoteSc": "按校方分级费用页查阅入学收费。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "九龍又一村海棠路68號",
+      "addressSc": "九龙又一村海棠路68号",
+      "feeStatus": "2026/27",
+      "minFee": 142190,
+      "maxFee": 164918,
+      "grades": [
+        {
+          "gradeTc": "G7–8",
+          "gradeSc": "G7–8",
+          "annualFee": 142190,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9",
+          "gradeSc": "G9",
+          "annualFee": 148020,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G10",
+          "gradeSc": "G10",
+          "annualFee": 148633,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G11",
+          "gradeSc": "G11",
+          "annualFee": 163918,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G12",
+          "gradeSc": "G12",
+          "annualFee": 164918,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215996.pdf",
+      "schoolFeesUrl": "https://www.cihs.edu.hk/admission/tuition-and-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/9.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "dbis",
+      "nameTc": "愉景灣國際學校（DBIS）",
+      "nameSc": "愉景湾国际学校（DBIS）",
+      "nameEn": "Discovery Bay International School (DBIS)",
+      "region": "new_territories",
+      "curricula": [
+        "British"
+      ],
+      "curriculumTc": "英式課程。與英基智新書院分屬兩校。",
+      "curriculumSc": "英式课程。与英基智新书院分属两校。",
+      "curriculumEn": "British curriculum (separate from ESF Discovery College)",
+      "levyNoteTc": "教育局列有學校發展費和建校費；向校方確認適用選項。",
+      "levyNoteSc": "教育局列有学校发展费和建校费；向校方确认适用选项。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界大嶼山愉景灣",
+      "addressSc": "新界大屿山愉景湾",
+      "feeStatus": "2026/27",
+      "minFee": 150900,
+      "maxFee": 206800,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 150900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 200300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 206800,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/230987.pdf",
+      "schoolFeesUrl": "https://www.dbis.edu.hk/school-admissions",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/10.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "dsc",
+      "nameTc": "德思齊加拿大國際學校（DSC）",
+      "nameSc": "德思齐加拿大国际学校（DSC）",
+      "nameEn": "DSC International School",
+      "region": "hk_island",
+      "curricula": [
+        "Canadian"
+      ],
+      "curriculumTc": "加拿大安大略省課程及高中文憑 OSSD。",
+      "curriculumSc": "加拿大安大略省课程及高中文凭 OSSD。",
+      "curriculumEn": "Ontario (Canada) curriculum & OSSD",
+      "levyNoteTc": "暑期學分課另計；上表只計常規全日班。",
+      "levyNoteSc": "暑期学分课另计；上表只计常规全日班。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "香港鰂魚涌太古城太豐路5-7號",
+      "addressSc": "香港鲗鱼涌太古城太丰路5-7号",
+      "feeStatus": "2026/27",
+      "minFee": 162700,
+      "maxFee": 175700,
+      "grades": [
+        {
+          "gradeTc": "G1–8",
+          "gradeSc": "G1–8",
+          "annualFee": 162700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–10",
+          "gradeSc": "G9–10",
+          "annualFee": 168800,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G11–12",
+          "gradeSc": "G11–12",
+          "annualFee": 175700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215791.pdf",
+      "schoolFeesUrl": "https://dsc.edu.hk/tuition-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/11.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "gsis",
+      "nameTc": "德瑞國際學校（GSIS）",
+      "nameSc": "德瑞国际学校（GSIS）",
+      "nameEn": "German Swiss International School (GSIS)",
+      "region": "hk_island",
+      "curricula": [
+        "IB",
+        "British",
+        "German"
+      ],
+      "curriculumTc": "英文部讀 IGCSE、IBDP；德文部讀德國國際高中畢業考試（DIA）。",
+      "curriculumSc": "英文部读 IGCSE、IBDP；德文部读德国国际高中毕业考试（DIA）。",
+      "curriculumEn": "English stream: IGCSE & IBDP; German stream: DIA",
+      "levyNoteTc": "合資格新生可申請每年40,000元不可退建校費，名額由學校釐定；另有債券方案。",
+      "levyNoteSc": "合资格新生可申请每年40,000元不可退建校费，名额由学校厘定；另有债券方案。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港山頂僑福道11及22號、香港山頂僑福道11及22號、香港薄扶林薄扶林道162號、香港薄扶林薄扶林道162號",
+      "addressSc": "香港山顶侨福道11及22号、香港山顶侨福道11及22号、香港薄扶林薄扶林道162号、香港薄扶林薄扶林道162号",
+      "feeStatus": "2026/27",
+      "minFee": 210800,
+      "maxFee": 265700,
+      "grades": [
+        {
+          "gradeTc": "德 K01–05／英 Y1–6",
+          "gradeSc": "德 K01–05／英 Y1–6",
+          "annualFee": 210800,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "德 K06–10／英 Y7–11",
+          "gradeSc": "德 K06–10／英 Y7–11",
+          "annualFee": 251300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "德 K11–12／英 Y12–13",
+          "gradeSc": "德 K11–12／英 Y12–13",
+          "annualFee": 265700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214558.pdf",
+      "schoolFeesUrl": "https://gsis-r2.parallel-technology.com/prod/ENG-School-Fees-and-Withdrawal-Terms-and-Conditions.pdf",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/12.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/13.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/95.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/101.html"
+      ],
+      "reportSlugs": [
+        "gsis-primary",
+        "gsis-secondary"
+      ]
+    },
+    {
+      "id": "harrow",
+      "nameTc": "哈羅香港國際學校",
+      "nameSc": "哈罗香港国际学校",
+      "nameEn": "Harrow International School Hong Kong",
+      "region": "new_territories",
+      "curricula": [
+        "A-Level",
+        "British"
+      ],
+      "curriculumTc": "英式課程，高中 A Level。",
+      "curriculumSc": "英式课程，高中 A Level。",
+      "curriculumEn": "British curriculum with GCE A-Level",
+      "levyNoteTc": "未持合資格證書或債券者另預每年60,000元建校費；寄宿費另計。",
+      "levyNoteSc": "未持合资格证书或债券者另预每年60,000元建校费；寄宿费另计。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "新界屯門青盈路38號",
+      "addressSc": "新界屯门青盈路38号",
+      "feeStatus": "2026/27",
+      "minFee": 208964,
+      "maxFee": 248155,
+      "grades": [
+        {
+          "gradeTc": "Y1–5",
+          "gradeSc": "Y1–5",
+          "annualFee": 208964,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y6–11",
+          "gradeSc": "Y6–11",
+          "annualFee": 238687,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 248155,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/590800.pdf",
+      "schoolFeesUrl": "https://www.harrowhongkong.hk/his/admissions/capital-levy-certificates-and-debentures/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/14.html"
+      ],
+      "reportSlugs": [
+        "harrow-primary",
+        "harrow-secondary"
+      ]
+    },
+    {
+      "id": "hka",
+      "nameTc": "香港學堂國際學校（HKA）",
+      "nameSc": "香港学堂国际学校（HKA）",
+      "nameEn": "Hong Kong Academy (HKA)",
+      "region": "new_territories",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學、中學及大學預科課程。",
+      "curriculumSc": "IB 小学、中学及大学预科课程。",
+      "curriculumEn": "IB Continuum (PYP, MYP, DP)",
+      "levyNoteTc": "家庭債券面值630,000元。選年度建校費方案，先核對適用資格及每年32,000元費用。",
+      "levyNoteSc": "家庭债券面值630,000元。选年度建校费方案，先核对适用资格及每年32,000元费用。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "新界西貢惠民路33號",
+      "addressSc": "新界西贡惠民路33号",
+      "feeStatus": "2026/27",
+      "minFee": 229500,
+      "maxFee": 273900,
+      "grades": [
+        {
+          "gradeTc": "K 至 G5",
+          "gradeSc": "K 至 G5",
+          "annualFee": 229500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6–8",
+          "gradeSc": "G6–8",
+          "annualFee": 252600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–10",
+          "gradeSc": "G9–10",
+          "annualFee": 263300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G11–12",
+          "gradeSc": "G11–12",
+          "annualFee": 273900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/539155.pdf",
+      "schoolFeesUrl": "https://hkacademy.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/15.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "hkis",
+      "nameTc": "香港國際學校（HKIS）",
+      "nameSc": "香港国际学校（HKIS）",
+      "nameEn": "Hong Kong International School (HKIS)",
+      "region": "hk_island",
+      "curricula": [
+        "AP",
+        "American"
+      ],
+      "curriculumTc": "美國高中畢業文憑及 AP。",
+      "curriculumSc": "美国高中毕业文凭及 AP。",
+      "curriculumEn": "US High School Diploma & AP",
+      "levyNoteTc": "年度建校費24,500元，新生入學費15,000元。",
+      "levyNoteSc": "年度建校费24,500元，新生入学费15,000元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港大潭紅山道1號、香港淺水灣南灣坊6及23號",
+      "addressSc": "香港大潭红山道1号、香港浅水湾南湾坊6及23号",
+      "feeStatus": "2026/27",
+      "minFee": 231600,
+      "maxFee": 272600,
+      "grades": [
+        {
+          "gradeTc": "G1–5",
+          "gradeSc": "G1–5",
+          "annualFee": 231600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6–8",
+          "gradeSc": "G6–8",
+          "annualFee": 244500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–12",
+          "gradeSc": "G9–12",
+          "annualFee": 272600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/213772.pdf",
+      "schoolFeesUrl": "https://www.hkis.edu.hk/admissions/tuition-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/16.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/102.html"
+      ],
+      "reportSlugs": [
+        "hkis-primary"
+      ]
+    },
+    {
+      "id": "ichk-secondary",
+      "nameTc": "ICHK 中學（沙頭角）",
+      "nameSc": "ICHK 中学（沙头角）",
+      "nameEn": "ICHK Secondary (Sha Tau Kok)",
+      "region": "new_territories",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "Y10–11設 IGCSE 及 BTEC；Y12–13設 IBDP 及 BTEC Level 3。",
+      "curriculumSc": "Y10–11设 IGCSE 及 BTEC；Y12–13设 IBDP 及 BTEC Level 3。",
+      "curriculumEn": "IGCSE, BTEC & IBDP / BTEC Level 3",
+      "levyNoteTc": "建校費按入讀年級及是否來自夥伴小學釐定。",
+      "levyNoteSc": "建校费按入读年级及是否来自伙伴小学厘定。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界沙頭角沙頭角公路60號",
+      "addressSc": "新界沙头角沙头角公路60号",
+      "feeStatus": "2026/27",
+      "minFee": 190000,
+      "maxFee": 211000,
+      "grades": [
+        {
+          "gradeTc": "Y7–9",
+          "gradeSc": "Y7–9",
+          "annualFee": 190000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y10–11",
+          "gradeSc": "Y10–11",
+          "annualFee": 198300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 211000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/578789.pdf",
+      "schoolFeesUrl": "https://www.ichk.edu.hk/join/admissions-info/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/18.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "ichk-hly",
+      "nameTc": "ICHK Hong Lok Yuen（康樂園小學）",
+      "nameSc": "ICHK Hong Lok Yuen（康乐园小学）",
+      "nameEn": "ICHK Hong Lok Yuen",
+      "region": "new_territories",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP primary",
+      "levyNoteTc": "一次性建校費75,000元，另收每年20,500元。",
+      "levyNoteSc": "一次性建校费75,000元，另收每年20,500元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界大埔康樂園第十二街3號",
+      "addressSc": "新界大埔康乐园第十二街3号",
+      "feeStatus": "2026/27",
+      "minFee": 152400,
+      "maxFee": 152400,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 152400,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/230979.pdf",
+      "schoolFeesUrl": "https://ichkhly.edu.hk/admissions/dates-fees-more/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/19.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "jis",
+      "nameTc": "日本國際學校",
+      "nameSc": "日本国际学校",
+      "nameEn": "Japanese International School (JIS)",
+      "region": "new_territories",
+      "curricula": [
+        "IB",
+        "Japanese"
+      ],
+      "curriculumTc": "英語部讀 IB PYP；日本部按日本課程。",
+      "curriculumSc": "英语部读 IB PYP；日本部按日本课程。",
+      "curriculumEn": "International section: IB PYP; Japanese section: Japanese curriculum",
+      "levyNoteTc": "兩部的開學月、收費表不同。日語部年度設施費15,960元。",
+      "levyNoteSc": "两部的开学月、收费表不同。日语部年度设施费15,960元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界大埔大埔公路4663號、新界大埔大埔公路4663號",
+      "addressSc": "新界大埔大埔公路4663号、新界大埔大埔公路4663号",
+      "feeStatus": "2026/27",
+      "minFee": 68520,
+      "maxFee": 147483,
+      "grades": [
+        {
+          "gradeTc": "日語部小一至小六",
+          "gradeSc": "日语部小一至小六",
+          "annualFee": 68520,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "英日雙語小四至小六",
+          "gradeSc": "英日双语小四至小六",
+          "annualFee": 119640,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "日語部初中一至三",
+          "gradeSc": "日语部初中一至三",
+          "annualFee": 81240,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "英語部小一至小六",
+          "gradeSc": "英语部小一至小六",
+          "annualFee": 147483,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/522775.pdf",
+      "schoolFeesUrl": "https://www.jis.edu.hk/list-of-fee/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/20.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/21.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "kellett",
+      "nameTc": "啟歷學校（Kellett）",
+      "nameSc": "启历学校（Kellett）",
+      "nameEn": "Kellett School",
+      "region": "hk_island",
+      "curricula": [
+        "A-Level",
+        "British"
+      ],
+      "curriculumTc": "英式課程，高中 A Level。",
+      "curriculumSc": "英式课程，高中 A Level。",
+      "curriculumEn": "British curriculum with GCE A-Level",
+      "levyNoteTc": "新錄取者的年度建校費為40,000元；另核對債券條款及每戶每年500元會費。",
+      "levyNoteSc": "新录取者的年度建校费为40,000元；另核对债券条款及每户每年500元会费。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港華富華樂徑2號、九龍九龍灣臨興街7號、九龍九龍灣啓祥道17號太豐匯1樓及2樓",
+      "addressSc": "香港华富华乐径2号、九龙九龙湾临兴街7号、九龙九龙湾启祥道17号太丰汇1楼及2楼",
+      "feeStatus": "2026/27",
+      "minFee": 218200,
+      "maxFee": 279100,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 218200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 271300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 279100,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215406.pdf",
+      "schoolFeesUrl": "https://www.kellettschool.com/admissions/fees-debenture-information",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/22.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/56.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/112.html"
+      ],
+      "reportSlugs": [
+        "kellett-primary",
+        "kellett-school-secondary"
+      ]
+    },
+    {
+      "id": "kcis",
+      "nameTc": "蘇浙小學校及蘇浙公學國際部（KCIS）",
+      "nameSc": "苏浙小学校及苏浙公学国际部（KCIS）",
+      "nameEn": "Kiangsu & Chekiang Primary School & International Section (KCIS)",
+      "region": "hk_island",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "英式課程，高中 IB。",
+      "curriculumSc": "英式课程，高中 IB。",
+      "curriculumEn": "British curriculum with IBDP",
+      "levyNoteTc": "小學證明書另列本地部。小學留位按金20,900元，中學25,600元；退還須符合修讀期及通知期條款。",
+      "levyNoteSc": "小学证明书另列本地部。小学留位按金20,900元，中学25,600元；退还须符合修读期及通知期条款。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "香港北角寶馬山道20號、香港北角清華街30號",
+      "addressSc": "香港北角宝马山道20号、香港北角清华街30号",
+      "feeStatus": "2026/27",
+      "minFee": 104500,
+      "maxFee": 128000,
+      "grades": [
+        {
+          "gradeTc": "P1–6",
+          "gradeSc": "P1–6",
+          "annualFee": 104500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "國際部 Y7–13",
+          "gradeSc": "国际部 Y7–13",
+          "annualFee": 128000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/132730.pdf",
+      "schoolFeesUrl": "https://www.kcis.edu.hk/registration.html",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/23.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/103.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "kingston",
+      "nameTc": "京斯敦國際學校",
+      "nameSc": "京斯敦国际学校",
+      "nameEn": "Kingston International School",
+      "region": "kowloon",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB PYP 小學。",
+      "curriculumSc": "IB PYP 小学。",
+      "curriculumEn": "IB PYP primary",
+      "levyNoteTc": "校方列出的按入學年級分級建校費標為2025/26，今屆金額須再問。",
+      "levyNoteSc": "校方列出的按入学年级分级建校费标为2025/26，今届金额须再问。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍塘窩打老道105及113號",
+      "addressSc": "九龙塘窝打老道105及113号",
+      "feeStatus": "2026/27",
+      "minFee": 159000,
+      "maxFee": 179000,
+      "grades": [
+        {
+          "gradeTc": "小一至二",
+          "gradeSc": "小一至二",
+          "annualFee": 159000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "小三至四",
+          "gradeSc": "小三至四",
+          "annualFee": 169000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "小五至六",
+          "gradeSc": "小五至六",
+          "annualFee": 179000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/541915.pdf",
+      "schoolFeesUrl": "https://www.kingston.edu.hk/admissions/school-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/24.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "kis",
+      "nameTc": "韓國國際學校",
+      "nameSc": "韩国国际学校",
+      "nameEn": "Korean International School (KIS)",
+      "region": "hk_island",
+      "curricula": [
+        "British",
+        "Korean"
+      ],
+      "curriculumTc": "韓語部按韓國課程，英語部按英國課程。",
+      "curriculumSc": "韩语部按韩国课程，英语部按英国课程。",
+      "curriculumEn": "English stream: British curriculum; Korean stream: Korean curriculum",
+      "levyNoteTc": "英語部校方列明免債券及建校費；韓語部須按該部通知核對。",
+      "levyNoteSc": "英语部校方列明免债券及建校费；韩语部须按该部通知核对。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港西灣河鯉景道55號、香港西灣河鯉景道55號",
+      "addressSc": "香港西湾河鲤景道55号、香港西湾河鲤景道55号",
+      "feeStatus": "2026/27",
+      "minFee": 85000,
+      "maxFee": 143200,
+      "grades": [
+        {
+          "gradeTc": "韓語部 G1–6",
+          "gradeSc": "韩语部 G1–6",
+          "annualFee": 85000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "韓語部 G7–12",
+          "gradeSc": "韩语部 G7–12",
+          "annualFee": 103000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "英語部 Y1–6",
+          "gradeSc": "英语部 Y1–6",
+          "annualFee": 128500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "英語部 Y7–13",
+          "gradeSc": "英语部 Y7–13",
+          "annualFee": 143200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216216.pdf",
+      "schoolFeesUrl": "https://www.kis.edu.hk/fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/25.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/26.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "lis",
+      "nameTc": "大嶼山國際學校",
+      "nameSc": "大屿山国际学校",
+      "nameEn": "Lantau International School (LIS)",
+      "region": "new_territories",
+      "curricula": [
+        "British"
+      ],
+      "curriculumTc": "英式小學，分塘福、長沙及貝澳校舍。",
+      "curriculumSc": "英式小学，分塘福、长沙及贝澳校舍。",
+      "curriculumEn": "British primary curriculum",
+      "levyNoteTc": "按入讀校舍與年級查校車及其他安排。",
+      "levyNoteSc": "按入读校舍与年级查校车及其他安排。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "新界大嶼山塘福塘福村113號、新界大嶼山長沙上村22號、新界大嶼山貝澳老圍村17-19號",
+      "addressSc": "新界大屿山塘福塘福村113号、新界大屿山长沙上村22号、新界大屿山贝澳老围村17-19号",
+      "feeStatus": "2026/27",
+      "minFee": 105500,
+      "maxFee": 105500,
+      "grades": [
+        {
+          "gradeTc": "P1–6",
+          "gradeSc": "P1–6",
+          "annualFee": 105500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/518620.pdf",
+      "schoolFeesUrl": "https://www.lis.edu.hk/about-us/fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/27.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/99.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/100.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "malvern",
+      "nameTc": "香港墨爾文國際學校",
+      "nameSc": "香港墨尔文国际学校",
+      "nameEn": "Malvern College Hong Kong",
+      "region": "new_territories",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB PYP、MYP、DP。",
+      "curriculumSc": "IB PYP、MYP、DP。",
+      "curriculumEn": "IB Continuum (PYP, MYP, DP)",
+      "levyNoteTc": "年度建校費42,000元，持合資格提名權者按其條款。",
+      "levyNoteSc": "年度建校费42,000元，持合资格提名权者按其条款。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "新界白石角科進路3號",
+      "addressSc": "新界白石角科进路3号",
+      "feeStatus": "2026/27",
+      "minFee": 208200,
+      "maxFee": 236840,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 208200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–13",
+          "gradeSc": "Y7–13",
+          "annualFee": 236840,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/606766.pdf",
+      "schoolFeesUrl": "https://malverncollege.org.hk/fees-and-charges/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/30.html"
+      ],
+      "reportSlugs": [
+        "malvern-primary",
+        "malvern-college-hong-kong-secondary"
+      ]
+    },
+    {
+      "id": "nais",
+      "nameTc": "香港諾德安達國際學校",
+      "nameSc": "香港诺德安达国际学校",
+      "nameEn": "Nord Anglia International School Hong Kong (NAIS)",
+      "region": "kowloon",
+      "curricula": [
+        "IB",
+        "A-Level",
+        "British"
+      ],
+      "curriculumTc": "紅磡高中部列 A Level、IBDP 及 BTEC Level 3。",
+      "curriculumSc": "红磡高中部列 A Level、IBDP 及 BTEC Level 3。",
+      "curriculumEn": "British primary/secondary; A-Level, IBDP & BTEC Level 3",
+      "levyNoteTc": "按入讀校舍及年級查學費以外的校方收費。",
+      "levyNoteSc": "按入读校舍及年级查学费以外的校方收费。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "九龍觀塘月華街19號、九龍藍田安田街11號、九龍紅磡環海街11號海名軒3樓、5樓及6樓",
+      "addressSc": "九龙观塘月华街19号、九龙蓝田安田街11号、九龙红磡环海街11号海名轩3楼、5楼及6楼",
+      "feeStatus": "2026/27",
+      "minFee": 206700,
+      "maxFee": 237200,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 206700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 231300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 237200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/598356.pdf",
+      "schoolFeesUrl": "https://www.nordangliaeducation.com/nais-hong-kong/admissions/tuition-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/31.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/104.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/111.html"
+      ],
+      "reportSlugs": [
+        "nais-primary"
+      ]
+    },
+    {
+      "id": "nis",
+      "nameTc": "挪威國際學校",
+      "nameSc": "挪威国际学校",
+      "nameEn": "Norwegian International School (NIS)",
+      "region": "new_territories",
+      "curricula": [],
+      "curriculumTc": "錦山校舍讀國際小學課程（IPC）。",
+      "curriculumSc": "锦山校舍读国际小学课程（IPC）。",
+      "curriculumEn": "International Primary Curriculum (IPC)",
+      "levyNoteTc": "建校費按入學學期收費，第一學期入讀14,620元。",
+      "levyNoteSc": "建校费按入学学期收费，第一学期入读14,620元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界大埔錦山路170號",
+      "addressSc": "新界大埔锦山路170号",
+      "feeStatus": "2026/27",
+      "minFee": 139900,
+      "maxFee": 139900,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 139900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/215520.pdf",
+      "schoolFeesUrl": "https://nis.edu.hk/wp-content/uploads/2026/08/Final-NISP-School-Fees-Schedule-2026-27-ver.-Aug-2026-1-1.pdf",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/32.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "sris",
+      "nameTc": "弘爵國際學校",
+      "nameSc": "弘爵国际学校",
+      "nameEn": "Sear Rogers International School (SRIS)",
+      "region": "new_territories",
+      "curricula": [
+        "A-Level",
+        "British"
+      ],
+      "curriculumTc": "中學提供 IGCSE、GCE A Levels。",
+      "curriculumSc": "中学提供 IGCSE、GCE A Levels。",
+      "curriculumEn": "IGCSE & GCE A-Level",
+      "levyNoteTc": "證明書金額於2022或2023年生效。申請前核對當屆費用及小學所屬校部。",
+      "levyNoteSc": "证明书金额于2022或2023年生效。申请前核对当届费用及小学所属校部。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "新界荃灣海濱花園E號平台4樓A部份",
+      "addressSc": "新界荃湾海滨花园E号平台4楼A部份",
+      "feeStatus": "previous_cert",
+      "minFee": 102300,
+      "maxFee": 128100,
+      "grades": [
+        {
+          "gradeTc": "P1–6 舊證",
+          "gradeSc": "P1–6 旧证",
+          "annualFee": 102300,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "Y7–9 舊證",
+          "gradeSc": "Y7–9 旧证",
+          "annualFee": 120505,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "Y10–11 舊證",
+          "gradeSc": "Y10–11 旧证",
+          "annualFee": 112800,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "Y12 舊證",
+          "gradeSc": "Y12 旧证",
+          "annualFee": 128100,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        },
+        {
+          "gradeTc": "Y13 舊證",
+          "gradeSc": "Y13 旧证",
+          "annualFee": 115290,
+          "academicYearTc": "舊證參考／當屆待確認",
+          "academicYearSc": "旧证参考／当届待确认"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/534579.pdf",
+      "schoolFeesUrl": "https://sris.edu.hk/en/school-fees.html",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/33.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "shrewsbury",
+      "nameTc": "思貝禮國際學校",
+      "nameSc": "思贝礼国际学校",
+      "nameEn": "Shrewsbury International School Hong Kong",
+      "region": "new_territories",
+      "curricula": [
+        "British"
+      ],
+      "curriculumTc": "英式課程；此證明書列至 Y8。",
+      "curriculumSc": "英式课程；此证明书列至 Y8。",
+      "curriculumEn": "British curriculum (Y1–Y8 on current fee certificate)",
+      "levyNoteTc": "小學生年度建校費50,000元；合資格資本證書有效期四年，可獲相應豁免。",
+      "levyNoteSc": "小学生年度建校费50,000元；合资格资本证书有效期四年，可获相应豁免。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "新界將軍澳石角路10號",
+      "addressSc": "新界将军澳石角路10号",
+      "feeStatus": "2026/27",
+      "minFee": 219400,
+      "maxFee": 235080,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 219400,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–8",
+          "gradeSc": "Y7–8",
+          "annualFee": 235080,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/607525.pdf",
+      "schoolFeesUrl": "https://www.shrewsbury.edu.hk/admissions/fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/34.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "sishk",
+      "nameTc": "新加坡國際學校（香港）",
+      "nameSc": "新加坡国际学校（香港）",
+      "nameEn": "Singapore International School (Hong Kong) (SISHK)",
+      "region": "hk_island",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "小一至中二按新加坡課程，中三至四 IGCSE，其後 IBDP。",
+      "curriculumSc": "小一至中二按新加坡课程，中三至四 IGCSE，其后 IBDP。",
+      "curriculumEn": "Singapore curriculum, IGCSE & IBDP",
+      "levyNoteTc": "個人債券一般200,000元，新加坡護照學生120,000元。建校費另計。",
+      "levyNoteSc": "个人债券一般200,000元，新加坡护照学生120,000元。建校费另计。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港黄竹坑警校道2號、香港仔南朗山道23號",
+      "addressSc": "香港黄竹坑警校道2号、香港仔南朗山道23号",
+      "feeStatus": "2026/27",
+      "minFee": 166000,
+      "maxFee": 265000,
+      "grades": [
+        {
+          "gradeTc": "P1–6",
+          "gradeSc": "P1–6",
+          "annualFee": 166000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "S1–4",
+          "gradeSc": "S1–4",
+          "annualFee": 217200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "IBDP 兩年各",
+          "gradeSc": "IBDP 两年各",
+          "annualFee": 265000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216003.pdf",
+      "schoolFeesUrl": "https://www.singapore.edu.hk/finance-matters/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/35.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/105.html"
+      ],
+      "reportSlugs": [
+        "sishk-primary"
+      ]
+    },
+    {
+      "id": "ths",
+      "nameTc": "港灣學校（The Harbour School）",
+      "nameSc": "港湾学校（The Harbour School）",
+      "nameEn": "The Harbour School (THS)",
+      "region": "hk_island",
+      "curricula": [
+        "American"
+      ],
+      "curriculumTc": "美式課程，分鴨脷洲校舍。",
+      "curriculumSc": "美式课程，分鸭脷洲校舍。",
+      "curriculumEn": "US curriculum",
+      "levyNoteTc": "家庭入學權及年度徵費分開處理；須核對家庭所適用安排。",
+      "levyNoteSc": "家庭入学权及年度征费分开处理；须核对家庭所适用安排。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港鴨脷洲鴨脷洲橋道332號、香港鴨脷洲利枝道138號",
+      "addressSc": "香港鸭脷洲鸭脷洲桥道332号、香港鸭脷洲利枝道138号",
+      "feeStatus": "2026/27",
+      "minFee": 242200,
+      "maxFee": 259500,
+      "grades": [
+        {
+          "gradeTc": "G1–6",
+          "gradeSc": "G1–6",
+          "annualFee": 242200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G7–8",
+          "gradeSc": "G7–8",
+          "annualFee": 250900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–12",
+          "gradeSc": "G9–12",
+          "annualFee": 259500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/570370.pdf",
+      "schoolFeesUrl": "https://www.ths.edu.hk/admissions/tuition-and-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/36.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/106.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "ims",
+      "nameTc": "蒙特梭利國際學校（IMS）",
+      "nameSc": "蒙特梭利国际学校（IMS）",
+      "nameEn": "The International Montessori School (IMS)",
+      "region": "hk_island",
+      "curricula": [
+        "Montessori"
+      ],
+      "curriculumTc": "雙語蒙特梭利，小學與初中按校舍開辦。",
+      "curriculumSc": "双语蒙特梭利，小学与初中按校舍开办。",
+      "curriculumEn": "Bilingual Montessori (Lower/Upper Elementary, Y7–8)",
+      "levyNoteTc": "年度建校費方案每名學生35,000元；另有提名權或資本票據。",
+      "levyNoteSc": "年度建校费方案每名学生35,000元；另有提名权或资本票据。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港鴨脷洲海怡半島海怡路17－23A號第3期二層平臺、赤柱馬坑邨第三期、香港上環普仁街17號東輝花園1樓1室及閣樓、香港筲箕灣道155號譽‧東2樓",
+      "addressSc": "香港鸭脷洲海怡半岛海怡路17－23A号第3期二层平台、赤柱马坑邨第三期、香港上环普仁街17号东辉花园1楼1室及阁楼、香港筲箕湾道155号誉‧东2楼",
+      "feeStatus": "2026/27",
+      "minFee": 218500,
+      "maxFee": 245600,
+      "grades": [
+        {
+          "gradeTc": "Lower Elementary",
+          "gradeSc": "Lower Elementary",
+          "annualFee": 218500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Upper Elementary",
+          "gradeSc": "Upper Elementary",
+          "annualFee": 226500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–8",
+          "gradeSc": "Y7–8",
+          "annualFee": 245600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/548430.pdf",
+      "schoolFeesUrl": "https://www.ims.edu.hk/en/admission/school-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/37.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/57.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/58.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/59.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "ycis-primary",
+      "nameTc": "耀中國際學校（小學）",
+      "nameSc": "耀中国际学校（小学）",
+      "nameEn": "Yew Chung International School — Primary (YCIS)",
+      "region": "kowloon",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "小學按英格蘭國家課程發展校本課程。中學部獨立列冊，高中讀 IBDP。",
+      "curriculumSc": "小学按英格兰国家课程发展校本课程。中学部独立列册，高中读 IBDP。",
+      "curriculumEn": "School-based curriculum adapted from National Curriculum for England",
+      "levyNoteTc": "入學債券及繳款安排按校方當屆收費文件。",
+      "levyNoteSc": "入学债券及缴款安排按校方当届收费文件。",
+      "hasDebenture": true,
+      "hasCapitalLevy": false,
+      "addressTc": "九龍塘森麻實道22號、九龍塘根德道11-13號、九龍塘根德道2號",
+      "addressSc": "九龙塘森麻实道22号、九龙塘根德道11-13号、九龙塘根德道2号",
+      "feeStatus": "2026/27",
+      "minFee": 273380,
+      "maxFee": 273380,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 273380,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/325147.pdf",
+      "schoolFeesUrl": "https://www.ycis-hk.com/en/admissions/tuition-n-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/39.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/107.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/108.html"
+      ],
+      "reportSlugs": [
+        "ycis-primary"
+      ]
+    },
+    {
+      "id": "aishk",
+      "nameTc": "香港澳洲國際學校（AISHK）",
+      "nameSc": "香港澳洲国际学校（AISHK）",
+      "nameEn": "Australian International School Hong Kong (AISHK)",
+      "region": "kowloon",
+      "curricula": [
+        "IB",
+        "Australian"
+      ],
+      "curriculumTc": "按曆年收生。高中可選澳洲新南威爾士州 HSC 或 IBDP。",
+      "curriculumSc": "按历年收生。高中可选澳洲新南威尔士州 HSC 或 IBDP。",
+      "curriculumEn": "Australian NSW HSC or IBDP (calendar year)",
+      "levyNoteTc": "每年建校費25,000元。2027數字依校方公布，校方註明年度學費須經教育局批准。",
+      "levyNoteSc": "每年建校费25,000元。2027数字依校方公布，校方注明年度学费须经教育局批准。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍九龍塘羅福道3A號",
+      "addressSc": "九龙九龙塘罗福道3A号",
+      "feeStatus": "2026_calendar",
+      "minFee": 182500,
+      "maxFee": 270000,
+      "grades": [
+        {
+          "gradeTc": "2026 Y1–6",
+          "gradeSc": "2026 Y1–6",
+          "annualFee": 182500,
+          "academicYearTc": "2026曆年",
+          "academicYearSc": "2026历年"
+        },
+        {
+          "gradeTc": "2026 Y7–10",
+          "gradeSc": "2026 Y7–10",
+          "annualFee": 210500,
+          "academicYearTc": "2026曆年",
+          "academicYearSc": "2026历年"
+        },
+        {
+          "gradeTc": "2026 Y11–12 HSC",
+          "gradeSc": "2026 Y11–12 HSC",
+          "annualFee": 220900,
+          "academicYearTc": "2026曆年",
+          "academicYearSc": "2026历年"
+        },
+        {
+          "gradeTc": "2026 Y11–12 IB",
+          "gradeSc": "2026 Y11–12 IB",
+          "annualFee": 265400,
+          "academicYearTc": "2026曆年",
+          "academicYearSc": "2026历年"
+        },
+        {
+          "gradeTc": "2027 Y1–6",
+          "gradeSc": "2027 Y1–6",
+          "annualFee": 191200,
+          "academicYearTc": "2027曆年／校方公布",
+          "academicYearSc": "2027历年／校方公布"
+        },
+        {
+          "gradeTc": "2027 Y7–10",
+          "gradeSc": "2027 Y7–10",
+          "annualFee": 220500,
+          "academicYearTc": "2027曆年／校方公布",
+          "academicYearSc": "2027历年／校方公布"
+        },
+        {
+          "gradeTc": "2027 Y11–12 HSC",
+          "gradeSc": "2027 Y11–12 HSC",
+          "annualFee": 231400,
+          "academicYearTc": "2027曆年／校方公布",
+          "academicYearSc": "2027历年／校方公布"
+        },
+        {
+          "gradeTc": "2027 Y11–12 IB",
+          "gradeSc": "2027 Y11–12 IB",
+          "annualFee": 270000,
+          "academicYearTc": "2027曆年／校方公布",
+          "academicYearSc": "2027历年／校方公布"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216275.pdf",
+      "schoolFeesUrl": "https://www.aishk.edu.hk/admissions",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/60.html"
+      ],
+      "reportSlugs": [
+        "aishk-primary",
+        "australian-international-school-hong-kong-secondary"
+      ]
+    },
+    {
+      "id": "cdnis",
+      "nameTc": "香港加拿大國際學校（CDNIS）",
+      "nameSc": "香港加拿大国际学校（CDNIS）",
+      "nameEn": "Canadian International School of Hong Kong (CDNIS)",
+      "region": "hk_island",
+      "curricula": [
+        "IB",
+        "Canadian"
+      ],
+      "curriculumTc": "IB PYP、MYP、DP 及安大略省高中文憑（OSSD）。",
+      "curriculumSc": "IB PYP、MYP、DP 及安大略省高中文凭（OSSD）。",
+      "curriculumEn": "IB Continuum (PYP, MYP, DP) & OSSD",
+      "levyNoteTc": "未獲合資格債券豁免者，年度建校費43,000元。",
+      "levyNoteSc": "未获合资格债券豁免者，年度建校费43,000元。",
+      "hasDebenture": true,
+      "hasCapitalLevy": true,
+      "addressTc": "香港香港仔南朗山道36號",
+      "addressSc": "香港香港仔南朗山道36号",
+      "feeStatus": "2026/27",
+      "minFee": 200000,
+      "maxFee": 261500,
+      "grades": [
+        {
+          "gradeTc": "G1–2 雙語",
+          "gradeSc": "G1–2 双语",
+          "annualFee": 217200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G3–5",
+          "gradeSc": "G3–5",
+          "annualFee": 200000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G6–8",
+          "gradeSc": "G6–8",
+          "annualFee": 223100,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G9–10",
+          "gradeSc": "G9–10",
+          "annualFee": 244800,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "G11–12",
+          "gradeSc": "G11–12",
+          "annualFee": 261500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/216011.pdf",
+      "schoolFeesUrl": "https://www.cdnis.edu.hk/en/admissions/tuition-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/61.html"
+      ],
+      "reportSlugs": [
+        "cdnis-primary",
+        "cdnis-secondary"
+      ]
+    },
+    {
+      "id": "fis",
+      "nameTc": "法國國際學校（FIS）",
+      "nameSc": "法国国际学校（FIS）",
+      "nameEn": "French International School of Hong Kong (FIS)",
+      "region": "hk_island",
+      "curricula": [
+        "IB",
+        "British",
+        "French"
+      ],
+      "curriculumTc": "法國部通往法國高中畢業會考；國際部通往 IGCSE、IBDP。",
+      "curriculumSc": "法国部通往法国高中毕业会考；国际部通往 IGCSE、IBDP。",
+      "curriculumEn": "French stream: Baccalauréat; International stream: IGCSE & IBDP",
+      "levyNoteTc": "表列資助前學費。國際部 Y1–6 校方列資助後163,080元。個人債券面值120,000元，可按條款退回；5,000元行政費不可退。",
+      "levyNoteSc": "表列资助前学费。国际部 Y1–6 校方列资助后163,080元。个人债券面值120,000元，可按条款退回；5,000元行政费不可退。",
+      "hasDebenture": true,
+      "hasCapitalLevy": false,
+      "addressTc": "新界將軍澳唐賢街28號、香港裴樂士道34號、新界將軍澳唐賢街28號、香港裴樂士道34號、香港柴灣祥民道1號、香港柴灣祥民道1號、香港藍塘道165號、香港藍塘道165號",
+      "addressSc": "新界将军澳唐贤街28号、香港裴乐士道34号、新界将军澳唐贤街28号、香港裴乐士道34号、香港柴湾祥民道1号、香港柴湾祥民道1号、香港蓝塘道165号、香港蓝塘道165号",
+      "feeStatus": "2026/27",
+      "minFee": 153292,
+      "maxFee": 224298,
+      "grades": [
+        {
+          "gradeTc": "法國部雙語 CP 至 CM2",
+          "gradeSc": "法国部双语 CP 至 CM2",
+          "annualFee": 153292,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "法國部初中標準",
+          "gradeSc": "法国部初中标准",
+          "annualFee": 162478,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "法國部初中其他組別",
+          "gradeSc": "法国部初中其他组别",
+          "annualFee": 179136,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "法國部高中標準",
+          "gradeSc": "法国部高中标准",
+          "annualFee": 196519,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "法國部高中其他組別",
+          "gradeSc": "法国部高中其他组别",
+          "annualFee": 217488,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "國際部 Y1–6",
+          "gradeSc": "国际部 Y1–6",
+          "annualFee": 166408,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "國際部 Y7–11",
+          "gradeSc": "国际部 Y7–11",
+          "annualFee": 208302,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "國際部 Y12–13",
+          "gradeSc": "国际部 Y12–13",
+          "annualFee": 224298,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/214949.pdf",
+      "schoolFeesUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_8cfd9e3bb6e840e4a0db692a3fb6026b.pdf",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/62.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/63.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/64.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/65.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/66.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/96.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/97.html",
+        "https://internationalschools.edb.gov.hk/tc/schools/98.html"
+      ],
+      "reportSlugs": [
+        "fis-primary",
+        "french-international-school-secondary"
+      ]
+    },
+    {
+      "id": "yk-pao",
+      "nameTc": "香港包玉剛學校",
+      "nameSc": "香港包玉刚学校",
+      "nameEn": "YK Pao School Hong Kong",
+      "region": "kowloon",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "教育局列 IB PYP，核費年級至 Y4。",
+      "curriculumSc": "教育局列 IB PYP，核费年级至 Y4。",
+      "curriculumEn": "IB PYP (Y1–Y4 on current fee certificate)",
+      "levyNoteTc": "校方列建校費50,000元，在九龍東校舍就讀期間獲豁免。",
+      "levyNoteSc": "校方列建校费50,000元，在九龙东校舍就读期间获豁免。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍崇山街8 號曦臺一樓",
+      "addressSc": "九龙崇山街8 号曦台一楼",
+      "feeStatus": "2026/27",
+      "minFee": 220000,
+      "maxFee": 220000,
+      "grades": [
+        {
+          "gradeTc": "Y1–4",
+          "gradeSc": "Y1–4",
+          "annualFee": 220000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/629685.pdf",
+      "schoolFeesUrl": "https://ykpaoschool.hk",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/110.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-bhs",
+      "nameTc": "英基畢架山小學",
+      "nameSc": "英基毕架山小学",
+      "nameEn": "ESF Beacon Hill School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍塘義德道23號",
+      "addressSc": "九龙塘义德道23号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170348.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/40.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-bradbury",
+      "nameTc": "英基白普理小學",
+      "nameSc": "英基白普理小学",
+      "nameEn": "ESF Bradbury School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港半山司徒拔道43號C",
+      "addressSc": "香港半山司徒拔道43号C",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170747.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/41.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-cwbs",
+      "nameTc": "英基清水灣小學",
+      "nameSc": "英基清水湾小学",
+      "nameEn": "ESF Clearwater Bay School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界西貢清水灣道",
+      "addressSc": "新界西贡清水湾道",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/171034.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/42.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-glenealy",
+      "nameTc": "英基己連拿小學",
+      "nameSc": "英基己连拿小学",
+      "nameEn": "ESF Glenealy School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港半山香雪道7號",
+      "addressSc": "香港半山香雪道7号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170887.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/43.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-island",
+      "nameTc": "英基港島中學",
+      "nameSc": "英基港岛中学",
+      "nameEn": "ESF Island School",
+      "region": "esf",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "IGCSE；高中 IBDP 或 IBCP。",
+      "curriculumSc": "IGCSE；高中 IBDP 或 IBCP。",
+      "curriculumEn": "IGCSE; IBDP or IBCP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港半山波老道20號",
+      "addressSc": "香港半山波老道20号",
+      "feeStatus": "2026/27",
+      "minFee": 174200,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170399.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/44.html"
+      ],
+      "reportSlugs": [
+        "island-school-esf-secondary"
+      ]
+    },
+    {
+      "id": "esf-jcsrs",
+      "nameTc": "英基賽馬會善樂學校",
+      "nameSc": "英基赛马会善乐学校",
+      "nameEn": "ESF Jockey Club Sarah Roe School",
+      "region": "esf",
+      "curricula": [
+        "SEN"
+      ],
+      "curriculumTc": "按個別學習需要設計的特殊教育課程。",
+      "curriculumSc": "按个别学习需要设计的特殊教育课程。",
+      "curriculumEn": "Special educational needs (SEN) programme",
+      "levyNoteTc": "學費以外另計新生收費。",
+      "levyNoteSc": "学费以外另计新生收费。",
+      "hasDebenture": false,
+      "hasCapitalLevy": false,
+      "addressTc": "九龍何文田天光道2B號",
+      "addressSc": "九龙何文田天光道2B号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/250686.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/45.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-kennedy",
+      "nameTc": "英基堅尼地小學",
+      "nameSc": "英基坚尼地小学",
+      "nameEn": "ESF Kennedy School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港大口環沙灣徑19號",
+      "addressSc": "香港大口环沙湾径19号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170879.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/46.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-kgv",
+      "nameTc": "英基英皇佐治五世學校",
+      "nameSc": "英基英皇佐治五世学校",
+      "nameEn": "ESF King George V School (KGV)",
+      "region": "esf",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "GCSE／IGCSE；高中 IBDP 或 BTEC。",
+      "curriculumSc": "GCSE／IGCSE；高中 IBDP 或 BTEC。",
+      "curriculumEn": "GCSE/IGCSE; IBDP or BTEC",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍何文田天光道2號",
+      "addressSc": "九龙何文田天光道2号",
+      "feeStatus": "2026/27",
+      "minFee": 174200,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170917.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/47.html"
+      ],
+      "reportSlugs": [
+        "kgv-esf-secondary"
+      ]
+    },
+    {
+      "id": "esf-kjs",
+      "nameTc": "英基九龍小學",
+      "nameSc": "英基九龙小学",
+      "nameEn": "ESF Kowloon Junior School (KJS)",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "九龍何文田巴富街20號",
+      "addressSc": "九龙何文田巴富街20号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170909.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/48.html"
+      ],
+      "reportSlugs": [
+        "esf-kjs-primary"
+      ]
+    },
+    {
+      "id": "esf-peak",
+      "nameTc": "英基山頂小學",
+      "nameSc": "英基山顶小学",
+      "nameEn": "ESF Peak School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港山頂賓吉道20號",
+      "addressSc": "香港山顶宾吉道20号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170860.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/49.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-qbs",
+      "nameTc": "英基鰂魚涌小學",
+      "nameSc": "英基鲗鱼涌小学",
+      "nameEn": "ESF Quarry Bay School",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港北角寶馬山道校園徑6號",
+      "addressSc": "香港北角宝马山道校园径6号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170895.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/50.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-stc",
+      "nameTc": "英基沙田學院",
+      "nameSc": "英基沙田学院",
+      "nameEn": "ESF Sha Tin College",
+      "region": "esf",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "IGCSE；高中 IBDP 或 IBCP。",
+      "curriculumSc": "IGCSE；高中 IBDP 或 IBCP。",
+      "curriculumEn": "IGCSE; IBDP or IBCP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界沙田火炭麗禾里3號",
+      "addressSc": "新界沙田火炭丽禾里3号",
+      "feeStatus": "2026/27",
+      "minFee": 174200,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/190314.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/51.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-sjs",
+      "nameTc": "英基沙田小學",
+      "nameSc": "英基沙田小学",
+      "nameEn": "ESF Sha Tin Junior School (SJS)",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 小學課程 PYP。",
+      "curriculumSc": "IB 小学课程 PYP。",
+      "curriculumEn": "IB PYP",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界沙田火炭麗禾里3A號",
+      "addressSc": "新界沙田火炭丽禾里3A号",
+      "feeStatus": "2026/27",
+      "minFee": 145000,
+      "maxFee": 145000,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 145000,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/190543.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/52.html"
+      ],
+      "reportSlugs": [
+        "esf-sjs-primary"
+      ]
+    },
+    {
+      "id": "esf-sis",
+      "nameTc": "英基南島中學",
+      "nameSc": "英基南岛中学",
+      "nameEn": "ESF South Island School",
+      "region": "esf",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "IGCSE；高中提供 IBDP、IBCP 及 BTEC。",
+      "curriculumSc": "IGCSE；高中提供 IBDP、IBCP 及 BTEC。",
+      "curriculumEn": "IGCSE; IBDP, IBCP & BTEC",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港仔南風道50號",
+      "addressSc": "香港仔南风道50号",
+      "feeStatus": "2026/27",
+      "minFee": 174200,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170836.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/53.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-wis",
+      "nameTc": "英基西島中學",
+      "nameSc": "英基西岛中学",
+      "nameEn": "ESF West Island School",
+      "region": "esf",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "IGCSE／BTEC；高中提供 IBDP、IBCP 及 BTEC。",
+      "curriculumSc": "IGCSE／BTEC；高中提供 IBDP、IBCP 及 BTEC。",
+      "curriculumEn": "IGCSE/BTEC; IBDP, IBCP & BTEC",
+      "levyNoteTc": "首次入讀英基一次繳付建校費，按入學年級定額。",
+      "levyNoteSc": "首次入读英基一次缴付建校费，按入学年级定额。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "香港薄扶林域多利道250號",
+      "addressSc": "香港薄扶林域多利道250号",
+      "feeStatus": "2026/27",
+      "minFee": 174200,
+      "maxFee": 188300,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 188300,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 174200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/170992.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/54.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-dc",
+      "nameTc": "英基智新書院（Discovery College）",
+      "nameSc": "英基智新书院（Discovery College）",
+      "nameEn": "ESF Discovery College (PIS)",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 課程。",
+      "curriculumSc": "IB 课程。",
+      "curriculumEn": "IB Continuum (PYP, MYP, DP/CP)",
+      "levyNoteTc": "年度建校徵費8,060元。",
+      "levyNoteSc": "年度建校征费8,060元。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界愉景灣海澄湖畔路38號",
+      "addressSc": "新界愉景湾海澄湖畔路38号",
+      "feeStatus": "2026/27",
+      "minFee": 169900,
+      "maxFee": 225600,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 169900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 223900,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 225600,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/569747.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/87.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "esf-rchk",
+      "nameTc": "英基啓新書院（Renaissance College）",
+      "nameSc": "英基启新书院（Renaissance College）",
+      "nameEn": "ESF Renaissance College (PIS)",
+      "region": "esf",
+      "curricula": [
+        "IB"
+      ],
+      "curriculumTc": "IB 課程。",
+      "curriculumSc": "IB 课程。",
+      "curriculumEn": "IB Continuum (PYP, MYP, DP/CP)",
+      "levyNoteTc": "Y1 新生一次繳付50,000元建校費；較高年級入學按級遞減。",
+      "levyNoteSc": "Y1 新生一次缴付50,000元建校费；较高年级入学按级递减。",
+      "hasDebenture": false,
+      "hasCapitalLevy": true,
+      "addressTc": "新界馬鞍山恆明街5號",
+      "addressSc": "新界马鞍山恒明街5号",
+      "feeStatus": "2026/27",
+      "minFee": 154200,
+      "maxFee": 203700,
+      "grades": [
+        {
+          "gradeTc": "Y1–6",
+          "gradeSc": "Y1–6",
+          "annualFee": 154200,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 201500,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 203700,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/567485.pdf",
+      "schoolFeesUrl": "https://www.esf.edu.hk/school-fees/",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/91.html"
+      ],
+      "reportSlugs": []
+    },
+    {
+      "id": "ycis-secondary",
+      "nameTc": "香港耀中國際學校（中學部）",
+      "nameSc": "香港耀中国际学校（中学部）",
+      "nameEn": "Yew Chung International School — Secondary (YCIS)",
+      "region": "kowloon",
+      "curricula": [
+        "IB",
+        "British"
+      ],
+      "curriculumTc": "Y10–11讀 IGCSE，Y12–13讀 IBDP。",
+      "curriculumSc": "Y10–11读 IGCSE，Y12–13读 IBDP。",
+      "curriculumEn": "IGCSE (Y10–11) & IBDP (Y12–13)",
+      "levyNoteTc": "另核對入學債券與費用條款。",
+      "levyNoteSc": "另核对入学债券与费用条款。",
+      "hasDebenture": true,
+      "hasCapitalLevy": false,
+      "addressTc": "九龍塘多福道3號",
+      "addressSc": "九龙塘多福道3号",
+      "feeStatus": "2026/27",
+      "minFee": 266150,
+      "maxFee": 272250,
+      "grades": [
+        {
+          "gradeTc": "Y7–11",
+          "gradeSc": "Y7–11",
+          "annualFee": 266150,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        },
+        {
+          "gradeTc": "Y12–13",
+          "gradeSc": "Y12–13",
+          "annualFee": 272250,
+          "academicYearTc": "2026/27",
+          "academicYearSc": "2026/27"
+        }
+      ],
+      "feeCertificateUrl": "https://applications.edb.gov.hk/schoolsearch/schoolfee/567450.pdf",
+      "schoolFeesUrl": "https://www.ycis-hk.com/en/admissions/tuition-n-fees",
+      "edbProfileUrls": [
+        "https://internationalschools.edb.gov.hk/tc/schools/94.html"
+      ],
+      "reportSlugs": []
+    }
+  ]
+}

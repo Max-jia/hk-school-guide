@@ -4,6 +4,7 @@ import SiteFooter from "@/components/SiteFooter";
 import ToolGuide from "@/components/ToolGuide";
 import AdSlot from "@/components/ads/AdSlot";
 import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
+import PartnerScenarioCard from "@/components/monetization/PartnerScenarioCard";
 import EducationCostCalculatorClient, {
   type EducationCostLabels,
 } from "@/components/EducationCostCalculatorClient";
@@ -196,6 +197,14 @@ export default function EducationCostCalculatorPage({
         />
 
         <AdSlot placement="tool_after_result" locale={locale} />
+        <PartnerScenarioCard
+          partnerId="hk-education-savings"
+          placement="cost_calculator_partner"
+          pageType="tool"
+          locale={locale}
+          customHeadline={t("15 年升學現金流規劃／教育儲蓄合作席位")}
+          customSummary={t("面向正試算直私與國際學校多年現金流的家庭，預留予香港持牌教育儲蓄、跨境繳費或醫療保障機構作透明合規介紹。")}
+        />
         <AdmissionsAlertBox
           locale={locale}
           defaultStage="primary"

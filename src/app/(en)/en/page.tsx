@@ -77,7 +77,7 @@ export default function EnHomePage() {
       />
 
       <section id="datasets" className="mt-10">
-        <h2 className="font-serif text-2xl font-bold">1. Four Flagship Open-Data Studies (CC BY-NC 4.0)</h2>
+        <h2 className="font-serif text-2xl font-bold">1. Five Flagship Open-Data Studies (CC BY-NC 4.0)</h2>
         <p className="mt-1 text-sm text-[var(--p-secondary)]">
           Every dataset includes structured Schema.org metadata, verified definitions, and direct CSV/PDF downloads.
         </p>
@@ -129,12 +129,24 @@ export default function EnHomePage() {
               Official EDB Annual Report Appendix V(a) choice-band shares across all 36 home school nets, separating Top-3, 4th–10th, and beyond-10th allocations.
             </p>
           </article>
+
+          <article className="rounded-xl border border-black/15 p-5 md:col-span-2 dark:border-white/15">
+            <p className="font-mono text-xs text-[var(--p-secondary)]">INTERNATIONAL SCHOOLS · 52 SCHOOLS · 143 SCHEDULES</p>
+            <h3 className="mt-1 font-serif text-xl font-bold">
+              <Link href="/en/datasets/international-school-fees-2026" className="underline underline-offset-4">
+                2026/27 Hong Kong International School Fees, Levies &amp; Curricula
+              </Link>
+            </h3>
+            <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
+              Verified annual tuition across ESF, independent international, and PIS campuses (CIS, HKIS, GSIS, CDNIS, Harrow, Kellett, SISHK, Malvern, AISHK, YCIS &amp; more) with IBDP / A-Level / AP pathways, capital levy notes, and direct EDB Fee Certificate PDFs.
+            </p>
+          </article>
         </div>
       </section>
 
       <section id="guides" className="mt-12 border-t border-black/10 pt-8 dark:border-white/10">
         <h2 className="font-serif text-2xl font-bold">2. System Guides for Families Moving to Hong Kong</h2>
-        <div className="mt-4 grid gap-4 md:grid-cols-3">
+        <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           <article className="rounded-xl border border-black/15 p-4 dark:border-white/15">
             <h3 className="font-serif text-lg font-bold">
               <Link href="/en/guides/primary-one-admission" className="underline underline-offset-4">
@@ -163,6 +175,16 @@ export default function EnHomePage() {
             </h3>
             <p className="mt-2 text-sm text-[var(--p-secondary)]">
               Comparing Government, Aided, DSS, and Private fee tiers and how applying outside the central net affects POA/SSPA choices.
+            </p>
+          </article>
+          <article className="rounded-xl border border-black/15 p-4 dark:border-white/15">
+            <h3 className="font-serif text-lg font-bold">
+              <Link href="/en/guides/international-schools-hong-kong" className="underline underline-offset-4">
+                International Schools: Fees, Debentures &amp; IB vs A-Level
+              </Link>
+            </h3>
+            <p className="mt-2 text-sm text-[var(--p-secondary)]">
+              Worked Year-1 cash-flow budgets, annual-vs-lump-sum levy break-even math, and senior curriculum trade-offs.
             </p>
           </article>
         </div>

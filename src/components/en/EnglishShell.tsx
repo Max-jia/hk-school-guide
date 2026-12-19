@@ -70,6 +70,9 @@ export default function EnglishShell({
             <Link href="/en#datasets" className="hover:underline underline-offset-4">
               Datasets
             </Link>
+            <Link href="/en/datasets/international-school-fees-2026" className="hover:underline underline-offset-4">
+              International Schools
+            </Link>
             <Link href="/en#guides" className="hover:underline underline-offset-4">
               Admissions Guides
             </Link>
@@ -122,6 +125,7 @@ export default function EnglishShell({
             <Link href="/about" className="underline underline-offset-4">About (TC)</Link>
             <Link href="/about/data-methodology" className="underline underline-offset-4">Data Methodology</Link>
             <Link href="/contact" className="underline underline-offset-4">Contact &amp; Corrections</Link>
+            <Link href="/partners" className="underline underline-offset-4">Partners &amp; Media Kit</Link>
             <Link href="/privacy" className="underline underline-offset-4">Privacy</Link>
             <Link href="/terms" className="underline underline-offset-4">Terms (CC BY-NC 4.0)</Link>
             <a href="/llms.txt" className="underline underline-offset-4">llms.txt</a>

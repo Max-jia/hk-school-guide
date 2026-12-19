@@ -6,6 +6,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import EstateAddressTable from "@/components/EstateAddressTable";
 import AdSlot from "@/components/ads/AdSlot";
+import PartnerScenarioCard from "@/components/monetization/PartnerScenarioCard";
 import p1NetsJson from "@/content/p1-nets.json";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import { profileReports } from "@/lib/directory-search";
@@ -459,6 +460,14 @@ export function EstateNetDetail({ estate, locale }: { estate: Estate; locale: Lo
       </section>
 
       <EstateEvidence estate={estate} locale={locale}/>
+      <PartnerScenarioCard
+        partnerId="hk-school-net-relocation"
+        placement="estate_detail_partner"
+        pageType="estate"
+        locale={locale}
+        customHeadline={L(`${estate.name}（${estate.nets.map((n) => `${n}校網`).join("／")}）租買房與安家合作席位`, locale)}
+        customSummary={L("預留予持牌地產代理或高才安家服務機構，為核對完屋苑門牌校網的家庭提供透明租盤與搬遷支援。", locale)}
+      />
       <section className={`mt-8 ${card}`} aria-labelledby="estate-sources">
         <h2 id="estate-sources" className="text-lg font-semibold">{L("未列地址怎麼查", locale)}</h2>
         <p className="mt-2 text-sm leading-relaxed">{L("本頁把政府地址查詢服務的樓座和門牌，與教育局公開的小一校網界線逐項比對。地址找不到或有出入，可用孩子的實際居住地址，在地理資訊地圖的「教育 → 小學」選2027年度小一校網圖層，或致電教育局學位分配組 2832 7700 核實。", locale)}</p>
