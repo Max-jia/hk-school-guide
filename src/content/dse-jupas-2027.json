@@ -1,0 +1,304 @@
+{
+  "checkedOn": "2026-12-20",
+  "admissionYear": "2027/28",
+  "universities": [
+    {
+      "id": "hku",
+      "jupasPrefix": "JS6",
+      "nameTc": "香港大學",
+      "nameSc": "香港大学",
+      "nameEn": "The University of Hong Kong (HKU)",
+      "shortEn": "HKU",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "bonus_8_5",
+      "scale": { "5**": 8.5, "5*": 7, "5": 5.5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "甲類科目採 8.5 星級加分制（5**=8.5, 5*=7, 5=5.5）；各課程公式按最佳 5/6 科及科目比重計算（公民科達標不計分）。",
+      "noteSc": "甲类科目采 8.5 星级加分制（5**=8.5, 5*=7, 5=5.5）；各课程公式按最佳 5/6 科及科目比重计算（公民科达标不计分）。",
+      "noteEn": "Uses the 8.5-point bonus scale for Category A subjects (5**=8.5, 5*=7, 5=5.5). Programme formulae vary across Best 5/6 and subject weightings; CSD Attained carries no points.",
+      "flexibleRuleTc": "單一核心或選修差 1 級但整體成績優異者，可按當屆彈性收生安排（須放 Band A 並通過評核／扣分規則）檢視。",
+      "flexibleRuleSc": "单一核心或选修差 1 级但整体成绩优异者，可按当届弹性收生安排（须放 Band A 并通过评核／扣分规则）检视。",
+      "flexibleRuleEn": "Band A applicants missing one subject level may be considered under HKU flexible admissions arrangements, subject to programme rules and scoring adjustments.",
+      "sources": [
+        { "label": "HKU JUPAS Official", "url": "https://admissions.hku.hk/apply/jupas" },
+        { "label": "HKU 2027 JUPAS Info PDF", "url": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-JUPAS-Admissions-Information-2027.pdf" },
+        { "label": "HKU 2026 Admissions Scores PDF", "url": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-JUPAS-Admissions-Scores-2026.pdf" },
+        { "label": "HKU Score Calculator", "url": "https://admissions.hku.hk/apply/jupas/score-calculator" }
+      ]
+    },
+    {
+      "id": "cuhk",
+      "jupasPrefix": "JS4",
+      "nameTc": "香港中文大學",
+      "nameSc": "香港中文大学",
+      "nameEn": "The Chinese University of Hong Kong (CUHK)",
+      "shortEn": "CUHK",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "bonus_8_5",
+      "scale": { "5**": 8.5, "5*": 7, "5": 5.5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "exceptionTc": "例外：JS4501 內外全科醫學士及 JS4502 環球醫學領袖培訓專修組別沿用傳統 7 分制（7/6/5/4/3/2/1）。",
+      "exceptionSc": "例外：JS4501 内外全科医学士及 JS4502 环球医学领袖培训专修组别沿用传统 7 分制（7/6/5/4/3/2/1）。",
+      "exceptionEn": "Exception: JS4501 MBChB and JS4502 MBChB-GPS retain the standard 7-point scale (7/6/5/4/3/2/1).",
+      "noteTc": "2027 入學課程按 5 至 6 科計算（公民科達標及過往通識不計分）；大多數課程採 8.5 加分制，醫學兩課程例外。",
+      "noteSc": "2027 入学课程按 5 至 6 科计算（公民科达标及过往通识不计分）；大多数课程采 8.5 加分制，医学两课程例外。",
+      "noteEn": "2027 entry programmes count 5 to 6 HKDSE subjects (CSD Attained and past Liberal Studies excluded from score). Most use the 8.5-point scale, excluding MBChB/MBChB-GPS.",
+      "flexibleRuleTc": "個別課程設彈性收生，一般須列 Band A 並按院系最新公告檢視。",
+      "flexibleRuleSc": "个别课程设弹性收生，一般须列 Band A 并按院系最新公告检视。",
+      "flexibleRuleEn": "Flexible consideration varies by programme; Band A choice and official faculty criteria apply.",
+      "sources": [
+        { "label": "CUHK 2027 Useful Info PDF", "url": "https://admission.cuhk.edu.hk/wp-content/uploads/2026/10/Useful-Information-for-JUPAS-Applicants-2027.pdf" },
+        { "label": "CUHK 2027 JUPAS Leaflet PDF", "url": "https://admission.cuhk.edu.hk/wp-content/uploads/2026/10/CUHK-JUPAS-Leaflet-2027.pdf" }
+      ]
+    },
+    {
+      "id": "hkust",
+      "jupasPrefix": "JS5",
+      "nameTc": "香港科技大學",
+      "nameSc": "香港科技大学",
+      "nameEn": "The Hong Kong University of Science and Technology (HKUST)",
+      "shortEn": "HKUST",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "bonus_8_5",
+      "scale": { "5**": 8.5, "5*": 7, "5": 5.5, "4": 4, "3": 3, "2": 2, "1": 0, "U": 0 },
+      "noteTc": "官方 2027 換分表列至 2 級＝2 分（1 級未列入計分，本工具按 0 分計）；第 6 科最佳科目最高可獲 5% 額外加分。",
+      "noteSc": "官方 2027 换分表列至 2 级＝2 分（1 级未列入计分，本工具按 0 分计）；第 6 科最佳科目最高可获 5% 额外加分。",
+      "noteEn": "The official 2027 conversion scale lists down to Level 2 = 2 (Level 1 is unlisted and treated as 0 here). Best 6th subject may earn up to 5% extra bonus points.",
+      "flexibleRuleTc": "核心科（中／英／數）僅差 1 級、總分高於課程過往中位數／模擬中位數且放 Band A 者，可按彈性收生安排獲考慮。",
+      "flexibleRuleSc": "核心科（中／英／数）仅差 1 级、总分高于课程过往中位数／模拟中位数且放 Band A 者，可按弹性收生安排获考虑。",
+      "flexibleRuleEn": "Flexible admissions considers Band A applicants missing one core subject (Chi/Eng/Math) by one level if their score exceeds the programme median/simulated median.",
+      "sources": [
+        { "label": "HKUST JUPAS Official", "url": "https://join.hkust.edu.hk/admissions/jupas" }
+      ]
+    },
+    {
+      "id": "polyu",
+      "jupasPrefix": "JS3",
+      "nameTc": "香港理工大學",
+      "nameSc": "香港理工大学",
+      "nameEn": "The Hong Kong Polytechnic University (PolyU)",
+      "shortEn": "PolyU",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "bonus_8_5",
+      "scale": { "5**": 8.5, "5*": 7, "5": 5.5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "採 8.5 星級加分制，各課程另乘科目比重（5／7／10）；部分課程對第 6 科達 3 級或以上給予額外加分。",
+      "noteSc": "采 8.5 星级加分制，各课程另乘科目比重（5／7／10）；部分课程对第 6 科达 3 级或以上给予额外加分。",
+      "noteEn": "Uses the 8.5-point scale paired with programme-specific subject weightings (5, 7, or 10). Selected schemes award a bonus for a 6th subject at Level 3 or above.",
+      "flexibleRuleTc": "須以校方當屆個別課程準則及 Band A 安排為準。",
+      "flexibleRuleSc": "须以校方当届个别课程准则及 Band A 安排为准。",
+      "flexibleRuleEn": "Subject to current-cohort programme-specific rules and Band A selection criteria.",
+      "sources": [
+        { "label": "PolyU GER Official", "url": "https://www.polyu.edu.hk/study/ug/admissions/jupas/jupas-general-entrance-requirements" },
+        { "label": "PolyU Selection Formula", "url": "https://www.polyu.edu.hk/study/ug/admissions/jupas/jupas-admission-selection" }
+      ]
+    },
+    {
+      "id": "cityu",
+      "jupasPrefix": "JS1",
+      "nameTc": "香港城市大學",
+      "nameSc": "香港城市大学",
+      "nameEn": "City University of Hong Kong (CityUHK)",
+      "shortEn": "CityUHK",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "bonus_8_5",
+      "scale": { "5**": 8.5, "5*": 7, "5": 5.5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "2025 屆起採 8.5 加分制；2027 課程按「3 核心＋最佳 2 選修」或「Best 5（含指定科目）」計算，科目比重多為 1.25–1.5。",
+      "noteSc": "2025 届起采 8.5 加分制；2027 课程按「3 核心＋最佳 2 选修」或「Best 5（含指定科目）」计算，科目比重多为 1.25–1.5。",
+      "noteEn": "Uses the 8.5-point scale (since 2025 entry). 2027 programmes apply '3 Core + Best 2 Electives' or 'Best 5', with weightings typically ranging from 1.25 to 1.5.",
+      "flexibleRuleTc": "2027 入學續設彈性最低入學要求安排，未達標但差距輕微者仍有機會獲個別考慮（以官網最終公布為準）。",
+      "flexibleRuleSc": "2027 入学续设弹性最低入学要求安排，未达标但差距轻微者仍有机会获个别考虑（以官网最终公布为准）。",
+      "flexibleRuleEn": "Flexible consideration continues for 2027 entry for applicants slightly below minimum requirements; refer to final official guidelines.",
+      "sources": [
+        { "label": "CityUHK JUPAS Official", "url": "https://www.cityu.edu.hk/admo/admissions/jupas-admission" },
+        { "label": "CityUHK 2027 Requirements PDF", "url": "https://www.cityu.edu.hk/admo/sites/default/files/2026-09/2027_JUPAS_Requirements_AdmissionScores_20260929.pdf" }
+      ]
+    },
+    {
+      "id": "hkbu",
+      "jupasPrefix": "JS2",
+      "nameTc": "香港浸會大學",
+      "nameSc": "香港浸会大学",
+      "nameEn": "Hong Kong Baptist University (HKBU)",
+      "shortEn": "HKBU",
+      "gerCode": "332A33",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [3, 3],
+      "scaleType": "standard_7",
+      "scale": { "5**": 7, "5*": 6, "5": 5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "採傳統 7 分制（5**=7, 5*=6, 5=5），一般按 Best 5 計算（部分課程設比重）；接受合併考試成績取最佳。",
+      "noteSc": "采传统 7 分制（5**=7, 5*=6, 5=5），一般按 Best 5 计算（部分课程设比重）；接受合并考试成绩取最佳。",
+      "noteEn": "Uses the standard 7-point scale (5**=7, 5*=6, 5=5) with Best 5 calculation (programme weightings vary). Combined sittings count best results.",
+      "flexibleRuleTc": "Band A 申請人如單一科（公民科除外）差 1 級，但全卷取得至少兩顆星（1 科 5* 或 2 科 5），可獲考慮。",
+      "flexibleRuleSc": "Band A 申请人如单一科（公民科除外）差 1 级，但全卷取得至少两颗星（1 科 5* 或 2 科 5），可获考虑。",
+      "flexibleRuleEn": "Band A applicants missing one level in one subject (excl. CSD) with at least two stars (one 5* or two 5s) may be considered.",
+      "sources": [
+        { "label": "HKBU HKDSE Official", "url": "https://admissions.hkbu.edu.hk/admissions/hkdse.html" }
+      ]
+    },
+    {
+      "id": "lu",
+      "jupasPrefix": "JS7",
+      "nameTc": "嶺南大學",
+      "nameSc": "岭南大学",
+      "nameEn": "Lingnan University (LU)",
+      "shortEn": "LU",
+      "gerCode": "332A22",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [2, 2],
+      "scaleType": "standard_7",
+      "scale": { "5**": 7, "5*": 6, "5": 5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "最低門檻為 332A22；採傳統 7 分制及 Best 5 計分，特定課程設 1.25–2.5 科目比重。",
+      "noteSc": "最低门槛为 332A22；采传统 7 分制及 Best 5 计分，特定课程设 1.25–2.5 科目比重。",
+      "noteEn": "General Entrance Requirement is 332A22. Uses the standard 7-point scale with Best 5 and programme weightings of 1.25–2.5.",
+      "flexibleRuleTc": "設彈性收生安排（涵蓋中文或數學差 1 級情況），須放 Band A 並按當屆指定課程條款。",
+      "flexibleRuleSc": "设弹性收生安排（涵盖中文或数学差 1 级情况），须放 Band A 并按当届指定课程条款。",
+      "flexibleRuleEn": "Offers flexible admission arrangements for Band A applicants under programme-specific terms.",
+      "sources": [
+        { "label": "LU JUPAS Official", "url": "https://www.ln.edu.hk/admissions/ug/apply-now/jupas-applicants" },
+        { "label": "LU 2027 JUPAS PDF", "url": "https://www.ln.edu.hk/admissions/ug/f/upload/629/3362/Admission%20Requirements_JUPAS%20(UG%20Website)%2026-27.pdf" }
+      ]
+    },
+    {
+      "id": "eduhk",
+      "jupasPrefix": "JS8",
+      "nameTc": "香港教育大學",
+      "nameSc": "香港教育大学",
+      "nameEn": "The Education University of Hong Kong (EdUHK)",
+      "shortEn": "EdUHK",
+      "gerCode": "332A22",
+      "minCore": { "chi": 3, "eng": 3, "math": 2 },
+      "minElectives": [2, 2],
+      "scaleType": "standard_7",
+      "scale": { "5**": 7, "5*": 6, "5": 5, "4": 4, "3": 3, "2": 2, "1": 1, "U": 0 },
+      "noteTc": "學士學位最低門檻為 332A22；採傳統 7 分制及最佳 5 科（不含公民科），接受合併考試不扣分。",
+      "noteSc": "学士学位最低门槛为 332A22；采传统 7 分制及最佳 5 科（不含公民科），接受合并考试不扣分。",
+      "noteEn": "Bachelor's GER is 332A22. Uses the standard 7-point scale with Best 5 subjects (excl. CSD) and accepts combined sittings with no penalty.",
+      "flexibleRuleTc": "個別科目低於門檻 1 級者可按彈性收生安排及面試表現檢視。",
+      "flexibleRuleSc": "个别科目低于门槛 1 级者可按弹性收生安排及面试表现检视。",
+      "flexibleRuleEn": "Applicants one level below in one Best Five subject may be reviewed under flexible admissions and interview criteria.",
+      "sources": [
+        { "label": "EdUHK JUPAS Official", "url": "https://www.apply.eduhk.hk/ug/jupas" },
+        { "label": "EdUHK 2026 Scores PDF", "url": "https://www.eduhk.hk/acadprog/downloads/EdUHK_admission_scores_2026.pdf" },
+        { "label": "EdUHK Scoring Guide PDF", "url": "https://www.eduhk.hk/acadprog/downloads/EdUHK_Entrance%20Requirements%20and%20Admission%20Score%20Calculation.pdf" }
+      ]
+    }
+  ],
+  "keyDates2027": [
+    {
+      "id": "app-open",
+      "date": "2026-10-07",
+      "timeNote": "09:00",
+      "titleTc": "JUPAS 2027 網上申請開放及開始提交 SLP",
+      "titleSc": "JUPAS 2027 网上申请开放及开始提交 SLP",
+      "titleEn": "JUPAS 2027 applications & SLP submission open",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "app-deadline",
+      "date": "2026-12-02",
+      "timeNote": "17:00",
+      "titleTc": "JUPAS 正常申請截止日期",
+      "titleSc": "JUPAS 正常申请截止日期",
+      "titleEn": "Deadline for all normal JUPAS applications",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "late-deadline",
+      "date": "2027-01-13",
+      "timeNote": "17:00",
+      "titleTc": "逾期申請（Late Application）截止",
+      "titleSc": "逾期申请（Late Application）截止",
+      "titleEn": "Deadline for late applications",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "oea-deadline",
+      "date": "2027-01-20",
+      "timeNote": "17:00",
+      "titleTc": "比賽／活動經驗（OEA）截止及 SPN 提名開放",
+      "titleSc": "比赛／活动经验（OEA）截止及 SPN 提名开放",
+      "titleEn": "OEA deadline & School Principal's Nominations (SPN) open",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "spn-deadline",
+      "date": "2027-05-10",
+      "timeNote": "17:00",
+      "titleTc": "校長推薦計劃（SPN）學校提交截止",
+      "titleSc": "校长推荐计划（SPN）学校提交截止",
+      "titleEn": "School Principal's Nominations (SPN) deadline",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "choice-update-deadline",
+      "date": "2027-05-26",
+      "timeNote": "17:00",
+      "titleTc": "放榜前更新課程選擇及提交 SLP 截止",
+      "titleSc": "放榜前更新课程选择及提交 SLP 截止",
+      "titleEn": "Deadline to update choices (pre-DSE) & submit SLP",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "confirm-dse-year",
+      "date": "2027-06-16",
+      "timeNote": "17:00",
+      "titleTc": "確認應考文憑試年份截止",
+      "titleSc": "确认应考文凭试年份截止",
+      "titleEn": "Deadline to confirm HKDSE examination year(s)",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "dse-release",
+      "date": "2027-07-14",
+      "timeNote": "09:00",
+      "titleTc": "2027 年 HKDSE 正式放榜（同日 15:00 開放改選）",
+      "titleSc": "2027 年 HKDSE 正式放榜（同日 15:00 开放改选）",
+      "titleEn": "Release of 2027 HKDSE results (choice modification opens 3:00 pm)",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "choice-mod-deadline",
+      "date": "2027-07-16",
+      "timeNote": "15:00",
+      "titleTc": "放榜後改選課程志願截止（個人指定時段內）",
+      "titleSc": "放榜后改选课程志愿截止（个人指定时段内）",
+      "titleEn": "Deadline for post-DSE modification of programme choices",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "main-round",
+      "date": "2027-08-04",
+      "timeNote": "09:00",
+      "titleTc": "JUPAS 正式遴選（Main Round）放榜（留位費截止 8 月 5 日 17:00）",
+      "titleSc": "JUPAS 正式遴选（Main Round）放榜（留位费截止 8 月 5 日 17:00）",
+      "titleEn": "JUPAS Main Round offer results (acceptance fee due 5 Aug, 5:00 pm)",
+      "sourceUrl": "https://www.jupas.edu.hk/en/application-procedures/post-hkdse-exam-results-announcement/main-round-offer"
+    },
+    {
+      "id": "appeal-release",
+      "date": "2027-08-11",
+      "timeNote": "09:00",
+      "titleTc": "HKDSE 覆核成績公布（8 月 12 日提交覆核後重新考慮申請）",
+      "titleSc": "HKDSE 复核成绩公布（8 月 12 日提交复核后重新考虑申请）",
+      "titleEn": "HKDSE rechecking/remarking results (reconsideration request: 12 Aug)",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    },
+    {
+      "id": "reconsider-offer",
+      "date": "2027-08-19",
+      "timeNote": "09:00",
+      "titleTc": "覆核後重新考慮結果公布（留位費截止同日 17:00）",
+      "titleSc": "复核后重新考虑结果公布（留位费截止同日 17:00）",
+      "titleEn": "Offers after reconsideration announced (acceptance fee due 5:00 pm)",
+      "sourceUrl": "https://www.jupas.edu.hk/f/page/231/JUPAS%202027%20Admissions%20Exercise%20%E2%80%93%20Application%20Key%20Dates%20and%20Deadlines%20V1.1.pdf"
+    }
+  ]
+}

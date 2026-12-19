@@ -246,7 +246,7 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
       <SiteHeader locale={locale} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionSchema({
         path: "/tools", title: "香港選校與派位工具", locale, breadcrumbs: [{name: "選校工具", path: "/tools"}],
-        items: [["香港地址查校網與36校網升學地圖","school-net-map"],["小一選校逆推升中圖譜","primary-to-secondary-pathways"],["香港15年升學真實學費總帳計算機","hk-education-cost-calculator"],["入學報名截止日曆","admissions-calendar-2027"],["中一自行與DSE選校配對器","s1-discretionary-matcher"],["小一交表自查","p1-self-check"],["自行分配投表","p1-discretionary"],["小一校網查詢","p1-school-net"],["小一統派模擬","p1-simulator"],["幼稚園學費減免","kg-subsidy-calculator"]].map(([name, slug]) => ({name,path:"/tools/"+slug}))
+        items: [["香港地址查校網與36校網升學地圖","school-net-map"],["小一選校逆推升中圖譜","primary-to-secondary-pathways"],["香港15年升學真實學費總帳計算機","hk-education-cost-calculator"],["香港52所國際學校學費與債券對比器","international-school-fees"],["2027 HKDSE與JUPAS八大計分器","dse-jupas-calculator"],["入學報名截止日曆","admissions-calendar-2027"],["中一自行與DSE選校配對器","s1-discretionary-matcher"],["小一交表自查","p1-self-check"],["自行分配投表","p1-discretionary"],["小一校網查詢","p1-school-net"],["小一統派模擬","p1-simulator"],["幼稚園學費減免","kg-subsidy-calculator"]].map(([name, slug]) => ({name,path:"/tools/"+slug}))
       })) }} />
       <div className="mx-auto max-w-[980px] px-4 pb-24">
         <div className="py-8">
@@ -271,6 +271,8 @@ export default function ToolsPage({ locale = "tc" }: { locale?: Locale }) {
         <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/school-net-map",locale)}>香港地址／屋苑一鍵查校網與 36 校網升學地圖 · 實測座標對應官方多邊形邊界與歷年乙部成功率</a>
         <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/primary-to-secondary-pathways",locale)}>小一選校逆推升中圖譜 · 135所一條龍・直屬・聯繫小學與對應中學實證核對</a>
         <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/hk-education-cost-calculator",locale)}>香港 15 年升學（K1–S6）真實學費總帳計算機 · 串聯 716 幼園、93 直私小與 56 直資中 S1–S6 逐級學費</a>
+        <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/international-school-fees",locale)}>2026/27 香港 52 所國際學校學費與債券對比器 · 143 項官方收費、IB／A-Level／AP 並排篩選</a>
+        <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/dse-jupas-calculator",locale)}>2027 HKDSE 與 JUPAS 八大計分器 · 官方 8.5 加分制／7 分制換算、332A 門檻診斷及放榜日程 (.ics)</a>
         <a className="mb-4 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={localeHref("/tools/admissions-calendar-2027",locale)}>2027 入學報名截止日曆 · 按學段查收表期限</a>
         <a className="mb-4 block rounded-[10px] border-2 border-[var(--p-fg)] bg-[var(--p-card)] px-5 py-4 font-semibold underline" href={localeHref("/tools/s1-discretionary-matcher",locale)}>2027/28 中一自行分配與 DSE 選校配對器 · 查439所中學面試撞期、授課語言與升學實證</a>
         <a className="mb-6 block rounded-[10px] border border-[var(--p-fg)] px-5 py-4 font-semibold underline" href={locale === "sc" ? "/cn/tools/kg-subsidy-calculator" : "/tools/kg-subsidy-calculator"}>2026/27 幼稚園學費減免計算機 · 試算 K1 或全日 N 班每月自付額</a>

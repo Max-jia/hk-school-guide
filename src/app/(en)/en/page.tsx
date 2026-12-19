@@ -221,9 +221,13 @@ export default function EnHomePage() {
       </section>
 
       <section className="mt-12 rounded-xl border border-black/10 p-5 text-sm leading-6 text-[var(--p-secondary)] dark:border-white/10">
-        <h2 className="font-serif text-lg font-bold text-[var(--p-fg)]">Interactive Bilingual Tools</h2>
+        <h2 className="font-serif text-lg font-bold text-[var(--p-fg)]">Interactive Tools &amp; Calculators</h2>
         <p className="mt-2">
-          Need street-level boundary polygons, S1 Discretionary interview clash checks, or a 15-year K1–S6 tuition calculator? Launch our interactive Chinese-interface tools (all backed by official EDB data):{" "}
+          Try our English{" "}
+          <Link href="/en/tools/dse-jupas-calculator" className="font-semibold text-[var(--p-fg)] underline underline-offset-4">2027 HKDSE &amp; JUPAS Score Calculator (8 UGC Universities)</Link>{" "}
+          or browse{" "}
+          <Link href="/en/international-schools" className="font-semibold text-[var(--p-fg)] underline underline-offset-4">52 International School Fee Profiles</Link>.
+          {" "}Need street-level boundary polygons, S1 Discretionary interview clash checks, or a 15-year K1–S6 tuition calculator? Launch our interactive Chinese-interface tools (all backed by official EDB data):{" "}
           <Link href="/tools/school-net-map" className="underline">36 School Net Map</Link>{" · "}
           <Link href="/tools/s1-discretionary-matcher" className="underline">S1 Discretionary Matcher</Link>{" · "}
           <Link href="/tools/primary-to-secondary-pathways" className="underline">Through-train &amp; Feeder Pathways</Link>{" · "}

@@ -87,7 +87,7 @@ export function PartnersPage({ locale }: { locale: Locale }) {
     { value: "5 份", label: "原創公開數據專題（附 CSV / PDF）" },
     { value: "10+", label: "互動選校與學費計算工具" },
     { value: "300 個", label: "熱門屋苑小一校網詳情頁" },
-    { value: "81 頁", label: "英文數據與地區指引中心（/en）" },
+    { value: "82 頁", label: "英文數據與地區指引中心（/en）" },
   ];
 
   const firewallRules = [

@@ -51,6 +51,11 @@ const tools = [
     "/tools/international-school-fees",
   ],
   [
+    "2027 HKDSE 與 JUPAS 八大計分器",
+    "官方核驗 8.5 星級加分制與 7 分制換算，即時檢核 332A 門檻並匯出放榜日程。",
+    "/tools/dse-jupas-calculator",
+  ],
+  [
     "小一統一派位志願結構模擬器",
     "填表前推演甲乙部志願風險與保底結構，一鍵檢查有否重複或無效志願。",
     "/tools/p1-simulator",

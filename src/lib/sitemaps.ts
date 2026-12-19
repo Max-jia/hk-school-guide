@@ -113,6 +113,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/tools/primary-to-secondary-pathways`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/hk-education-cost-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/international-school-fees`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
+    { url: `${SITE_URL}/tools/dse-jupas-calculator`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/international-schools`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
     ...INTERNATIONAL_SCHOOLS.map((s) => ({
       url: `${SITE_URL}/international-schools/${s.id}`,
@@ -155,6 +156,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
     { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
     { path: "/en/datasets/international-school-fees-2026", priority: 0.85 },
+    { path: "/en/tools/dse-jupas-calculator", priority: 0.85 },
     { path: "/en/international-schools", priority: 0.85 },
     ...INTERNATIONAL_SCHOOLS.map((s) => ({
       path: `/en/international-schools/${s.id}`,
