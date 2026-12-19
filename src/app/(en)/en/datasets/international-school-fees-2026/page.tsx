@@ -4,7 +4,9 @@ import AdSlot from "@/components/ads/AdSlot";
 import {
   INTERNATIONAL_SCHOOLS,
   INTL_CHECKED_ON,
+  INTL_CSV_EN,
   INTL_CSV_TC,
+  INTL_PRESS_EN,
   getInternationalSchoolStats,
   type InternationalRegion,
 } from "@/lib/international-schools";
@@ -15,7 +17,7 @@ import {
   enJsonLdGraph,
   enPageMetadata,
 } from "@/lib/en-data";
-import { serializeJsonLd } from "@/lib/structured-data";
+import { SITE_CONTACT_EMAIL, serializeJsonLd } from "@/lib/structured-data";
 
 const PATH = "/en/datasets/international-school-fees-2026";
 
@@ -75,9 +77,19 @@ export default function EnInternationalSchoolFeesDatasetPage() {
       ],
       distributions: [
         {
-          name: "2026/27 Hong Kong International School Fees CSV (Traditional Chinese)",
+          name: "2026/27 Hong Kong International School Fees CSV (English, 143 rows)",
+          contentUrl: INTL_CSV_EN,
+          encodingFormat: "text/csv",
+        },
+        {
+          name: "2026/27 Hong Kong International School Fees CSV (Traditional Chinese, 143 rows)",
           contentUrl: INTL_CSV_TC,
           encodingFormat: "text/csv",
+        },
+        {
+          name: "2026/27 Hong Kong International School Fees Media Fact Sheet (English Markdown)",
+          contentUrl: INTL_PRESS_EN,
+          encodingFormat: "text/markdown",
         },
       ],
     }),
@@ -122,10 +134,22 @@ export default function EnInternationalSchoolFeesDatasetPage() {
 
       <div className="my-6 flex flex-wrap gap-3 text-sm">
         <a
+          href={INTL_CSV_EN}
+          className="rounded-lg border border-black/40 bg-black/[0.04] px-4 py-2 font-semibold hover:bg-black/10 dark:border-white/40 dark:bg-white/10"
+        >
+          Download 143-Row CSV (EN)
+        </a>
+        <a
+          href={INTL_PRESS_EN}
+          className="rounded-lg border border-black/20 px-4 py-2 font-medium hover:bg-black/5 dark:border-white/20"
+        >
+          Press Fact Sheet (EN .md)
+        </a>
+        <a
           href={INTL_CSV_TC}
           className="rounded-lg border border-black/20 px-4 py-2 font-medium hover:bg-black/5 dark:border-white/20"
         >
-          Download 143-Row CSV
+          CSV (繁體中文)
         </a>
         <Link
           href="/en/guides/international-schools-hong-kong"
@@ -249,6 +273,46 @@ export default function EnInternationalSchoolFeesDatasetPage() {
               ))}
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section
+        id="cite"
+        className="mt-12 rounded-xl border border-black/15 bg-stone-50/70 p-5 text-sm leading-6 dark:border-white/15 dark:bg-white/[0.03]"
+      >
+        <h2 className="font-serif text-xl font-bold">
+          Cite &amp; Reuse This Dataset (CC BY-NC 4.0)
+        </h2>
+        <p className="mt-2 text-[var(--p-secondary)]">
+          Journalists, researchers, and relocation writers may cite or republish extracts from this dataset under CC BY-NC 4.0 with attribution, cohort caveats (including <code className="text-xs">previous_cert</code> flags on AIS and SRIS), and a link back to this page.
+        </p>
+        <div className="mt-3 space-y-3">
+          <div>
+            <p className="font-mono text-xs uppercase text-[var(--p-secondary)]">
+              Newsroom / Academic Citation
+            </p>
+            <p className="mt-1 rounded-lg border border-black/10 bg-white px-3 py-2 font-mono text-xs leading-5 dark:border-white/10 dark:bg-black/30">
+              HK School Guide (2026). Hong Kong International School Tuition Fees, Levies &amp; Curricula (2026/27, 52 Schools). Verified against EDB Fee Certificates on {INTL_CHECKED_ON}. https://hkschool.guide{PATH}
+            </p>
+          </div>
+          <div>
+            <p className="font-mono text-xs uppercase text-[var(--p-secondary)]">
+              Markdown Attribution Snippet
+            </p>
+            <pre className="mt-1 overflow-x-auto rounded-lg border border-black/10 bg-white px-3 py-2 font-mono text-xs leading-5 dark:border-white/10 dark:bg-black/30">
+              <code>{`Source: [HK School Guide 2026/27 International School Fees Dataset](https://hkschool.guide${PATH}) (CC BY-NC 4.0, verified from EDB Fee Certificates)`}</code>
+            </pre>
+          </div>
+          <p className="text-xs text-[var(--p-secondary)]">
+            Need a quick fact-check or raw breakdown for a story? Email{" "}
+            <a
+              href={`mailto:${SITE_CONTACT_EMAIL}`}
+              className="font-medium underline underline-offset-2"
+            >
+              {SITE_CONTACT_EMAIL}
+            </a>
+            .
+          </p>
         </div>
       </section>
 

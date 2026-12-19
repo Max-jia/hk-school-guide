@@ -63,6 +63,10 @@ export type InternationalSchool = {
 export const INTL_CHECKED_ON = data.checkedOn;
 export const INTL_CSV_TC = data.csvTc;
 export const INTL_CSV_SC = data.csvSc;
+export const INTL_CSV_EN =
+  "/school-fees-data/hong-kong-international-school-fees-2026-27-en.csv";
+export const INTL_PRESS_EN =
+  "/data/international-school-fees-2026-27-en-press.md";
 export const INTERNATIONAL_SCHOOLS = data.schools as InternationalSchool[];
 
 function median(values: number[]): number {
