@@ -30,6 +30,7 @@ import BlogRelatedLinksAnalytics from "@/components/blog/BlogRelatedLinksAnalyti
 import AdSlot from "@/components/ads/AdSlot";
 import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
 import PartnerScenarioCard from "@/components/monetization/PartnerScenarioCard";
+import { splitBlogHtmlForMidAd } from "@/lib/blog-ad-split";
 import relatedStyles from "@/components/blog/BlogRelatedLinks.module.css";
 
 function readableDate(iso: string): string {
@@ -211,7 +212,20 @@ export default async function BlogPostPage({
                 <BlogNextStepBar slug={slug} locale={locale} actions={nextStepActions} />
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}
-                <div className="pt-6" dangerouslySetInnerHTML={{ __html: blogBodyContent(L(post.body, locale), locale) }} />
+                {(() => {
+                  const bodyHtml = blogBodyContent(L(post.body, locale), locale);
+                  const split = splitBlogHtmlForMidAd(bodyHtml);
+                  if (!split) {
+                    return <div className="pt-6" dangerouslySetInnerHTML={{ __html: bodyHtml }} />;
+                  }
+                  return (
+                    <>
+                      <div className="pt-6" dangerouslySetInnerHTML={{ __html: split.before }} />
+                      <AdSlot placement="blog_mid" locale={locale} />
+                      <div dangerouslySetInnerHTML={{ __html: split.after }} />
+                    </>
+                  );
+                })()}
                 {slug.endsWith("-s1-interview-2027") && (
                   <>
                     <section

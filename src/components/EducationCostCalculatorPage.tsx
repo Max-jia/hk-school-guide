@@ -211,7 +211,7 @@ export default function EducationCostCalculatorPage({
           placement="education_cost_calculator"
           entryPage={localeHref(path, locale)}
         />
-        <ToolGuide slug="hk-education-cost-calculator" locale={locale} />
+        <ToolGuide slug="hk-education-cost-calculator" locale={locale} skipAd />
       </main>
       <SiteFooter locale={locale} />
     </>

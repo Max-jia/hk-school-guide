@@ -18,7 +18,7 @@ HK School Guide (`hkschool.guide`) compiled and cross-checked 143 grade-level tu
 | ESF network (17 campuses incl. DC & RCHK) | HK$145,000 / yr (Y1–6) | Standard ESF primary tuition; plus one-time non-refundable HK$38,000 capital levy for new Y1 entrants. Secondary Y7–11 is HK$188,300/yr; Y12–13 is HK$174,200/yr |
 | Regional distribution | HK Island 13 · Kowloon 10 · NT/Islands 12 · ESF 17 | Grouped by primary campus/network structure |
 | Curriculum availability | 36 IB · 4 GCE A-Level · 3 US AP | Some campuses run multiple streams (e.g., German, French, Japanese, Korean, Ontario OSSD, NSW HSC) |
-| Capital levy & debenture flags | 42 capital levy · 18 debenture/note | Holding a debenture or capital note never guarantees admission |
+| Capital levy & debenture flags | 41 capital levy · 16 debenture/note | Holding a debenture or capital note never guarantees admission |
 
 ## Worked First-Year Cash Flow Examples (2026/27)
 
@@ -48,6 +48,7 @@ Illustrative full-year outlay for a new student with no corporate sponsorship or
 ## Public Links & Downloads
 
 - English Dataset Page: https://hkschool.guide/en/datasets/international-school-fees-2026
+- 52 Individual School Fee Pages (EN): https://hkschool.guide/en/international-schools
 - English Guide (Budgets, Debentures & IB vs A-Level): https://hkschool.guide/en/guides/international-schools-hong-kong
 - 143-Row CSV (English): https://hkschool.guide/school-fees-data/hong-kong-international-school-fees-2026-27-en.csv
 - 143-Row CSV (Traditional Chinese): https://hkschool.guide/school-fees-data/hong-kong-international-school-fees-2026-27-tc.csv

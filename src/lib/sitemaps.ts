@@ -5,6 +5,7 @@ import blogMeta from "@/content/blog-meta.json";
 import districts from "@/content/districts.json";
 import { guides, arrivalRoot } from "@/lib/arrival-guides";
 import { listPaths } from "@/lib/school-lists";
+import { INTERNATIONAL_SCHOOLS } from "@/lib/international-schools";
 import { SITE_URL } from "@/lib/seo";
 import { LOCALES, localeHref, languageAlternates } from "@/lib/i18n";
 import { BLOG_CLUSTERS } from "@/lib/blog-clusters";
@@ -147,6 +148,11 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
     { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
     { path: "/en/datasets/international-school-fees-2026", priority: 0.85 },
+    { path: "/en/international-schools", priority: 0.85 },
+    ...INTERNATIONAL_SCHOOLS.map((s) => ({
+      path: `/en/international-schools/${s.id}`,
+      priority: 0.8,
+    })),
     { path: "/en/guides/primary-one-admission", priority: 0.75 },
     { path: "/en/guides/secondary-school-places-allocation", priority: 0.75 },
     { path: "/en/guides/dss-and-private-school-fees", priority: 0.75 },

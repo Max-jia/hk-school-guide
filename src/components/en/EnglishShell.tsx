@@ -70,7 +70,7 @@ export default function EnglishShell({
             <Link href="/en#datasets" className="hover:underline underline-offset-4">
               Datasets
             </Link>
-            <Link href="/en/datasets/international-school-fees-2026" className="hover:underline underline-offset-4">
+            <Link href="/en/international-schools" className="hover:underline underline-offset-4">
               International Schools
             </Link>
             <Link href="/en#guides" className="hover:underline underline-offset-4">

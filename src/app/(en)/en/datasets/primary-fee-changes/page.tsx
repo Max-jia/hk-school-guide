@@ -1,5 +1,6 @@
 import Link from "next/link";
 import EnglishShell, { EnAnswerCapsule, EnFaqSection } from "@/components/en/EnglishShell";
+import AdSlot from "@/components/ads/AdSlot";
 import {
   enBreadcrumbJsonLd,
   enDatasetJsonLd,
@@ -203,6 +204,7 @@ export default function EnPrimaryFeeDatasetPage() {
         </p>
       </section>
 
+      <AdSlot placement="directory_mid" locale="en" />
       <EnFaqSection items={faqs} />
 
       <script

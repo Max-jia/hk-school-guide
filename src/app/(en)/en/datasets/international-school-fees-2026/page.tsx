@@ -133,9 +133,15 @@ export default function EnInternationalSchoolFeesDatasetPage() {
       />
 
       <div className="my-6 flex flex-wrap gap-3 text-sm">
+        <Link
+          href="/en/international-schools"
+          className="rounded-lg border border-black/40 bg-black/[0.04] px-4 py-2 font-semibold hover:bg-black/10 dark:border-white/40 dark:bg-white/10"
+        >
+          52 School Profiles (EN) →
+        </Link>
         <a
           href={INTL_CSV_EN}
-          className="rounded-lg border border-black/40 bg-black/[0.04] px-4 py-2 font-semibold hover:bg-black/10 dark:border-white/40 dark:bg-white/10"
+          className="rounded-lg border border-black/20 px-4 py-2 font-medium hover:bg-black/5 dark:border-white/20"
         >
           Download 143-Row CSV (EN)
         </a>
@@ -215,7 +221,14 @@ export default function EnInternationalSchoolFeesDatasetPage() {
             <tbody>
               {sortedSchools.map((s) => (
                 <tr key={s.id} className="border-b border-black/10 last:border-b-0 dark:border-white/10">
-                  <td className="px-3 py-2.5 font-medium">{s.nameEn}</td>
+                  <td className="px-3 py-2.5 font-medium">
+                    <Link
+                      href={`/en/international-schools/${s.id}`}
+                      className="underline underline-offset-2"
+                    >
+                      {s.nameEn}
+                    </Link>
+                  </td>
                   <td className="px-3 py-2.5 text-[var(--p-secondary)]">
                     {s.region === "hk_island"
                       ? "HK Island"

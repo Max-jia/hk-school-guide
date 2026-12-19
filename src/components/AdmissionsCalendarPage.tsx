@@ -5,6 +5,7 @@ import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
 import ParentFaq from "./ParentFaq";
 import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
+import AdSlot from "@/components/ads/AdSlot";
 import AdmissionsCalendarClient, {
   type CalendarClientEntry,
   type CalendarClientLabels,
@@ -174,6 +175,7 @@ export default function AdmissionsCalendarPage({ locale }: { locale: Locale }) {
       placement="admissions_calendar"
       entryPage={path}
     />
+    <AdSlot placement="tool_after_result" locale={locale} />
     <ParentFaq items={faq} locale={locale} path={calendarPath}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(graph)}}/>
   </main><SiteFooter locale={locale}/></>;

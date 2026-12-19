@@ -1,6 +1,7 @@
 import SchoolDecisionSummary from "./SchoolDecisionSummary";
 import { schoolDecisionForProfile } from "@/lib/school-decision-facts";
 import ShortlistButton from "@/components/ShortlistButton";
+import AdSlot from "@/components/ads/AdSlot";
 import type { Metadata } from "next";
 import type { Locale } from "@/lib/i18n";
 import { L, localeHref } from "@/lib/i18n";
@@ -211,6 +212,7 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
             </div>
           </section>
 
+          <AdSlot placement="school_detail_mid" locale={locale} />
           {orderedSections.length > 0 && <section className="mt-10" aria-labelledby="profile-details-title">
             <div className="border-b border-black/10 pb-3 dark:border-white/10">
               <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[var(--p-secondary)]">02 / {L("深入了解", locale)}</p>

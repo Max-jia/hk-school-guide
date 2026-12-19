@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import AdSlot from "@/components/ads/AdSlot";
 import Localize from "@/components/Localize";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import { getBlogMeta } from "@/lib/blog";
@@ -241,6 +242,7 @@ export default async function DistrictPage({
         </h2>
         <SchoolTable rows={ps} locale={locale} isKg={false} />
 
+        <AdSlot placement="directory_mid" locale={locale} />
         <h2 id="district-kindergarten" className="mt-12 border-t border-black/10 pt-6 font-serif text-2xl font-bold text-[var(--p-fg)] dark:border-white/10">
           幼稚园（{kg.length} 所）
         </h2>

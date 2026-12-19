@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import AdSlot from "@/components/ads/AdSlot";
 import ShortlistButton from "@/components/ShortlistButton";
 import ReportVerificationPanel from "@/components/ReportVerificationPanel";
 import ReportActionTimeline from "@/components/ReportActionTimeline";
@@ -281,6 +282,7 @@ export default function ReportViewer({
           </article>
         </div>
 
+        <AdSlot placement="report_mid" locale={locale} />
         <ReportSourcePanel sources={sourceReferences} locale={locale} />
         <section data-nosnippet="" className="report-contact-cta" aria-label={z("微信及 WhatsApp 咨询")}>
           <div className="report-contact-cta__copy">

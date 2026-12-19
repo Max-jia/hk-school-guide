@@ -138,7 +138,10 @@ export default function EnHomePage() {
               </Link>
             </h3>
             <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
-              Verified annual tuition across ESF, independent international, and PIS campuses (CIS, HKIS, GSIS, CDNIS, Harrow, Kellett, SISHK, Malvern, AISHK, YCIS &amp; more) with IBDP / A-Level / AP pathways, capital levy notes, and direct EDB Fee Certificate PDFs.
+              Verified annual tuition across ESF, independent international, and PIS campuses (CIS, HKIS, GSIS, CDNIS, Harrow, Kellett, SISHK, Malvern, AISHK, YCIS &amp; more) with IBDP / A-Level / AP pathways, capital levy notes, and direct EDB Fee Certificate PDFs.{" "}
+              <Link href="/en/international-schools" className="font-semibold text-[var(--p-fg)] underline underline-offset-4">
+                Browse 52 individual school profiles →
+              </Link>
             </p>
           </article>
         </div>

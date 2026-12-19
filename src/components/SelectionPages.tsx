@@ -4,6 +4,7 @@ import KgVacancyReport, { kgVacancyIntro } from "@/components/KgVacancyReport";
 import SecondaryEmiDseReport, { secondaryEmiDseIntro } from "@/components/SecondaryEmiDseReport";
 import { ListEvidence } from "@/components/SelectionEvidence";
 import ParentFaq from "@/components/ParentFaq";
+import AdSlot from "@/components/ads/AdSlot";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -146,6 +147,7 @@ export function SelectionFrame({
           <p className="mt-4 text-lg">{t(intro)}</p>
         </header>
         {children}
+        <AdSlot placement="directory_mid" locale={locale} />
       </main>
       <SiteFooter locale={locale} />
     </>

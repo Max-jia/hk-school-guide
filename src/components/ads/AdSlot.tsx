@@ -6,19 +6,25 @@ import { isProductionAnalyticsEnvironment } from "@/lib/analytics";
 import type { Locale } from "@/lib/locale";
 
 export type AdPlacement =
+  | "blog_mid"
   | "blog_after_article"
   | "tool_after_result"
   | "estate_mid"
-  | "report_mid";
+  | "report_mid"
+  | "school_detail_mid"
+  | "directory_mid";
 
 const ADSENSE_CLIENT_ID = "ca-pub-7649257223930816";
 
 // Next.js 仅内联静态字面量的 NEXT_PUBLIC_* 读取，不能用动态拼接键名。
 const AD_SLOTS: Record<AdPlacement, string | undefined> = {
+  blog_mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_BLOG_MID,
   blog_after_article: process.env.NEXT_PUBLIC_ADSENSE_SLOT_BLOG_AFTER_ARTICLE,
   tool_after_result: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOL_AFTER_RESULT,
   estate_mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ESTATE_MID,
   report_mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_REPORT_MID,
+  school_detail_mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SCHOOL_DETAIL_MID,
+  directory_mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_DIRECTORY_MID,
 };
 
 const DISALLOWED_PREFIXES = [
