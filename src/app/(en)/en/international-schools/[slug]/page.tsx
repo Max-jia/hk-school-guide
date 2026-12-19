@@ -65,6 +65,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/en/international-schools/${school.id}`,
     title: `${school.nameEn} Tuition Fees 2026/27, Capital Levy & Curriculum`,
     description: `${school.nameEn} annual tuition is ${feeRange}/yr${cohortNote}. Curriculum: ${school.curriculumEn}. Verified capital levy, debenture rules, EDB Fee Certificate PDF, and peer comparisons.`,
+    languages: {
+      "zh-Hant-HK": `/international-schools/${school.id}`,
+      "zh-Hans": `/cn/international-schools/${school.id}`,
+      en: `/en/international-schools/${school.id}`,
+      "x-default": `/international-schools/${school.id}`,
+    },
   });
 }
 
@@ -137,8 +143,8 @@ export default async function EnInternationalSchoolDetailPage({ params }: Props)
         { name: "International Schools", href: "/en/international-schools" },
         { name: school.nameEn },
       ]}
-      tcHref="/tools/international-school-fees"
-      scHref="/cn/tools/international-school-fees"
+      tcHref={`/international-schools/${school.id}`}
+      scHref={`/cn/international-schools/${school.id}`}
     >
       <p className="font-mono text-xs uppercase text-[var(--p-secondary)]">
         {regionLabel} · Verified {INTL_CHECKED_ON} · {cohortBadge}

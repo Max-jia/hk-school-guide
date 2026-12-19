@@ -35,6 +35,12 @@ export const metadata = enPageMetadata({
   title: "Hong Kong International Schools Directory (2026/27): 52 Schools, Fees & Curricula",
   description:
     "Compare verified 2026/27 tuition fees, IB/A-Level/AP curricula, capital levies and debentures across all 52 Hong Kong international, ESF and PIS school profiles.",
+  languages: {
+    "zh-Hant-HK": "/international-schools",
+    "zh-Hans": "/cn/international-schools",
+    en: "/en/international-schools",
+    "x-default": "/international-schools",
+  },
 });
 
 export default function EnInternationalSchoolsDirectoryPage() {
@@ -80,8 +86,8 @@ export default function EnInternationalSchoolsDirectoryPage() {
         { name: "English Hub", href: "/en" },
         { name: "International Schools (52 Profiles)" },
       ]}
-      tcHref="/tools/international-school-fees"
-      scHref="/cn/tools/international-school-fees"
+      tcHref="/international-schools"
+      scHref="/cn/international-schools"
     >
       <p className="font-mono text-xs uppercase text-[var(--p-secondary)]">
         Directory · Verified {INTL_CHECKED_ON} · Sources: EDB Fee Certificates &amp; Official School Sites

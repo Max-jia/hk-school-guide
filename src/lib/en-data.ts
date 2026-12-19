@@ -468,17 +468,19 @@ export function enPageMetadata({
   description,
   ogImage = "/og-home.png",
   type = "website",
+  languages,
 }: {
   path: string;
   title: string;
   description: string;
   ogImage?: string;
   type?: "website" | "article";
+  languages?: Record<string, string>;
 }): Metadata {
   return {
     title,
     description,
-    alternates: { canonical: path },
+    alternates: languages ? { canonical: path, languages } : { canonical: path },
     openGraph: {
       type,
       siteName: "HK School Guide (hkschool.guide)",

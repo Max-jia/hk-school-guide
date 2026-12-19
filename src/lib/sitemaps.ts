@@ -113,6 +113,13 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/tools/primary-to-secondary-pathways`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/hk-education-cost-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/international-school-fees`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
+    { url: `${SITE_URL}/international-schools`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
+    ...INTERNATIONAL_SCHOOLS.map((s) => ({
+      url: `${SITE_URL}/international-schools/${s.id}`,
+      lastModified: "2026-12-19",
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     { url: `${SITE_URL}/tools/p1-simulator`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/tools/p1-discretionary`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/compare`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },

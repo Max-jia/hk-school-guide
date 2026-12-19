@@ -262,6 +262,12 @@ export default function InternationalSchoolFeesPage({
               {t("下載 143 項逐年級收費 CSV")}
             </a>
             <a
+              href={localeHref("/international-schools", locale)}
+              className="inline-flex min-h-10 items-center rounded-lg border border-[var(--p-gray-300)] px-4 py-2 font-semibold hover:bg-[var(--p-gray-100)]"
+            >
+              {t("瀏覽 52 所國際學校單校檔案 →")}
+            </a>
+            <a
               href={localeHref("/tools/hk-education-cost-calculator", locale)}
               className="inline-flex min-h-10 items-center rounded-lg border border-[var(--p-gray-300)] px-4 py-2 font-semibold hover:bg-[var(--p-gray-100)]"
             >

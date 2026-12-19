@@ -451,7 +451,12 @@ export default function InternationalSchoolFeesClient({
                       )}
                     </div>
                     <h3 className="m-0 mt-2 font-serif text-lg font-bold leading-snug">
-                      {s.name}
+                      <a
+                        href={`${locale === "sc" ? "/cn" : ""}/international-schools/${s.id}`}
+                        className="text-[var(--p-fg)] no-underline hover:underline underline-offset-4"
+                      >
+                        {s.name}
+                      </a>
                     </h3>
                     <p className="m-0 mt-0.5 text-xs text-[var(--p-secondary)]">{s.nameEn}</p>
                   </div>
