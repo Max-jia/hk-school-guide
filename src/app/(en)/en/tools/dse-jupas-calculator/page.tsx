@@ -3,7 +3,7 @@ import EnglishShell, { EnAnswerCapsule, EnFaqSection } from "@/components/en/Eng
 import AdSlot from "@/components/ads/AdSlot";
 import PartnerScenarioCard from "@/components/monetization/PartnerScenarioCard";
 import DseJupasCalculatorClient from "@/components/DseJupasCalculatorClient";
-import { DSE_JUPAS_CHECKED_ON } from "@/lib/dse-jupas";
+import { DSE_JUPAS_CHECKED_ON, UGC_UNIVERSITIES } from "@/lib/dse-jupas";
 import {
   enBreadcrumbJsonLd,
   enFaqJsonLd,
@@ -111,6 +111,36 @@ export default function EnDseJupasCalculatorPage() {
       />
 
       <DseJupasCalculatorClient locale="en" />
+
+      <section className="mt-8 rounded-2xl border border-black/15 p-5 dark:border-white/15">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="m-0 font-serif text-lg font-bold">
+              Check 2026 Official JUPAS Admission Scores (337 Programmes)
+            </h2>
+            <p className="m-0 mt-1 text-sm text-[var(--p-secondary)]">
+              Compare your estimated Best 5 / 6 against verified 2026 Main Round PDF scores across all 8 UGC universities:
+            </p>
+          </div>
+          <Link
+            href="/en/jupas-scores"
+            className="rounded-xl bg-[var(--p-fg)] px-4 py-2 text-sm font-medium text-[var(--p-bg)] no-underline hover:opacity-90"
+          >
+            Browse All 8 Universities →
+          </Link>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {UGC_UNIVERSITIES.map((u) => (
+            <Link
+              key={u.id}
+              href={`/en/jupas-scores/${u.id}`}
+              className="rounded-full border border-black/15 px-3 py-1 text-xs font-medium no-underline hover:bg-black/5 dark:border-white/15 dark:hover:bg-white/10"
+            >
+              {u.shortEn}
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <div className="mt-8 flex flex-wrap gap-4 text-sm font-medium">
         <Link href="/en/datasets/secondary-emi-dse-2026" className="underline underline-offset-4">

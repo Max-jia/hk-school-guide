@@ -6,6 +6,7 @@ import districts from "@/content/districts.json";
 import { guides, arrivalRoot } from "@/lib/arrival-guides";
 import { listPaths } from "@/lib/school-lists";
 import { INTERNATIONAL_SCHOOLS } from "@/lib/international-schools";
+import { JUPAS_UNIVERSITY_IDS } from "@/lib/jupas-scores";
 import { SITE_URL } from "@/lib/seo";
 import { LOCALES, localeHref, languageAlternates } from "@/lib/i18n";
 import { BLOG_CLUSTERS } from "@/lib/blog-clusters";
@@ -114,6 +115,13 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/tools/hk-education-cost-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/international-school-fees`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/tools/dse-jupas-calculator`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.85 },
+    { url: `${SITE_URL}/jupas-scores`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
+    ...JUPAS_UNIVERSITY_IDS.map((id) => ({
+      url: `${SITE_URL}/jupas-scores/${id}`,
+      lastModified: "2026-12-20",
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    })),
     { url: `${SITE_URL}/international-schools`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
     ...INTERNATIONAL_SCHOOLS.map((s) => ({
       url: `${SITE_URL}/international-schools/${s.id}`,
@@ -149,14 +157,20 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const enStaticPaths = [
+  const enStaticPaths: { path: string; priority: number; lastModified?: string }[] = [
     { path: "/en", priority: 0.85 },
     { path: "/en/datasets/secondary-emi-dse-2026", priority: 0.8 },
     { path: "/en/datasets/kg-closures-vacancies", priority: 0.8 },
     { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
     { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
     { path: "/en/datasets/international-school-fees-2026", priority: 0.85 },
-    { path: "/en/tools/dse-jupas-calculator", priority: 0.85 },
+    { path: "/en/tools/dse-jupas-calculator", priority: 0.85, lastModified: "2026-12-20" },
+    { path: "/en/jupas-scores", priority: 0.9, lastModified: "2026-12-20" },
+    ...JUPAS_UNIVERSITY_IDS.map((id) => ({
+      path: `/en/jupas-scores/${id}`,
+      priority: 0.85,
+      lastModified: "2026-12-20",
+    })),
     { path: "/en/international-schools", priority: 0.85 },
     ...INTERNATIONAL_SCHOOLS.map((s) => ({
       path: `/en/international-schools/${s.id}`,
@@ -179,7 +193,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     })),
     ...enStaticPaths.map((item) => ({
       url: `${SITE_URL}${item.path}`,
-      lastModified: "2026-12-18",
+      lastModified: item.lastModified ?? "2026-12-18",
       changeFrequency: "monthly" as const,
       priority: item.priority,
     })),

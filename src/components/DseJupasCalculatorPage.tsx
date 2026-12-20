@@ -9,6 +9,7 @@ import AdmissionsAlertBox from "@/components/monetization/AdmissionsAlertBox";
 import DseJupasCalculatorClient from "@/components/DseJupasCalculatorClient";
 import {
   DSE_JUPAS_CHECKED_ON,
+  UGC_UNIVERSITIES,
 } from "@/lib/dse-jupas";
 import {
   L,
@@ -200,6 +201,39 @@ export function DseJupasCalculatorPage({ locale }: { locale: Locale }) {
         </section>
 
         <DseJupasCalculatorClient locale={locale} />
+
+        <section
+          aria-label={t("2026 八大官方 JUPAS 收生分數查詢")}
+          className="mt-8 rounded-2xl border border-[var(--p-gray-300)] bg-[var(--p-gray-100)] p-5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="m-0 font-serif text-lg font-bold">
+                {t("查閱 2026 香港八大官方 JUPAS 收生分數（337 門課程）")}
+              </h2>
+              <p className="m-0 mt-1 text-sm text-[var(--p-secondary)]">
+                {t("計好 Best 5／6 後，直接對照八大官方 2026 PDF 公布的課程中位數、分位數及科目權重：")}
+              </p>
+            </div>
+            <Link
+              href={localeHref("/jupas-scores", locale)}
+              className="rounded-xl bg-[var(--p-fg)] px-4 py-2 text-sm font-medium text-[var(--p-bg)] no-underline hover:opacity-90"
+            >
+              {t("進入八大收生分數總庫 →")}
+            </Link>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {UGC_UNIVERSITIES.map((u) => (
+              <Link
+                key={u.id}
+                href={localeHref(`/jupas-scores/${u.id}`, locale)}
+                className="rounded-full border border-[var(--p-gray-300)] bg-[var(--p-bg)] px-3 py-1 text-xs font-medium no-underline hover:bg-[var(--p-gray-200)]"
+              >
+                {locale === "sc" ? u.nameSc : u.nameTc} ({u.shortEn})
+              </Link>
+            ))}
+          </div>
+        </section>
 
         <div className="mt-8 flex flex-wrap gap-4 text-sm font-medium">
           <Link

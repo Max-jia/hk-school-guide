@@ -20,6 +20,7 @@ const PLANNING_LINKS = [
   { label: "15年升学真实学费总账计算机", href: "/tools/hk-education-cost-calculator" },
   { label: "香港国际学校学费与债券对比器", href: "/tools/international-school-fees" },
   { label: "2027 DSE与JUPAS八大计分器", href: "/tools/dse-jupas-calculator" },
+  { label: "2026 香港八大 JUPAS 收生分数", href: "/jupas-scores" },
   { label: "小一志愿结构模拟器", href: "/tools/p1-simulator" },
   { label: "屋苑及门牌查校网", href: "/estates" },
   { label: "按地区和学段查学校与榜单", href: "/lists" },

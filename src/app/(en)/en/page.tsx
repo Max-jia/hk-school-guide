@@ -77,7 +77,7 @@ export default function EnHomePage() {
       />
 
       <section id="datasets" className="mt-10">
-        <h2 className="font-serif text-2xl font-bold">1. Five Flagship Open-Data Studies (CC BY-NC 4.0)</h2>
+        <h2 className="font-serif text-2xl font-bold">1. Six Flagship Open-Data Studies (CC BY-NC 4.0)</h2>
         <p className="mt-1 text-sm text-[var(--p-secondary)]">
           Every dataset includes structured Schema.org metadata, verified definitions, and direct CSV/PDF downloads.
         </p>
@@ -130,7 +130,7 @@ export default function EnHomePage() {
             </p>
           </article>
 
-          <article className="rounded-xl border border-black/15 p-5 md:col-span-2 dark:border-white/15">
+          <article className="rounded-xl border border-black/15 p-5 dark:border-white/15">
             <p className="font-mono text-xs text-[var(--p-secondary)]">INTERNATIONAL SCHOOLS · 52 SCHOOLS · 143 SCHEDULES</p>
             <h3 className="mt-1 font-serif text-xl font-bold">
               <Link href="/en/datasets/international-school-fees-2026" className="underline underline-offset-4">
@@ -141,6 +141,21 @@ export default function EnHomePage() {
               Verified annual tuition across ESF, independent international, and PIS campuses (CIS, HKIS, GSIS, CDNIS, Harrow, Kellett, SISHK, Malvern, AISHK, YCIS &amp; more) with IBDP / A-Level / AP pathways, capital levy notes, and direct EDB Fee Certificate PDFs.{" "}
               <Link href="/en/international-schools" className="font-semibold text-[var(--p-fg)] underline underline-offset-4">
                 Browse 52 individual school profiles →
+              </Link>
+            </p>
+          </article>
+
+          <article className="rounded-xl border border-black/15 p-5 dark:border-white/15">
+            <p className="font-mono text-xs text-[var(--p-secondary)]">JUPAS 2026 · 8 UGC UNIVERSITIES · 337 PROGRAMMES</p>
+            <h3 className="mt-1 font-serif text-xl font-bold">
+              <Link href="/en/jupas-scores" className="underline underline-offset-4">
+                2026 Hong Kong JUPAS Admission Scores (All 8 UGC Universities)
+              </Link>
+            </h3>
+            <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
+              Official Main Round admission scores across HKU, CUHK, HKUST, PolyU, CityUHK, HKBU, Lingnan, and EdUHK extracted directly from university PDFs — with scale warnings, weightings, CSV download, and the{" "}
+              <Link href="/en/tools/dse-jupas-calculator" className="font-semibold text-[var(--p-fg)] underline underline-offset-4">
+                2027 HKDSE Score Calculator →
               </Link>
             </p>
           </article>

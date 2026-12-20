@@ -15,7 +15,10 @@ export type PlanningAnalyticsEvent =
   | "planning_school_check_completed"
   | "planning_source_opened";
 
-export type ToolAnalyticsEvent = "calendar_ics_download";
+export type ToolAnalyticsEvent =
+  | "calendar_ics_download"
+  | "jupas_scores_filter"
+  | "jupas_scores_csv_download";
 
 export type MonetizationAnalyticsEvent =
   | "affiliate_click"
