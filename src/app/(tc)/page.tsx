@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import StoryGrid from "@/components/StoryGrid";
 import SiteHeader from "@/components/SiteHeader";
@@ -6,8 +7,18 @@ import PlanningHero from "@/components/home/PlanningHero";
 import FeaturedTools from "@/components/home/FeaturedTools";
 import PlanningAnalytics from "@/components/PlanningAnalytics";
 import styles from "@/components/home/home-sections.module.css";
-import { L, localeHref, type Locale } from "@/lib/i18n";
+import { L, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+    languages: {
+      ...languageAlternates("/"),
+      en: "/en",
+    },
+  },
+};
 
 export default function Home({ locale = "tc" }: { locale?: Locale }) {
   const homeDescription = L("按幼稚园、小学和中学查找香港学校资料与深度报告，比较课程、学费、校网和升学路径，并使用小一派位及择校工具。", locale);

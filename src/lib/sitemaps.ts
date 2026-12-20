@@ -55,6 +55,9 @@ function withLocales(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
     const rel = key ? directoryAlternates(key) : languageAlternates(pathname);
     const languages: Record<string, string> = {};
     for (const [lang, href] of Object.entries(rel)) languages[lang] = `${SITE_URL}${href}`;
+    if (pathname === "/") {
+      languages.en = `${SITE_URL}/en`;
+    }
     for (const locale of LOCALES) {
       if (key && !directoryIndexable(key, locale)) continue;
       out.push({
@@ -196,6 +199,18 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
       lastModified: item.lastModified ?? "2026-12-18",
       changeFrequency: "monthly" as const,
       priority: item.priority,
+      ...(item.path === "/en"
+        ? {
+            alternates: {
+              languages: {
+                "zh-Hant-HK": `${SITE_URL}/`,
+                "zh-Hans": `${SITE_URL}/cn`,
+                en: `${SITE_URL}/en`,
+                "x-default": `${SITE_URL}/`,
+              },
+            },
+          }
+        : {}),
     })),
   ];
 }

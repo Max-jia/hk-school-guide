@@ -17,12 +17,12 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
+        allow: ["/", "/api/tool-data/"],
         disallow: ["/api/", "/go/"],
       },
       ...AI_AND_SEARCH_CRAWLERS.map((userAgent) => ({
         userAgent,
-        allow: "/",
+        allow: ["/", "/api/tool-data/"],
         disallow: ["/api/", "/go/"],
       })),
     ],

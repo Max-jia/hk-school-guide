@@ -17,6 +17,12 @@ export const metadata = enPageMetadata({
   title: "Hong Kong School Admissions, Open Datasets & 18 Districts Guide",
   description:
     "Verified English open-data hub for Hong Kong families: 439 secondary EMI & DSE records, 708 kindergarten K1 vacancies, 93 DSS/private primary fee histories, and all 36 POA school nets.",
+  languages: {
+    "zh-Hant-HK": "/",
+    "zh-Hans": "/cn",
+    en: "/en",
+    "x-default": "/",
+  },
 });
 
 export default function EnHomePage() {
