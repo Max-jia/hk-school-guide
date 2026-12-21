@@ -12,6 +12,34 @@ const reportNames = new Map(Object.entries(chapters).map(([slug, report]) => [sl
 const districtSlugs = new Map(districts.map(district => [district.zh, district.slug]));
 const schemeRecords = new Map(Object.entries(scheme.statusBySchoolNumber));
 
+const KNOWN_SCHOOL_ACRONYMS: Record<string, string> = {
+  cblmc: "CBLMC",
+  mcs: "MCS",
+  dgjs: "DGJS",
+  spk: "SPK",
+  ssgps: "SSGPS",
+  tlps: "TLPS",
+  rcps: "RCPS",
+  lsps: "LSPS",
+  spcs: "SPCS",
+  hkups: "HKUGAPS",
+  dbs: "DBSPD",
+  hrgp: "HRGPS",
+  scps: "SCPS",
+  wyps: "WYPS",
+  sjps: "SJPS",
+  spccps: "SPCCPS",
+  sscps: "SSCPS",
+  stcat: "St. Catherine's",
+  cckg: "CCKG",
+  ssgc: "SSGC",
+};
+
+function displayNameWithAcronym(school: PilotSchool) {
+  const acronym = school.shortName || KNOWN_SCHOOL_ACRONYMS[school.slug];
+  return acronym && !school.name.includes(acronym) ? `${school.name}（${acronym}）` : school.name;
+}
+
 export function profileReports(school: PilotSchool) {
   return [...new Set([school.reportSlug, ...(school.relatedReportSlugs || [])])].filter(
     (slug): slug is string => !!slug && reportNames.has(slug)
@@ -32,10 +60,23 @@ export function directorySearchCopy(school: PilotSchool) {
     const number = school.schoolNumber?.match(/^\d{6}/)?.[0];
     const address = (school.registryLocations || 1) === 1 && /[\u3400-\u9fff]/.test(school.address) && school.address.length <= 42 ? school.address : undefined;
     const phone = school.telephone || registeredPhone(school)?.value;
-    const fields = [address || district, number && `學校編號${number}`, phone && `電話${phone}`].filter(Boolean);
+    const titleName = displayNameWithAcronym(school);
+    const network = net(school);
+    const rawType = school.schoolType?.replace("私立中學（日校 / 夜校）", "私立中學").replace("直接資助計劃", "直資");
+    const cleanType = rawType && !/待核/.test(rawType) ? rawType : undefined;
+    const scopePrefix = network ? `${network}校網` : district;
+    const typeBadge = cleanType ? `${scopePrefix}${cleanType}` : scopePrefix;
+    const reportAngle = stage === "kindergarten" ? "官方檔案與升小報告" : stage === "primary" ? "官方檔案與升中報告" : "官方檔案與收生報告";
+    const descParts = [
+      network ? `${network}校網` : district,
+      cleanType,
+      address && address !== district ? `校址${address}` : undefined,
+      number && `學校編號${number}`,
+      phone && `電話${phone}`,
+    ].filter(Boolean);
     return {
-      title: `${name}｜${district}・校址與學校登記資料`,
-      description: `${name}學校檔案：${fields.join("，")}。查閱登記資料及來源，或前往相關深度報告了解收生及升學安排。`,
+      title: `${titleName}｜${typeBadge}・${reportAngle}`,
+      description: `${titleName}官方學校檔案：${descParts.join("，")}。查閱教育局登記資料與來源，並直達完整學費、收生及升學深度報告。`,
     };
   }
   if (/校方已公告停辦|停收小一及插班/.test(summary))
@@ -58,7 +99,12 @@ export function directorySearchCopy(school: PilotSchool) {
     if (fee) labels.push(fee);
     else if (school.curriculumType && school.curriculumType.length <= 10) labels.push(`${school.curriculumType}課程`);
   } else if (school.language && /^(中文|英文|中文及英文|中文（包括：普通話）(?:及英文)?)$/.test(school.language)) {
-    labels.push(school.language);
+    const shortLang = school.language === "中文（包括：普通話）及英文"
+      ? "中英普"
+      : school.language === "中文（包括：普通話）"
+        ? "中普"
+        : school.language;
+    labels.push(shortLang);
   }
   if (!school.profileIntro && stage !== "kindergarten" && (school.registryLocations || 1) === 1 && !/停辦|停收|無開班|停止/.test(summary)) {
     const fee = school.tuition?.replace(/^"|"$/g, "").trim();
