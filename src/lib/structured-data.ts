@@ -7,12 +7,19 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 export const SITE_CONTACT_EMAIL = "jiayongchun001@gmail.com";
 
+// 已在公网验证 HTTP 200 的开放数据发布渠道，与站内数据集页形成双向实体引用
+const VERIFIED_ORG_SAME_AS = [
+  "https://www.kaggle.com/datasets/maxiaojia001/hong-kong-education-open-data-202627",
+  "https://huggingface.co/datasets/jiayongchun001/hk-education-open-data-2026",
+];
+
 /** Use the existing platform identity; do not invent individual authors or credentials. */
 export function orgSameAsUrls(): string[] {
-  return (process.env.NEXT_PUBLIC_ORG_SAME_AS ?? "")
+  const fromEnv = (process.env.NEXT_PUBLIC_ORG_SAME_AS ?? "")
     .split(",")
     .map((u) => u.trim())
     .filter((u) => u.startsWith("https://"));
+  return [...new Set([...VERIFIED_ORG_SAME_AS, ...fromEnv])];
 }
 
 export function siteEntityNodes(locale: Locale): JsonLdNode[] {
