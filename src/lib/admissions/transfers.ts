@@ -74,6 +74,11 @@ export function isTransferOpen(status: string) {
   return status === "接受申請" || status === "校方公告接受申請" || status === "全年接受申請";
 }
 
+// The first six digits are the EDB school number. The remaining digits identify the campus.
+export function countTransferSchools(notices: Pick<TransferNotice, "campusId">[]) {
+  return new Set(notices.map(({ campusId }) => campusId.slice(0, 6))).size;
+}
+
 export function filterTransferNotices(
   notices: TransferNotice[],
   academicYear: string,

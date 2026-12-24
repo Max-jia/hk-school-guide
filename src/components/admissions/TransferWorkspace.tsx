@@ -2,7 +2,7 @@
 
 import { useState, useSyncExternalStore } from "react";
 import { academicYearForDay } from "@/lib/admissions/model";
-import { filterTransferNotices, isTransferOpen, transferApplicationStatus, transferGrades, type TransferNotice } from "@/lib/admissions/transfers";
+import { countTransferSchools, filterTransferNotices, isTransferOpen, transferApplicationStatus, transferGrades, type TransferNotice } from "@/lib/admissions/transfers";
 import { L, type Locale } from "@/lib/i18n";
 import TransferCard from "./TransferCard";
 import { useAdmissionsClock } from "./useAdmissionsClock";
@@ -100,7 +100,7 @@ export default function TransferWorkspace({ notices, locale }: { notices: Transf
       </label>
     </div>
     <div className="mt-5 flex flex-wrap items-center justify-between gap-x-3 text-sm">
-      <p className="m-0 font-semibold" aria-live="polite">{new Set(matching.map(row => row.notice.campusId)).size} {L("所學校", locale)} · {matching.length} {L("輪公告", locale)}</p>
+      <p className="m-0 font-semibold" aria-live="polite">{countTransferSchools(matching.map(row => row.notice))} {L("所學校", locale)} · {matching.length} {L("輪公告", locale)}</p>
       <button type="button" className="min-h-11 font-semibold underline" onClick={copyLink}>{L("複製名單連結", locale)}</button>
       <span role="status" className="empty:hidden">{L(shareMessage, locale)}</span>
     </div>

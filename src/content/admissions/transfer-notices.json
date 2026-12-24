@@ -18,7 +18,9 @@
     "opensOn": "2026-11-02",
     "deadline": "2026-12-02",
     "deadlineTime": "16:30",
-    "note": "校方只公布整輪名額極少。須在校務處辦公時間親身交表；符合要求者獲邀於 12 月 12 日筆試。"
+    "note": "校方只公布整輪名額極少。須在校務處辦公時間親身交表；符合要求者獲邀於 12 月 12 日筆試。",
+    "category": "直接資助計劃小學",
+    "phone": "26060670"
   },
   {
     "id": "st-louis-2627",
@@ -37,7 +39,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "limited",
     "status": "accepting",
-    "note": "校方公告指小二至小五尚有少量學位，請盡早交表並向校務處確認餘額。"
+    "note": "校方公告指小二至小五尚有少量學位，請盡早交表並向校務處確認餘額。",
+    "category": "私立小學",
+    "phone": "25472306"
   },
   {
     "id": "shcsps-2627-2",
@@ -57,7 +61,9 @@
     "opensOn": "2026-11-02",
     "opensAt": "09:00",
     "deadline": "2026-11-30",
-    "deadlineTime": "17:00"
+    "deadlineTime": "17:00",
+    "category": "私立小學",
+    "phone": "25248301"
   },
   {
     "id": "shcsps-2627-2-full",
@@ -76,7 +82,9 @@
     "vacancy": "unavailable",
     "publishedOn": "2026-10-31",
     "status": "not-accepted",
-    "note": "校方公告指本輪只招收小三及小四，其他年級額滿。"
+    "note": "校方公告指本輪只招收小三及小四，其他年級額滿。",
+    "category": "私立小學",
+    "phone": "25248301"
   },
   {
     "id": "kcobaps2-2627-2",
@@ -94,7 +102,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "conditional",
     "publishedOn": "2026-12-01",
-    "note": "郵寄交表以郵戳為準。校方按現有學位空缺決定甄選名額。"
+    "note": "郵寄交表以郵戳為準。校方按現有學位空缺決定甄選名額。",
+    "category": "資助小學",
+    "phone": "25477575"
   },
   {
     "id": "sspgps-2627-2",
@@ -114,7 +124,9 @@
     "vacancy": "unknown",
     "deadline": "2026-12-02",
     "deadlineTime": "12:00",
-    "note": "須到校交表，請按校方通知出席考核。"
+    "note": "須到校交表，請按校方通知出席考核。",
+    "category": "官立小學",
+    "phone": "29590555"
   },
   {
     "id": "heepwoh-2627-2",
@@ -139,7 +151,8 @@
     "entryTiming": "2027 年 1 月 18 日",
     "phone": "23814343",
     "nextStep": "現時在內地讀書的孩子須選「非現讀本港小學生適用」表格。家長須在指定時段到二樓校務處交表，上午 09:00–12:00，下午 14:00–16:00。",
-    "visit": "校方安排 2026 年 12 月 12 日 10:00–11:30 插班考試。"
+    "visit": "校方安排 2026 年 12 月 12 日 10:00–11:30 插班考試。",
+    "category": "資助小學"
   },
   {
     "id": "plklht-2627-2",
@@ -161,7 +174,9 @@
     "opensOn": "2026-10-27",
     "opensAt": "12:00",
     "deadline": "2026-11-06",
-    "deadlineTime": "18:00"
+    "deadlineTime": "18:00",
+    "category": "直接資助計劃小學",
+    "phone": "27010011"
   },
   {
     "id": "dbspd-2627",
@@ -181,7 +196,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "closed",
-    "note": "插班申請已完成，校方已於 7 月 15 日以電郵發出結果。"
+    "note": "插班申請已完成，校方已於 7 月 15 日以電郵發出結果。",
+    "category": "直接資助計劃小學",
+    "phone": "31594200"
   },
   {
     "id": "sscps-2627",
@@ -201,7 +218,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "closed",
-    "note": "校方公布本學年插班申請及面試已完成。"
+    "note": "校方公布本學年插班申請及面試已完成。",
+    "category": "私立小學",
+    "phone": "28130272"
   },
   {
     "id": "sscps-2728",
@@ -221,7 +240,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "announced",
-    "note": "校方將於 2027 年 4 月公布申請詳情。"
+    "note": "校方將於 2027 年 4 月公布申請詳情。",
+    "category": "私立小學",
+    "phone": "28130272"
   },
   {
     "id": "skhklps-2627",
@@ -247,7 +268,9 @@
     "visit": "校方電話通知甄選時間，家長須陪同孩子到校。",
     "email": "info@skhklps.edu.hk",
     "formUrl": "https://skhklps.edu.hk/sites/default/files/files/apply_form.pdf",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "27555611"
   },
   {
     "id": "hkbcps-2728",
@@ -268,7 +291,9 @@
     "opensOn": "2027-05-03",
     "deadline": "2027-06-03",
     "note": "2027 年 5 月 3 日至 6 月 3 日可在網上填表。填妥後須列印申請表，並於 6 月 3 日或之前提交所需紙本資料。校方預告 5 月初公布詳情，現階段未列紙本遞交方式。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "24932494"
   },
   {
     "id": "heepwohcsw-2627-feb",
@@ -292,7 +317,9 @@
     "deadline": "2026-12-04",
     "deadlineTime": "12:00",
     "note": "上午 9 時至中午 12 時到校交表，考試安排由校方另行通知。",
-    "entryTiming": "2027 年 2 月"
+    "entryTiming": "2027 年 2 月",
+    "category": "資助小學",
+    "phone": "21119099"
   },
   {
     "id": "chuyan-2627-2",
@@ -311,7 +338,9 @@
     "vacancy": "unknown",
     "opensOn": "2026-11-02",
     "deadline": "2026-11-30",
-    "note": "郵寄以郵戳日期為準。親身交表須於校務處辦公時間內，星期一至五至下午 4 時。"
+    "note": "郵寄以郵戳日期為準。親身交表須於校務處辦公時間內，星期一至五至下午 4 時。",
+    "category": "資助小學",
+    "phone": "24201915"
   },
   {
     "id": "cswcps-2627-feb",
@@ -333,7 +362,9 @@
     "deadline": "2026-12-11",
     "deadlineTime": "16:00",
     "note": "可到校、電郵或郵寄交表。實際可收生年級視乎各級空缺。",
-    "entryTiming": "2027 年 2 月"
+    "entryTiming": "2027 年 2 月",
+    "category": "資助小學",
+    "phone": "27761423"
   },
   {
     "id": "cswcps-2728-05",
@@ -356,7 +387,9 @@
     "deadlineTime": "16:00",
     "note": "實際可收生年級視乎各級空缺。此階段不接受留級申請。",
     "entryTiming": "2027 年 9 月",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "27761423"
   },
   {
     "id": "cswcps-2728-07",
@@ -379,7 +412,9 @@
     "deadlineTime": "16:00",
     "note": "實際可收生年級視乎各級空缺。校方指遞交申請後兩周內安排甄選。",
     "entryTiming": "2027 年 9 月",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "27761423"
   },
   {
     "id": "mtcgps-2627-feb",
@@ -401,7 +436,9 @@
     "deadline": "2026-12-15",
     "deadlineTime": "16:00",
     "note": "須在辦公時間親身交表，星期一至五下午 4 時停止收表。入學日為 2027 年 2 月 1 日。",
-    "entryTiming": "2027 年 2 月 1 日"
+    "entryTiming": "2027 年 2 月 1 日",
+    "category": "官立小學",
+    "phone": "27115548"
   },
   {
     "id": "honwah-2627-2",
@@ -422,7 +459,9 @@
     "status": "accepting",
     "deadline": "2027-01-05",
     "note": "親身或郵寄交表，以截郵日期為準。1月6日留意電郵，9日考中英數。獲選學生與家長於11至12日面試，註冊也在這兩天，請預留時間。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "直接資助計劃小學",
+    "phone": "28171746"
   },
   {
     "id": "stcpri-2627-2",
@@ -443,7 +482,9 @@
     "deadline": "2027-01-06",
     "deadlineTime": "16:00",
     "note": "周一至五上午9時至下午4時親身交表。1月9日上午9時至中午12時筆試，提早10分鐘到校。1月15日或之前電話通知面試，1月20日通知取錄。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "24903912"
   },
   {
     "id": "cahcc-2627-3",
@@ -464,7 +505,9 @@
     "deadline": "2027-02-26",
     "deadlineTime": "16:00",
     "note": "本輪投考級別包括小二、小四及小五。須在校務處辦公時間親身交表，考試定於 3 月 9 日。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "26998030"
   },
   {
     "id": "evangel-2627",
@@ -493,7 +536,9 @@
       "label": "本地學生每年港幣 26,000 元，分十期繳交",
       "url": "https://www.evangel.edu.hk/ecube/index.php/admission/admission-primary-school/7288-08-2026-2027-2026-9"
     },
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "直接資助計劃小學",
+    "phone": "23661802"
   },
   {
     "id": "keiwan-ald-2627-1",
@@ -514,7 +559,9 @@
     "publishedOn": "2026-11-19",
     "opensOn": "2026-11-01",
     "deadline": "2026-11-13",
-    "note": "在報名期內經校方公告所附表格上載文件。各期的筆試和面試日期見原文。"
+    "note": "在報名期內經校方公告所附表格上載文件。各期的筆試和面試日期見原文。",
+    "category": "資助小學",
+    "phone": "29154140"
   },
   {
     "id": "keiwan-ald-2627-2",
@@ -536,7 +583,9 @@
     "opensOn": "2027-02-01",
     "deadline": "2027-02-13",
     "note": "在公告所附表格上載文件。考試為2月22至26日，第二次面試為3月8至12日。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "29154140"
   },
   {
     "id": "keiwan-ald-2627-3",
@@ -558,7 +607,9 @@
     "opensOn": "2027-05-01",
     "deadline": "2027-05-13",
     "note": "在公告所附表格上載文件。考試為5月21至25日，第二次面試為5月31日至6月4日。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "29154140"
   },
   {
     "id": "keiwan-2627-waitlist",
@@ -577,7 +628,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unavailable",
     "status": "waitlist",
-    "note": "可到校務處遞交候補登記。如有學生離校騰出學位，校方會依次聯絡家長。"
+    "note": "可到校務處遞交候補登記。如有學生離校騰出學位，校方會依次聯絡家長。",
+    "category": "資助小學",
+    "phone": "25608007"
   },
   {
     "id": "tpgps-2627",
@@ -594,13 +647,15 @@
     ],
     "round": "本學年",
     "sourceUrl": "https://www.tpgps.edu.hk/tc/webpage.php?cid=94&ffid=0&fid=25",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "nextStep": "家長須到一樓校務處交表，星期一至五 09:00–16:00 核對身份及成績文件正副本。",
     "visit": "交表由家長辦理。校方按空缺個別致電合適學生安排入學試，未列統一考期。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "formUrl": "https://www.tpgps.edu.hk/attachment/upload/files/pdf/插班申請表格C.pdf?v=2"
+    "formUrl": "https://www.tpgps.edu.hk/attachment/upload/files/pdf/插班申請表格C.pdf?v=2",
+    "category": "官立小學",
+    "phone": "26562382"
   },
   {
     "id": "hksdgps-2627",
@@ -619,7 +674,9 @@
     "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
-    "note": "在校務處辦公時間親身交表。有空缺才獲通知參加筆試。"
+    "note": "在校務處辦公時間親身交表。有空缺才獲通知參加筆試。",
+    "category": "官立小學",
+    "phone": "25510030"
   },
   {
     "id": "gaiaschool-2627",
@@ -638,7 +695,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "accepting",
-    "note": "官網提供網上報名表。"
+    "note": "官網提供網上報名表。",
+    "category": "私立小學",
+    "phone": "26500588"
   },
   {
     "id": "ckps-2627",
@@ -656,7 +715,9 @@
     "sourceUrl": "https://www.ckps.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A",
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
-    "note": "官網提供入學須知及報名表。"
+    "note": "官網提供入學須知及報名表。",
+    "category": "資助小學",
+    "phone": "24762696"
   },
   {
     "id": "fk1ps-2627-nov",
@@ -676,7 +737,9 @@
     "vacancy": "unknown",
     "deadline": "2026-11-06",
     "deadlineTime": "12:00",
-    "note": "須先到校登記，11 月 21 日舉行考試。"
+    "note": "須先到校登記，11 月 21 日舉行考試。",
+    "category": "資助小學",
+    "phone": "26709353"
   },
   {
     "id": "twscps-2627",
@@ -694,7 +757,9 @@
     "sourceUrl": "https://twscps.edu.hk/download/directLinkFile/35779020c8dd424eaf2d1c19850c1f62.pdf?nnnid=685&v=202605270142",
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
-    "deadline": "2026-06-12"
+    "deadline": "2026-06-12",
+    "category": "資助小學",
+    "phone": "23273332"
   },
   {
     "id": "hrgpscwb-2627",
@@ -715,7 +780,9 @@
     "opensOn": "2026-03-10",
     "deadline": "2026-04-30",
     "deadlineTime": "16:00",
-    "note": "此輪只接受親身交表。"
+    "note": "此輪只接受親身交表。",
+    "category": "官立小學",
+    "phone": "21572788"
   },
   {
     "id": "dgjs-2627",
@@ -735,7 +802,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "closed",
-    "note": "校方已公布本學年小二至小六插班報名截止。"
+    "note": "校方已公布本學年小二至小六插班報名截止。",
+    "category": "私立小學",
+    "phone": "22779200"
   },
   {
     "id": "ycps-hpd-2627",
@@ -756,7 +825,9 @@
     "vacancy": "unknown",
     "opensOn": "2026-05-06",
     "deadline": "2026-05-27",
-    "status": "closed"
+    "status": "closed",
+    "category": "資助小學",
+    "phone": "26250766"
   },
   {
     "id": "skhmoshs-2627",
@@ -774,7 +845,9 @@
     "sourceUrl": "https://www.skhmoshs.edu.hk/node/878",
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
-    "note": "須使用校方插班生申請平台上載文件。"
+    "note": "須使用校方插班生申請平台上載文件。",
+    "category": "資助小學",
+    "phone": "26048487"
   },
   {
     "id": "skhweilun-2627",
@@ -792,7 +865,9 @@
     "sourceUrl": "https://www.skhweilun.edu.hk/tc/content.php?wid=367",
     "checkedOn": "2026-12-04",
     "vacancy": "conditional",
-    "note": "校方全年接受插班申請，額滿即止。可親身或郵寄交表，請先向學校確認學額。"
+    "note": "校方全年接受插班申請，額滿即止。可親身或郵寄交表，請先向學校確認學額。",
+    "category": "資助小學",
+    "phone": "29878608"
   },
   {
     "id": "sjps-2728",
@@ -815,7 +890,9 @@
     "note": "申請表附自薦信，列明申請原因及家長電話。資料冊限單面 A4 紙十頁，附近照、上學年及本學年成績表。首輪獲選者會收到筆試電郵。",
     "entryTiming": "2027 年 9 月",
     "guidanceUrl": "https://storage.googleapis.com/sjps-prod-stateless/2026/11/e20429fa-27-28-p2-5-special-admission.pdf",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "25742259"
   },
   {
     "id": "isf-2728",
@@ -840,7 +917,9 @@
       "label": "2026/27 參考：小學部全年 HK$251,130，其他費用另計",
       "url": "https://academy.isf.edu.hk/index.php/welcome-from-dean-of-admissions/fees-tuition/?lang=zh"
     },
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "私立小學",
+    "phone": "22022000"
   },
   {
     "id": "keito-2728",
@@ -859,7 +938,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "publishedOn": "2026-09-14",
-    "note": "東莞街校舍。已提供申請表，校方會聯絡家長安排筆試及面見。"
+    "note": "東莞街校舍。已提供申請表，校方會聯絡家長安排筆試及面見。",
+    "category": "資助小學",
+    "phone": "27804455"
   },
   {
     "id": "kfps-yau-tong-2728",
@@ -872,7 +953,9 @@
     "sourceUrl": "https://www.kfps.edu.hk/sites/default/files/download/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B.pdf",
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
-    "note": "2027 年 4 月 22 日起可下載表格，招生級別和報名日期請留意校方申請表。"
+    "note": "2027 年 4 月 22 日起可下載表格，招生級別和報名日期請留意校方申請表。",
+    "category": "資助小學",
+    "phone": "23895458"
   },
   {
     "id": "grandmont-2728-sep",
@@ -889,7 +972,9 @@
     "deadline": "2027-05-26",
     "note": "申請資格為 2026/27 學年就讀小一至小四並有香港居留權的學生。校方未逐級列出 9 月入讀級別及名額。",
     "entryTiming": "2027 年 9 月",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "23262886"
   },
   {
     "id": "sjcps-2728",
@@ -909,7 +994,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "status": "accepting",
-    "note": "校方已提供 2027/28 小學部網上申請表。小二至小六申請者須參加中、英、數筆試及個人面試。"
+    "note": "校方已提供 2027/28 小學部網上申請表。小二至小六申請者須參加中、英、數筆試及個人面試。",
+    "category": "私立小學",
+    "phone": "23362933"
   },
   {
     "id": "sjcps-2627",
@@ -933,7 +1020,8 @@
     "nextStep": "可網上交文件及辦理申請，校方要求使用 Google 電郵。無法開啟網表可致電小學部 +852 2336 2933 查詢。",
     "visit": "校方以電郵通知日期。孩子到校考中、英、數，再參加個人面試。",
     "entryTiming": "可申請即時插班，實際入讀月份由校方確認。",
-    "phone": "23362933"
+    "phone": "23362933",
+    "category": "私立小學"
   },
   {
     "id": "sishk-2728",
@@ -954,7 +1042,9 @@
     "vacancy": "conditional",
     "status": "accepting",
     "assessmentPriorityBy": "2026-09-30",
-    "note": "常規申請於 2025 年 9 月 1 日開始。保證評估期已過。逾期申請可遞交，校方視乎有否合適學位安排評估。"
+    "note": "常規申請於 2025 年 9 月 1 日開始。保證評估期已過。逾期申請可遞交，校方視乎有否合適學位安排評估。",
+    "category": "國際學校（小學）",
+    "phone": "28720266"
   },
   {
     "id": "sishk-2627",
@@ -978,7 +1068,9 @@
     "note": "本學年保證評估期限已過。非新加坡公民或永久居民的逾期申請，須有合適學位才獲邀評估。",
     "nextStep": "可網上遞交逾期申請，並請原校直接送交校方指定的學生報告。",
     "visit": "有合適學位才安排評估。孩子按獲分配的時間到校考英、中文及數學，留意電郵通知。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "國際學校（小學）",
+    "phone": "28720266"
   },
   {
     "id": "capcl-2728",
@@ -1007,7 +1099,8 @@
     "phone": "29506326",
     "nextStep": "可在網上選擇入讀學年及年級，填寫孩子現居地並上載繳費證明。小二至小六須備近兩年英文成績表及經老師批改的英文寫作樣本。",
     "visit": "海外申請人可憑成績表獲有條件取錄，抵港後仍須面試及評估。小六評估約 1.5 小時，家長或須同日面談。實際日期以校方電郵邀請為準。",
-    "entryTiming": "學年內按空缺安排入讀，校方未訂固定月份。"
+    "entryTiming": "學年內按空缺安排入讀，校方未訂固定月份。",
+    "category": "國際學校（小學）"
   },
   {
     "id": "capcl-2627",
@@ -1033,7 +1126,8 @@
     "yearRound": true,
     "applicationUrl": "https://capcl.openapply.com/apply",
     "guidanceUrl": "https://capcl.edu.hk/admissions-policy/",
-    "phone": "29506326"
+    "phone": "29506326",
+    "category": "國際學校（小學）"
   },
   {
     "id": "cais-2728",
@@ -1054,7 +1148,9 @@
     "vacancy": "unknown",
     "status": "accepting",
     "assessmentPriorityBy": "2026-12-11",
-    "note": "此日期適用於本地申請人取得優先測試資格。海外申請者請聯絡招生處。小學級別採用加拿大阿爾伯塔省課程。"
+    "note": "此日期適用於本地申請人取得優先測試資格。海外申請者請聯絡招生處。小學級別採用加拿大阿爾伯塔省課程。",
+    "category": "國際學校（小學）",
+    "phone": "36993899"
   },
   {
     "id": "ttpskg-2627",
@@ -1071,14 +1167,16 @@
     ],
     "round": "本學年插班",
     "sourceUrl": "https://www.ttpskg.edu.hk/primary-school/tc/content.php?wid=59",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "unknown",
     "status": "accepting",
     "note": "校方要求非香港出生學生提供香港居留證明，另列操行須達 B+ 或以上。",
     "nextStep": "可以網上交表，但須先按校方指引存入港幣 50 元並上載收據。人在內地如無法按指定方式繳費，先問校務處。",
     "visit": "符合資格並交齊文件者由校方個別致電。孩子面試當天須帶已上載文件和繳費收據正本。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "yearRound": true
+    "yearRound": true,
+    "category": "私立小學",
+    "phone": "27773679"
   },
   {
     "id": "ffts-2627",
@@ -1101,7 +1199,9 @@
     "nextStep": "家長須到校交表，帶備學生及家長的身份證明副本、學生證件相和住址證明。",
     "visit": "公告只要求家長到校交表，未列孩子須同行或參加評核的日期。可先致電 +852 2393 8958 查詢。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "yearRound": true
+    "yearRound": true,
+    "category": "資助小學",
+    "phone": "23938958"
   },
   {
     "id": "ccs-2627",
@@ -1126,7 +1226,8 @@
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "phone": "23816228",
     "contactFirst": true,
-    "yearRound": true
+    "yearRound": true,
+    "category": "私立小學"
   },
   {
     "id": "pbphv-2627",
@@ -1143,13 +1244,15 @@
     ],
     "round": "本學年插班",
     "sourceUrl": "https://www.preciousbloodhv.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "unknown",
     "status": "accepting",
     "note": "校方要求出示指定身份證明及成績文件正副本，並繳交港幣 30 元。",
     "nextStep": "須由家長親身到跑馬地成和道校舍登記，校方明列不接受郵寄。平日 09:00–16:30，星期六 09:00–12:00。",
     "visit": "交表時校方要求家長帶備文件正副本；孩子如需筆試，日期及時間另行通知。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "資助小學",
+    "phone": "25723851"
   },
   {
     "id": "cis-2728",
@@ -1174,7 +1277,9 @@
       "label": "查看校方 2026/27 收費表",
       "url": "https://www.cis.edu.hk/admissions/school-fees"
     },
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "國際學校（小學）",
+    "phone": "25107288"
   },
   {
     "id": "plkvktc2-2728",
@@ -1190,7 +1295,9 @@
     "deadline": "2027-05-14",
     "status": "accepting",
     "note": "校方未列明適用級別。親身交表時間為周一至五上午9至12時、下午2至4時，周六上午9至12時，學校及公眾假期除外。郵寄須預留送達時間。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "24621722"
   },
   {
     "id": "gca-2728",
@@ -1206,7 +1313,9 @@
     "opensOn": "2027-05-07",
     "deadline": "2027-06-11",
     "note": "校方列出全校申請期，面試由5月17日至6月18日。未列各級名額，請先問清所需年級是否收生。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "私立小學",
+    "phone": "25613900"
   },
   {
     "id": "kellett-pfl-2728",
@@ -1225,7 +1334,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "conditional",
     "deadline": "2026-12-01",
-    "note": "此為小學部常規申請，校方 Year 3–6 對應本地小二至小五。常規申請截止後，可聯絡招生處查詢，校方按個別情況考慮。"
+    "note": "此為小學部常規申請，校方 Year 3–6 對應本地小二至小五。常規申請截止後，可聯絡招生處查詢，校方按個別情況考慮。",
+    "category": "國際學校（小學）",
+    "phone": "31200700"
   },
   {
     "id": "kellett-kb-2728",
@@ -1244,7 +1355,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "conditional",
     "deadline": "2026-12-01",
-    "note": "此為小學部常規申請，校方 Year 3–6 對應本地小二至小五。常規申請截止後，可聯絡招生處查詢，校方按個別情況考慮。"
+    "note": "此為小學部常規申請，校方 Year 3–6 對應本地小二至小五。常規申請截止後，可聯絡招生處查詢，校方按個別情況考慮。",
+    "category": "國際學校（小學）",
+    "phone": "31200700"
   },
   {
     "id": "hkis-2728-primary",
@@ -1265,7 +1378,9 @@
     "opensOn": "2026-05-01",
     "deadline": "2026-10-01",
     "status": "closed",
-    "note": "校方已公布小學部常規申請截止。海外申請可聯絡招生處，由校方按個別情況考慮。"
+    "note": "校方已公布小學部常規申請截止。海外申請可聯絡招生處，由校方按個別情況考慮。",
+    "category": "國際學校（小學）",
+    "phone": "28125000"
   },
   {
     "id": "cdnis-2728-primary",
@@ -1284,7 +1399,9 @@
     "checkedOn": "2026-12-04",
     "vacancy": "unknown",
     "deadline": "2026-10-02",
-    "note": "此輪適用於校方 Grade 2–5。Grade 6 屬校方 Upper School，另有收生日期。"
+    "note": "此輪適用於校方 Grade 2–5。Grade 6 屬校方 Upper School，另有收生日期。",
+    "category": "國際學校（小學）",
+    "phone": "25257088"
   },
   {
     "id": "egps-2627",
@@ -1306,7 +1423,9 @@
     "status": "accepting",
     "nextStep": "填妥表格、貼近照，連同文件副本交校務處。公告未列電郵或郵寄交表方式。",
     "visit": "校方先審閱文件，再約見合適的家長及孩子，未列統一日期。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "官立小學",
+    "phone": "23661530"
   },
   {
     "id": "casyymps-2627",
@@ -1329,7 +1448,9 @@
     "nextStep": "須在星期一至五 09:00–17:00 將表格交到地下校務處，並攜同所需文件。",
     "visit": "學生須考中、英、數筆試，考期另行通知；公告未要求孩子交表當天同行。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "31522973"
   },
   {
     "id": "twghscysps-2627",
@@ -1353,7 +1474,9 @@
     "visit": "有空缺時校方按申請先後通知。公告未列孩子須同行交表或考試的日期。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "standingGuide": true,
-    "formUrl": "https://twghscysps.edu.hk/sites/default/files/download/admissionapplicationformp1-6-1.pdf"
+    "formUrl": "https://twghscysps.edu.hk/sites/default/files/download/admissionapplicationformp1-6-1.pdf",
+    "category": "資助小學",
+    "phone": "24331081"
   },
   {
     "id": "saumingps-2627",
@@ -1376,7 +1499,9 @@
     "nextStep": "填妥登記表，連同出生證明及最近成績表副本交學校詢問處。官網未列電郵或郵寄交表方式。",
     "visit": "家長可交表。孩子須待有學位及接到校方電話後，才按通知參加面試。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "23493478"
   },
   {
     "id": "ktgps-smr-2627",
@@ -1400,7 +1525,9 @@
     "visit": "家長到校交表，校方按學額再處理。公告未列孩子須同行或何時到校。",
     "formUrl": "https://www.ktgps-smr.edu.hk/sites/default/files/download/小一至小六插班生申請表.pdf",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "官立小學",
+    "phone": "27092220"
   },
   {
     "id": "ops-2627",
@@ -1424,7 +1551,9 @@
     "visit": "校方視乎該年級學額，致電合資格申請者安排入學試，未列統一日期。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "email": "info@ops.edu.hk",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "23648375"
   },
   {
     "id": "plkcjy-2728-sep",
@@ -1446,7 +1575,9 @@
     "deadline": "2027-05-28",
     "note": "校方須知第三階段明列 2027 年 9 月入學的小二至小五。星期一至五上午 9 時至下午 4 時親身交表；有空缺且符合要求才獲通知應試。",
     "entryTiming": "2027 年 9 月",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "26469181"
   },
   {
     "id": "sylgps-2728",
@@ -1462,7 +1593,9 @@
     "opensOn": "2027-05-03",
     "deadline": "2027-06-04",
     "note": "校方須知第 6 點列明下學年的交表日期，未另列下一學年適用級別。按須知親身到校交表。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "官立小學",
+    "phone": "24781230"
   },
   {
     "id": "skhcwsms-2728-sep",
@@ -1483,7 +1616,9 @@
     "opensOn": "2027-06-03",
     "deadline": "2027-06-21",
     "note": "柴灣道校舍。校方文件列有小一至小五，接受親身或郵寄交表，親身交表時間為星期一至五上午 9 時至下午 4 時。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "31028101"
   },
   {
     "id": "blmcps-2728",
@@ -1497,7 +1632,9 @@
     "checkedOn": "2026-12-05",
     "vacancy": "unknown",
     "status": "announced",
-    "note": "校方預計於 2027 年 3 月開始接受申請，確實日期及年級容後公布。"
+    "note": "校方預計於 2027 年 3 月開始接受申請，確實日期及年級容後公布。",
+    "category": "資助小學",
+    "phone": "26483132"
   },
   {
     "id": "skhkfwc-2728-sep",
@@ -1512,7 +1649,9 @@
     "vacancy": "unknown",
     "status": "announced",
     "note": "校方公布 2027 年 5 月中旬網上報名、9 月 1 日入學；確實報名日及年級待公布。",
-    "entryTiming": "2027 年 9 月 1 日"
+    "entryTiming": "2027 年 9 月 1 日",
+    "category": "資助小學",
+    "phone": "29476888"
   },
   {
     "id": "hhlps-2627",
@@ -1536,7 +1675,9 @@
     "visit": "符合資格的孩子獲安排面試，公告未列面試日期。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "yearRound": true,
-    "formUrl": "https://www.hhlps.edu.hk/sites/default/files/files/ru_xue_shen_qing_biao_admission_application_form_20250603.pdf"
+    "formUrl": "https://www.hhlps.edu.hk/sites/default/files/files/ru_xue_shen_qing_biao_admission_application_form_20250603.pdf",
+    "category": "資助小學",
+    "phone": "27121543"
   },
   {
     "id": "ylpokok-2627",
@@ -1559,7 +1700,9 @@
     "nextStep": "帶出生證明正副本、最近成績、近照及監護人證件副本，連表交校務處。未列遙距交表方式。",
     "visit": "官網未說明孩子是否須同行交表或何時考核；前往洪水橋校舍前先確認。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "24762258"
   },
   {
     "id": "butsan-2627",
@@ -1582,7 +1725,9 @@
     "nextStep": "可郵寄整套文件至屯門青山公路 28 號地下，信封註明「申請插班生」；也可親身登記。",
     "visit": "郵寄時孩子毋須到校。公告未列後續評核日期，可向校務處查詢。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "24596221"
   },
   {
     "id": "hosauki-2627",
@@ -1605,7 +1750,9 @@
     "nextStep": "須親身到校務處交表，核對學生及家長所需證件正副本，並附住址及成績文件。",
     "visit": "公告未列孩子須同行交表或到校評核的日期。若要安排同行，先致電 +852 2455 6111。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "24556111"
   },
   {
     "id": "cpyps-2627",
@@ -1629,7 +1776,9 @@
     "visit": "未公布孩子須到校的環節或日期，請校務處確認後再安排行程。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "contactFirst": true,
-    "unavailableFormUrl": "https://www.cpyps.edu.hk/sites/default/files/a073aru_xue_shen_qing_biao_.pdf"
+    "unavailableFormUrl": "https://www.cpyps.edu.hk/sites/default/files/a073aru_xue_shen_qing_biao_.pdf",
+    "category": "資助小學",
+    "phone": "23420555"
   },
   {
     "id": "dcfwms-2728",
@@ -1645,7 +1794,9 @@
     "opensOn": "2027-04-12",
     "deadline": "2027-04-30",
     "note": "沙田第一城得寶街校舍。可於辦公時間到校交表或郵寄，校方另列 6 月 11 日為筆試日。須知及申請表未逐級列出招生年級。",
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "26468902"
   },
   {
     "id": "bloom-2728",
@@ -1662,15 +1813,18 @@
     ],
     "round": "秋季入學",
     "sourceUrl": "https://bloom.edu.hk/admissions/admissions-process",
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-24",
     "vacancy": "unknown",
     "status": "accepting",
-    "note": "校方明列 2027 年秋季入學的一至六年級現正接受網上申請，持續處理，未列固定截止日。",
-    "entryTiming": "2027 年秋季",
+    "entryTiming": "校方列明 2027 年秋季入讀，未列具體月份。",
     "tuition": {
       "label": "2026/27 參考：一至五年級每期 HK$18,070，六年級每期 HK$18,600，全年 11 期",
       "url": "https://bloom.edu.hk/tc/admissions/tuition-financial-aid"
-    }
+    },
+    "nextStep": "可在內地網上申請，須備孩子照片、家庭照、最近兩年成績表及相關評估報告（如有）。",
+    "visit": "孩子須到校評估及參加試讀日，具體日期由招生組安排。",
+    "category": "私立小學",
+    "phone": "23112268"
   },
   {
     "id": "anchors-2728-primary",
@@ -1687,10 +1841,14 @@
     ],
     "round": "小學部入學",
     "sourceUrl": "https://www.anchorsacademy.edu.hk/en/content.php?wid=75",
-    "checkedOn": "2026-12-05",
-    "vacancy": "unknown",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
     "status": "accepting",
-    "note": "校方小學部頁列 2027/28 一至六年級現正接受申請，並附各年級出生日期要求。小學部頁未列截止日。"
+    "nextStep": "可從內地郵寄至元朗錦田北高埔徑 1 號，信封註明「入學申請」及學年，亦可網上申請。校方列明此學年小六申請人須於 2027 年年底前滿 11 歲。",
+    "visit": "遞表後兩星期內收到面試邀請，按通知帶孩子面試，當天須備港幣 1,000 元劃線支票。請先確認時間和地點。",
+    "entryTiming": "通常面試後一個月內通知結果。入讀月份視乎餘額及取錄安排。",
+    "category": "私立小學",
+    "phone": "38605605"
   },
   {
     "id": "smcesps-2627-primary",
@@ -1714,7 +1872,9 @@
     "visit": "孩子須參加入學面試或筆試，亦可能兩者皆須參加。校方個別通知日期、時間及地點。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "yearRound": true,
-    "formUrl": "https://smcesps.edu.hk/en/file/doc/application_form.pdf"
+    "formUrl": "https://smcesps.edu.hk/en/file/doc/application_form.pdf",
+    "category": "直接資助計劃小學",
+    "phone": "23966675"
   },
   {
     "id": "skhsjs-2627",
@@ -1731,12 +1891,14 @@
     ],
     "round": "本學年插班",
     "sourceUrl": "https://www.skhsjs.edu.hk/uploads/files/26-27/202627%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "nextStep": "須親臨錦田校舍交表，帶學習紀錄、成績及身份文件正副本；不能只在網上交表。",
     "visit": "該年級有剩餘學額才安排孩子到校考插班試及面見，未列固定日期。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "資助小學",
+    "phone": "24764962"
   },
   {
     "id": "akps-2627",
@@ -1753,14 +1915,15 @@
     ],
     "round": "本學年插班",
     "sourceUrl": "https://akps.edu.hk/pages/app.php",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "nextStep": "可先下載表格。家長須到校交表，平日 09:00–18:00 或星期六 10:00–12:00。非本地出生的孩子須附獲准在港居留的有效身份證明文件副本。",
     "visit": "交表時校方未要求孩子同行。初選後如該級有空缺，學校會致電約孩子到校筆試；通過後另約面試。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "phone": "28711669",
-    "formUrl": "https://akps.edu.hk/pages/%E9%B4%A8%E8%84%B7%E6%B4%B2%E8%A1%97%E5%9D%8A%E5%AD%B8%E6%A0%A1%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf"
+    "formUrl": "https://akps.edu.hk/pages/%E9%B4%A8%E8%84%B7%E6%B4%B2%E8%A1%97%E5%9D%8A%E5%AD%B8%E6%A0%A1%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "category": "資助小學"
   },
   {
     "id": "mkaps-2627",
@@ -1783,7 +1946,9 @@
     "nextStep": "先致電 +852 2757 0490 查詢該級空缺。校方要求交住址及身份證明等文件，未列電郵或郵寄方式。",
     "visit": "校方審閱文件後致電安排孩子參加入學試，未列固定考期。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "contactFirst": true
+    "contactFirst": true,
+    "category": "資助小學",
+    "phone": "27570490"
   },
   {
     "id": "cccmwfys-2728-sep",
@@ -1807,7 +1972,9 @@
     "note": "2027 年 9 月 1 日入學，校方未列收表開始日。請先致電 2456 3678 查詢目標年級空缺及收表安排，再到校交表及預約。統一考試為 6 月 12 日。",
     "entryTiming": "2027 年 9 月 1 日",
     "deadlineCheckedOn": "2026-12-24",
-    "contactFirst": true
+    "contactFirst": true,
+    "category": "資助小學",
+    "phone": "24563678"
   },
   {
     "id": "cccmwfys-2627-mar",
@@ -1834,7 +2001,9 @@
     "nextStep": "先致電 +852 2456 3678 查詢擬入讀年級的空缺，再到校交表及預約。三月入學這一輪於 2027 年 3 月 6 日截止。",
     "visit": "本輪統一考試為 2027 年 3 月 13 日 09:30–11:30。孩子按預約到校應試，並帶中英文課業。",
     "contactFirst": true,
-    "deadlineCheckedOn": "2026-12-24"
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "24563678"
   },
   {
     "id": "ykpaohk-2728",
@@ -1852,7 +2021,8 @@
     "checkedOn": "2026-12-05",
     "vacancy": "unknown",
     "status": "accepting",
-    "note": "油塘校舍。校方公布 2027/28 小二至小四插班申請已開放，按收到申請的情況持續處理，未列固定截止日。"
+    "note": "油塘校舍。校方公布 2027/28 小二至小四插班申請已開放，按收到申請的情況持續處理，未列固定截止日。",
+    "category": "國際學校（小學）"
   },
   {
     "id": "waichow-2627",
@@ -1877,7 +2047,9 @@
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "email": "info@waichow.edu.hk",
     "formUrl": "https://www.waichow.edu.hk/upload/2026/06/ede5d64edb914ca308712278f177f0aa.pdf",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "26731183"
   },
   {
     "id": "hcy-2627-primary",
@@ -1900,7 +2072,9 @@
     "nextStep": "須在辦公時間親臨校務處交表並出示出生證明及成績表。",
     "visit": "孩子參加筆試，日期及時間由校方安排。入選後另以電話通知到校註冊。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "24902047"
   },
   {
     "id": "jis-jp-2627",
@@ -1917,13 +2091,15 @@
     ],
     "round": "日語部插班",
     "sourceUrl": "https://www.jis.edu.hk/recruit-new-students/",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "unknown",
     "status": "accepting",
     "note": "大埔日語部採四月開始的日本學年。",
     "nextStep": "可在網上預先登記。正式入學須符合校方的在港居住、居留文件及日語學習要求。",
     "visit": "家長須帶孩子出席說明會及適性檢查。第三學期一批為 2027 年 1 月 5 日，09:45 報到；學期中插班另約。",
-    "entryTiming": "第三學期於 2027 年 1 月辦理入學；學期中亦可個別申請，通過評估並獲准後才可開始上課。"
+    "entryTiming": "第三學期於 2027 年 1 月辦理入學；學期中亦可個別申請，通過評估並獲准後才可開始上課。",
+    "category": "國際學校（小學）",
+    "phone": "26522313"
   },
   {
     "id": "fkis-2627-transfer",
@@ -1947,7 +2123,9 @@
     "visit": "如獲安排筆試，孩子可在申請表選繁體或簡體試卷。留意校方電郵，日期個別安排。",
     "entryTiming": "校方在錄取後填寫入學日期，未公布統一月份。",
     "formUrl": "https://www.fkis.edu.hk/upload/2026/03/16cc61962ab3a0b08c18dc70833a8d9b.pdf",
-    "contactFirst": true
+    "contactFirst": true,
+    "category": "資助小學",
+    "phone": "26392201"
   },
   {
     "id": "salesian-2627-transfer",
@@ -1970,7 +2148,9 @@
     "nextStep": "可下載表格，但校方要求呈交成績及出生或居留文件的正副本。能否先從內地交副本，須向校方確認。",
     "visit": "公告未列孩子須到校的環節或日期；先問何時核對正本及孩子是否須同行。",
     "entryTiming": "表格可填預算入學日期，實際月份須獲校方確認。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "28850032"
   },
   {
     "id": "chihong-2627-transfer",
@@ -1994,7 +2174,9 @@
     "visit": "按學額及申請情況通知孩子參加筆試或面試。交表後三星期未接通知，按校方指引為落選。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "yearRound": true,
-    "formUrl": "https://www.chihong.edu.hk/sites/default/files/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf"
+    "formUrl": "https://www.chihong.edu.hk/sites/default/files/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "category": "資助小學",
+    "phone": "26486834"
   },
   {
     "id": "kslps-2627-transfer",
@@ -2011,12 +2193,14 @@
     ],
     "round": "即日起收表",
     "sourceUrl": "https://kslps.edu.hk/tc/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "nextStep": "按須知到一樓校務處交表及核對指定文件正副本；須備住址證明。",
     "visit": "該年級有學額才安排孩子參加筆試及面試，未列統一考期。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "資助小學",
+    "phone": "24225180"
   },
   {
     "id": "olps-2627-transfer",
@@ -2045,7 +2229,8 @@
     "tuition": {
       "label": "2026/27 小一至小六月費 HK$4,830，全年共十期",
       "url": "https://www.olps.edu.hk/CP/pG/8/9/12"
-    }
+    },
+    "category": "私立小學"
   },
   {
     "id": "vsa-2728-transfer",
@@ -2064,7 +2249,9 @@
     "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
-    "note": "校方已開放 2027/28 Year 2–11 申請。此處列其小學部 Year 2–5，按校方年齡表對應小二至小五。未列固定截止日，視乎學額停止收表。"
+    "note": "校方已開放 2027/28 Year 2–11 申請。此處列其小學部 Year 2–5，按校方年齡表對應小二至小五。未列固定截止日，視乎學額停止收表。",
+    "category": "私立小學",
+    "phone": "34021100"
   },
   {
     "id": "skhsjps-2728-sep",
@@ -2083,7 +2270,9 @@
     "checkedOn": "2026-12-06",
     "vacancy": "conditional",
     "note": "2027 年 9 月 1 日入學，校方未列報名起止日。可親身、郵寄或電郵交表；校方視乎空缺，或於 2027 年 2 月致電邀請筆試。",
-    "entryTiming": "2027 年 9 月 1 日"
+    "entryTiming": "2027 年 9 月 1 日",
+    "category": "資助小學",
+    "phone": "25749369"
   },
   {
     "id": "dshk-2728-primary",
@@ -2099,10 +2288,16 @@
     ],
     "round": "小學部網上申請",
     "sourceUrl": "https://dshk.edu.hk/admissions-international-program/",
-    "checkedOn": "2026-12-06",
-    "vacancy": "unknown",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
     "status": "accepting",
-    "note": "灣仔司徒拔道校舍。校方列出 2027/28 年度 Grade 2–5 的入學年齡並接受網上申請；現行須知未列此批小學年級的截止日。"
+    "note": "灣仔司徒拔道校舍。校方列出 2027/28 年度 Grade 2–5 的入學年齡並接受網上申請；現行須知未列此批小學年級的截止日。",
+    "applicationUrl": "https://dshk.openapply.com/",
+    "phone": "36124662",
+    "nextStep": "可在內地透過 OpenApply 網上交表及繳付港幣 1,550 元申請費。須選對申請學年，申請只適用於所選學年。",
+    "visit": "孩子獲邀後須提早至少 15 分鐘到場，帶齊遞交的文件正本核對。其後部分家長須參加網上或到校會面。",
+    "entryTiming": "取錄視乎評估及學位空缺，未列固定入讀月份。",
+    "category": "私立小學"
   },
   {
     "id": "luac-2627-transfer",
@@ -2119,12 +2314,14 @@
     ],
     "round": "本學年網上申請",
     "sourceUrl": "https://luac2.eclasscloud.hk/kis/admission_form2/",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "nextStep": "可在校方網上收生系統選擇擬入讀年級（小六選 Year 6），遞交文件及辦理報名費。",
     "visit": "有空缺才邀請入圍孩子面試；家長亦獲邀會面。確實日期及地點以邀請為準。",
-    "entryTiming": "未公布；2027 年 2 月上旬是申請表有效期，並非入學日期。"
+    "entryTiming": "未公布；2027 年 2 月上旬是申請表有效期，並非入學日期。",
+    "category": "直接資助計劃小學",
+    "phone": "82082092"
   },
   {
     "id": "ktgps-2627-transfer",
@@ -2148,7 +2345,9 @@
     "nextStep": "下載申請表，填妥後交物華街校舍校務處。官網未列遙距交表方式。",
     "visit": "校方有空缺才會致電約見。公告未要求孩子交表當天同行，面見日期按電話通知。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "官立小學",
+    "phone": "27560762"
   },
   {
     "id": "cwwps-2627-transfer",
@@ -2171,7 +2370,9 @@
     "nextStep": "可下載表格或到校索取，須備出生證明及最近成績表正副本。官網未確認接受電郵或郵寄，請先聯絡校務處。",
     "visit": "該年級有空缺才安排孩子筆試及面試，個別日期未公布。",
     "entryTiming": "接受中途轉校申請，入學日期由校方填寫，未列固定月份。",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "26992566"
   },
   {
     "id": "deliamk-2627-transfer",
@@ -2195,7 +2396,9 @@
     "visit": "申請學生須參加面試；校方未列統一日期，交表前可先確認孩子是否須同日到校。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "standingGuide": true,
-    "formUrl": "https://www.deliamk.edu.hk/uploads/files/Admission/TY25_Admission%20Application%20Form_Fr8Jun26.pdf"
+    "formUrl": "https://www.deliamk.edu.hk/uploads/files/Admission/TY25_Admission%20Application%20Form_Fr8Jun26.pdf",
+    "category": "直接資助計劃小學",
+    "phone": "24325123"
   },
   {
     "id": "cnectt-2627-transfer",
@@ -2219,7 +2422,9 @@
     "visit": "小二至小六申請人均獲安排約 90 分鐘中、英、數筆試，有需要才面試；考期未列明。",
     "entryTiming": "首天上課日期由校方填寫，未公布統一月份。",
     "formUrl": "https://www.cnectt.edu.hk/s/_20250611.pdf",
-    "standingGuide": true
+    "standingGuide": true,
+    "category": "資助小學",
+    "phone": "24219159"
   },
   {
     "id": "sthilarys-tp-2627-transfer",
@@ -2243,7 +2448,8 @@
     "visit": "校方列面試於網上登記後三個工作天內安排，面試後三個工作天內公布結果。請按電郵或短訊邀約確認孩子的面試時間和地點。",
     "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
     "phone": "23387109",
-    "applicationUrl": "https://sas.hktedu.com/sthilarys/2026"
+    "applicationUrl": "https://sas.hktedu.com/sthilarys/2026",
+    "category": "私立小學"
   },
   {
     "id": "sthilarys-vnsaa-2627-transfer",
@@ -2265,7 +2471,9 @@
     "status": "accepting",
     "nextStep": "可在旺角洗衣街校舍招生頁選 2026/27 插班網表，選擇擬入讀年級並遞交申請。",
     "visit": "校方列網上登記後三個工作天內面試，須該級有空缺並收到電郵或短訊邀約。請按通知帶孩子到校。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "私立小學",
+    "phone": "23162108"
   },
   {
     "id": "sthilarys-aog-2627-transfer",
@@ -2281,13 +2489,15 @@
     ],
     "round": "本學年網上申請",
     "sourceUrl": "https://aogsthilarys.edu.hk/admissions-2/",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "vacancy": "conditional",
     "status": "accepting",
     "note": "鑽石山蒲崗村道校舍。當屆網上插班連結列小三至小六，目標年級有空缺才安排面試。",
     "nextStep": "可在鑽石山蒲崗村道校舍招生頁選 2026/27 插班網表，選擇擬入讀年級並遞交申請。",
     "visit": "校方列網上登記後三個工作天內面試，須該級有空缺並收到電郵或短訊邀約。請按通知帶孩子到校。",
-    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。"
+    "entryTiming": "校方未公布入讀月份，可向校務處確認孩子何時能開始上課。",
+    "category": "私立小學",
+    "phone": "23380701"
   },
   {
     "id": "lis-puio-2627",
@@ -2302,7 +2512,7 @@
     ],
     "round": "英國課程 · 高小插班",
     "sourceUrl": "https://www.lis.edu.hk/wp-content/uploads/2026/03/TC-26-267V7-Traditional-Chi.pdf",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "accepting",
     "vacancy": "conditional",
     "nextStep": "可在內地填網表，並將最近成績表電郵至 admin@lis.edu.hk。校方接受銀行轉帳或郵寄支票，繳妥港幣 1,300 元報名費後申請才生效。",
@@ -2313,7 +2523,9 @@
     "tuition": {
       "label": "每月港幣 10,550 元，另設資本建設基金（見校方收費表）",
       "url": "https://www.lis.edu.hk/wp-content/uploads/2026/08/New-LIS-Fees-2026-27.pdf"
-    }
+    },
+    "category": "國際學校（小學）",
+    "phone": "29840302"
   },
   {
     "id": "malvern-prep-2627",
@@ -2329,12 +2541,12 @@
     ],
     "round": "英制 Prep 3 至 6",
     "sourceUrl": "https://malverncollege.org.hk/admissions-process/",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "accepting",
     "vacancy": "unknown",
     "phone": "38984688",
     "applicationUrl": "https://malverncollege.openapply.com/",
-    "nextStep": "先按孩子的出生日期核對校方年級，再登入 OpenApply 提交文件。",
+    "nextStep": "可在內地透過 OpenApply 交表及上載文件，申請費港幣 1,800 元，評估費 1,200 元。按校方年齡表，Prep 3 至 6 的起始年齡為 7 至 10 歲，請以出生日期核對年級。",
     "visit": "招生流程包括與孩子及家長會面。日期及能否遙距參加，請向招生部確認。",
     "entryTiming": "校方接受此學年的申請，具體開課月份須待招生部確認。",
     "tuition": {
@@ -2342,7 +2554,7 @@
       "url": "https://malverncollege.org.hk/admissions-process/"
     },
     "gradeGuideUrl": "https://malverncollege.org.hk/admissions-process/age-guidelines/",
-    "note": "按入學時約7至10歲篩選，對應本地小二至小五。英制與本地入學年齡分界不同，請按出生日期查校方年級表。"
+    "category": "國際學校（小學）"
   },
   {
     "id": "swyhkcs-2627",
@@ -2365,7 +2577,8 @@
     "applicationUrl": "https://www.cs.edu.hk/en/site/view?name=Application",
     "nextStep": "可在內地網上交表。沒有香港出生證明書的申請人須備妥護照及有效入境許可頁，並按清單上載照片、家長證件及相關文件。",
     "visit": "有空缺時，校方全年安排面試。孩子的面試日期、地點及能否遙距參加，請按邀請確認。",
-    "entryTiming": "入讀月份視乎該級餘額。校方通常在面試後兩個月內寄出結果。"
+    "entryTiming": "入讀月份視乎該級餘額。校方通常在面試後兩個月內寄出結果。",
+    "category": "私立小學"
   },
   {
     "id": "fis-tko-2627",
@@ -2382,13 +2595,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/tseung-kwan-o",
-    "note": "校方統一接受網上候補登記，可在內地透過原文的 Eduka 入口上載文件，每個課程組別申請費為港幣 2,200 元。校區由校方分配，同一組別只需登記一次。年級按國際部 Year 分級，評估時間及地點以個別通知為準。",
-    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。"
+    "note": "將軍澳國際部小學設至 Y6。本地小六僅 9 至 12 月出生者對應 Y6。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
+    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "fis-jl-2627",
@@ -2405,14 +2620,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/jardines-lookout",
-    "note": "渣甸山國際部設 Year 3 至 6。按校方年齡表，小二只對應1至8月出生的孩子，小六只對應9至12月出生的孩子。先按生日查表，校區由校方分配。",
+    "note": "渣甸山國際部小學設 Y3 至 Y6。小二限 1 至 8 月出生者對應 Y3，小六限 9 至 12 月出生者對應 Y6。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
     "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
-    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf"
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "fis-cw-2627",
@@ -2425,13 +2641,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/chai-wan",
-    "note": "校方統一接受網上候補登記，可在內地透過原文的 Eduka 入口上載文件，每個課程組別申請費為港幣 2,200 元。校區由校方分配，同一組別只需登記一次。年級按國際部 Year 分級，評估時間及地點以個別通知為準。",
-    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。"
+    "note": "柴灣國際部只開辦至 Y2。申請本地小二程度，僅 9 至 12 月出生者對應此校舍的 Y2。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
+    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "malvern-prep-2728",
@@ -2447,16 +2665,16 @@
     ],
     "round": "英制 Prep 3 至 6",
     "sourceUrl": "https://malverncollege.org.hk/admissions-process/",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "accepting",
     "vacancy": "unknown",
     "phone": "38984688",
     "applicationUrl": "https://malverncollege.openapply.com/",
-    "nextStep": "先按孩子的出生日期核對校方年級，再登入 OpenApply 提交文件。",
+    "nextStep": "可在內地透過 OpenApply 交表及上載文件，申請費港幣 1,800 元，評估費 1,200 元。按校方年齡表，Prep 3 至 6 的起始年齡為 7 至 10 歲，請以出生日期核對年級。",
     "visit": "招生流程包括與孩子及家長會面。日期及能否遙距參加，請向招生部確認。",
     "entryTiming": "校方接受此學年的申請，具體開課月份須待招生部確認。",
     "gradeGuideUrl": "https://malverncollege.org.hk/admissions-process/age-guidelines/",
-    "note": "按入學時約7至10歲篩選，對應本地小二至小五。英制與本地入學年齡分界不同，請按出生日期查校方年級表。"
+    "category": "國際學校（小學）"
   },
   {
     "id": "swyhkcs-2728",
@@ -2480,7 +2698,8 @@
     "applicationUrl": "https://www.cs.edu.hk/en/site/view?name=Application",
     "nextStep": "可在內地網上交表。沒有香港出生證明書的申請人須備妥護照及有效入境許可頁，並按清單上載照片、家長證件及相關文件。",
     "visit": "有空缺時，校方全年安排面試。孩子的面試日期、地點及能否遙距參加，請按邀請確認。",
-    "entryTiming": "入讀月份視乎該級餘額。校方通常在面試後兩個月內寄出結果。"
+    "entryTiming": "入讀月份視乎該級餘額。校方通常在面試後兩個月內寄出結果。",
+    "category": "私立小學"
   },
   {
     "id": "fis-tko-2728",
@@ -2497,13 +2716,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/tseung-kwan-o",
-    "note": "校方統一接受網上候補登記，可在內地透過原文的 Eduka 入口上載文件，每個課程組別申請費為港幣 2,200 元。校區由校方分配，同一組別只需登記一次。年級按國際部 Year 分級，評估時間及地點以個別通知為準。",
-    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。"
+    "note": "將軍澳國際部小學設至 Y6。本地小六僅 9 至 12 月出生者對應 Y6。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
+    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "fis-jl-2728",
@@ -2520,14 +2741,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/jardines-lookout",
-    "note": "渣甸山國際部設 Year 3 至 6。按校方年齡表，小二只對應1至8月出生的孩子，小六只對應9至12月出生的孩子。先按生日查表，校區由校方分配。",
+    "note": "渣甸山國際部小學設 Y3 至 Y6。小二限 1 至 8 月出生者對應 Y3，小六限 9 至 12 月出生者對應 Y6。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
     "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
-    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf"
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "fis-cw-2728",
@@ -2540,13 +2762,15 @@
     ],
     "round": "國際部候補登記",
     "sourceUrl": "https://www.fis.edu.hk/student-application",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-24",
     "status": "waitlist",
     "vacancy": "conditional",
     "phone": "28923677",
     "guidanceUrl": "https://www.fis.edu.hk/campuses/chai-wan",
-    "note": "校方統一接受網上候補登記，可在內地透過原文的 Eduka 入口上載文件，每個課程組別申請費為港幣 2,200 元。校區由校方分配，同一組別只需登記一次。年級按國際部 Year 分級，評估時間及地點以個別通知為準。",
-    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。"
+    "note": "柴灣國際部只開辦至 Y2。申請本地小二程度，僅 9 至 12 月出生者對應此校舍的 Y2。可從內地在原文的 Eduka 入口統一登記候補，每個課程組別收港幣 2,200 元。校方分配校區，評估時間和地點另行通知。",
+    "entryTiming": "校方審閱文件後確認加入候補名單，獲派學位後才可確定入讀月份。",
+    "gradeGuideUrl": "https://www.fis.edu.hk/_files/ugd/fecce6_dafe4f5be07444e8b04600f9ba3b4851.pdf",
+    "category": "國際學校（小學）"
   },
   {
     "id": "tsbcps-transfer-2627",
@@ -2571,7 +2795,8 @@
     "phone": "23206226",
     "nextStep": "校方通常在十二月上旬或六月上旬收表。先致電查詢目標年級是否收生，並確認能否從內地寄表，才準備出生證明及成績表副本。",
     "visit": "校方個別通知筆試和面試日期，獲取錄後須到校辦理入讀手續。",
-    "entryTiming": "常設指引未列入讀月份，請在查詢該級名額時一併確認。"
+    "entryTiming": "常設指引未列入讀月份，請在查詢該級名額時一併確認。",
+    "category": "資助小學"
   },
   {
     "id": "luaaps-overseas-2627",
@@ -2598,7 +2823,8 @@
     "tuition": {
       "label": "非本地學生全年港幣 98,923 元，分十期繳交",
       "url": "https://www.luaaps.edu.hk/article/281?m=&mid=9&s="
-    }
+    },
+    "category": "直接資助計劃小學"
   },
   {
     "id": "kcs-np-transfer-2627",
@@ -2622,7 +2848,8 @@
     "tuition": {
       "label": "全年港幣 58,000 元，分十期繳交",
       "url": "https://www.kcs.edu.hk/primary-apply2627.htm"
-    }
+    },
+    "category": "私立小學"
   },
   {
     "id": "ics-st-2728",
@@ -2646,6 +2873,1938 @@
     "nextStep": "可在內地經校方招生頁建立帳戶、填表及上載文件。申請 Grade 3 或以上須由老師直接向招生處提交推薦表。",
     "visit": "Grade 2 評估安排在 2026 年 12 月至 2027 年 1 月，Grade 3 至 5 安排在 2026 年 10 月至 2027 年 5 月。通常在上課日上午舉行，請收到邀約後確認孩子的時間及地點。",
     "entryTiming": "按目標年級餘額安排取錄，實際入讀月份待校方確認。",
-    "note": "校方把 Grade 6 列入中學部。上述月份是評估安排，校方全年收表。"
+    "note": "校方把 Grade 6 列入中學部。上述月份是評估安排，校方全年收表。",
+    "category": "私立小學",
+    "phone": "39200000"
+  },
+  {
+    "id": "mpschool-t2-2627",
+    "campusId": "1131740001",
+    "name": "天佑小學",
+    "district": "荃灣區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "下學期插班",
+    "sourceUrl": "https://www.mpschool.edu.hk/it-school/php/webcms/files/upload/tinymce/new_student2627t2/20262027t2_info_1796261142.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "deadline": "2026-12-31",
+    "nextStep": "可從內地郵寄或親身交表。附最近成績表及出生證明副本，寄荃灣河背街 68 號天佑小學校長收，信封註明「申請插班生」。校方未列郵戳安排，請預留寄送時間。",
+    "visit": "校方於 2027 年 1 月 6 日前致電邀請。獲邀孩子須於 1 月 8 日下午 2 時參加筆試，請按通知確認地點。",
+    "entryTiming": "校方於 2027 年 1 月 15 日前致電通知取錄結果，未列實際開課月份。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學",
+    "phone": "24922929"
+  },
+  {
+    "id": "apstht-2627",
+    "campusId": "5111290001",
+    "name": "大坑東宣道小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "全年收表 · 額滿即止",
+    "sourceUrl": "https://www.apstht.edu.hk/sites/default/files/sites/default/files/zhao_shou_cha_ban_sheng_xu_zhi_2026.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "formUrl": "https://www.apstht.edu.hk/sites/default/files/sites/default/files/cha_ban_sheng_bao_ming_biao_2026.pdf",
+    "nextStep": "須親臨大坑東校舍辦理，建議先致電查詢餘額。帶兩張證件相、成績表及身份證明副本，新來港學童另按須知備妥內地出生證明、通行證和香港身份文件。",
+    "visit": "合資格孩子須考中、英、數，時間由校方致電通知。達標者於筆試後一星期內獲邀面試，家長須帶文件正本。",
+    "entryTiming": "面試後一星期內電話通知取錄結果，入讀月份待校方確認。",
+    "category": "資助小學",
+    "phone": "27778949"
+  },
+  {
+    "id": "lccs-t2-2627",
+    "campusId": "1152580001",
+    "name": "仁濟醫院羅陳楚思小學",
+    "district": "屯門區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "十二月申請下學期插班",
+    "sourceUrl": "https://lccs.edu.hk/admission",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "standingGuide": true,
+    "formUrl": "https://lccs.edu.hk/storage/files/FreshmanForm_2025.pdf",
+    "nextStep": "常設指引列明每年十二月可申請下學期學位。請先確認本輪是否仍收表。可親交或郵寄至屯門湖景路 29 號，信封註明「插班生申請」，附身份證明及最近成績表副本。",
+    "visit": "校方收表後聯絡家長安排筆試或面試。中、英、數試卷採繁體印刷，不設讀卷，孩子到校日期待通知。",
+    "entryTiming": "本輪供下學期入讀，校方未列開課月份。",
+    "category": "資助小學",
+    "phone": "24413366"
+  },
+  {
+    "id": "yca-2627",
+    "campusId": "5890550001",
+    "name": "中華基督教青年會基雋小學",
+    "district": "中西區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "Year 3 至 6 · 全年申請",
+    "sourceUrl": "https://yca.edu.hk/application-process/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "gradeGuideUrl": "https://yca.edu.hk/faq/",
+    "applicationUrl": "https://enrolments.linc-ed.com/apply/HK/yca.edu.hk",
+    "nextStep": "校方提供網上申請，尚未核實從內地能否順利遞表。如申請頁停在安全驗證，請致電 +852 2537 2552 或電郵 admission@yca.edu.hk 聯絡招生處。香港小二至小五對應 Year 3 至 6，請按孩子年齡選填。",
+    "visit": "交齊文件後約兩至三星期安排評估，孩子會獲邀到校試讀一天，部分申請人須再面試。出行前請按邀請核對日期。",
+    "entryTiming": "通常於試讀後一星期以電郵通知結果，實際入讀月份待校方確認。",
+    "category": "私立小學",
+    "phone": "25372552"
+  },
+  {
+    "id": "shk-tko-2627",
+    "campusId": "6075250001",
+    "name": "思貝禮國際學校",
+    "district": "西貢區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "英制 Year 3 至 6",
+    "sourceUrl": "https://www.shrewsbury.edu.hk/admissions/how-to-apply/admissions-process/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "formUrl": "https://www.shrewsbury.edu.hk/wp-content/uploads/2026/04/SHK_Application_Form_2026_editable.pdf",
+    "guidanceUrl": "https://www.shrewsbury.edu.hk/wp-content/uploads/2025/04/D1_-Admissions-1.pdf",
+    "gradeGuideUrl": "https://www.shrewsbury.edu.hk/admissions/how-to-apply/application/",
+    "email": "admissions@shrewsbury.hk",
+    "nextStep": "可從內地電郵申請表、家庭評估表、身份文件、疫苗紀錄、近兩年成績表及繳費證明。校方按 9 月 1 日的年齡編班，Year 3 至 6 的起始年齡為 7 至 10 歲。",
+    "visit": "校方可為身處香港以外的家庭安排網上會面。Year 3 至 6 評估約 90 分鐘，包含寫作。請確認孩子各項測試能否遙距完成。",
+    "entryTiming": "視乎該級空缺及評估結果，校方未指定入讀月份。入讀前須備妥有效居留文件。",
+    "category": "國際學校（小學）",
+    "phone": "24801500"
+  },
+  {
+    "id": "was-tin-wan-2627",
+    "campusId": "6117510001",
+    "name": "香港威雅學校",
+    "district": "南區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "田灣小學部 · Year 3 至 7",
+    "sourceUrl": "https://was.edu.hk/admissions/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "applicationUrl": "https://washk.admissions.isams.cloud/",
+    "nextStep": "可在內地填網表及上載文件。按校方年級對照，香港小二至小六對應 Year 3 至 7，小六請選 Year 7。田灣小學部全年收表。",
+    "visit": "校方視乎居住地安排網上或到校評估。Year 3 至 7 均有英文寫作、CAT4 及面試，Year 7 另考數學，日期按個別邀請。",
+    "entryTiming": "按年級餘額及評估結果取錄，實際入讀月份待校方確認。",
+    "category": "私立小學",
+    "phone": "21297100"
+  },
+  {
+    "id": "kis-is-2627",
+    "campusId": "2162160001",
+    "name": "韓國國際學校（國際部）",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "國際部 · Year 3 至 5",
+    "sourceUrl": "https://www.kis.edu.hk/admissions-policy/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "applicationUrl": "https://www.kis.edu.hk/application-forms/",
+    "gradeGuideUrl": "https://www.kis.edu.hk/admissions-age-guideline/",
+    "nextStep": "可在內地透過招生系統上載所需文件及繳付申請費。香港小二至小四對應 Year 3 至 5，這三個年級全年接受申請。",
+    "visit": "有空缺才安排評估。孩子須到西灣河校舍參加約一小時的評估及面試，確實日期由招生處通知。",
+    "entryTiming": "確認取錄後由校方安排入讀日期，未列統一月份。",
+    "category": "國際學校（小學）",
+    "phone": "25695500"
+  },
+  {
+    "id": "hka-sk-2627",
+    "campusId": "5391550003",
+    "name": "香港學堂國際學校",
+    "district": "西貢區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "小學部 · Grade 2 至 5",
+    "sourceUrl": "https://hkacademy.edu.hk/admissions/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26551118",
+    "contactFirst": true,
+    "nextStep": "校方指本學年餘額很少，申請費不設退款。請先聯絡招生處確認該年級是否收表，再從內地透過校網開立申請。",
+    "visit": "可先預約網上會面。孩子是否須到校評估及具體日期，須向招生處確認。",
+    "entryTiming": "學期中亦可申請，確實入讀月份視乎年級空缺。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "ais-klt-2627",
+    "campusId": "2876950002",
+    "name": "美國國際學校",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "九龍塘小學部 · Grade 2 至 4",
+    "sourceUrl": "https://www.ais.edu.hk/admissions/applying-to-ais/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23363812",
+    "applicationUrl": "https://ais.openapply.com/apply",
+    "gradeGuideUrl": "https://www.ais.edu.hk/admissions/",
+    "nextStep": "可在內地透過 OpenApply 遞交申請，備妥就讀許可、成績及推薦資料。校方小學部至 Grade 4，Grade 5 起屬中學部。",
+    "visit": "身處香港以外可向招生處預約網上評估。Grade 2 至 3 約一小時，Grade 4 約一個半小時。另約家庭面試時請確認是否須到校。",
+    "entryTiming": "校方按餘額陸續取錄，入讀月份以取錄通知為準。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "was-tin-wan-2728",
+    "campusId": "6117510001",
+    "name": "香港威雅學校",
+    "district": "南區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "田灣小學部 · Year 3 至 7",
+    "sourceUrl": "https://was.edu.hk/admissions/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "applicationUrl": "https://washk.admissions.isams.cloud/",
+    "nextStep": "可在內地填網表及上載文件。按校方年級對照，香港小二至小六對應 Year 3 至 7，小六請選 Year 7。田灣小學部全年收表。",
+    "visit": "校方視乎居住地安排網上或到校評估。Year 3 至 7 均有英文寫作、CAT4 及面試，Year 7 另考數學，日期按個別邀請。",
+    "entryTiming": "按年級餘額及評估結果取錄，實際入讀月份待校方確認。",
+    "category": "私立小學",
+    "phone": "21297100"
+  },
+  {
+    "id": "kis-is-2728",
+    "campusId": "2162160001",
+    "name": "韓國國際學校（國際部）",
+    "district": "東區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "國際部 · Year 3 至 5",
+    "sourceUrl": "https://www.kis.edu.hk/admissions-policy/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "yearRound": true,
+    "applicationUrl": "https://www.kis.edu.hk/application-forms/",
+    "gradeGuideUrl": "https://www.kis.edu.hk/admissions-age-guideline/",
+    "nextStep": "可在內地透過招生系統上載所需文件及繳付申請費。香港小二至小四對應 Year 3 至 5，這三個年級全年接受申請。",
+    "visit": "下一學年一般從一月初起按空缺安排評估。孩子須到西灣河校舍參加約一小時的評估及面試，確實日期由招生處通知。",
+    "entryTiming": "確認取錄後由校方安排入讀日期，未列統一月份。",
+    "category": "國際學校（小學）",
+    "phone": "25695500"
+  },
+  {
+    "id": "hka-sk-2728",
+    "campusId": "5391550003",
+    "name": "香港學堂國際學校",
+    "district": "西貢區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "小學部 · Grade 2 至 5",
+    "sourceUrl": "https://hkacademy.edu.hk/admissions/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26551118",
+    "yearRound": true,
+    "applicationUrl": "https://portals.veracross.com/hka/form/account_creation/1",
+    "nextStep": "校方已開始發出本學年取錄通知，仍接受網上申請。可在內地透過 Veracross 建立帳戶，按孩子年齡選擇 Grade 2 至 5。",
+    "visit": "可先預約網上會面。孩子是否須到校評估及具體日期，須向招生處確認。",
+    "entryTiming": "學期中亦可申請，確實入讀月份視乎年級空缺。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "ais-klt-2728",
+    "campusId": "2876950002",
+    "name": "美國國際學校",
+    "district": "九龍城區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "九龍塘小學部 · Grade 2 至 4",
+    "sourceUrl": "https://www.ais.edu.hk/admissions/applying-to-ais/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23363812",
+    "applicationUrl": "https://ais.openapply.com/apply",
+    "gradeGuideUrl": "https://www.ais.edu.hk/admissions/",
+    "nextStep": "可在內地透過 OpenApply 遞交申請，備妥就讀許可、成績及推薦資料。校方小學部至 Grade 4，Grade 5 起屬中學部。",
+    "visit": "身處香港以外可向招生處預約網上評估。Grade 2 至 3 約一小時，Grade 4 約一個半小時。另約家庭面試時請確認是否須到校。",
+    "entryTiming": "校方按餘額陸續取錄，入讀月份以取錄通知為準。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "jis-jp-april-2728",
+    "campusId": "5227750001",
+    "name": "香港日本人學校（日語部）",
+    "district": "大埔區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "日語部 · 2027 年 4 月入學",
+    "sourceUrl": "https://jis.edu.hk/2027-new-admission/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "applicationUrl": "https://ws.formzu.net/fgen/S66148289/",
+    "phone": "26522313",
+    "nextStep": "可在內地先網上登記，申請人須能以日語學習。入讀時孩子須在香港居住，並持有香港居留權或有效居留簽證。",
+    "visit": "2027 年 4 月 9 日上午，家長須帶孩子到校出席說明會及適性檢查。確實報到時間另行通知，校方按評估結果決定是否取錄。",
+    "entryTiming": "採日本學年，2027/28 學年於 2027 年 4 月 13 日舉行開學禮。小六另須於 4 月 14 日出席入學禮，小二至小五當日放假。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "anchors-primary-2627",
+    "campusId": "6220790001",
+    "name": "安基司學校",
+    "district": "元朗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "小學部插班",
+    "sourceUrl": "https://www.anchorsacademy.edu.hk/tc/content.php?wid=75",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "tuition": {
+      "label": "全年港幣 154,000 元，另收基本建設費 24,000 元",
+      "url": "https://www.anchorsacademy.edu.hk/tc/content.php?wid=75"
+    },
+    "nextStep": "可從內地寄表及所需文件至元朗錦田北高埔徑 1 號，信封註明「入學申請」及學年。校方也接受網上申請。本學年的年級表列至小五。",
+    "visit": "遞表後兩星期內收到面試邀請，按通知帶孩子面試，當天須備港幣 1,000 元劃線支票。請先確認時間和地點。",
+    "entryTiming": "通常面試後一個月內通知結果。入讀月份視乎餘額及取錄安排。",
+    "category": "私立小學",
+    "phone": "38605605"
+  },
+  {
+    "id": "dshk-primary-2627",
+    "campusId": "6073710002",
+    "name": "香港道爾頓學校",
+    "district": "灣仔區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "司徒拔道校舍 · 國際班",
+    "sourceUrl": "https://dshk.edu.hk/admissions-international-program/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "applicationUrl": "https://dshk.openapply.com/",
+    "phone": "36124662",
+    "nextStep": "可在內地透過 OpenApply 網上交表及繳付港幣 1,550 元申請費。須選對申請學年，申請只適用於所選學年。",
+    "visit": "孩子獲邀後須提早至少 15 分鐘到場，帶齊遞交的文件正本核對。其後部分家長須參加網上或到校會面。",
+    "entryTiming": "取錄視乎評估及學位空缺，未列固定入讀月份。",
+    "tuition": {
+      "label": "小二全年港幣 215,380 元，小三至小五 218,680 元，另計資本費用",
+      "url": "https://dshk.edu.hk/admissions-international-program/"
+    },
+    "category": "私立小學"
+  },
+  {
+    "id": "stfawmtps-2728",
+    "campusId": "5401700001",
+    "name": "順德聯誼總會伍冕端小學",
+    "district": "元朗區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "小二至小六插班",
+    "sourceUrl": "https://www.stfawmtps.edu.hk/content.php?wid=147",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "31570630",
+    "nextStep": "可從內地郵寄至新界天水圍天恆邨順德聯誼總會伍冕端小學，也可於辦公時間親交。表格要求香港聯絡電話，如只有內地號碼，請先聯絡校務處。校方未列郵戳安排，請預留寄送時間。",
+    "visit": "面試安排在 2027 年 6 月中，校方提前一星期致電獲邀家庭。孩子須帶出生證明、最近成績表、學生手冊及家課冊正本，另備文具。",
+    "entryTiming": "校方會電話通知結果，未列插班生開課月份。",
+    "deadline": "2027-06-08",
+    "formUrl": "https://www.stfawmtps.edu.hk/attachment/upload/1.1%E5%AD%B8%E6%A0%A1%E7%B0%A1%E4%BB%8B-%E5%AD%B8%E6%A0%A1%E6%A6%82%E8%A6%BD/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/G084A%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學"
+  },
+  {
+    "id": "kmw-2627",
+    "campusId": "1148630001",
+    "name": "寶血會伍季明紀念學校",
+    "district": "荃灣區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "2027 年 2 月入學",
+    "sourceUrl": "https://www.kmw.edu.hk/sites/default/files/files/2627_20261201.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "24988911",
+    "nextStep": "可從內地郵寄至荃灣蕙荃路 22–66 號綠楊新邨寶血會伍季明紀念學校校務處，信封註明「申請插班生」，亦可親交。附本年度成績表及出生證明副本，非本地出生另附獲准居港文件副本。",
+    "visit": "有空缺且成績符合要求，校方才個別通知面試。未公布孩子到校日期。",
+    "entryTiming": "2027 年 2 月入學。",
+    "opensOn": "2026-12-01",
+    "deadline": "2027-01-08",
+    "formUrl": "https://www.kmw.edu.hk/sites/default/files/files/2627_20261201.pdf",
+    "note": "招收年級視乎空缺。申請表在公告第二頁，接受郵寄或親交。校方未說明是否以郵戳為準。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學"
+  },
+  {
+    "id": "kmw-2728",
+    "campusId": "1148630001",
+    "name": "寶血會伍季明紀念學校",
+    "district": "荃灣區",
+    "academicYear": "2027/28",
+    "grades": [],
+    "round": "2027 年 9 月入學",
+    "sourceUrl": "https://www.kmw.edu.hk/sites/default/files/files/2627_20261201.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "24988911",
+    "nextStep": "可從內地郵寄至荃灣蕙荃路 22–66 號綠楊新邨寶血會伍季明紀念學校校務處，信封註明「申請插班生」，亦可親交。附本年度成績表及出生證明副本，非本地出生另附獲准居港文件副本。",
+    "visit": "有空缺且成績符合要求，校方才個別通知面試。未公布孩子到校日期。",
+    "entryTiming": "2027 年 9 月入學。",
+    "opensOn": "2027-05-03",
+    "deadline": "2027-06-30",
+    "formUrl": "https://www.kmw.edu.hk/sites/default/files/files/2627_20261201.pdf",
+    "note": "招收年級視乎空缺。申請表在公告第二頁，接受郵寄或親交。校方未說明是否以郵戳為準。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學"
+  },
+  {
+    "id": "kws-tsuen-wan-2627",
+    "campusId": "1147900001",
+    "name": "中華基督教會基慧小學",
+    "district": "荃灣區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "荃景圍校舍 · 小一至小六",
+    "sourceUrl": "https://www.kws.edu.hk/zh_tw/site/view?name=%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "24980383",
+    "nextStep": "校方接受郵寄或親交。內地出生孩子須備出生證明、首次入境及居港證明。須知要求成績表和出生證明文件正副本，從內地寄件前請先確認正本可否面試時再核對。",
+    "visit": "有空缺且符合入學資格，校方會個別致電安排面試。未定到校日。",
+    "entryTiming": "可填上學期或下學期，確實入讀月份由校方安排。",
+    "formUrl": "https://www.kws.edu.hk/uploads/files/2627%E6%8F%92%E7%8F%AD%E7%94%9F%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5(New).pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "stwdcfwms-2627",
+    "campusId": "5792200001",
+    "name": "沙田圍胡素貞博士紀念學校",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "沙田圍乙明邨 · 小二至小六",
+    "sourceUrl": "https://www.stwdcfwms.edu.hk/tc/content.php?wid=57",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26468926",
+    "nextStep": "填表後連同近期成績表及出生證明副本交到沙田乙明邨街 2 號校務處。非本地出生另附獲准居港證明副本，毋須個人檔案。未列郵寄或網上交表方式，從內地出發前請先確認。",
+    "visit": "公告未列孩子是否須到校考試及日期，請先向校務處查詢。",
+    "entryTiming": "本學年插班，未指定入讀月份。",
+    "formUrl": "https://www.stwdcfwms.edu.hk/attachment/upload/files/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A826-27(%E6%8F%92%E7%8F%AD%E7%94%9F)_%E7%B6%B2%E4%B8%8A%E7%89%88.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "taipolst-2627",
+    "campusId": "1147070001",
+    "name": "新界婦孺福利會有限公司梁省德學校",
+    "district": "大埔區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "大埔大元邨 · 各級插班",
+    "sourceUrl": "https://www.taipolst.edu.hk/tc/%E5%90%84%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26641223",
+    "nextStep": "可從內地傳真至 +852 2665 1012、郵寄至新界大埔大元邨梁省德學校或親交。附親子身份文件、最近兩次成績及學生手冊等。表格另列正本核對要求，寄件前請確認如何補驗。",
+    "visit": "校方致電約期，家長須陪同孩子到校面試，孩子另考中、英、數。入選者另約第二次面試。",
+    "entryTiming": "面試後五個工作天內電話通知獲取錄家庭，須按指定日期到校註冊。入讀月份待定。",
+    "formUrl": "https://www.taipolst.edu.hk/sites/default/files/download/%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%A1%A8P2-6.pdf",
+    "guidanceUrl": "https://www.taipolst.edu.hk/sites/default/files/inline-images/%E7%94%B3%E8%AB%8B2026-2027%E5%AD%B8%E5%B9%B4%20%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%201_page-0001_1_0.jpg",
+    "category": "資助小學"
+  },
+  {
+    "id": "dsc-taikoo-2627",
+    "campusId": "2157910001",
+    "name": "德思齊加拿大國際學校",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "太古城小學部 · Grade 2 至 6",
+    "sourceUrl": "https://dsc.edu.hk/admissions-journey/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "36580400",
+    "nextStep": "可從內地先預約網上諮詢，再經校網用英文填表。準備最近兩個已完成年級的成績、身份文件、英文翻譯及推薦資料。小六對應 Grade 6。",
+    "visit": "初審通過後另約 30 至 90 分鐘面試及英語口試、閱讀和寫作評估。網上諮詢不代表可遙距考試，請確認孩子到校日期。",
+    "entryTiming": "全年按申請處理，確實入讀月份待校方確認。上課前須具備有效居港文件。",
+    "applicationUrl": "https://dsc.edu.hk/application-form/",
+    "yearRound": true,
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "kingston-klt-2627",
+    "campusId": "5419150001",
+    "name": "京斯敦國際學校",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "九龍塘小學部 · Year 3 至 6",
+    "sourceUrl": "https://www.kingston.edu.hk/admissions/admissions-process",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23379031",
+    "nextStep": "只接受網上申請，可從內地先備妥學生照片、出生證明、疫苗紀錄、上學年成績及推薦表。按出生年份選班，Year 6 對應一般香港小五年齡。",
+    "visit": "所報年級有空缺才約面試，評估英文、數學及普通話，兩種語文均有口試。未列到校日期或遙距安排。",
+    "entryTiming": "面試後書面通知取錄、候補或不獲取錄，入讀月份待確認。",
+    "applicationUrl": "https://kisportal.highpointedu.com/?q=/modules/Admissions/applicationFormSelect.php",
+    "gradeGuideUrl": "https://resources.finalsite.net/images/v1781770423/kingstoneduhk/zyeel3n32gixecu58mga/GradeLevelPlacementGuide_1.pdf",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "dsc-taikoo-2728",
+    "campusId": "2157910001",
+    "name": "德思齊加拿大國際學校",
+    "district": "東區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "太古城小學部 · Grade 2 至 6",
+    "sourceUrl": "https://dsc.edu.hk/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "36580400",
+    "nextStep": "可從內地先預約網上諮詢，再經校網用英文填表。準備最近兩個已完成年級的成績、身份文件、英文翻譯及推薦資料。小六對應 Grade 6。",
+    "visit": "初審通過後另約 30 至 90 分鐘面試及英語口試、閱讀和寫作評估。網上諮詢不代表可遙距考試，請確認孩子到校日期。",
+    "entryTiming": "全年按申請處理，確實入讀月份待校方確認。上課前須具備有效居港文件。",
+    "applicationUrl": "https://dsc.edu.hk/application-form/",
+    "yearRound": true,
+    "guidanceUrl": "https://dsc.edu.hk/admissions-journey/",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "kingston-klt-2728",
+    "campusId": "5419150001",
+    "name": "京斯敦國際學校",
+    "district": "九龍城區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "九龍塘小學部 · Year 3 至 6",
+    "sourceUrl": "https://www.kingston.edu.hk/admissions/admissions-process",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23379031",
+    "nextStep": "只接受網上申請，可從內地先備妥學生照片、出生證明、疫苗紀錄、上學年成績及推薦表。按出生年份選班，Year 6 對應一般香港小五年齡。",
+    "visit": "所報年級有空缺才約面試，評估英文、數學及普通話，兩種語文均有口試。未列到校日期或遙距安排。",
+    "entryTiming": "面試後書面通知取錄、候補或不獲取錄，入讀月份待確認。",
+    "applicationUrl": "https://kisportal.highpointedu.com/?q=/modules/Admissions/applicationFormSelect.php",
+    "gradeGuideUrl": "https://resources.finalsite.net/images/v1781770423/kingstoneduhk/zyeel3n32gixecu58mga/GradeLevelPlacementGuide_1.pdf",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "sps-wts-2728",
+    "campusId": "5141600001",
+    "name": "聖博德學校",
+    "district": "黃大仙區",
+    "academicYear": "2027/28",
+    "grades": [],
+    "round": "上學期插班",
+    "sourceUrl": "https://www.sps.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23370133",
+    "nextStep": "須親臨橫頭磡富美東街 12 號校務處交表，不接受留級。備相片、出生證明、成績及活動證書副本，非本地出生另備居港證明。未列郵寄或網上遞交途徑。",
+    "visit": "初選後有空缺才電話邀請孩子在五月下旬考中、英、數。家長另須面談，具體日期待通知。",
+    "entryTiming": "2027 年 7 月 15 日或之前電話通知獲取錄家庭，9 月 1 日開學。",
+    "yearRound": true,
+    "formUrl": "https://sps.edu.hk/sites/default/files/files/26-27%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "lwcps-2627",
+    "campusId": "5358000001",
+    "name": "樂華天主教小學",
+    "district": "觀塘區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "各級插班 · 校方未列學年",
+    "sourceUrl": "https://www.lwcps.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "27585767",
+    "nextStep": "校方指引要求親臨觀塘振華道 81 號校務處遞交資料，未列內地遞表途徑。出發前請先確認本學年所需年級是否仍收表。",
+    "visit": "未列孩子是否須到校及評估日期。",
+    "entryTiming": "未列入讀月份。",
+    "standingGuide": true,
+    "formUrl": "https://www.lwcps.edu.hk/sites/default/files/download/%E6%8F%92%E7%8F%AD%E7%94%9F_%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%20%28%E5%B0%8F%E4%B8%80%E8%87%B3%E5%B0%8F%E5%85%AD%29.pdf",
+    "guidanceUrl": "https://www.lwcps.edu.hk/sites/default/files/albums/%E6%8B%9B%E6%94%B6%E6%8F%92%E7%8F%AD%E7%94%9F_%E5%B7%A5%E4%BD%9C%E5%8D%80%E5%9F%9F%201.png",
+    "category": "資助小學"
+  },
+  {
+    "id": "stcharles-2627",
+    "campusId": "1328530001",
+    "name": "聖嘉祿學校",
+    "district": "中西區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "小一至小六 · 校方未列學年",
+    "sourceUrl": "https://www.stcharles.edu.hk/it-school/php/webcms/public/index.php3?refid=3456&mode=published&lang=zh",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "28173325",
+    "nextStep": "先確認本學年收表情況及能否從內地遞表。備最近成績單副本及出生證明正副本，非本地出生須備有效居留證件正副本。",
+    "visit": "老師另約中、英、數筆試及面試，是否須到校及日期請按通知確認。",
+    "entryTiming": "校方電話通知取錄結果，未列入讀月份。",
+    "standingGuide": true,
+    "category": "資助小學"
+  },
+  {
+    "id": "fcms-2627",
+    "campusId": "1145450002",
+    "name": "郭怡雅神父紀念學校",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "小二至小六 · 校方未列學年",
+    "sourceUrl": "https://www.fcms.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F-0",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "24951922",
+    "nextStep": "先致電確認所報年級仍收表。須帶出生證明、成績表副本及近照等到一樓校務處索表，新來港學童另備居留證明。未列內地遞表途徑。",
+    "visit": "家長及孩子須面見，孩子另須筆試。日期待通知。",
+    "entryTiming": "獲取錄家庭接電話後到校辦手續，月份未定。",
+    "standingGuide": true,
+    "guidanceUrl": "https://www.fcms.edu.hk/sites/default/files/download/%E7%94%B3%E8%AB%8B%E6%8F%92%E7%8F%AD%E7%94%9F%E9%A0%88%E7%9F%A5_0_1.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "cps-klt-2627",
+    "campusId": "3252790001",
+    "name": "啓思小學",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "本學年插班查詢",
+    "sourceUrl": "https://www.creativeprisch.edu.hk/%E7%94%B3%E8%AB%8B%E5%85%A5%E5%AD%B8",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "23360266",
+    "nextStep": "本學年小一至小五插班須先致電查詢。校方未列插班生可否在內地遞表。",
+    "visit": "到校評估及日期須另行確認。",
+    "entryTiming": "校方未列插班入讀月份。",
+    "contactFirst": true,
+    "category": "私立小學"
+  },
+  {
+    "id": "krs-2627",
+    "campusId": "1381770001",
+    "name": "九龍禮賢學校",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "小二至小四插班查詢",
+    "sourceUrl": "https://www.krs.edu.hk/~primary/application/application.html",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "23806011",
+    "nextStep": "先致電校務處內線 6 查詢。可從內地電郵出生證明副本、成績表及聯絡電話至 info@krs.edu.hk 供校方跟進。校方不接受小五及小六插班。",
+    "visit": "是否須到校及日期待校方回覆。",
+    "entryTiming": "未列入讀月份。",
+    "contactFirst": true,
+    "category": "私立小學"
+  },
+  {
+    "id": "lyps-2627",
+    "campusId": "5143650001",
+    "name": "打鼓嶺嶺英公立學校",
+    "district": "北區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "小二至小五 · 校方未列學年",
+    "sourceUrl": "https://www.lyps.edu.hk/tc/content.php?wid=5",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26740538",
+    "nextStep": "先確認本學年仍收表。可從內地電郵至 info@lyps.edu.hk 或傳真至 +852 2659 2061。校方亦列明可郵寄或親交，附近兩次成績、出生或居港證明等。",
+    "visit": "通過初選另約面試，孩子須備文具，家長帶證明文件正本核對。",
+    "entryTiming": "個別通知獲取錄家庭，入讀月份未定。",
+    "standingGuide": true,
+    "formUrl": "https://www.lyps.edu.hk/attachment/upload/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "ghs-primary-2728",
+    "campusId": "5881300001",
+    "name": "德望小學暨幼稚園",
+    "district": "黃大仙區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "小學部 · 小二至小五女生",
+    "sourceUrl": "https://www1.ghs.edu.hk/admission/new_students_admission/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "23275294",
+    "nextStep": "可在內地先網上報名及電子繳費。網報後須親身交表及文件，請預留赴港時間。",
+    "visit": "未列交件時孩子是否須同行。請按校方筆試通知安排孩子赴港。",
+    "entryTiming": "7 月中公布結果，7 月中至 8 月註冊。校方未列開課月份。",
+    "opensOn": "2027-03-19",
+    "opensAt": "09:00",
+    "deadline": "2027-04-23",
+    "deadlineTime": "16:00",
+    "note": "網報及繳費後仍須親身交文件（4 月 29、30 日 13:00 至 16:00）。6 月 2 日下午筆試，6 月 18 日上午為後備時段。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "私立小學"
+  },
+  {
+    "id": "annwyllie-2627",
+    "campusId": "5145510001",
+    "name": "救世軍韋理夫人紀念學校",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "杏花邨 · 各級插班",
+    "sourceUrl": "https://www.annwyllie.edu.hk/site/view?name=%E7%94%B3%E8%AB%8B%E6%8F%92%E7%8F%AD%E7%94%9F",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "25582111",
+    "nextStep": "須親身交表，不接受電郵或傳真。校務處周一至五 08:00 至 17:00 辦公。帶近照、出生證明正副本、最近成績表及活動證明副本。非本港出生另備獲准居港證件正副本及相片、入境處蓋印頁。考試費港幣 30 元，不退還。",
+    "visit": "校方電話通知孩子到校面見及參加中、英、數筆試，考卷約需 75 分鐘。交表時孩子是否須同行未列明。",
+    "entryTiming": "結果以電話通知，未列入讀月份。",
+    "formUrl": "https://www.annwyllie.edu.hk/uploads/files/apf2019%281%29.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "hkaa-2627",
+    "campusId": "5137250001",
+    "name": "香港復臨學校",
+    "district": "西貢區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "清水灣 · Grade 2 至 6（Grade 6 屬中學部）",
+    "sourceUrl": "https://www.hkaa.edu.hk/admission-procedure",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26230034",
+    "nextStep": "可從內地用英文填表並電郵至 admissions@hkaa.edu.hk，亦可速遞或親交。備最近兩學年成績及學生安全紀錄等。Grade 2 至 5 另交家長問卷，Grade 4 起須由兩位不同科目老師直接電郵推薦表。文件及繳費齊備才處理。",
+    "visit": "收齊申請後約兩至三星期安排教師面談、網上評估和家長與校長面談。校方只明列評估在網上進行，請先確認孩子及家長何時須到校。",
+    "entryTiming": "可選上、下學期，未列確實入讀月份。",
+    "email": "admissions@hkaa.edu.hk",
+    "gradeGuideUrl": "https://www.hkaa.edu.hk/academic-levels",
+    "formUrl": "https://www.hkaa.edu.hk/_files/ugd/7b0ead_dbe92ce4d6134c049631ba1c54c9a8c6.pdf",
+    "guidanceUrl": "https://www.hkaa.edu.hk/admission-package",
+    "note": "校方列明 Grade 6 對應香港小六，由中學部（Middle School）開辦。Grade 2 至 5 屬小學部。",
+    "category": "私立小學"
+  },
+  {
+    "id": "plkcktps-2627",
+    "campusId": "1154280001",
+    "name": "保良局莊啟程小學",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "馬鞍山耀安邨 · 第二階段 · 下學期",
+    "sourceUrl": "https://www.plkcktps.edu.hk/article/1674/23?mid=9&m=328886668632&s=4540760129754",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26410221",
+    "nextStep": "須直接到校務處交表，未列遙距遞交方式。周一至五 09:00 至 17:00（公眾假期除外），帶貼相申請表、近照、最近成績表及出生證明的正副本、以孩子為收件人的貼郵票回郵信封。非本地兒童另帶有效旅行證件及入境標籤（小白條）正副本。",
+    "visit": "有空缺且成績達標才會電話通知孩子參加筆試及面試，日期未定。",
+    "entryTiming": "2026/27 下學期入學，未列確實月份。",
+    "formUrl": "https://www.plkcktps.edu.hk/upload/2024/09/c476f67cffc42975609600c75f5dd31b.pdf",
+    "note": "校方在三個階段的共用收表欄列明現正接受申請，未列個別截止日期。",
+    "category": "資助小學"
+  },
+  {
+    "id": "plkcktps-2728",
+    "campusId": "1154280001",
+    "name": "保良局莊啟程小學",
+    "district": "沙田區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "馬鞍山耀安邨 · 第三階段 · 上學期",
+    "sourceUrl": "https://www.plkcktps.edu.hk/article/1674/23?mid=9&m=328886668632&s=4540760129754",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26410221",
+    "nextStep": "須直接到校務處交表，未列遙距遞交方式。周一至五 09:00 至 17:00（公眾假期除外），帶貼相申請表、近照、最近成績表及出生證明的正副本、以孩子為收件人的貼郵票回郵信封。非本地兒童另帶有效旅行證件及入境標籤（小白條）正副本。",
+    "visit": "有空缺且成績達標才會電話通知孩子參加筆試及面試，日期未定。",
+    "entryTiming": "2027/28 上學期入學，未列確實月份。",
+    "formUrl": "https://www.plkcktps.edu.hk/upload/2024/09/c476f67cffc42975609600c75f5dd31b.pdf",
+    "note": "校方在三個階段的共用收表欄列明現正接受申請，未列個別截止日期。",
+    "category": "資助小學"
+  },
+  {
+    "id": "puikiucollege-2627",
+    "campusId": "5605530001",
+    "name": "培僑書院",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "下學期插班 · 須確認可報年級",
+    "sourceUrl": "https://application.puikiucollege.edu.hk/event/tc/3056",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "nextStep": "可從內地網上申請一次，先確認目標年級，再上載最近一年成績、身份文件、推薦及活動紀錄等。非本地兒童須上載有效居港證明。獲邀評估才須網上繳交港幣 75 元。",
+    "visit": "校方以電話通知獲邀家庭，評估日期、地點及孩子是否須赴港待通知。",
+    "entryTiming": "獲取錄者於 2026/27 下學期入讀，未列月份。",
+    "opensOn": "2026-11-27",
+    "deadline": "2027-03-06",
+    "applicationUrl": "https://application.puikiucollege.edu.hk/event/2627transferR1",
+    "note": "公告的學費表列出一年級至六年級，沒有指明這一輪哪些年級收生。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "直接資助計劃小學",
+    "phone": "26023166"
+  },
+  {
+    "id": "shmcps-2627",
+    "campusId": "1156570001",
+    "name": "天主教聖母聖心小學",
+    "district": "大埔區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "富亨邨 · 各級插班查詢",
+    "sourceUrl": "https://www.shmcps.edu.hk/tc/content.php?wid=247",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26606161",
+    "nextStep": "先致電或到一樓校務處確認小學各級收表安排。可郵寄附回郵信封或電郵索表，未明列能否在內地完成遞交。備成績、近照、住址及家長和孩子的身份證明。新來港學童須先核對校方列明的居港及單程證要求。",
+    "visit": "電郵辦理者須在孩子入學試當天補交正本，試期未列明。",
+    "entryTiming": "未列入讀月份。",
+    "contactFirst": true,
+    "formUrl": "https://www.shmcps.edu.hk/attachment/upload/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A8%BB%E5%86%8A%E8%A1%A82627.pdf",
+    "note": "校方提供 2627 申請表，網頁未列各級當前收表期。",
+    "category": "資助小學"
+  },
+  {
+    "id": "tytaps-2627",
+    "campusId": "1149360001",
+    "name": "青衣商會小學",
+    "district": "葵青區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "各級插班 · 校方未列學年",
+    "sourceUrl": "https://www.tytaps.edu.hk/page/index.php?refid=1654&mode=published&lang=zh",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "24979288",
+    "nextStep": "先致電或 WhatsApp 9147 6712 確認本學年收表及能否從內地遞交。備最近兩次成績表及出生或身份證明副本。表格請內地出生學生填寫單程證號碼及到港日期，持其他證件請先確認。",
+    "visit": "有空缺才安排面試或筆試。校方指學期中申請會於交表後一星期內收到面試通知，孩子到校日期待通知。",
+    "entryTiming": "未列入讀月份。",
+    "standingGuide": true,
+    "formUrl": "https://www.tytaps.edu.hk/it-school/php/webcms/files/upload/tinymce//2425web/20250402171829432_1743585703.pdf",
+    "guidanceUrl": "https://www.tytaps.edu.hk/it-school/php/webcms/files/upload/tinymce//2627/whatsapp_image_20260721_at_13.48.27_1784613753.jpg",
+    "category": "資助小學"
+  },
+  {
+    "id": "hycs-2627",
+    "campusId": "5121760001",
+    "name": "合一堂學校",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "公主道 · 小二至小五插班",
+    "sourceUrl": "https://hycs.edu.hk/wp-content/uploads/2026/05/%E6%8B%9B%E6%94%B62026-2027%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E4%BA%8B%E5%AE%9C-1.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "27111013",
+    "nextStep": "可從內地電郵至 hycsa@hycs.edu.hk 或親交校務處。附出生證明、近照、最近一學年成績表及學業或體藝紀錄。非本地出生須附獲准在港居留的有效證件副本。",
+    "visit": "有空缺會電話通知孩子到校筆試，面試另行通知。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://hycs.edu.hk/wp-content/uploads/2026/05/2026-2027%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "email": "hycsa@hycs.edu.hk",
+    "category": "資助小學"
+  },
+  {
+    "id": "skhsms-2627",
+    "campusId": "5136100001",
+    "name": "聖公會聖米迦勒小學",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "北角炮台山道 · 小二至小五插班",
+    "sourceUrl": "https://www.skhsms.edu.hk/article/206/37?mid=9&m=3139425116894&s=3596030707965",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "25709473",
+    "nextStep": "交回一樓校務處，未列遙距交表方式。周一至五 09:00 至 16:00，周六 09:00 至 12:00。帶證件相、出生證明正副本、最近成績表副本及貼港幣 2.4 元郵票的回郵信封。非本港出生另交旅遊證件及通行證副本。",
+    "visit": "校方未列孩子到校日期，家長交表前請先確認是否須同行。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.skhsms.edu.hk/upload/2026/12/f9710b1761ebfd9aa84a685406aee91a.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "taksun-2627",
+    "campusId": "5144540001",
+    "name": "德信學校",
+    "district": "油尖旺區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "男校 · 全年插班申請",
+    "sourceUrl": "https://taksun.cdn.prismic.io/taksun/aii-QweQX7-eXGr__1_2627_%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "nextStep": "先確認可報年級。只接受親身報名，不收郵寄、電郵或傳真。周一至五 08:00 至 17:00，周六 08:00 至 15:00。帶照片、出生證明、家長身份證明、最近成績及現金港幣 50 元。",
+    "visit": "校方電話約筆試，中、英、數合共約 100 分鐘，中文用繁體字，不設讀卷。通過者兩星期內獲電話通知面試。",
+    "entryTiming": "未列入讀月份。",
+    "yearRound": true,
+    "note": "須知標題為 2026/27，文末個人資料用途仍寫 2025/26，交表前請確認。",
+    "category": "資助小學",
+    "phone": "23673446"
+  },
+  {
+    "id": "lcps-lck-2627",
+    "campusId": "5432760001",
+    "name": "荔枝角天主教小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P5"
+    ],
+    "round": "小五 · 2027 年 3 月考試",
+    "sourceUrl": "https://www.lcps.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "27433836",
+    "nextStep": "可從內地郵寄至深水埗興華街西 6 號，註明「申請插班文件」及「荔枝角天主教小學校長收」，亦可親交。附貼相申請表、家長信、歷年成績、身份證明、獎狀及領洗紙（如有）等，非本地出生須附獲准居港證件。",
+    "visit": "收件約一個月內聯絡合適者。小五考試暫定 2027 年 3 月 31 日，確實日期以通知為準。面試須至少一位家長陪同。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.lcps.edu.hk/uploads/pages/4/files/%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "note": "3 月 31 日是考試日，校方未列交表截止日。另列 1 月 15 日考試，未指明該輪年級。",
+    "category": "資助小學"
+  },
+  {
+    "id": "keiwa-2627",
+    "campusId": "5123890001",
+    "name": "中華基督教會基華小學",
+    "district": "黃大仙區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "本學年插班 · 須確認可報年級",
+    "sourceUrl": "https://www.keiwa.edu.hk/it-school/php/webcms/public/index.php?refid=3415&mode=published&lang=zh",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23200683",
+    "nextStep": "先確認可報年級。須於周一至五 09:00 至 16:30（公眾假期除外）親身交回校務處。帶貼相申請表、住址證明、出生或身份證明、近兩年成績及獎狀副本等。非本地出生另附獲准居港證件。",
+    "visit": "按各級空缺甄選孩子參加筆試及面試，面試至少一名家長陪同，日期待通知。",
+    "entryTiming": "未列入讀月份。",
+    "category": "資助小學"
+  },
+  {
+    "id": "ktsps-2627",
+    "campusId": "5125160001",
+    "name": "九龍塘學校",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "小學部 · 小二至小四插班查詢",
+    "sourceUrl": "https://www.ktsps.edu.hk/9/02.html",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "23363802",
+    "nextStep": "先確認是否仍收表。全年總名次須為全班首十名，操行 B+ 或以上。可從內地郵寄至九龍塘金巴倫道 2721 地段九龍塘學校（小學部）招生組，連同身份證明及最近成績表副本，亦可親交。",
+    "visit": "有空缺才電話通知孩子到校筆試，達標者再面試。未獲通知即落選，毋須致電查詢結果。",
+    "entryTiming": "未列入讀月份。",
+    "contactFirst": true,
+    "note": "校方提及截止日期，但頁面未列明具體日期。",
+    "category": "私立小學"
+  },
+  {
+    "id": "kcobaps1-2728",
+    "campusId": "5124430001",
+    "name": "英皇書院同學會小學",
+    "district": "中西區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "上環必列者士街 58 號 · 小二至小六",
+    "sourceUrl": "https://www.kcobaps1.edu.hk/tc/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%C2%A0",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "25477468",
+    "nextStep": "周一至五 09:00 至 17:00 到校務處交表及繳付港幣 70 元。未列遙距申請方式，出發前先核對新學年表格和所需文件。",
+    "visit": "網頁未列孩子須到校的日期，請先確認筆試安排及交表時是否須同行。",
+    "entryTiming": "未列入讀月份。",
+    "opensOn": "2027-02-01",
+    "contactFirst": true,
+    "note": "校方在 2027/28 公告寫明 2 月 1 日開始收表，周一至五 09:00 至 17:00 到校務處交表及繳費港幣 70 元。下載區仍標示「26-27」，請先核對新版表格。",
+    "category": "資助小學"
+  },
+  {
+    "id": "lkklps-2627",
+    "campusId": "1156140001",
+    "name": "路德會梁鉅鏐小學",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "第三學期 · 小二至小五",
+    "sourceUrl": "https://www.lkklps.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26379023",
+    "nextStep": "可從內地郵寄至沙田安景街 5 號校務處或親交。附出生證明、最近兩次成績、成就或活動證明副本、相片及貼足郵票的回郵信封。非本地兒童另備居港證明及電子簽證或入境標籤副本。",
+    "visit": "初選後通知筆試日期，通過者如有需要再面試。",
+    "entryTiming": "2026/27 第三學期入讀，未列月份。",
+    "formUrl": "https://www.lkklps.edu.hk/uploads/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%20(1).pdf",
+    "opensOn": "2027-01-04",
+    "deadline": "2027-01-29",
+    "note": "可郵寄或親交，校方未註明以郵戳或收件日為準。初選後通知孩子筆試。",
+    "deadlineCheckedOn": "2026-12-24",
+    "category": "資助小學"
+  },
+  {
+    "id": "lkklps-2728",
+    "campusId": "1156140001",
+    "name": "路德會梁鉅鏐小學",
+    "district": "沙田區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "第一學期 · 小二至小五",
+    "sourceUrl": "https://www.lkklps.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26379023",
+    "nextStep": "可從內地郵寄至沙田安景街 5 號校務處或親交。附出生證明、最近兩次成績、成就或活動證明副本、相片及貼足郵票的回郵信封。非本地兒童另備居港證明及電子簽證或入境標籤副本。",
+    "visit": "初選後通知筆試日期，通過者如有需要再面試。",
+    "entryTiming": "2027/28 第一學期入讀，未列月份。",
+    "formUrl": "https://www.lkklps.edu.hk/uploads/files/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%20(1).pdf",
+    "contactFirst": true,
+    "note": "校方把交表日期寫作「2027年5月3日5月28日」，兩個日期之間未列明是否連續收表。請先向校務處古書記確認起止日。",
+    "category": "資助小學"
+  },
+  {
+    "id": "nlw-2728",
+    "campusId": "1150450001",
+    "name": "香港道教聯合會雲泉吳禮和紀念學校",
+    "district": "大埔區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "大元邨 · 小二至小六轉校生",
+    "sourceUrl": "https://www.nlw.edu.hk/%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26672111",
+    "nextStep": "校方已開始派表及收表。可在內地下載，未說明可否遙距交表。先向羅主任確認遞交方式。附出生證明、回港證或單程證等適用文件副本、最近成績表副本及貼表相片。",
+    "visit": "校方電話通知甄選日期，考慮孩子筆試、面試、原校成績、操行及活動表現。請確認到校時間。",
+    "entryTiming": "獲取錄者在面試後三個工作天內接獲電話通知，未列入讀月份。",
+    "formUrl": "https://www.nlw.edu.hk/wp-content/uploads/2024/05/%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8-OP.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "lcugps-2627",
+    "campusId": "5108740001",
+    "name": "李鄭屋官立小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "東京街 · 小二至小六全年收表",
+    "sourceUrl": "https://www.lcu.edu.hk/CP/pG/11/10/21",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "23868049",
+    "nextStep": "新來港兒童請先按校方指引聯絡教育局九龍塘教育服務中心（+852 3698 4108）辦理學位安排。一般申請須周一至五 09:00 至 16:30 親交一樓校務處，備出生及居港證件正副本、相片、成績或手冊、住址證明及家長身份證副本。",
+    "visit": "校方未列孩子到校日期，交表前先問孩子是否須同行。",
+    "entryTiming": "校方列明 9 月、11 月及 2 月入學。本學年下一個入讀月份為 2027 年 2 月，須獲校方確認。",
+    "formUrl": "https://www.lcu.edu.hk/download/Resource/SchoolAdmissionForm/Application%20Form%2026-27.pdf",
+    "yearRound": true,
+    "note": "小六優先年齡組為 2014 年 9 月 1 日至 2015 年 12 月 31 日出生。校方亦優先考慮在校生的兄弟姊妹。",
+    "category": "官立小學"
+  },
+  {
+    "id": "iws-2627",
+    "campusId": "6083190002",
+    "name": "香島華德福學校",
+    "district": "中西區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "西環 · Class 2 至 6 · 學期中入讀",
+    "sourceUrl": "https://iws.edu.hk/admissions/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "limited",
+    "status": "accepting",
+    "phone": "55433251",
+    "nextStep": "先參加簡介會或參觀學校，再網上交表及繳費。網上系統要求上載已簽署的申請表、孩子香港身份證及照片。人在內地或未有香港身份證，請先向招生處確認參觀及證件安排。",
+    "visit": "校方會約見家庭，通過面試的孩子須到校試讀至少兩天。校網列幼稚園至中學部地址為西環堅彌地城海旁 20 號 1 樓，出發前以邀請通知為準。",
+    "entryTiming": "本學年可在第二學期結束前（2027 年 3 月）入讀，4 至 6 月不收新生。確實月份按錄取安排。",
+    "applicationUrl": "https://iws.edu.hk/admissions/apply/",
+    "formUrl": "https://iws.edu.hk/wp-content/uploads/2025/09/Application-fillable-Feb2025.pdf",
+    "note": "校方稱各級僅餘少量學位，額滿即止。Class 6 出生日期指引為 2014 年 7 月 1 日至 2015 年 6 月 30 日。3 月是入讀時限，未列交表截止日。",
+    "category": "私立小學"
+  },
+  {
+    "id": "hanacademy-2627",
+    "campusId": "6078190001",
+    "name": "漢鼎書院",
+    "district": "南區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "黃竹坑 · Year 3 至 7（Year 7 屬初中課程）",
+    "sourceUrl": "https://www.hanacademy.edu.hk/tc/admission?tab=procedures",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "39986300",
+    "nextStep": "可從內地在校網按「點擊此處開始在線申請」，以家長本人的聯絡資料申請。若系統未顯示所需年級或入讀時間，請電郵 admission@hanacademy.edu.hk 查詢。",
+    "visit": "校方按年齡分組面試及筆試，未公布是否可遙距進行。請先確認孩子赴港時間。",
+    "entryTiming": "校方接受中途插班，未列固定入讀月份。",
+    "applicationUrl": "https://hanacademy.schoolis.cn/newsis/form-link?linkId=200632",
+    "gradeGuideUrl": "https://cdn.prod.website-files.com/611e55c8461d27447ac996eb/67c02e58f4830d37eb67776a_Han%20Academy%20Year%20Group%20Placement.png",
+    "yearRound": true,
+    "note": "按校方年級對照，香港小二至小五對應 Year 3 至 6。香港小六對應 Year 7，修讀初中課程，並非該校小學部 Year 6。",
+    "category": "私立小學"
+  },
+  {
+    "id": "discoverymind-2627",
+    "campusId": "5903710002",
+    "name": "弘志學校",
+    "district": "離島區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "東涌小學部 · Year 2 至 6",
+    "sourceUrl": "https://discoverymind.edu.hk/admission-procedures/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "29150666",
+    "nextStep": "可在內地開戶網上遞表。備孩子證件相、出生證明、護照相片頁、受養人簽證、最近成績表，以及家長香港身份證或護照副本。持其他居港證件可先向 admissions_dmps@discoverymind.edu.hk 查詢。",
+    "visit": "校方列有會面環節，未列明孩子須否到校或是否可遙距進行，日期個別確認。",
+    "entryTiming": "本學年截至 2027 年 6 月，可年中申請。個別入讀月份須校方確認。",
+    "applicationUrl": "https://fs19.formsite.com/DiscoveryMind/Admission/index",
+    "yearRound": true,
+    "note": "按校方出生年份表，Year 6 對應 2015 年出生的孩子。全年接受申請，實際學位須確認。",
+    "category": "私立小學"
+  },
+  {
+    "id": "nis-tp-2627",
+    "campusId": "2155200001",
+    "name": "NORWEGIAN INTERNATIONAL SCHOOL",
+    "district": "大埔區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "大埔錦山路 · 英制 Year 3 至 6",
+    "sourceUrl": "https://nis.edu.hk/admission/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26580341",
+    "nextStep": "可從內地使用 Primary 網上申請表。小學申請費港幣 900 元，請按出生年份選級，未有空缺可列入候補。",
+    "visit": "校方另約孩子面試，可能以小組形式進行，亦可能邀請第二次評估或到校體驗一天。未列是否可網上面試。",
+    "entryTiming": "最後面試或體驗日後一般兩星期內通知結果，入讀月份未定。",
+    "guidanceUrl": "https://nis.edu.hk/",
+    "applicationUrl": "https://nis.edu.hk/admission/nis-primary-form/",
+    "yearRound": true,
+    "note": "按校方年齡表，Year 3 至 6 約對應香港小二至小五，適用出生年份為 2016 至 2019 年。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "sais-hmt-2627",
+    "campusId": "6056380001",
+    "name": "STAMFORD AMERICAN SCHOOL HONG KONG",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "何文田小學部 · Grade 2 至 5",
+    "sourceUrl": "https://www.sais.edu.hk/admissions/online-application/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "limited",
+    "status": "accepting",
+    "phone": "34674500",
+    "nextStep": "可從內地在家長平台填表、上載文件，勾選 Parent Statement 後提交。入學前須備妥有效居港文件。沒有學位時校方會安排候補。",
+    "visit": "Grade 2 至 5 的孩子須到校參與上午課堂試讀，日期由校方安排。",
+    "entryTiming": "接受學年中途申請，入讀月份須確認。",
+    "gradeGuideUrl": "https://www.sais.edu.hk/admissions/grade-listings/",
+    "guidanceUrl": "https://www.sais.edu.hk/admissions/assessment-overview/",
+    "applicationUrl": "https://applications.cognita.com/sais-hk-portal/login/",
+    "note": "校方只稱小學部餘額有限，未分年級公布。Grade 6 屬中學部。",
+    "category": "私立小學"
+  },
+  {
+    "id": "discoverymind-2728",
+    "campusId": "5903710002",
+    "name": "弘志學校",
+    "district": "離島區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "東涌小學部 · Year 2 至 6",
+    "sourceUrl": "https://discoverymind.edu.hk/admission-procedures/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "29150666",
+    "nextStep": "可在內地開戶網上遞表。備孩子證件相、出生證明、護照相片頁、受養人簽證、最近成績表，以及家長香港身份證或護照副本。持其他居港證件可先向 admissions_dmps@discoverymind.edu.hk 查詢。",
+    "visit": "校方列有會面環節，未列明孩子須否到校或是否可遙距進行，日期個別確認。",
+    "entryTiming": "學年為 2027 年 8 月至 2028 年 6 月。個別入讀月份須校方確認。",
+    "applicationUrl": "https://fs19.formsite.com/DiscoveryMind/Admission/index",
+    "yearRound": true,
+    "note": "按校方出生年份表，Year 6 對應 2016 年出生的孩子。全年接受申請，實際學位須確認。",
+    "category": "私立小學"
+  },
+  {
+    "id": "nis-tp-2728",
+    "campusId": "2155200001",
+    "name": "NORWEGIAN INTERNATIONAL SCHOOL",
+    "district": "大埔區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "大埔錦山路 · 英制 Year 3 至 6",
+    "sourceUrl": "https://nis.edu.hk/admission/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26580341",
+    "nextStep": "可從內地使用 Primary 網上申請表。小學申請費港幣 900 元，請按出生年份選級，未有空缺可列入候補。",
+    "visit": "校方另約孩子面試，可能以小組形式進行，亦可能邀請第二次評估或到校體驗一天。未列是否可網上面試。",
+    "entryTiming": "最後面試或體驗日後一般兩星期內通知結果，入讀月份未定。",
+    "guidanceUrl": "https://nis.edu.hk/",
+    "applicationUrl": "https://nis.edu.hk/admission/nis-primary-form/",
+    "yearRound": true,
+    "note": "按校方年齡表，Year 3 至 6 約對應香港小二至小五，適用出生年份為 2017 至 2020 年。",
+    "category": "國際學校（小學）"
+  },
+  {
+    "id": "sais-hmt-2728",
+    "campusId": "6056380001",
+    "name": "STAMFORD AMERICAN SCHOOL HONG KONG",
+    "district": "九龍城區",
+    "academicYear": "2027/28",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "何文田小學部 · Grade 2 至 5",
+    "sourceUrl": "https://www.sais.edu.hk/admissions/online-application/",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "34674500",
+    "nextStep": "可從內地在家長平台填表、上載文件，勾選 Parent Statement 後提交。入學前須備妥有效居港文件。沒有學位時校方會安排候補。",
+    "visit": "Grade 2 至 5 的孩子須到校參與上午課堂試讀，日期由校方安排。",
+    "entryTiming": "本輪為 2027 年 8 月入學。",
+    "gradeGuideUrl": "https://www.sais.edu.hk/admissions/grade-listings/",
+    "guidanceUrl": "https://www.sais.edu.hk/admissions/assessment-overview/",
+    "applicationUrl": "https://applications.cognita.com/sais-hk-portal/login/",
+    "assessmentPriorityBy": "2026-10-31",
+    "note": "2026 年 10 月 31 日為首輪評估收件期限。校方仍接受 2027/28 申請，按學位及優先次序處理。Grade 6 屬中學部。",
+    "category": "私立小學"
+  },
+  {
+    "id": "lskps-2627",
+    "campusId": "5356300001",
+    "name": "香港青年協會李兆基小學",
+    "district": "元朗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "天水圍 · 12 月至 1 月、5 至 6 月查詢插班",
+    "sourceUrl": "https://www.lskps.edu.hk/%E6%8F%92%E7%8F%AD%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "24481011",
+    "nextStep": "校方要求在指定月份先致電查詢，有空缺才交表。申請表可選一至六年級，須交回校務處，未列能否遙距遞交。附出生及居港證明、最近成績及證書副本。",
+    "visit": "須參加入學評估及面談，孩子到校日期待校方通知。",
+    "entryTiming": "申請表可填期望入讀年月，實際月份待確認。",
+    "contactFirst": true,
+    "formUrl": "https://www.lskps.edu.hk/sites/default/files/pdf/shen_qing_yi_zhi_liu_nian_ji_cha_ban_biao_ge__1.pdf",
+    "note": "官網只列每年查詢月份，未確認小六現時有位。",
+    "category": "資助小學"
+  },
+  {
+    "id": "yotps-2627",
+    "campusId": "1149280001",
+    "name": "仁愛堂劉皇發夫人小學",
+    "district": "屯門區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "安定邨 · 插班指引未列學年",
+    "sourceUrl": "https://www.yotps.edu.hk/sites/default/files/2025-01/%E6%8F%92%E7%8F%AD%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "24510372",
+    "nextStep": "先致電確認本學年收表情況。須到地下傳達處交表，可委託他人帶授權書及家長證件副本代交。備貼相表格、出生及家長身份證明正副本、最近成績及個人履歷。",
+    "visit": "校方電話通知孩子筆試及面試日期，未列交表時孩子是否須同行。",
+    "entryTiming": "未列入讀月份。",
+    "standingGuide": true,
+    "formUrl": "https://www.yotps.edu.hk/sites/default/files/2025-01/%E6%8F%92%E7%8F%AD%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8-%E7%B4%85_0.pdf",
+    "note": "表格可選小六，校方未列本學年收表期限。",
+    "category": "資助小學"
+  },
+  {
+    "id": "bwcss-2627",
+    "campusId": "5168800001",
+    "name": "香海正覺蓮社佛教黃藻森學校",
+    "district": "西貢區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "round": "景林邨 · 各級插班查詢",
+    "sourceUrl": "https://www.bwcss.edu.hk/index.php?s=4_263",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26234773",
+    "nextStep": "校方提供小一至小六插班表格。先致電確認所報年級是否仍收表、是否可從內地遞交及所需證明。表格要求填寫報讀學年與年級。",
+    "visit": "未公布孩子到校及考核日期。",
+    "entryTiming": "未列入讀月份。",
+    "contactFirst": true,
+    "formUrl": "https://www.bwcss.edu.hk/gallery/webcontent/764f0da72bf37942ec94379af46d073c.pdf",
+    "note": "校網有申請表，未明列當前收表時段。",
+    "category": "資助小學"
+  },
+  {
+    "id": "chungsing-2627",
+    "campusId": "5116250002",
+    "name": "鐘聲學校",
+    "district": "元朗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P3",
+      "P4"
+    ],
+    "round": "元朗舊墟路 · 只收小三及小四",
+    "sourceUrl": "https://www.chungsing.edu.hk/tc/2026-2027%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "24762505",
+    "nextStep": "須到校務處交表，不接受郵寄。周一至五 09:00 至 16:00，周六 09:00 至 12:00。帶貼相申請表、身份證明、最近一年成績及獎項副本。個人檔案如有，最多六張雙面 A4 紙。",
+    "visit": "通過初選才獲電話通知孩子參加中、英、數筆試，日期待通知。",
+    "entryTiming": "未列入讀月份。",
+    "guidanceUrl": "https://www.chungsing.edu.hk/sites/default/files/files/260608_3.pdf",
+    "formUrl": "https://www.chungsing.edu.hk/sites/default/files/files/260608_4.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "lctms-2627",
+    "campusId": "1156810001",
+    "name": "李志達紀念學校",
+    "district": "北區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "上水 · 額滿即止",
+    "sourceUrl": "https://lctms.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F.html",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26738581",
+    "nextStep": "周一至五 09:00 至 16:00 親臨校務處辦理，未列遙距遞交方式。貼上相片，只須附今年及上年成績表副本。校方不接受電話查詢面試結果。",
+    "visit": "報名時孩子不用到校。獲選者另接電話通知面試。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://lctms.edu.hk/pdf/2526/2627%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "skhstthomas-2627",
+    "campusId": "5136360002",
+    "name": "聖公會聖多馬小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "東沙島街 · 小二至小五",
+    "sourceUrl": "https://www.skhstthomas.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "27793076",
+    "nextStep": "可從內地寄往九龍深水埗東沙島街 145 號校務處，亦可親交。附適用的出生及香港身份證明、單程證及最近兩年成績副本、證件相和已貼港幣 2.4 元郵票的白色回郵信封。持其他證件請先核對要求。",
+    "visit": "獲邀面試及筆試者另接電話通知，日期未定。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.skhstthomas.edu.hk/sites/default/files/files/cha_ban_sheng_bao_ming_biao_26-27.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "skhstandrews-2627",
+    "campusId": "5546500001",
+    "name": "聖公會聖安德烈小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "海麗街 · 小二至小五",
+    "sourceUrl": "https://www.skhstandrews.edu.hk/%E5%85%A5%E5%AD%B8%E8%B3%87%E8%A8%8A/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "29591551",
+    "nextStep": "家長或監護人須親身交表，未列遙距申請方式。備出生證明、最近兩次考試成績及活動、服務證明副本。",
+    "visit": "孩子須面試及參加中、英、數筆試。初步入選者另獲通知第二次面試，可能需要再次赴港。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.skhstandrews.edu.hk/index.php?route=file/download&file_id=156",
+    "category": "資助小學"
+  },
+  {
+    "id": "wsk-2627",
+    "campusId": "1147660001",
+    "name": "順德聯誼總會胡少渠紀念小學",
+    "district": "屯門區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "安定邨 · 小二至小五",
+    "sourceUrl": "https://www.wsk.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=159&pageId=307&nnnid=99",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "24503833",
+    "nextStep": "交回校務處，未列遙距交表方式。周一至五 09:00 至 17:00，周六 09:00 至 12:00。附出生證明、最近成績及獎狀副本。",
+    "visit": "審閱成績後電話通知合適的孩子參加入學試，考試日期待公布。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.wsk.edu.hk/CustomPage/159/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A82023.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "smps-shatin-2627",
+    "campusId": "1155090001",
+    "name": "沙田循道衛理小學",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "廣源邨 · 小二至小五",
+    "sourceUrl": "https://www.smps.edu.hk/tc/school-admissions",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "26366533",
+    "nextStep": "可從內地先電郵申請表至 smps@smps.edu.hk 或親交。校方要求核對出生及居港證明和最近兩次成績表正副本，另收行政費港幣 20 元。請先確認核對及付款方式。",
+    "visit": "有學位且符合資格才安排孩子面試，日期另行通知。",
+    "entryTiming": "合資格者面試後盡快安排入學，未定月份。",
+    "email": "smps@smps.edu.hk",
+    "formUrl": "https://www.smps.edu.hk/sites/default/files/download/cha_ban_sheng_shen_qing_biao__0.pdf",
+    "guidanceUrl": "https://www.smps.edu.hk/sites/default/files/download/cha_ban_sheng_xu_zhi_.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "skwtts-2627",
+    "campusId": "5138570001",
+    "name": "筲箕灣崇真學校",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "巴色道 · 小二至小四",
+    "sourceUrl": "https://www.skwtts.edu.hk/zh_tw/site/view?name=%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "25606272",
+    "nextStep": "可從內地電郵至 admission@skwtts.edu.hk，亦可郵寄或親交。校方提供繁簡中文及英文表格。附出生證明、近兩年成績、獎狀及學習資料副本。",
+    "visit": "符合資格者在校方收件後 14 個工作天內獲電話通知安排筆試，孩子到校日期待通知。",
+    "entryTiming": "未列入讀月份。",
+    "email": "admission@skwtts.edu.hk",
+    "formUrl": "https://www.skwtts.edu.hk/uploads/files/%E5%90%84%E9%A1%9E%E8%A1%A8%E6%A0%BC/2627/%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A82026_%E7%B0%A1.pdf",
+    "note": "下載按鈕連到校方簡體表格，其他版本請見學校原文。",
+    "category": "資助小學"
+  },
+  {
+    "id": "kwmwps-2627",
+    "campusId": "5504690001",
+    "name": "中華基督教會基慧小學(馬灣)",
+    "district": "荃灣區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "馬灣 · 小二至小五全年插班",
+    "sourceUrl": "https://www.kwmwps.edu.hk/?p=8676",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "29863111",
+    "nextStep": "可從內地電郵至 info@kwmwps.edu.hk，或寄往新界馬灣珀林路 12 號校務處，信封註明「申請2026-27年度插班生」。附最近測考成績及身份證明副本。內地出生須備通行證、載有出生日期的正式文件及相關證明。",
+    "visit": "成績及操行良好者另獲通知安排入學筆試及面試，未列到校日期。",
+    "entryTiming": "全年接受申請，未列確實入讀月份。",
+    "email": "info@kwmwps.edu.hk",
+    "guidanceUrl": "https://www.kwmwps.edu.hk/wp-content/uploads/2026/09/2026-2027%E5%B9%B4%E5%BA%A6%E6%8F%92%E7%8F%AD%E7%94%9F%E9%80%9A%E5%91%8A%E5%85%A8%E5%B9%B4_2.pdf",
+    "yearRound": true,
+    "category": "資助小學"
+  },
+  {
+    "id": "sfacs-2627",
+    "campusId": "5140550003",
+    "name": "聖方濟愛德小學",
+    "district": "深水埗區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "石硤尾 · 小二至小五",
+    "sourceUrl": "https://www.sfacs.edu.hk/tc/2026-2027%E5%B9%B4%E5%BA%A6-%E5%85%A5%E8%AE%80%E6%9C%AC%E6%A0%A1%E4%B8%80%E8%87%B3%E4%BA%94%E5%B9%B4%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E9%80%9A%E5%91%8A",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "27772752",
+    "nextStep": "可從內地郵寄至深水埗石硤尾偉智街 7 號或親交。附貼相表格、出生證明、歷年成績及獎項副本、領洗紙副本（如有）。報名費港幣 20 元，可用支票，郵寄前請確認付款方式。",
+    "visit": "電郵通知中、英、數及常識筆試，兩星期內電郵公布筆試結果。通過者再獲電話通知面試。",
+    "entryTiming": "未列入讀月份。",
+    "formUrl": "https://www.sfacs.edu.hk/sites/default/files/files/2026-2027nian_du_yi_zhi_wu_nian_ji_cha_ban_sheng_shen_qing_biao_.pdf",
+    "guidanceUrl": "https://www.sfacs.edu.hk/sites/default/files/files/2026-2027nian_du_yi_zhi_wu_nian_ji_cha_ban_sheng_tong_gao_.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "stps-hunghom-2627",
+    "campusId": "5136440001",
+    "name": "聖公會聖提摩太小學",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "round": "紅磡 · 小二至小五",
+    "sourceUrl": "https://www.stps.edu.hk/zh_tw/site/view?name=%E5%B0%8F%E4%BA%8C%E8%87%B3%E5%B0%8F%E4%BA%94%E6%8F%92%E7%8F%AD%E7%94%9F",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "23625953",
+    "nextStep": "填表後交校方，未列能否從內地遙距交表。附出生證明副本、最近兩年成績表、活動及服務證明、推薦信（如有）。申請人須具在港入學條件。",
+    "visit": "電話安排中、英、數筆試，有需要再約見孩子與家長或監護人。",
+    "entryTiming": "取錄者於筆試後兩星期內獲電話通知，入讀月份未列明。",
+    "formUrl": "https://www.stps.edu.hk/uploads/files/apply_school/p2p5/20260527_4.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "skhwc-2627",
+    "campusId": "1155250001",
+    "name": "聖公會榮真小學",
+    "district": "北區",
+    "academicYear": "2026/27",
+    "grades": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "round": "粉嶺 · 下學期插班查詢",
+    "sourceUrl": "https://www.skhwc.edu.hk/%E6%8F%92%E7%8F%AD%E7%94%9F%E7%94%B3%E8%AB%8B",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26703338",
+    "nextStep": "校方提供下學期表格，未明列收表期限或遞交方式。先致電或電郵 info@skhwc.edu.hk 確認能否從內地申請。備學生近照及學習、活動資料。",
+    "visit": "孩子是否須到校及日期待校方確認。",
+    "entryTiming": "2026/27 下學期，未列入讀月份。",
+    "contactFirst": true,
+    "formUrl": "https://www.skhwc.edu.hk/sites/default/files/files/2026-2027_Xia_Xue_Qi_Cha_Ban_Sheng_Shen_Qing_Biao_Ge_P1-4.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "htps-2627",
+    "campusId": "1313500001",
+    "name": "聖三一堂小學",
+    "district": "九龍城區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "富寧街 · 少量學位查詢",
+    "sourceUrl": "https://www.htps.edu.hk/?page_id=1494&lang=en",
+    "checkedOn": "2026-12-24",
+    "vacancy": "limited",
+    "status": "accepting",
+    "phone": "27110928",
+    "nextStep": "先致電校務處確認所需年級是否有學位及能否從內地遞交。校方未列本輪收生年級。",
+    "visit": "未公布孩子到校安排。",
+    "entryTiming": "未列入讀月份。",
+    "contactFirst": true,
+    "note": "校方只表示尚有少量學位，未公布分級餘額。",
+    "category": "私立小學"
+  },
+  {
+    "id": "sap-2627",
+    "campusId": "5138220001",
+    "name": "滬江小學",
+    "district": "東區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "鰂魚涌 · 下學期插班",
+    "sourceUrl": "https://www.sap.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=78&pageId=290&nnnid=195",
+    "checkedOn": "2026-12-24",
+    "vacancy": "conditional",
+    "status": "accepting",
+    "phone": "28844775",
+    "nextStep": "先確認可申請年級。可從內地郵寄至香港鰂魚涌康怡花園康盛街 14 號校務處或親交。附出生或居港證明、最近兩年成績及其他成就或活動證明副本。",
+    "visit": "有合適名額才聯絡家庭安排孩子筆試及面試，日期待通知。",
+    "entryTiming": "2026/27 下學期，表格可填入學月份，實際日期待確認。",
+    "formUrl": "https://www.sap.edu.hk/CustomPage/78/%E6%BB%AC%E6%B1%9F%E5%B0%8F%E5%AD%B8_%E6%8F%92%E7%8F%AD%E7%94%9F_%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8_%E7%BE%85.pdf",
+    "category": "資助小學"
+  },
+  {
+    "id": "plkshs-2627",
+    "campusId": "1146340002",
+    "name": "保良局蕭漢森小學",
+    "district": "沙田區",
+    "academicYear": "2026/27",
+    "grades": [],
+    "round": "火炭 · 下學期插班",
+    "sourceUrl": "https://www.plkshs.edu.hk/sites/default/files/pdf/2026-2027%E5%B9%B4%E5%BA%A6%E4%B8%8A%E5%AD%B8%E6%9C%9F%E6%8F%92%E7%8F%AD%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+    "checkedOn": "2026-12-24",
+    "vacancy": "unknown",
+    "status": "accepting",
+    "phone": "26041966",
+    "nextStep": "先確認可申請年級。須親身到火炭坳背灣街 3 號交表，周一至五 09:00 至 17:00，周六 09:00 至 12:00。附近照、出生證明及最近成績副本。",
+    "visit": "未列孩子到校日期，請先確認是否須同行。",
+    "entryTiming": "2026/27 下學期，未列入讀月份。",
+    "category": "資助小學"
   }
 ]
