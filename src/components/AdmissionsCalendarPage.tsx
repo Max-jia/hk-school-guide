@@ -149,6 +149,7 @@ export default function AdmissionsCalendarPage({ locale }: { locale: Locale }) {
       <p className="mt-4 max-w-3xl leading-7">{t("準備2027年9月入學，部分學校在2026年12月就會截止收表。這裏選錄已核實的校本報名、教育局申請及學期中插班日期。點開官方公告可查交表手續。")}</p>
       <p className="mt-2 text-sm text-stone-600">{t("公告核對")} {dateLabel(checkedOn)} · {t("所有時間均為香港時間")}</p>
       <nav className="mt-4 flex flex-wrap gap-5 text-sm underline underline-offset-4">
+        <a href={localeHref("/tools/primary-transfer",locale)}>{t("按年級找小學插班")}</a>
         <a href="#calendar-results">{t("查收表截止日期")}</a>
         <a href="#interviews">{t("中一面試")}</a>
         <a href="#open-days">{t("小學開放日")}</a>

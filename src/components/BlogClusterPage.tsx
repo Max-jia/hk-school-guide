@@ -2,6 +2,7 @@ import KindergartenInterviewIndex from "@/components/KindergartenInterviewIndex"
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { clusterArticles, clusterCoreArticle, type BlogCluster } from "@/lib/blog-clusters";
+import { schoolComparisonStages } from "@/lib/school-comparison-series";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import { collectionSchema } from "@/lib/collection-schema";
 import { serializeJsonLd } from "@/lib/structured-data";
@@ -12,8 +13,29 @@ function titleFor(entry: { title: string; scTitle?: string }, locale: Locale): s
 
 export default function BlogClusterPage({ cluster, locale }: { cluster: BlogCluster; locale: Locale }) {
   const core = clusterCoreArticle(cluster);
-  const articles = clusterArticles(cluster).filter((entry) => entry.slug !== cluster.coreSlug);
+  const seriesArticles = clusterArticles(cluster);
+  const articles = seriesArticles.filter((entry) => entry.slug !== cluster.coreSlug);
   const isSeries = cluster.kind === "series";
+  const comparisonGroups = cluster.slug === "popular-school-comparisons"
+    ? ([ ["kg", "幼稚園"], ["primary", "小學"], ["secondary", "中學"] ] as const).map(([level, title]) => ({
+      level, title, articles: seriesArticles.filter((entry) => schoolComparisonStages[entry.slug as keyof typeof schoolComparisonStages] === level),
+    }))
+    : [];
+  const ArticleTitle = comparisonGroups.length ? "h4" : "h3";
+  const seriesList = (entries: typeof seriesArticles) => (
+    <ol className="grid gap-4 p-0">
+      {entries.map((entry) => (
+        <li key={entry.slug} className="list-none">
+          <a href={localeHref(`/blog/${entry.slug}`, locale)} className="block rounded-xl border border-[var(--p-gray-300)] p-5 text-[var(--p-fg)] no-underline hover:bg-[var(--p-bg-yellow)] focus-visible:outline-2 focus-visible:outline-offset-2">
+            <span className="text-sm text-[var(--p-secondary)]">{L("第", locale)} {seriesArticles.indexOf(entry) + 1} {L("篇", locale)} / {seriesArticles.length}</span>
+            {cluster.sections && <span className="ml-3 text-sm text-[var(--p-secondary)]">{L(cluster.sections.find((section) => section.articleSlugs.includes(entry.slug))?.title ?? "", locale)}</span>}
+            <ArticleTitle className="mb-0 mt-2 font-serif text-xl font-bold">{titleFor(entry, locale)}</ArticleTitle>
+            <p className="mb-0 mt-2 text-sm leading-relaxed text-[var(--p-secondary)]">{L(locale === "sc" && entry.scTease ? entry.scTease : entry.tease, locale)}</p>
+          </a>
+        </li>
+      ))}
+    </ol>
+  );
   const path = `/blog/topics/${cluster.slug}`;
   const schema = collectionSchema({ path, title: cluster.title, description: cluster.description, locale,
     breadcrumbs: [{ name: "首頁", path: "/" }, { name: "擇校文章", path: "/blog" }, { name: cluster.title, path }],
@@ -51,18 +73,15 @@ export default function BlogClusterPage({ cluster, locale }: { cluster: BlogClus
             {cluster.sections && <nav aria-label={L("分类目录", locale)} className="mb-5 flex flex-wrap gap-3">
               {cluster.sections.map((section) => <a key={section.clusterSlug} href={localeHref(`/blog/topics/${section.clusterSlug}`, locale)} className="rounded-lg border border-[var(--p-gray-300)] px-4 py-2 text-sm font-semibold">{L(section.title, locale)} · {section.articleSlugs.length} {L("篇", locale)}</a>)}
             </nav>}
-            <ol className="grid gap-4 p-0">
-              {clusterArticles(cluster).map((entry, index) => (
-                <li key={entry.slug} className="list-none">
-                  <a href={localeHref(`/blog/${entry.slug}`, locale)} className="block rounded-xl border border-[var(--p-gray-300)] p-5 text-[var(--p-fg)] no-underline hover:bg-[var(--p-bg-yellow)] focus-visible:outline-2 focus-visible:outline-offset-2">
-                    <span className="text-sm text-[var(--p-secondary)]">{L("第", locale)} {index + 1} {L("篇", locale)} / {cluster.articleSlugs.length}</span>
-                    {cluster.sections && <span className="ml-3 text-sm text-[var(--p-secondary)]">{L(cluster.sections.find((section) => section.articleSlugs.includes(entry.slug))?.title ?? "", locale)}</span>}
-                    <h3 className="mb-0 mt-2 font-serif text-xl font-bold">{titleFor(entry, locale)}</h3>
-                    <p className="mb-0 mt-2 text-sm leading-relaxed text-[var(--p-secondary)]">{L(locale === "sc" && entry.scTease ? entry.scTease : entry.tease, locale)}</p>
-                  </a>
-                </li>
-              ))}
-            </ol>
+            {comparisonGroups.length ? <>
+              <nav aria-label={L("按学段跳转", locale)} className="mb-5 flex flex-wrap gap-3">
+                {comparisonGroups.map(({ level, title, articles }) => <a key={level} href={`#comparison-${level}`} className="rounded-lg border border-[var(--p-gray-300)] px-4 py-2 text-sm font-semibold">{L(title, locale)} · {articles.length} {L("篇", locale)}</a>)}
+              </nav>
+              {comparisonGroups.map(({ level, title, articles }) => <section key={level} id={`comparison-${level}`} className="mt-8 scroll-mt-24" aria-labelledby={`comparison-${level}-heading`}>
+                <h3 id={`comparison-${level}-heading`} className="font-serif text-xl font-bold">{L(title, locale)}</h3>
+                {seriesList(articles)}
+              </section>)}
+            </> : seriesList(seriesArticles)}
           </section>
         )}
 

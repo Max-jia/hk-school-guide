@@ -3,6 +3,7 @@ import { L, localeHref, type Locale } from "@/lib/i18n";
 import blogMeta from "@/content/blog-meta.json";
 
 const ADMISSION_LINKS = [
+  { label: "小学插班公告", href: "/tools/primary-transfer" },
   { label: "439校中学语言与DSE透明度", href: "/lists/secondary-emi-dse-2026" },
   { label: "708校幼稚园停办与K1空缺", href: "/lists/kg-closures-vacancies" },
   { label: "93所直私小学五年学费变化", href: "/lists/primary-fee-changes" },

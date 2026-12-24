@@ -1,4 +1,16 @@
 {
+  "pui-kiu-international-kindergarten": {
+    "tc": {
+      "name": "培僑國際幼稚園暨幼兒園",
+      "label": "幼稚園報告 · 品牌總覽 · A",
+      "version": "274507094cd2"
+    },
+    "sc": {
+      "name": "培侨国际幼稚园暨幼儿园",
+      "label": "幼稚园报告 · 品牌总览 · A",
+      "version": "9fc77b7f3bc1"
+    }
+  },
   "plk-li-tsui-chung-sing-kg": {
     "tc": {
       "name": "保良局李徐松聲紀念幼稚園",

@@ -108,6 +108,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    { url: `${SITE_URL}/tools/primary-transfer`, lastModified: "2026-12-24", changeFrequency: "daily", priority: 0.7 },
     { url: `${SITE_URL}/tools/admissions-calendar-2027`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/tools/kg-subsidy-calculator`, lastModified: "2026-12-09", changeFrequency: "yearly", priority: 0.7 },
     { url: `${SITE_URL}/tools/p1-self-check`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.6 },

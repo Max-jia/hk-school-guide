@@ -18,7 +18,9 @@ for (const [key, asset] of Object.entries(manifest)) {
   assert.equal(JSON.stringify(rows), JSON.stringify(stage === "kindergarten" ? kgDirectoryRows() : stageDirectoryRows(stage, locale)), `${key}: serialized public facts changed`);
   if (stage === "kindergarten") {
     const filtered = filterKindergartens(rows, { ...emptyKgFilters(), q: "維多利亞" }, "维多利亚");
-    assert.equal(filtered.length, 12);
+    const victoriaIds = rows.filter(row => row.name.includes("維多利亞")).map(row => row.number);
+    assert.equal(victoriaIds.length, 13);
+    assert.deepEqual(filtered.map(row => row.number).sort(), victoriaIds.sort());
     assert.ok(filtered.every(row => !rows.slice(0, 50).some(first => row.slug === first.slug)));
   }
   if (key === "primary-sc") assert.equal(rows.filter(row => row.schoolNet === "41").length, 9);

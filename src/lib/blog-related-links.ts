@@ -267,7 +267,7 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedConfig> = {
   "maryknoll-vs-st-marys-primary": entry("primary", "兩校選擇", [G.vsSeries, G.net], [report("mcs"), report("smcs")], "文中學校與指南"),
   "luk-hing-too-vs-wong-kam-fai-primary": entry("primary", "兩校選擇", [G.vsSeries, G.pOffer], [report("plklht"), report("wkf")], "文中學校與指南"),
   "hk-k1-results-calendar-2027-28": entry("kindergarten", "K1放榜 · 注册", [G.kLhResult, G.kResultActions], [G.stcat, G.kWait], "校本通知与候补"),
-  "learning-habitat-k1-results-2027-28": entry("kindergarten", "学之园K1 · 查榜", [G.kCalendar, G.kResultActions], [report("lh", "学之园幼稚园深度报告", "校舍比较、学费与升小去向"), guide("learning-habitat-chatham-lv-kg-interview-guide", "学之园昇御海逸面试", "核对校舍与面试安排"), G.kWait], "深度报告与面试"),
+  "learning-habitat-k1-results-2027-28": entry("kindergarten", "学之园K1 · 查榜", [G.kCalendar, G.kResultActions], [report("lh", "学之园幼稚园深度报告", "校舍比较、学费与升小去向"), guide("learning-habitat-chatham-lv-kg-interview-guide", "学之园昇御海逸面试", "核对校舍与面试安排"), G.kWait], "深度报告与面试", [A.kg]),
   "hk-english-putonghua-kindergarten-comparison": entry("kindergarten", "教学语言 · 英普班", [G.english, G.pn], [guide("tsung-tsin-kg-interview-guide", "崇真幼稚园面试", "分清中英文部及英普部"), G.stcat], "校本申请"),
   "hk-s1-discretionary-new-arrivals-2027": entry("secondary", "新来港 · 中一申请", [G.sNew, G.sSelf], [G.sTransfer, G.sOverview], "后续入学途径"),
   "primary-net-62-analysis": entry("primary", "校网分析 · 申请与升学", [G.through, G.net], [G.psp, G.pNetTopic], "制度与选校", [A.net, A.simulator]),

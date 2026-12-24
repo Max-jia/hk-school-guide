@@ -169,6 +169,7 @@ function Hub({ locale }: { locale: Locale }) {
         {go("/tools/primary-to-secondary-pathways", "一條龍／直屬／聯繫升中圖譜")}
         {go("/tools/hk-education-cost-calculator", "15年K1-S6學費總帳計算機")}
         {go("/tools/s1-discretionary-matcher", "中一自行兩校配對器")}
+        {go("/tools/primary-transfer", "小學插班公告")}
         {go("/tools/admissions-calendar-2027", "報名日曆")}
       </nav>
       <div className={nav + " mt-6"}>
