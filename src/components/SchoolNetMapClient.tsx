@@ -704,7 +704,7 @@ export default function SchoolNetMapClient({
                         <div className="min-w-0 font-semibold">
                           {sch.slug ? (
                             <a
-                              href={localeHref(`/schools/${sch.slug}`, locale)}
+                              href={localeHref(`/schools/primary/${sch.slug}`, locale)}
                               className={linkCls}
                             >
                               {sch.name}

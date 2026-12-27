@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
 import Link from "next/link";
 import StoryGrid from "@/components/StoryGrid";
 import SiteHeader from "@/components/SiteHeader";
@@ -10,15 +10,19 @@ import styles from "@/components/home/home-sections.module.css";
 import { L, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
-    languages: {
-      ...languageAlternates("/"),
-      en: "/en",
+export async function generateMetadata(_: unknown, parent: ResolvingMetadata): Promise<Metadata> {
+  const inherited = (await parent).openGraph;
+  return {
+    openGraph: { ...inherited, url: "/" },
+    alternates: {
+      canonical: "/",
+      languages: {
+        ...languageAlternates("/"),
+        en: "/en",
+      },
     },
-  },
-};
+  };
+}
 
 export default function Home({ locale = "tc" }: { locale?: Locale }) {
   const homeDescription = L("按幼稚园、小学和中学查找香港学校资料与深度报告，比较课程、学费、校网和升学路径，并使用小一派位及择校工具。", locale);

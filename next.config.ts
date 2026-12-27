@@ -23,7 +23,42 @@ const skhylRedirects = [
   { source: "/report-skhyl-tc.html", destination: "/reports/skhyl2", permanent: true },
 ];
 
+// Older releases linked schools on the P1 map without the /primary/ segment.
+// Match only schools in the map by EDB ID and net. Group literal alternatives
+// to avoid adding two platform routing rules per school.
+function schoolNetMapRedirects() {
+  const read = (name: string) =>
+    JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/content", name), "utf8"));
+  const { nets } = read("p1-nets.json") as {
+    nets: { net: string; schools: { no: string }[] }[];
+  };
+  const schools = read("selection-primary.json") as { id: string; net: string; slug: string }[];
+  const byId = new Map(schools.map((school) => [school.id, school]));
+  const groups: string[] = [];
+  for (const { net, schools: entries } of nets) {
+    for (const { no } of entries) {
+      const school = byId.get(no);
+      if (!school || school.net !== net) continue;
+      const { slug } = school;
+      if (!/^[a-z0-9-]+$/.test(slug) || ["kindergarten", "primary", "secondary"].includes(slug)) {
+        throw new Error(`Invalid school map slug for ${no}`);
+      }
+      const last = groups.length - 1;
+      if (last < 0 || groups[last].length + slug.length >= 900) groups.push(slug);
+      else groups[last] += "|" + slug;
+    }
+  }
+  return groups.flatMap((pattern) =>
+    ["", "/cn"].map((prefix) => ({
+      source: `${prefix}/schools/:slug(${pattern})`,
+      destination: `${prefix}/schools/primary/:slug`,
+      permanent: true,
+    }))
+  );
+}
+
 const legacyRedirects = [
+  ...schoolNetMapRedirects(),
   ...["", "/cn"].flatMap(prefix =>
     ["primary-net-40-analysis", "primary-net-40-analysis.html", "primary-net-40-analysis-tc.html"].map(old => ({
       source: `${prefix}/blog/${old}`, destination: `${prefix}/blog/net40-ranking`, statusCode: 301,

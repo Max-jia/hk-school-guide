@@ -68,15 +68,15 @@ const STORIES: Story[] = [
   },
   {
     title: "2027/28 K1 放榜日历",
-    tease: "9所幼稚园在哪里查结果？按学校查日期，再看获录、候补和暂未获学位各要怎么做。",
+    tease: "大坑真光12月28日电邮通知次轮结果。查9所幼稚园的放榜安排、注册期限和候补办法。",
     href: "/blog/hk-k1-results-calendar-2027-28",
     filter: "热文",
   },
   {
-    title: "学之园 K1 查榜入口",
-    tease: "2026年12月15日上午9时开放，18日下午1时关闭。获录家庭另收通知，留位期限看注册信。",
+    title: "学之园 K1 查榜后怎样跟进？",
+    tease: "网上查榜已于12月18日下午1时截止。获录后仍未收到注册信，或正在等候补，怎样联系学校？",
     href: "/blog/learning-habitat-k1-results-2027-28",
-    officialLink: { href: "https://www.learninghabitat.org/zh-hk/admission/online-application", label: "直接到学之园官网查榜" },
+    officialLink: { href: "https://www.learninghabitat.org/zh-hk/about-us/contact-us", label: "联系学之园查询" },
     filter: "热文",
   },
   {

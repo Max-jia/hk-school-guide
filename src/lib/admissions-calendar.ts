@@ -1,7 +1,7 @@
 import rows from "@/content/admissions-calendar-2027.json";
 
 export const calendarPath = "/tools/admissions-calendar-2027";
-export const checkedOn = "2026-12-09";
+export const checkedOn = "2026-12-27";
 export const stages = { pn: "PN／N1", k1: "K1／同齡幼兒班", p1: "小一新生", s1: "中一新生", pt: "小學插班", st: "中學插班" };
 export const intakes = { mid: "2026/27 學年中入學", next: "2027/28 學年入學" };
 export const statuses = { open: "收表期內", upcoming: "即將收表", undated: "截止日期未公布", closed: "已截止" };

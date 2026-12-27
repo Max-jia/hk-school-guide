@@ -36,7 +36,7 @@ export function calendarMetadata(locale: Locale): Metadata {
   };
 }
 const faq = [
-  { question: "錯過小一自行分配，還能辦理統派嗎？", answer: "之前沒有交過小一入學申請，可在2027年1月22日或以前向教育局補交。已經申請但沒有自行學位的家庭，等選校通知書再辦統派選校。兩項手續有各自的期限。" },
+  { question: "錯過小一自行分配，還能辦理統派嗎？", answer: "之前沒有交過小一入學申請，可在2027年1月22日或以前向教育局補交。已申請但未獲自行學位，按選校通知書在1月18至24日網上選校，或在1月23日、24日其中一天到指定統一派位中心辦理。1月18日仍未收到通知書，請聯絡教育局學位分配組。" },
   { question: "校方公布了下一輪面試日，應在那天前交表嗎？", answer: "有些學校提早截表。保良局譚歐陽少芳紀念幼稚園公布第三輪面試在1月16日，該通告沒有列第三輪交表期限。準備補報，先到網上系統查收表安排。" },
   { question: "怎樣找學期中轉校的收表期？", answer: "在學段選小學插班或中學插班，再選入學學年。想2027年2月轉校，選2026/27學年中；準備讀完這一年再升班，選2027/28學年。同一校兩輪收表，招收年級亦可能不同。" },
   { question: "孩子拿到取錄通知，在哪裏查留位限期？", answer: "按錄取通知上的校舍、班別及註冊時間辦理；K1家庭可另看放榜及留位日曆。報名表截止當天，通常還未到獲錄家庭註冊的階段。" },
@@ -146,8 +146,8 @@ export default function AdmissionsCalendarPage({ locale }: { locale: Locale }) {
     <header className="border-b border-stone-300 py-7 sm:py-10">
       <a href={localeHref("/tools",locale)} className="text-sm underline underline-offset-4">{t("選校工具")}</a>
       <h1 className="mt-4 font-serif text-3xl font-bold leading-tight sm:text-5xl">{t(title)}</h1>
-      <p className="mt-4 max-w-3xl leading-7">{t("準備2027年9月入學，部分學校在2026年12月就會截止收表。這裏選錄已核實的校本報名、教育局申請及學期中插班日期。點開官方公告可查交表手續。")}</p>
-      <p className="mt-2 text-sm text-stone-600">{t("公告核對")} {dateLabel(checkedOn)} · {t("所有時間均為香港時間")}</p>
+      <p className="mt-4 max-w-3xl leading-7">{t("準備2027年9月入學，請選2027/28學年。想在今個學年轉校，請選2026/27學年中入學。面試、註冊和交表各有期限，請按校方公告辦理。")}</p>
+      <p className="mt-2 text-sm text-stone-600">{t("最近更新部分招生公告")} {dateLabel(checkedOn)} · {t("所有時間均為香港時間")}</p>
       <nav className="mt-4 flex flex-wrap gap-5 text-sm underline underline-offset-4">
         <a href={localeHref("/tools/primary-transfer",locale)}>{t("按年級找小學插班")}</a>
         <a href="#calendar-results">{t("查收表截止日期")}</a>

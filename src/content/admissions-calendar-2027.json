@@ -3,11 +3,21 @@
     "stage": "pn",
     "intake": "next",
     "school": "香港民生幼稚園暨國際幼兒園",
-    "level": "學前班 PN",
+    "level": "學前班 PN 常規報名（往期記錄）",
     "start": "",
     "end": "2026-12-12",
     "source": "https://www.mansangkg.edu.hk/admissions?lang=cht",
-    "method": "在校方招生頁選學前班，再按校舍交表。接受2024年8月至2025年12月出生的孩子。"
+    "method": "這是香港民生的PN常規報名舊記錄，現頁已改列2027/28插班辦法，原截表日未再列出。可郵寄、傳真、電郵或親交插班表到所選校舍。九龍城民生書院幼兒園的N班另行招生。"
+  },
+  {
+    "stage": "pn",
+    "intake": "next",
+    "school": "民生書院幼兒園（九龍城東寶庭道8號）",
+    "level": "N班",
+    "start": "2027-01-22T10:00",
+    "end": "2027-01-25T16:00",
+    "source": "https://nursery.munsang.edu.hk/index.php?lang=zh&pid=np-80",
+    "method": "只接受2024年11月1日至2025年8月31日出生的孩子。1月22至25日每天上午10時至下午4時，用桌上電腦網上申請，須在一小時內完成。請列印報名表並保留編號。此校與香港民生幼稚園暨國際幼兒園分開招生。"
   },
   {
     "stage": "pn",
@@ -17,7 +27,7 @@
     "start": "2026-09-14T10:00",
     "end": "2026-12-14T17:00",
     "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
-    "method": "經校方網站網上申請。各校舍接受的出生月份不同，選好校舍再核對年齡表。"
+    "method": "常規報名已截止。海峰園、何文田、中康怡及海怡校舍接受2024年9月至2025年10月出生的孩子，其餘四校舍至2025年7月。"
   },
   {
     "stage": "pn",
@@ -37,7 +47,7 @@
     "start": "2027-03-01",
     "end": "2027-03-05",
     "source": "https://www.spn.edu.hk/prospectus",
-    "method": "到校網登記及上載文件。校方按2027年9月30日核對年齡，報名先後不影響取錄。"
+    "method": "網上登記及上載文件。申請兒童須於2027年9月30日前足兩歲而未滿三歲。報名先後不影響取錄。"
   },
   {
     "stage": "k1",
@@ -53,21 +63,21 @@
     "stage": "k1",
     "intake": "next",
     "school": "維多利亞教育機構（VEO）",
-    "level": "K1 首輪",
+    "level": "K1 常規報名",
     "start": "2026-09-07T10:00",
     "end": "2026-10-26T17:00",
     "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
-    "method": "首輪經校網交表。錯過首輪可查同頁的2027/28 K1插班申請。"
+    "method": "常規報名已截止。如仍想申請，請在校方網站選「2027/28學年」的K1插班連結。"
   },
   {
     "stage": "k1",
     "intake": "next",
     "school": "維多利亞教育機構（VEO）",
-    "level": "K1 首輪後申請",
+    "level": "K1 插班登記",
     "start": "",
     "end": "",
     "source": "https://www.victoria.edu.hk/zh-hk/application-procedure/",
-    "method": "校方提供網上插班申請，2027年1月初開始處理；所選校舍有空缺才聯絡。"
+    "method": "2027年1月初開始處理插班申請，所選校舍有學位才會聯絡。1月初是開始處理的時間，並非截止日。"
   },
   {
     "stage": "k1",
@@ -76,8 +86,8 @@
     "level": "K1 第三輪",
     "start": "",
     "end": "",
-    "source": "https://www.plkkgs.edu.hk/plktaysfmkg/hk/news/article/144",
-    "method": "11月26日通告邀請家長經網上系統交表。2027年1月16日是面試日；通告沒有列第三輪截止日，先查看系統是否仍收表。"
+    "source": "https://www.plkkgs.edu.hk/plktaysfmkg/hk",
+    "method": "2026年11月26日或之後交表，校方安排在2027年1月16日上午面試，預計1月上旬電郵通知。通告未列第三輪截表日，請先查網上系統或致電2311 3871。"
   },
   {
     "stage": "p1",
@@ -97,7 +107,7 @@
     "start": "",
     "end": "2027-01-22",
     "source": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
-    "method": "從未遞交小一入學申請的家庭，可經小一入學電子平台或以紙本向教育局補交。之後仍須辦理統派選校。"
+    "method": "從未遞交小一入學申請，須於1月22日或之前經電子平台或以紙本向教育局補交。另須辦理選校，網上為1月18至24日，指定中心為1月23或24日。"
   },
   {
     "stage": "p1",
@@ -123,11 +133,11 @@
     "stage": "s1",
     "intake": "next",
     "school": "港大同學會書院",
-    "level": "直資中一新生",
-    "start": "2026-11-13T10:00",
-    "end": "2026-12-14T23:59",
+    "level": "直資中一新生（系統重開）",
+    "start": "2026-12-22T09:00",
+    "end": "2026-12-24T09:00",
     "source": "https://www.hkugac.edu.hk/tc/engage/as-a-student/application-guidelines",
-    "method": "經學校網上系統申請。孩子若同時準備官津中一自行，要另辦教育局手續。"
+    "method": "網上申請原於11月13日開始。系統修復後，校方重開48小時，最終已於12月24日上午9時截表。首輪面試通知延後發出，面試日期仍列為2027年1月30日。"
   },
   {
     "stage": "s1",
@@ -223,11 +233,11 @@
     "stage": "k1",
     "intake": "next",
     "school": "香港民生幼稚園暨國際幼兒園",
-    "level": "幼兒班 K1",
+    "level": "幼兒班 K1 常規報名（往期記錄）",
     "start": "",
     "end": "2026-10-31",
     "source": "https://www.mansangkg.edu.hk/admissions?lang=cht",
-    "method": "按校方招生頁選K1。學前班PN另於12月12日截表；已過K1常規期限的家庭，可查同頁的插班申請方式。"
+    "method": "這是香港民生的K1常規報名舊記錄，現頁已改列2027/28插班辦法，原截表日未再列出。插班表直接交所選校舍。"
   },
   {
     "stage": "pt",

@@ -69,7 +69,7 @@ export default function ReportSelectionFacts({
       <div className="report-screen-only mt-3 flex flex-wrap gap-x-4 gap-y-2 border-t border-[#21604e]/15 pt-2.5 text-xs">
         {tldr.actions.map((act) => (
           <a
-            key={act.href + act.label}
+            key={act.href}
             className="font-semibold text-[#154538] underline underline-offset-4"
             href={href(act.href)}
           >
