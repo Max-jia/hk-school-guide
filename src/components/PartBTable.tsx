@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { PartBYear, partB } from "@/lib/p1-part-b";
 import { localeHref, type Locale } from "@/lib/locale";
 
@@ -27,17 +27,27 @@ export default function PartBTable({
     .trim()
     .replace(/(?:校?[網网])$/, "")
     .trim();
+  // A jump link above the table may point to a net hidden by the active search.
+  useEffect(() => {
+    if (!query) return;
+    const reveal = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="#net-"]') : null;
+      const id = link?.hash.slice(1);
+      if (!id || !/^net-\d{2}$/.test(id) || document.getElementById(id)) return;
+      setQ("");
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    };
+    document.addEventListener("click", reveal);
+    return () => document.removeEventListener("click", reveal);
+  }, [query]);
   const rows = data[year]
     .filter((s) => String(s.net).includes(query) || s.search.includes(query))
     .sort((x, y) =>
       order === "net" ? x.net - y.net : y[order] - x[order] || x.net - y.net,
     );
-  const pair =
-    rows.length === 1
-      ? (["2024", "2025"] as const).map((y) =>
-          data[y].find((r) => r.net === rows[0].net)!,
-        )
-      : null;
+  const otherYear = year === "2025" ? "2024" : "2025";
+  const previous = new Map(data[otherYear].map(row => [row.net, row]));
   const href = (s: string) => localeHref(s, locale);
   return (
     <section className="my-8 scroll-mt-20" id="results">
@@ -65,7 +75,7 @@ export default function PartBTable({
           />
         </label>
         <label>
-          {t("派位年度", "派位年度")}
+          {t("優先顯示及排序年份", "优先显示及排序年份")}
           <select
             value={year}
             onChange={(e) => setYear(e.target.value as PartBYear)}
@@ -97,7 +107,7 @@ export default function PartBTable({
       </div>
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <span role="status">
-          {year} · {rows.length} / {data[year].length} {t("個校網", "个校网")}
+          {year} {t("年在前", "年在前")} · {rows.length} / {data[year].length} {t("個校網", "个校网")}
         </span>
         <button
           type="button"
@@ -111,35 +121,6 @@ export default function PartBTable({
           {t("重設", "重设")}
         </button>
       </div>
-      {pair && (
-        <div
-          className="my-3 rounded-lg bg-stone-100 text-stone-900 p-4 text-sm"
-          aria-live="polite"
-        >
-          <h3 className="font-semibold">
-            {rows[0].net}
-            {t("網 · 兩年對照", "网 · 两年对照")}
-          </h3>
-          <div className="mt-2 grid grid-cols-[auto_1fr_1fr] gap-2 text-center tabular-nums">
-            <span>{t("年度", "年度")}</span>
-            <span>首三</span>
-            <span>{t("第11及後", "第11及后")}</span>
-            {pair.map((s, i) => (
-              <div key={s.net + "-" + i} className="contents">
-                <b>{2024 + i}</b>
-                <span>
-                  {s.top}/{s.total}
-                  <b className="block">{s.topRate.toFixed(1)}%</b>
-                </span>
-                <span>
-                  {s.late}/{s.total}
-                  <b className="block">{s.lateRate.toFixed(1)}%</b>
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
       {rows.length === 0 ? (
         <p className="py-6">
           {t(
@@ -148,68 +129,55 @@ export default function PartBTable({
           )}
         </p>
       ) : (
-        <table className="w-full table-fixed text-right text-[13px] tabular-nums sm:text-base">
+        <table className="w-full table-fixed text-right text-xs tabular-nums sm:text-base">
           <caption className="text-left text-sm my-3">
             {t(
-              "上行為人數，下行為佔本網乙部的比例。點校網看學校，點地名讀攻略。",
-              "上行为人数，下行为占本网乙部的比例。点校网看学校，点地名读攻略。",
+              "每格列出獲派人數 / 同年同網乙部總人數，下行為比例。切換年份會改變每網首行及排序依據。",
+              "每格列出获派人数 / 同年同网乙部总人数，下行为比例。切换年份会改变每网首行及排序依据。",
             )}
           </caption>
-          <thead className="bg-[#183f39] text-white">
+          <thead className="sticky top-0 z-10 bg-[#183f39] text-white">
             <tr>
-              {[
-                t("校網", "校网"),
-                t("乙部共", "乙部共"),
-                "首三",
-                "4–10",
-                t("11及後", "11及后"),
-              ].map((label, i) => (
-                <th
-                  key={label}
-                  scope="col"
-                  className={
-                    "px-1 py-3 sm:px-3 " + (i === 0 ? "text-left w-[24%]" : "")
-                  }
-                >
-                  {label}
-                </th>
-              ))}
+              <th scope="col" className="px-1 py-3 text-left sm:px-3">{t("校網 / 年", "校网 / 年")}</th>
+              <th scope="col" className="px-1 sm:px-3">{t("首三志願", "首三志愿")}</th>
+              <th scope="col" className="px-1 sm:px-3">第4–10</th>
+              <th scope="col" className="px-1 sm:px-3">{t("第11及後", "第11及后")}</th>
             </tr>
           </thead>
-          <tbody>
-            {rows.map((s) => (
-              <tr id={`net-${s.net}`} key={s.net} className="scroll-mt-24 border-b border-stone-300 target:bg-amber-100 target:text-stone-950">
-                <th scope="row" className="py-2 px-1 text-left sm:px-3">
-                  <a
-                    className={a + " text-base"}
-                    href={href("/lists/primary-net-" + s.net)}
-                  >
-                    {s.net}
-                  </a>
-                  <a
-                    className="block text-xs font-normal mt-1 underline underline-offset-2 sm:text-sm"
-                    href={href("/blog/" + s.guide)}
-                  >
-                    {s.area}
-                  </a>
+          {rows.map((row) => (
+            <tbody key={row.net} id={`net-${row.net}`} className="scroll-mt-24 target:bg-amber-50 target:text-stone-950">
+              <tr className="bg-teal-900/5">
+                <th scope="rowgroup" colSpan={4} className="p-2 text-left">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <a className={a + " text-sm sm:text-base"} href={href("/lists/primary-net-" + row.net)}>
+                      {row.net}{t("網", "网")} · {row.area}　{t("學校名單", "学校名单")}
+                    </a>
+                    <a className={a + " text-xs font-normal sm:text-sm"} href={href("/blog/" + row.guide)}>
+                      {row.net}{t("網選校攻略", "网选校攻略")} →
+                    </a>
+                  </div>
                 </th>
-                <td className="px-1 sm:px-3">
-                  {s.total}
-                  {s.total < 10 ? (
-                    <small className="block">{t("少於10人", "少于10人")}</small>
-                  ) : null}
-                </td>
-                {[s.top, s.mid, s.late].map((n, i) => (
-                  <td key={i} className="py-3 px-1 sm:px-3">
-                    <b>{n}</b>
-                    <span className="block text-xs sm:text-sm">
-                      {((100 * n) / s.total).toFixed(1)}%
-                    </span>
-                  </td>
-                ))}
               </tr>
-            ))}
-          </tbody>
+              {([year, otherYear] as const).map((y) => {
+                const s = y === year ? row : previous.get(row.net)!;
+                return (
+                  <tr key={y} className="border-b border-stone-200">
+                    <th scope="row" className="py-2 px-1 text-left sm:px-3">
+                      {s.net}{t("網", "网")} <span className="block font-normal sm:inline">{y}年</span>
+                      {s.total < 10 && <small className="block">{t("少於10人", "少于10人")}</small>}
+                    </th>
+                    {[s.top, s.mid, s.late].map((count, i) => (
+                      <td key={i} className="py-2 px-1 sm:px-3">
+                        <span className="sr-only">{[t("首三志願", "首三志愿"), "第4至10", t("第11及後", "第11及后")][i]} </span>
+                        <span className="whitespace-nowrap">{count}/{s.total}</span>{" "}
+                        <b className="block text-sm sm:text-base">{((100 * count) / s.total).toFixed(1)}%</b>
+                      </td>
+                    ))}
+                  </tr>
+                );
+              })}
+            </tbody>
+          ))}
         </table>
       )}
     </section>

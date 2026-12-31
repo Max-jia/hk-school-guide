@@ -50,7 +50,7 @@ export type KgSchoolRow = {
 };
 
 type DistrictOrder = "k1YPct" | "unusedPct" | "closures" | "totalVac";
-type GradeFilter = "all" | "k1Y" | "k2Y" | "k3Y" | "k1P" | "full";
+type GradeFilter = "all" | "k1Y" | "k2Y" | "k3Y" | "k1P" | "k1N" | "full";
 
 const control =
   "w-full rounded-lg border border-stone-300 bg-transparent px-2.5 py-2 text-base";
@@ -82,7 +82,7 @@ function StatusBadge({
   if (code === "N") {
     return (
       <span className="inline-block rounded bg-stone-200 px-2 py-0.5 text-xs font-semibold text-stone-700">
-        {t("N 額滿", "N 额满")}
+        {t("N 無空缺", "N 无空缺")}
       </span>
     );
   }
@@ -112,6 +112,7 @@ export default function KgVacancyTable({
   const href = (path: string) => localeHref(path, locale);
 
   const [allSchools, setAllSchools] = useState<KgSchoolRow[] | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
   const [loadingAll, setLoadingAll] = useState(false);
   const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
   const fetchPromiseRef = useRef<Promise<void> | null>(null);
@@ -124,6 +125,7 @@ export default function KgVacancyTable({
   const ensureAllSchools = () => {
     if (allSchools) return;
     if (!fetchPromiseRef.current) {
+      setLoadFailed(false);
       setLoadingAll(true);
       fetchPromiseRef.current = fetch(schoolsDataUrl, { cache: "force-cache" })
         .then((res) => {
@@ -134,6 +136,7 @@ export default function KgVacancyTable({
           setAllSchools(rows);
         })
         .catch(() => {
+          setLoadFailed(true);
           fetchPromiseRef.current = null;
         })
         .finally(() => {
@@ -177,6 +180,7 @@ export default function KgVacancyTable({
     if (gradeFilter === "k1Y" && s.k1 !== "Y") return false;
     if (gradeFilter === "k2Y" && s.k2 !== "Y") return false;
     if (gradeFilter === "k3Y" && s.k3 !== "Y") return false;
+    if (gradeFilter === "k1N" && s.k1 !== "N") return false;
     if (gradeFilter === "k1P" && s.k1 !== "P") return false;
     if (
       gradeFilter === "full" &&
@@ -321,7 +325,7 @@ export default function KgVacancyTable({
                 <th className="py-2 px-2 text-right">{t("五年合計", "五年合计")}</th>
                 <th className="py-2 px-2 text-right">{t("2025學額", "2025学额")}</th>
                 <th className="py-2 px-2 text-right">{t("學額未用率", "学额未用率")}</th>
-                <th className="py-2 px-2 text-right">{t("公布空缺校", "公布空缺校")}</th>
+                <th className="py-2 px-2 text-right">{t("校舍紀錄", "校舍记录")}</th>
                 <th className="py-2 px-2 text-right">{t("K1有空缺", "K1有空缺")}</th>
                 <th className="py-2 pl-2">{t("本區名單", "本区名单")}</th>
               </tr>
@@ -382,15 +386,31 @@ export default function KgVacancyTable({
 
       <section className="my-10 scroll-mt-20" id="schools">
         <h2 className="font-serif text-2xl font-bold">
-          {t("2026/27 學年 708 筆校舍紀錄 K1–K3 空缺實況查詢", "2026/27 学年 708 条校舍记录 K1–K3 空缺实况查询")}
+          {t("2026/27 學年 K1–K3 空缺查詢", "2026/27 学年 K1–K3 空缺查询")}
         </h2>
         <p className="mt-2 text-sm text-[var(--p-secondary)]">
           {t(
-            "資料取自教育局 2026 年 11 月 3 日公布名單，僅涵蓋參加 K1 收生安排並公布空缺的非牟利幼稚園。致電學校前請先核對學費及半日／全日班別。",
-            "资料取自教育局 2026 年 11 月 3 日公布名单，仅涵盖参加 K1 收生安排并公布空缺的非牟利幼稚园。致电学校前请先核对学费及半日／全日班别。",
+            "教育局2026年11月3日名單，708筆校舍紀錄對應701個學校編號。K1 有空缺（Y）550筆、正處理候補（P）76筆、沒有空缺（N）82筆。表內沒有剩餘學額數目。",
+            "教育局2026年11月3日名单，708条校舍记录对应701个学校编号。K1 有空缺（Y）550条、正处理候补（P）76条、没有空缺（N）82条。表内没有剩余学额数目。",
           )}
         </p>
+        <div className="scroll-mt-24 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-stone-900" id="waiting-status">
+          <h3 className="font-bold">{t("K1 一欄寫 P，還能申請嗎？", "K1 一栏写 P，还能申请吗？")}</h3>
+          <p className="mt-1">{t(
+            "P 表示學校正處理候補名單上的申請。新申請是否受理，要問這個校舍。若孩子只能讀全日班，致電時先講明學年和班別，免得等到的是半日班。",
+            "P 表示学校正处理候补名单上的申请。新申请是否受理，要问这个校舍。若孩子只能读全日班，致电时先讲明学年和班别，免得等到的是半日班。",
+          )}</p>
+          <p className="mt-2">{t(
+            "可以這樣問：「想插班讀今年 K1 全日班，現在只聯絡原有候補生，還是也收新表？上午班和全日班分開排嗎？最快哪個月能入學？」",
+            "可以这样问：「想插班读今年 K1 全日班，现在只联系原有候补生，还是也收新表？上午班和全日班分开排吗？最快哪个月能入学？」",
+          )}</p>
+          <a href={href("/blog/kg-interview-results-waitlist-registration#waiting-list")} className={link + " mt-2 inline-block"}>{t("等2027年9月入學？查新一屆候補安排", "等2027年9月入学？查新一届候补安排")}</a>
+        </div>
 
+        <p className="mt-3 text-sm leading-6">{t(
+          "同名也要核對編號。例如智樂幼稚園在這份表有兩行，532550-0001 的 K1 有空缺，532550-0002 則沒有。致電時讀出完整編號，請學校確認校址。",
+          "同名也要核对编号。例如智乐幼稚园在这份表有两行，532550-0001 的 K1 有空缺，532550-0002 则没有。致电时读出完整编号，请学校确认校址。",
+        )}</p>
         <div className="my-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-4">
           <label className="sm:col-span-2">
             {t("校名或註冊編號", "校名或注册编号")}
@@ -437,21 +457,24 @@ export default function KgVacancyTable({
               }}
               className={control}
             >
-              <option value="all">{t("全部學校", "全部学校")}</option>
+              <option value="all">{t("全部紀錄", "全部记录")}</option>
               <option value="k1Y">{t("K1 有空缺（Y）", "K1 有空缺（Y）")}</option>
               <option value="k2Y">{t("K2 有空缺（Y）", "K2 有空缺（Y）")}</option>
               <option value="k3Y">{t("K3 有空缺（Y）", "K3 有空缺（Y）")}</option>
               <option value="k1P">{t("K1 正處理候補（P）", "K1 正处理候补（P）")}</option>
-              <option value="full">{t("K1–K3 均無空缺（N/P）", "K1–K3 均无空缺（N/P）")}</option>
+              <option value="k1N">{t("K1 沒有空缺（N）", "K1 没有空缺（N）")}</option>
+              <option value="full">{t("三個年級都未列 Y（含候補）", "三个年级都未列 Y（含候补）")}</option>
             </select>
           </label>
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span role="status" className="font-medium">
-            {loadingAll
-              ? t("正在載入 708 筆校舍紀錄…", "正在载入 708 条校舍记录…")
-              : `${t("顯示", "显示")} ${displayMatchedTotal} / ${totalSchools} ${t("筆", "条")}`}
+            {loadFailed
+              ? t("完整名單暫未能載入", "完整名单暂未能载入")
+              : loadingAll
+                ? t("正在載入 708 筆校舍紀錄…", "正在载入 708 条校舍记录…")
+                : `${t("顯示", "显示")} ${displayMatchedTotal} / ${totalSchools} ${t("筆", "条")}`}
             {activeDistObj
               ? ` · ${activeDistObj.zhLabel}（K1 ${activeDistObj.vacancy2026_27.k1Y}/${activeDistObj.vacancy2026_27.total} ${t("有空缺", "有空缺")}）`
               : ""}
@@ -470,7 +493,14 @@ export default function KgVacancyTable({
           </button>
         </div>
 
-        {filteredSchools.length === 0 ? (
+        {loadFailed ? (
+          <p role="alert" className="mt-3 text-sm">
+            {t("目前無法核對篩選結果。", "目前无法核对筛选结果。")}{" "}
+            <button className={link} type="button" onClick={ensureAllSchools}>{t("重新載入", "重新载入")}</button>
+            {" · "}
+            <a className={link} href={`/data/kg-closures-vacancies-schools-${locale}.csv`}>{t("下載完整名單", "下载完整名单")}</a>
+          </p>
+        ) : loadingAll && isFiltered ? null : filteredSchools.length === 0 ? (
           <p className="mt-4 rounded-xl border border-stone-300 p-4 text-sm">
             {t("沒有相符幼稚園，請嘗試放寬地區或空缺篩選。", "没有相符幼稚园，请尝试放宽地区或空缺筛选。")}
           </p>

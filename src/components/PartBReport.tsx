@@ -53,10 +53,14 @@ export default function PartBReport({ locale }: { locale: Locale }) {
         className="mb-6 rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
       >
         <p className="m-0">
-          <strong>{t("研究核心結論（教育局年報附錄五實錄）：")}</strong>
+          <strong>{t("能算出某所小學的第一志願成功率嗎？")}</strong>
           {t(
-            "2025 年按住址校網經統一派位乙部獲派的 17,088 名學童中，77.4%（13,218 人）獲派首三志願、15.2%（2,597 人）獲派第四至十志願、7.4%（1,273 人）獲派第十一及後；全港 36 個小一校網兩年變化可於下表逐網核對。",
+            "不能。教育局按住址校網合計第一至第三志願。要算一所學校的乙一獲派率，還要知道同一年把這所學校列為乙一、實際進入乙部的孩子有多少，其中又有多少人獲派該校。年報沒有列出這兩個人數。",
           )}
+        </p>
+        <p className="mt-2 mb-0">
+          {t("以41網為例，2024年乙部獲派首三的是439/500人（87.8%），2025年是434/524人（82.8%），相差5.0個百分點。孩子填的三所學校各有不同，這個差距不能用來推算喇沙小學的取錄機會。")}{" "}
+          {go("https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/EDB%20-%20P1Leaflet_TC.pdf", "教育局派位辦法")} · {go("#net-41", "對照41網兩年結果")} · {go("https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/school-lists/Net41.pdf", "教育局41網學校資料")}
         </p>
       </aside>
       <section className="rounded-2xl border border-stone-300 px-4 py-5 sm:p-6">
@@ -158,6 +162,17 @@ export default function PartBReport({ locale }: { locale: Locale }) {
           {go("/tools/p1-simulator", "試排乙部志願")}
         </div>
       </section>
+      <section id="only-three" className="mt-7 space-y-3 scroll-mt-24">
+        <h2 className={title}>{t("乙部只填三所學校，夠嗎？")}</h2>
+        <p>{t("如果家裏還有第四所願意讀的學校，我會填上。甲部最多填三所，乙部則應按意願盡量填上適用名單內的選擇。只填三所，萬一都未能獲派，表上就看不出你希望孩子接着去哪一所。")}</p>
+        <p>{t("沙田91網在2025年有944人經乙部獲派。當中265人（28.1%）未獲派首三，包括第四至十志願75人，以及第十一及後190人。年報沒有記錄每家填了幾格，不能說只填三所就有28.1%機會落空。")}</p>
+        <p>{t("排第四格時，試把兩所學校的放學時間交給平日接送的人。假如較遠的一所要轉車，卻有合適的課後託管，另一所步行可到但家人趕不及接，先問清楚託管是否還有名額，再排次序。")}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {go("https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/POApptPARENTS.pdf#page=27", "教育局選校指引第27頁")}
+          {go("#net-91", "對照91網兩年結果")}
+          {go("/blog/p1-central-allocation-form-2027#only-three", "甲乙部怎樣排")}
+        </div>
+      </section>
       <PartBTable
         locale={locale}
         data={{ "2024": rows("2024"), "2025": rows("2025") }}
@@ -189,7 +204,7 @@ export default function PartBReport({ locale }: { locale: Locale }) {
         <div className="text-sm flex flex-wrap gap-4">
           {partBSources.map((s) => (
             <span key={s.year}>
-              {go(s.url, s.year + "年度年報，第31–32頁")}
+              {go(s.url + "#page=33", s.year + "年度年報附錄五（甲），第31–32頁")}
             </span>
           ))}
           {go(
@@ -201,16 +216,24 @@ export default function PartBReport({ locale }: { locale: Locale }) {
             "2026年派位公報",
           )}
         </div>
-        <p className="text-sm">{t("港學薈整理　2026年12月16日核對")}</p>
+        <p className="text-sm">{t("港學薈整理　2026年12月31日覆核兩年原表")}</p>
       </section>
       <ParentFaq
         locale={locale}
         path={path}
         items={[
           {
+            question: "住在41網，乙一填喇沙小學就能入讀嗎？",
+            answer: "住址決定乙部可用的選校名單。喇沙小學是男校，家長還要核對當屆名單。即使符合資格並把喇沙放在第一位，仍要看該校學額、選校人數和電腦隨機編號。41網首三比例不能用來估算喇沙的首選獲派率。",
+          },
+          {
             question: "41網有82.8%獲派首三，第一志願有多大機會？",
             answer:
-              "2025年41網有524人經乙部獲派，434人獲派首三。原表把第一至第三志願合併，沒有首選、次選或某一所學校的分項。若只接受一所，這個比例回答不了你的問題。",
+              "2025年41網有524人經乙部獲派，434人獲派首三（82.8%）。2024年41網是439人獲派首三，乙部共500人（87.8%）。兩年均沒有逐校第一志願的申請及獲派分項。",
+          },
+          {
+            question: "沙田91網只填三所，往年有多少人獲派第四志願或以後？",
+            answer: "2025年沙田91網乙部944人中有265人未獲派首三（28.1%）。這是全網乙部結果，年報沒有單列只填三所的家庭。乙部可按意願盡量填上名單內的選擇。",
           },
           {
             question: "校網只有幾所學校，為何仍有人列在第十一及後？",

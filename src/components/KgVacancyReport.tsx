@@ -17,7 +17,7 @@ import KgVacancyTable, {
 export const kgVacancyIntro = {
   title: "香港幼稚園停辦與18區學位空缺地圖｜708筆K1至K3紀錄",
   intro:
-    "2025/26學年全港幼稚園日校減至958所，26.0%核准學額未用；截至2026年11月3日，708筆校舍紀錄中550筆列有K1空缺（77.7%）。按18區查五年停辦數、學額與逐校K1-K3空缺。",
+    "截至2026年11月3日，2026/27學年空缺表有708筆校舍紀錄，涉及701個學校編號，550筆列有K1空缺，76筆標P（正處理候補）。按區查K1至K3、停辦及學額，另見2027/28補報安排。",
 };
 
 const path = "/lists/kg-closures-vacancies";
@@ -66,6 +66,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
   const v24 = data.vacancySnapshots["2024_25"];
   const v25 = data.vacancySnapshots["2025_26"];
   const v26 = data.vacancySnapshots["2026_27"];
+  const schoolCount = new Set(schools.map(s => s.scrn.split("-")[0])).size;
   const y2019 = data.yearly.find((y) => y.year === 2019)!;
   const y2025 = data.yearly.find((y) => y.year === 2025)!;
   const totalClosures = districts.reduce((sum, d) => sum + d.closures.fiveYearTotal, 0);
@@ -110,10 +111,14 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         className="rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
       >
         <p className="m-0">
-          <strong>{t("研究核心結論（2026 年 11 月名單核對）：")}</strong>
+          <strong>{t("這張表能查到哪一屆的學位？")}</strong>
           {t(
-            `教育局 2026 年 11 月 3 日的空缺表有 ${v26.totalSchools} 筆校舍紀錄，對應 701 個學校編號。K1 有空缺的佔 ${v26.k1YPct}%（${v26.k1Y} 筆），另有 ${v26.k1P} 筆正處理候補、${v26.k1N} 筆已額滿。表內沒有各校剩餘學額數目。`,
+            `教育局 2026 年 11 月 3 日的空缺表有 ${v26.totalSchools} 筆校舍紀錄，對應 ${schoolCount} 個學校編號。K1 有空缺的佔 ${v26.k1YPct}%（${v26.k1Y} 筆），另有 ${v26.k1P} 筆正處理候補、${v26.k1N} 筆沒有空缺。表內沒有各校剩餘學額數目。`,
           )}
+        </p>
+        <p className="mb-0 mt-2">
+          {t("想在2026/27學年插班，可按校舍查表，再致電核對今天的班別。想在2027年9月入學，教育局會在2027年1月底公布新學年的空缺，現在可先問學校是否接受補報。")}{" "}
+          {go("/blog/kg-interview-results-waitlist-registration#transfer", "候補獲錄後怎樣轉校")}
         </p>
       </aside>
 
@@ -167,15 +172,16 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
       </section>
 
       <section className="space-y-3">
-        <h2 className={title}>{t("停辦最多與空缺率最高，不是同一批地區")}</h2>
+        <h2 className={title}>{t("哪幾區較多校舍報有 K1 空缺？")}</h2>
         <p>
           {t(
             "把五年停辦分佈和最新K1空缺率並排來看，2020/21至2024/25停辦最多的是東區（15所）、沙田區（13所）和九龍城區（11所）。而2026/27開學後，按校舍紀錄統計，K1有空缺比例最高是葵青區（90.6%，48/53）和觀塘區（88.4%，61/69）。",
           )}
         </p>
+        <h3 id="wan-chai-kowloon-city" className="scroll-mt-24 font-bold">{t("灣仔和九龍城，哪邊較多選擇？")}</h3>
         <p>
           {t(
-            "灣仔區 14 筆 K1 紀錄中，8 筆有空缺、2 筆正處理候補、4 筆已額滿。九龍城區 44 筆中，三類分別有 29、8 和 7 筆。即使校舍有空缺，也要再問上午、下午或全日班，還有最早可以入學的月份。",
+            "2026年11月3日，灣仔區14筆K1紀錄中，8筆有空缺（57.1%）、2筆正處理候補、4筆沒有空缺。九龍城區44筆中，29筆有空缺（65.9%）、8筆正處理候補、7筆沒有空缺。九龍城可先聯絡的校舍較多。若只考慮全日班，兩區都要逐校問班別和最早入學月份，表中看不到全日班餘額。",
           )}
         </p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
@@ -252,7 +258,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           </li>
           <li>
             {t(
-              "2027/28學年K1學位空缺須待統一註冊期（2027年1月）過後，方由教育局分階段在收生安排專頁公布。現時查閱2026/27名單主要供即年插班、新來港入學及了解同區剩餘學額分佈參考。",
+              "2027/28學年K1至K3空缺名單將於2027年1月底公布。現有名單只反映2026/27學年截數日的情況，不能推算下一屆有多少學位。",
             )}
           </li>
         </ul>
@@ -260,11 +266,16 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {go(data.meta.sources.enrol_2025.url, "教育局《2025/26學生人數統計》PDF")}
           {go(data.meta.sources.lcq20_annex1.url, "立法會2024年12月二十題附件一")}
           {go(data.meta.sources.edb089_fc_2026.url, "立法會財委會EDB089答覆（第310–311頁）")}
+          {go(data.meta.sources.vacancy_2024_25.url, "教育局2024/25空缺CSV")}
+          {go(data.meta.sources.vacancy_2025_26.url, "教育局2025/26空缺CSV")}
           {go(data.meta.sources.vacancy_2026_27.url, "教育局2026/27 K1-K3空缺CSV")}
+          {go("https://data.gov.hk/tc-data/dataset/hk-edb-freekg-k1-k3-vacancy-information/resource/6f9f12a5-76cc-44b5-9bf1-722b2bf323bd", "政府空缺代碼說明")}
+          {go("https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf#page=5", "教育局通函第19段")}
+          {go("https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html", "2027/28收生安排")}
           {go(data.meta.sources.kgp_2026_press.url, "2026/27概覽新聞公報")}
         </div>
         <p className="text-sm text-[var(--p-secondary)]">
-          {t("港學薈整理　2026年12月17日核對")}
+          {t("港學薈整理　2026年12月31日覆核空缺原表")}
         </p>
       </section>
 
@@ -272,6 +283,10 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         locale={locale}
         path={path}
         items={[
+          {
+            question: "空缺表上有兩行相同校名，應該看哪一行？",
+            answer: "先看完整註冊編號，再向校方確認對應的校址、年級及班別。以2026年11月3日的智樂幼稚園為例，532550-0001 的 K1 列 Y，532550-0002 則列 N。只看前六位會把兩行混在一起。",
+          },
           {
             question: "看到幼稚園還有 K1 空缺，是不是代表教學或管理較差？",
             answer:
@@ -285,7 +300,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {
             question: "心儀的幼稚園在名單上寫「P」，或者完全沒出現在空缺名單怎麼辦？",
             answer:
-              "「P」代表校方正處理候補名單上的申請。可向校方查詢是否接受補交資料。名單查不到的校舍，要直接問招生處，不能當作已經額滿。",
+              "P 代表校方正處理候補申請。已排候補，可問是否需要再次確認意願。從未報名，先問還收不收新申請。名單中找不到校舍，可能未經教育局公布，請直接問校方。",
           },
         ]}
       />

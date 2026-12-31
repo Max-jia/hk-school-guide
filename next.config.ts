@@ -171,7 +171,14 @@ const nextConfig: NextConfig = {
     ];
     return [
       { source: "/(.*)", headers: securityHeaders },
-      { source: "/blog-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+      // Cached search indexes include past admission notices. Keep the articles indexable.
+      {
+        source: "/blog-data/:file",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+          { key: "X-Robots-Tag", value: "noindex" },
+        ],
+      },
       { source: "/directory-data/:file", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
     ];
   },
