@@ -458,6 +458,29 @@ table.factor-table th:nth-child(4), table.factor-table td:nth-child(4) { width: 
   .blog-article .guide-table table { width: 660px; table-layout: fixed; }
   .blog-article .guide-table-hint { display: block; font-size: 12px; margin: 20px 0 -12px; color: var(--p-secondary); }
 }
+/* Keep each school or application step with its conditions on narrow screens. */
+@media (max-width: 640px) {
+  .blog-article :is(.compact-comparison, .stacked-comparison) table { width: 100%; }
+  .blog-article .compact-comparison :is(th, td) { padding: 8px 6px; }
+  .blog-article .stacked-comparison :is(table, caption, tbody, tr, th, td) { display: block; }
+  .blog-article .stacked-comparison thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .blog-article .stacked-comparison th[scope="row"] { font-size: 15px; }
+  .blog-article .stacked-comparison td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--p-secondary);
+    margin-bottom: 3px;
+  }
+  .blog-article .stacked-comparison tr:last-child td:last-child { border-bottom: none; }
+}
 .blog-article .highlight { background: var(--p-hl-bg); border-left: 4px solid var(--p-hl-border); padding: 18px 22px; margin: 24px 0; border-radius: 0 8px 8px 0; }
 .blog-article .warn { background: #fff7ed; border-left: 4px solid #f97316; padding: 18px 22px; margin: 24px 0; border-radius: 0 8px 8px 0; }
 .blog-article .parent-worksheet { margin: 28px 0; padding: 20px; border: 1px solid var(--p-gray-300); border-radius: 10px; background: var(--p-bg-yellow); scroll-margin-top: 24px; }

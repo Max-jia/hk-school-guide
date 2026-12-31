@@ -234,6 +234,11 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         <p>{t("未必。皇仁舊生會中學在 2027/28 擬開科目中把中一、中二數學列在英文欄，中三數學另列班組欄。只看校名和「英數」兩個字，會漏掉年級限制。")}</p>
         <p>{t("把 2026/27 開設科目與 2027/28 擬開科目逐行比較，有 5 校的數學分類不同。葵涌循道中學、仁濟醫院林百欣中學、青松侯寶垣中學和香海正覺蓮社佛教梁植偉中學在新一學年的班組欄增列數學。聖公會聖西門呂明才中學原列中三數學，新一學年該欄未列。")}</p>
         <p>{t("家長要問兩件事。孩子入讀那一級有幾班用英文教數學？升班時會否重新分組？")} <a className={link} href={meta.sources[1].url}>{t("查政府存檔原表（ZIP）")}</a></p>
+        <p>{t("例如深水埗25校中，惠僑、張明添、莫慶堯只在班組欄列出數學。選校前可先查分班依據，再問課本和試卷用甚麼語言。")}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2">
+          <a className={link} href={localeHref("/blog/secondary-language-guide#math-by-grade", locale)}>{t("對照皇仁舊生會中學兩個學年")}</a>
+          <a className={link} href={localeHref("/blog/sham-shui-po-secondary-dse-english-medium#math-groups", locale)}>{t("看深水埗三校的分班說明")}</a>
+        </div>
       </section>
 
       {/* 4 格核心指標 */}

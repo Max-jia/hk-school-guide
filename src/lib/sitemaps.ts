@@ -92,7 +92,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     "/lists": "2026-12-18",
     "/lists/secondary-emi-dse-2026": EVIDENCE_RELEASE,
     "/lists/kg-closures-vacancies": EVIDENCE_RELEASE,
-    "/lists/primary-fee-changes": EVIDENCE_RELEASE,
+    "/lists/primary-fee-changes": "2027-01-01",
     "/lists/p1-allocation-2025": EVIDENCE_RELEASE,
     "/lists/primary-pairs": "2026-11-24",
   };

@@ -49,6 +49,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
     vacancy2026_27: d.vacancy2026_27,
   }));
 
+  const comparison = districts.filter((d) => d.slug === "wan-chai" || d.slug === "kowloon-city");
   const schools: KgSchoolRow[] = data.schools.map((s) => ({
     scrn: s.scrn,
     districtSlug: s.districtSlug,
@@ -178,13 +179,26 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
             "把五年停辦分佈和最新K1空缺率並排來看，2020/21至2024/25停辦最多的是東區（15所）、沙田區（13所）和九龍城區（11所）。而2026/27開學後，按校舍紀錄統計，K1有空缺比例最高是葵青區（90.6%，48/53）和觀塘區（88.4%，61/69）。",
           )}
         </p>
-        <h3 id="wan-chai-kowloon-city" className="scroll-mt-24 font-bold">{t("灣仔和九龍城，哪邊較多選擇？")}</h3>
-        <p>
-          {t(
-            "2026年11月3日，灣仔區14筆K1紀錄中，8筆有空缺（57.1%）、2筆正處理候補、4筆沒有空缺。九龍城區44筆中，29筆有空缺（65.9%）、8筆正處理候補、7筆沒有空缺。九龍城可先聯絡的校舍較多。若只考慮全日班，兩區都要逐校問班別和最早入學月份，表中看不到全日班餘額。",
-          )}
-        </p>
+        <h3 id="wan-chai-kowloon-city" className="scroll-mt-24 font-bold">{t("灣仔和九龍城，哪區較多校舍有K1空缺？")}</h3>
+        <p>{t("教育局2026年11月3日的2026/27學年空缺表中，九龍城區有29筆K1紀錄列Y（29/44，65.9%），灣仔區有8筆（8/14，57.1%）。九龍城多21筆，比例高8.8個百分點。表中沒有餘額人數，不能解作多21個學位。")}</p>
+        <table className="w-full text-center text-sm tabular-nums">
+          <caption className="pb-2 text-left">{t("2026/27學年K1空缺狀態，按校舍紀錄計（2026年11月3日）")}</caption>
+          <thead className="bg-stone-100">
+            <tr>{["地區", "共計", "有位 Y", "候補中 P", "無位 N"].map((s) => <th key={s} scope="col" className="px-1 py-2">{t(s)}</th>)}</tr>
+          </thead>
+          <tbody>
+            {comparison.map(({ slug, zhLabel, vacancy2026_27: row }) => (
+              <tr key={slug} className="border-b border-stone-200">
+                <th scope="row" className="py-2">{zhLabel}</th>
+                <td>{row.total}</td><td>{row.k1Y}</td><td>{row.k1P}</td><td>{row.k1N}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p>{t("若要全日班，先問列Y的校舍有沒有全日位，哪個月可以入學。P表示學校正處理候補，可問校方是否接受新申請。只查孩子要讀的年級。迦南幼稚園（九龍塘）和迦南幼稚園（窩打老道）的K1當日都列P，K2卻分別列Y和N。")}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {go(data.meta.sources.vacancy_2026_27.url, "教育局空缺原表（CSV）")}
+          {go("/blog/k1-late-application-2027-28#status-p", "標P還能申請嗎？何時再查新學年？")}
           {go("/tools/kg-subsidy-calculator", "試算幼稚園學費減免")}
           {go("/blog/kg-waitlist-transfer-guide", "沒有 offer、轉校與停辦後備指南")}
           {go("/schools/kindergarten/directory", "瀏覽全港幼稚園名錄")}
@@ -283,6 +297,10 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         locale={locale}
         path={path}
         items={[
+          {
+            question: "2026年11月灣仔和九龍城的K1空缺情況有甚麼差別？",
+            answer: "教育局2026年11月3日的2026/27學年空缺表中，灣仔區14筆K1紀錄有8筆列Y（57.1%），九龍城區44筆有29筆列Y（65.9%）。兩區相差21筆校舍紀錄，表內沒有列明學位數量或班別。",
+          },
           {
             question: "空缺表上有兩行相同校名，應該看哪一行？",
             answer: "先看完整註冊編號，再向校方確認對應的校址、年級及班別。以2026年11月3日的智樂幼稚園為例，532550-0001 的 K1 列 Y，532550-0002 則列 N。只看前六位會把兩行混在一起。",

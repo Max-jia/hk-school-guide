@@ -21,6 +21,18 @@ const first = new Map();
 const links = new Set();
 const target = new Map();
 const fallback = new Set();
+const parentGuides = new Map([
+  ["secondary-language-guide", "math-by-grade"],
+  ["sham-shui-po-secondary-dse-english-medium", "math-groups"],
+  ["secondary-central-allocation-guide", "cross-net"],
+  ["hk-school-net-diy-analysis", "moving"],
+  ["primary-net-41-analysis", "address-41"],
+  ["primary-net-91-analysis", "fourth-choice"],
+  ["p1-scoring-guide", "odds"],
+  ["hong-kong-primary-school-fees-2026-27", "grade-fees"],
+  ["k1-late-application-2027-28", "status-p"],
+  ["kg-waitlist-transfer-guide", "hold-place"],
+]);
 for (const [i,prefix] of ["","/cn"].entries()) {
   const groups = {kg:0,primary:0,secondary:0,primaryNet:0,primaryFee:0,articles:0,sourced:0,reports:0,refLinks:0};
   const rows = new Map();
@@ -101,7 +113,15 @@ for (const [i,prefix] of ["","/cn"].entries()) {
   }
   assert.equal(fallback.size,fee.length);
   for(const slug of ["canaan","tlps","rcps","mcs","tt"])assert.ok(page(prefix+"/reports/"+slug).includes('id="report-evidence"'),slug);
-  assert.deepEqual(groups,{kg:701,primary:526,secondary:439,primaryNet:433,primaryFee:93,articles:365,sourced:62,reports:5,refLinks:266});
+  for (const [slug, section] of parentGuides) {
+    const route = prefix + "/blog/" + slug;
+    const html = page(route);
+    const answer = html.match(/<section id="article-answer-capsule".*?<\/section>/s)?.[0];
+    assert.ok(answer && /href="https:\/\/(?:[a-z0-9-]+\.)*gov\.hk\//i.test(answer), route + " government source");
+    assert.ok(html.includes('id="' + section + '"'), route + " section " + section);
+    assert.deepEqual(num(answer), first.get("/blog/" + slug).n, route + " bilingual answer figures");
+  }
+  assert.deepEqual(groups,{kg:701,primary:526,secondary:439,primaryNet:433,primaryFee:93,articles:365,sourced:73,reports:5,refLinks:266});
   results.push(groups);
 }
 for (const href of links) {

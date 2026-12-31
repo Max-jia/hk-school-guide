@@ -14,6 +14,8 @@ import PrimaryFeeTable from "@/components/PrimaryFeeTable";
 
 const schoolCount = new Set(data.rows.map((r) => r.id)).size;
 const checked = data.rows.filter((r) => r.changes[3] && !r.changes[3].reference);
+const raised = checked.filter((r) => r.changes[3]!.delta > 0).length;
+const held = checked.filter((r) => r.changes[3]!.delta === 0).length;
 const privateFees = checked.filter((r) => r.kind === "私立");
 const increases = privateFees.filter((r) => r.changes[3]!.delta > 0).length;
 const estimates = data.rows.filter((r) => r.changes[3]?.reference).length;
@@ -30,7 +32,7 @@ const privateMedian = (
 
 export const feeIntro = {
   title: `香港直資及私立小學學費變化｜${schoolCount}校逐年查`,
-  intro: `2026/27小一學費比上學年貴多少？21所直資小學有12所加費、9所持平。私校有${privateFees.length}項收費可核對兩年金額，其中${increases}項加費。查${schoolCount}校${data.rows.length}項收費的五年紀錄和原件。`,
+  intro: `香港${schoolCount}校${data.rows.length}項小一全年學費中，${checked.length}項可比較2025/26和2026/27，${raised}項加費、${held}項持平。查逐校收費原件，看優才小二升小三為何多付2,200港元。`,
 };
 const path = "/lists/primary-fee-changes";
 const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
@@ -74,6 +76,12 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
         <a className={link} href="#trend">
           {t("五年走勢")}
         </a>
+        <a className={link} href="#prior-fees">
+          {t("核對上年學費")}
+        </a>
+        <a className={link} href="#grade-change">
+          {t("升班與加費怎樣分")}
+        </a>
         <a className={link} href="#budget">
           {t("六年預算")}
         </a>
@@ -107,7 +115,7 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
         </p>
         <p>
           {t(
-            `截至2026年12月16日，${data.rows.length}項中有${checked.length}項能核對2025/26及2026/27同一課程的小一全年學費。${estimates}項僅供參考，${unavailable}項缺少可比金額，均不計入加費統計。`,
+            `港學薈截至2026年12月16日核對了${schoolCount}校${data.rows.length}項小一全年學費。按同一校部和課程比較2025/26及2026/27，可比的${checked.length}項中有${raised}項加費、${held}項持平。其餘${estimates + unavailable}項不計升跌，其中${estimates}項僅供參考，${unavailable}項缺少可比金額。`,
           )}{" "}
           <a className={link} href="#method">{t("哪些原件可以用來算升幅？")}</a>
         </p>
@@ -275,6 +283,62 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
         </p>
       </section>
       <PrimaryFeeTable rows={rows} profiles={data.profiles} locale={locale} />
+      <section id="prior-fees" className="scroll-mt-24 space-y-3">
+        <h2 className={title}>{t("舊收費頁找不到，怎樣查上年學費？")}</h2>
+        <p>
+          {t("看同一年級的全年金額。保良局蔡繼有學校把兩年收費並排，2025/26小一每期9,075港元，2026/27每期9,891港元，均收11期。全年由99,825元增至108,801元，多8,976元，升8.99%。")}
+          {" "}{feeLink("543560", "查蔡繼有收費及原件")}
+        </p>
+        <p>{t("遇到證書列出多個生效日，要看清楚哪一行適用於小一。香港西班牙學校一至四年級每年115,000元，2026年9月新增的收費列在中學部分。劍津英國學校一年級每期14,112元，收10期。這兩項的按年升幅都是0%。")}</p>
+        <details className="rounded-xl border border-stone-300 p-4 text-sm leading-7">
+          <summary className="cursor-pointer font-semibold">{t("再查18項舊學費，哪些原件仍可讀？")}</summary>
+          <p className="mt-3">{t("2027年1月1日覆查。以下18項已包括在61項可比收費內。點校名可查該校逐年金額及文件連結。")}</p>
+          <ul className="mt-3 list-disc space-y-3 pl-5">
+            <li>
+              {t("校方收費頁仍列2025/26金額。")}
+              {feeLink("543560", "蔡繼有")}、{feeLink("567485", "啓新書院")}、{feeLink("569747", "智新書院")}、{feeLink("596140", "樹宏學校")}。
+            </li>
+            <li>
+              {t("現行證書可核對小學收費及生效日。")}
+              {feeLink("609498", "香港西班牙學校")}、{feeLink("617334", "劍津英國學校")}{t("的上年金額另對照舊檔，沒有用證書更新日推算升幅。")}
+            </li>
+            <li>
+              {feeLink("553190", "弘立書院")}{t("的2026/27招生冊第11頁列的是2025/26學費，小一為240,320港元。中英文版所列金額相同，本次可查到該頁摘錄，未能重新下載全冊。")}
+            </li>
+            <li>
+              {t("以下11項的舊連結本次未能重新開啟。上年金額按2026年12月核對時保存的教育局證書或校方收費頁摘錄復核，本年金額已重查教育局證書。")}
+              <p className="mt-2">{t("教育局舊證書")}　{feeLink("603600", "德萃小學")}、{feeLink("216224", "神召會德萃書院")}、{feeLink("513725", "香港復臨學校")}、{feeLink("590371", "弘志學校")}、{feeLink("569836", "基督教國際學校")}、{feeLink("600814", "Discovery Montessori Academy")}、{feeLink("617393", "百卉九江書院")}、{feeLink("605638", "Stamford American School Hong Kong")}。</p>
+              <p className="mt-2">{t("校方收費頁")}　{feeLink("131350", "聖三一堂小學")}、{feeLink("615285", "Invictus School")}、{feeLink("560138", "滬江維多利亞學校")}。</p>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="grade-change" className="scroll-mt-24 space-y-3">
+        <h2 className={title}>{t("優才小三沒有加費，為什麼家長多付2,200元？")}</h2>
+        <table className="w-full text-left text-sm tabular-nums">
+          <caption className="pb-2 text-left">{t("優才（楊殷有娣）書院小學部，本地學生全年學費（港元）")}</caption>
+          <thead className="bg-stone-100">
+            <tr>{["學年", "小二", "小三"].map((s) => <th key={s} scope="col" className="p-2">{t(s)}</th>)}</tr>
+          </thead>
+          <tbody>
+            {["2025/26", "2026/27"].map((year) => (
+              <tr key={year} className="border-b border-stone-200">
+                <th scope="row" className="p-2">{year}</th>
+                <td className="p-2">35,310</td><td className="p-2">37,510</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p>{t("查學校有沒有加價，沿着小三一欄往下看。兩年都收37,510港元，按年升幅為0%。")}</p>
+        <p>{t("算自己家裏要多付多少，從上年的小二看今年的小三。37,510減35,310，多付2,200港元，較上年多6.23%。若以小一學費乘六，便會漏算這類升班差額。")}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <a className={link} href={data.annual["2025"]}>{t("教育局2025/26直資收費表（CSV）")}</a>
+          <a className={link} href="https://applications.edb.gov.hk/schoolsearch/schoolfee/543292.pdf">{t("優才2026/27收費證明書")}</a>
+          <a className={link} href={localeHref("/blog/hong-kong-primary-school-fees-2026-27#grade-fees", locale)}>{t("對照陸慶濤小一加費例子")}</a>
+        </div>
+      </section>
+
       <section id="budget" className="scroll-mt-24 space-y-3">
         <h2 className={title}>{t("做六年預算，先分清兩種加費")}</h2>
         <p>
@@ -352,6 +416,10 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
         path={path}
         items={[
           {
+            question: "怎樣分辨小學加費和升班後多付的學費？",
+            answer: "查加費要比較同一校部、同一年級兩年的全年學費。優才小三在2025/26和2026/27都收37,510港元，升幅0%。從2025/26小二升到2026/27小三，學費由35,310增至37,510港元，家庭多付2,200港元。",
+          },
+          {
             question: "2026/27香港直資和私立小學的小一學費中位數是多少？",
             answer: `21所直資小學的小一全年學費中位數為28,600港元。私立小學的74項收費中，有${privateCurrent.length}項可確認本學年金額，中位數為${n(privateMedian)}港元。計算按年升幅還要核對上學年同一校部的收費，因此私立只有${privateFees.length}項可比。上方五年走勢表再限於連續五年有資料的${privateTrend}項私立收費。`,
           },
@@ -395,7 +463,7 @@ export default function PrimaryFeeReport({ locale }: { locale: Locale }) {
                 name: feeIntro.title,
                 description: feeIntro.intro,
                 locale,
-                dateModified: "2026-12-31",
+                dateModified: "2027-01-01",
                 temporalCoverage: "2022/2027",
                 variableMeasured: [
                   "直資與私立小學小一全年學費",

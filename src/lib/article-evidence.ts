@@ -3,6 +3,13 @@ import secondary from "@/content/secondary-emi-dse-2026.json";
 import { articleNet, netEvidence, type Evidence, type EvidenceLink } from "./school-evidence";
 
 const featured: Record<string, [string, string]> = {
+  "kg-waitlist-transfer-guide": ["已經註冊，還可以等候補、轉校嗎？", "先問候補學校是否保留申請。若兩所都是計劃園，新校正式補錄並確認期限後，先回原校取消註冊，再到新校註冊。電子文件要由原校掃碼，仍有效的舊版紙本要先取回。只接到查詢意願的電話，先保留原位。"],
+  "k1-late-application-2027-28": ["空缺表的P代表還能報名嗎？", "P表示校方正在處理候補申請，是否仍收新表要問該校舍。2026年11月3日的空缺表供2026/27學年插班參考。若孩子2027年9月才入K1，教育局預計2027年1月底公布該學年的空缺資訊。"],
+  "secondary-language-guide": ["《中學概覽》英文欄有數學，代表全級用英文嗎？", "不能這樣推斷。港學薈核對439校的2027/28初中擬開科目，227校在英文欄列出數學，當中12校也在班組欄列出數學。皇仁舊生會中學便把中一、中二列在英文欄，中三另列班組欄。"],
+  "secondary-central-allocation-guide": ["搬家後，升中跨網最遲何時交表？", "2027年入中一，教育局簡章要求有實際需要的家庭在2月底前經小學申請。電子平台指南列首批為2026年12月3日至2027年1月4日，最後一批為1月25日至3月1日。小學要核對住址文件，請先問校內收件日。"],
+  "hk-school-net-diy-analysis": ["小一和升中派位，都看新住址嗎？", "小一乙部按孩子在香港唯一或主要的居所劃網，升中乙部原則上按就讀小學所在區。搬家後若要改網，小一家長聯絡教育局學位分配組，小六家長則經小學申請跨網，等候審批。"],
+  "p1-scoring-guide": ["自行落選，要在2027年1月22日前補申請嗎？", "已交小一入學申請但自行落選，不用重報。2027年1月18至24日可網上選校，也可在1月23或24日到指定中心選校。1月22日的補申請期限適用於從未交表的家庭。"],
+  "hong-kong-primary-school-fees-2026-27": ["升班後多交學費，學校加了多少？", "先比較同一校部、同一年級的全年學費。優才小三在2025/26和2026/27都收37,510港元，沒有加價。孩子從小二升小三卻要多付2,200港元，差額來自年級收費。"],
   "k1-multiple-offers-family-choice-2027": ["收到兩份K1取錄，可以繼續等第三所嗎？","可以繼續等，但要先問第三所，別校註冊後是否仍保留候補資格。若兩所都參加幼稚園教育計劃，2027年1月7至9日只能選一所註冊。涉及非計劃園，按校舍查有沒有參加「一人不佔多位」，再核對取錄信上的期限。"],
   "kg-interview-results-waitlist-registration": ["K1統一註冊後，收到補錄還能轉校嗎？","可以。參加幼稚園教育計劃的學校在2027年1月7至9日統一註冊，非計劃園要查校舍參與了哪幾項安排。先確認新校正式取錄、班別和期限。兩校都用電子註冊文件的話，先到原校掃碼取消，再到新校註冊。只接到查詢意願的電話，先別退位。"],
   "p1-missed-application-deadline-2027": ["2027年小一補申請最遲哪一天？","從未遞交官津小一入學申請，須在2027年1月22日或之前經小一入學電子平台或向教育局交表。之後還要辦選校。已交表但自行落選的家庭，直接跟進選校通知。"],
@@ -16,6 +23,13 @@ const featured: Record<string, [string, string]> = {
 };
 
 const schoolSources: Record<string, EvidenceLink[]> = {
+  "kg-waitlist-transfer-guide": [["教育局註冊文件問答", "https://www.edb.gov.hk/attachment/sc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/FAQ%202027_28_SC.pdf"], ["逐校查非計劃園", "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/2027-28%20K1%20Admission%20Arrangements%20-%20list%20of%20local%20non-scheme%20KGs_TC.pdf"], ["取消註冊與退費", "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf#page=7"]],
+  "k1-late-application-2027-28": [["教育局空缺表代碼", "https://data.gov.hk/tc-data/dataset/hk-edb-freekg-k1-k3-vacancy-information/resource/6f9f12a5-76cc-44b5-9bf1-722b2bf323bd"], ["新學年發放時間", "https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf#page=5"], ["灣仔與九龍城對照", "/lists/kg-closures-vacancies#wan-chai-kowloon-city"]],
+  "secondary-language-guide": [["《中學概覽》原表（ZIP）", "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fssp_2026_2027_tc.csv&time=20261224"], ["439校授課語言", "/lists/secondary-emi-dse-2026#math-plans"], ["深水埗3校分班", "/blog/sham-shui-po-secondary-dse-english-medium#math-groups"]],
+  "secondary-central-allocation-guide": [["教育局升中簡章", "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/SSPA_2027_leaflet_TC.pdf#page=3"], ["電子平台家長指南", "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/Guide_2_Application_Cross-Net%20Allocation_CH.pdf"], ["兩批日期和文件", "/blog/secondary-central-allocation-guide#cross-net"]],
+  "hk-school-net-diy-analysis": [["小一住址問答", "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/FAQ_TC.pdf#page=3"], ["教育局升中簡報", "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/PPT_SSPA2027_TC.pdf#page=77"], ["升中跨網時間", "/blog/secondary-central-allocation-guide#cross-net"]],
+  "p1-scoring-guide": [["教育局小一入學安排", "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/"], ["教育局公布的選校日期", "https://www.info.gov.hk/gia/general/202611/20/P2026112000269.htm"], ["計分與首選機會", "/blog/p1-scoring-guide#odds"]],
+  "hong-kong-primary-school-fees-2026-27": [["教育局2025/26直資表（CSV）", "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.edb.gov.hk%2Fattachment%2Fdatagovhk%2FDSS_School_Fee_TC.csv&time=20251119-1040"], ["優才收費證明書", "https://applications.edb.gov.hk/schoolsearch/schoolfee/543292.pdf"], ["逐級計算示例", "/lists/primary-fee-changes#grade-change"]],
   "k1-multiple-offers-family-choice-2027": [
     ["教育局當屆收生安排","https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html"],
     ["兩校怎樣辦轉校","/blog/kg-interview-results-waitlist-registration#transfer"],
@@ -61,6 +75,15 @@ export function articleEvidence(slug: string, lead: string): Evidence | undefine
   const net = articleNet(slug);
   if (net) return netEvidence(net);
   const d = secondary.districts.find(row => row.districtArticleSlug === slug);
+  if (d && slug === "sham-shui-po-secondary-dse-english-medium") {
+    return {
+      title: "深水埗哪幾所中學要先查數學分班？",
+      lines: [
+        `按《中學概覽》2027/28初中擬開科目，深水埗${d.total}校中，${d.emiMath}校在英文欄列出數學。另有${d.mixMath}校只在班組欄列出數學，分別是惠僑英文中學、東華三院張明添中學和聖公會聖馬利亞堂莫慶堯中學。下文另選8校比較DSE和畢業去向。`,
+      ],
+      links: [["三校分班及校方原件", "/blog/sham-shui-po-secondary-dse-english-medium#math-groups"], ["政府存檔原表（ZIP）", secondary.meta.sources[1].url], ["18區統計", "/lists/secondary-emi-dse-2026#districts"]],
+    };
+  }
   if (d) {
     return {
       title: d.zh + "有多少所中學擬用英文教數學？",
