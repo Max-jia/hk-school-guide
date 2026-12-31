@@ -178,7 +178,7 @@ export default function PartBTable({
           </thead>
           <tbody>
             {rows.map((s) => (
-              <tr key={s.net} className="border-b border-stone-300">
+              <tr id={`net-${s.net}`} key={s.net} className="scroll-mt-24 border-b border-stone-300 target:bg-amber-100 target:text-stone-950">
                 <th scope="row" className="py-2 px-1 text-left sm:px-3">
                   <a
                     className={a + " text-base"}

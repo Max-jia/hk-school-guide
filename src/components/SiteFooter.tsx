@@ -5,7 +5,7 @@ import blogMeta from "@/content/blog-meta.json";
 const ADMISSION_LINKS = [
   { label: "小学插班公告", href: "/tools/primary-transfer" },
   { label: "439校中学语言与DSE透明度", href: "/lists/secondary-emi-dse-2026" },
-  { label: "708校幼稚园停办与K1空缺", href: "/lists/kg-closures-vacancies" },
+  { label: "18区幼稚园停办与K1空缺", href: "/lists/kg-closures-vacancies" },
   { label: "93所直私小学五年学费变化", href: "/lists/primary-fee-changes" },
   { label: "36网小一乙部派位两年实录", href: "/lists/p1-allocation-2025" },
   { label: "小一校网逐网分析", href: "/blog/topics/school-net-primary" },

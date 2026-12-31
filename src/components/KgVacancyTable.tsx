@@ -226,14 +226,14 @@ export default function KgVacancyTable({
               <option value="k1YPct">{t("2026/27 K1 空缺比例高至低", "2026/27 K1 空缺比例高至低")}</option>
               <option value="unusedPct">{t("2025 學額未用率高至低", "2025 学额未用率高至低")}</option>
               <option value="closures">{t("五年停辦數目多至少", "五年停办数目多至少")}</option>
-              <option value="totalVac">{t("公布空缺校數多至少", "公布空缺校数多至少")}</option>
+              <option value="totalVac">{t("空缺紀錄數多至少", "空缺记录数多至少")}</option>
             </select>
           </label>
         </div>
         <p className="mt-2 text-sm text-[var(--p-secondary)]">
           {t(
-            "點選任意分區可聯動篩選下方 708 所幼稚園名單，亦可打開該區免費半日班及全日班學費名單。",
-            "点选任意分区可联动筛选下方 708 所幼稚园名单，亦可打开该区免费半日班及全日班学费名单。",
+            "點選任意分區可聯動篩選下方 708 筆校舍紀錄，亦可打開該區免費半日班及全日班學費名單。",
+            "点选任意分区可联动筛选下方 708 条校舍记录，亦可打开该区免费半日班及全日班学费名单。",
           )}
         </p>
 
@@ -382,7 +382,7 @@ export default function KgVacancyTable({
 
       <section className="my-10 scroll-mt-20" id="schools">
         <h2 className="font-serif text-2xl font-bold">
-          {t("2026/27 學年 708 所幼稚園 K1–K3 空缺實況查詢", "2026/27 学年 708 所幼稚园 K1–K3 空缺实况查询")}
+          {t("2026/27 學年 708 筆校舍紀錄 K1–K3 空缺實況查詢", "2026/27 学年 708 条校舍记录 K1–K3 空缺实况查询")}
         </h2>
         <p className="mt-2 text-sm text-[var(--p-secondary)]">
           {t(
@@ -418,7 +418,7 @@ export default function KgVacancyTable({
               }}
               className={control}
             >
-              <option value="all">{t("全部 18 區（708 所）", "全部 18 区（708 所）")}</option>
+              <option value="all">{t("全部 18 區（708 筆）", "全部 18 区（708 条）")}</option>
               {districts.map((d) => (
                 <option key={d.slug} value={d.slug}>
                   {d.zhLabel}（{d.vacancy2026_27.total}）
@@ -450,8 +450,8 @@ export default function KgVacancyTable({
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span role="status" className="font-medium">
             {loadingAll
-              ? t("正在載入 708 所幼稚園…", "正在载入 708 所幼稚园…")
-              : `${t("顯示", "显示")} ${displayMatchedTotal} / ${totalSchools} ${t("所", "所")}`}
+              ? t("正在載入 708 筆校舍紀錄…", "正在载入 708 条校舍记录…")
+              : `${t("顯示", "显示")} ${displayMatchedTotal} / ${totalSchools} ${t("筆", "条")}`}
             {activeDistObj
               ? ` · ${activeDistObj.zhLabel}（K1 ${activeDistObj.vacancy2026_27.k1Y}/${activeDistObj.vacancy2026_27.total} ${t("有空缺", "有空缺")}）`
               : ""}
@@ -532,8 +532,8 @@ export default function KgVacancyTable({
                 {loadingAll
                   ? t("正在載入其餘幼稚園…", "正在载入其余幼稚园…")
                   : t(
-                      `顯示更多幼稚園（目前顯示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`,
-                      `显示更多幼稚园（当前显示 ${visibleSchools.length} / ${displayMatchedTotal} 所）`,
+                      `顯示更多校舍（目前顯示 ${visibleSchools.length} / ${displayMatchedTotal} 筆）`,
+                      `显示更多校舍（当前显示 ${visibleSchools.length} / ${displayMatchedTotal} 条）`,
                     )}
               </button>
             </div>

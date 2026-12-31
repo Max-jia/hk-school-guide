@@ -981,7 +981,7 @@
         [
           34000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           36000,
@@ -996,7 +996,7 @@
         [
           37000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           40000,
@@ -1249,7 +1249,7 @@
         [
           40000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           42000,
@@ -1316,7 +1316,7 @@
         [
           48000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           51000,
@@ -1450,17 +1450,17 @@
         [
           48000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           51120,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           51120,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           53680,
@@ -1586,7 +1586,7 @@
         [
           47500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           52000,
@@ -1643,7 +1643,7 @@
         [
           45800,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           48800,
@@ -1710,7 +1710,7 @@
         [
           46500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           50500,
@@ -1725,7 +1725,7 @@
         [
           54000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           58000,
@@ -1777,12 +1777,12 @@
         [
           49400,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           52800,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           54900,
@@ -1844,7 +1844,7 @@
         [
           46000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           49800,
@@ -1859,7 +1859,7 @@
         [
           56300,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           58700,
@@ -1911,12 +1911,12 @@
         [
           51500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           55000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           57500,
@@ -2045,7 +2045,7 @@
         [
           51000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           55000,
@@ -2112,7 +2112,7 @@
         [
           52800,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           54900,
@@ -2122,7 +2122,7 @@
         [
           57800,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           59900,
@@ -2179,7 +2179,7 @@
         [
           57500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           59950,
@@ -2246,7 +2246,7 @@
         [
           59450,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           59450,
@@ -2313,7 +2313,7 @@
         [
           51984,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           55100,
@@ -2323,7 +2323,7 @@
         [
           59500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           62200,
@@ -2380,7 +2380,7 @@
         [
           55090,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           60000,
@@ -2442,12 +2442,12 @@
       "cert": 67000,
       "profile": "https://www.chsc.hk/psp2026/sch_detail.php?lang_id=2&sch_id=454",
       "more": "",
-      "note": "2025/26插班文件的全年學費表列明小一至三63,000元，分10期。小四至六另計。",
+      "note": "2025/26插班文件的全年學費表列明小一至三63,000元，分10期。小四至六另計。舊通告已下架，連結為政府存檔的同年《小學概覽》。",
       "cells": [
         [
           60000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           60000,
@@ -2461,8 +2461,8 @@
         ],
         [
           63000,
-          "校方",
-          "https://icqm.edu.hk/admission/2526_admission_notice.pdf"
+          "校方及概覽",
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           67000,
@@ -2514,7 +2514,7 @@
         [
           57227,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           61290,
@@ -2529,7 +2529,7 @@
         [
           65650,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           68270,
@@ -2632,17 +2632,17 @@
         [
           61000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           64000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           67000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           69000,
@@ -2699,7 +2699,7 @@
         [
           59420,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           61200,
@@ -2714,7 +2714,7 @@
         [
           66000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           69000,
@@ -2766,7 +2766,7 @@
         [
           58500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           61400,
@@ -2833,12 +2833,12 @@
         [
           65046,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           68348,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           69800,
@@ -2907,7 +2907,7 @@
         [
           70600,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           75550,
@@ -2959,7 +2959,7 @@
         [
           64000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           69000,
@@ -2974,7 +2974,7 @@
         [
           76000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           79000,
@@ -3073,7 +3073,7 @@
         [
           70000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           73000,
@@ -3341,12 +3341,12 @@
         [
           70000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           75000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           79000,
@@ -3356,7 +3356,7 @@
         [
           86000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2025_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039"
         ],
         [
           94000,
@@ -3396,7 +3396,7 @@
         [
           89500,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           92500,
@@ -4134,12 +4134,12 @@
         [
           105600,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           101000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2023_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047"
         ],
         [
           116600,
@@ -4454,7 +4454,7 @@
         [
           140360,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2024_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039"
         ],
         [
           145970,
@@ -5205,7 +5205,7 @@
         [
           175010,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           null,
@@ -5574,7 +5574,7 @@
         [
           42000,
           "概覽",
-          "https://www.chsc.hk/datagovhk/psp_2022_tc.csv"
+          "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201"
         ],
         [
           44000,
@@ -5655,10 +5655,10 @@
   "roster": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.csv",
   "dss": "https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/applicable-to-primary-secondary/direct-subsidy-scheme/schlist%28fees%29_e_c.pdf",
   "profiles": [
-    "https://www.chsc.hk/datagovhk/psp_2022_tc.csv",
-    "https://www.chsc.hk/datagovhk/psp_2023_tc.csv",
-    "https://www.chsc.hk/datagovhk/psp_2024_tc.csv",
-    "https://www.chsc.hk/datagovhk/psp_2025_tc.csv",
-    "https://www.chsc.hk/datagovhk/psp_2026_tc.csv"
+    "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2022_tc.csv&time=20221201",
+    "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2023_tc.csv&time=20230930-1047",
+    "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2024_tc.csv&time=20240929-1039",
+    "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2025_tc.csv&time=20251031-1039",
+    "https://app.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fwww.chsc.hk%2Fdatagovhk%2Fpsp_2026_tc.csv&time=20260930-1041"
   ]
 }

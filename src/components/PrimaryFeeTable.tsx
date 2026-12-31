@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import type fees from "@/content/primary-fee-history.json";
 import type { Locale } from "@/lib/locale";
 
-type School = (typeof fees.rows)[number];
+type School = (typeof fees.rows)[number] & { anchor: string };
 const years = ["2022/23", "2023/24", "2024/25", "2025/26", "2026/27"];
 const control =
   "min-w-0 w-full rounded-lg border border-stone-300 px-2 py-2 text-base bg-[var(--p-card)]";
@@ -45,6 +45,7 @@ export default function PrimaryFeeTable({
     校網及概覽: t("校方存檔", "校方存档"),
     概覽及證書: t("證書", "证书"),
     校方: "校方",
+    校方及概覽: t("概覽存檔", "概览存档"),
   };
   const [q, setQ] = useState(""),
     [kind, setKind] = useState(""),
@@ -83,13 +84,36 @@ export default function PrimaryFeeTable({
       return t("兩年缺資料", "两年缺资料");
     return t("缺", "缺") + years[r.cells[i][0] ? i - 1 : i];
   };
-  const reset = () => {
+  const reset = useCallback(() => {
     setQ("");
     setKind("");
     setI(4);
     setScope("");
     setOrder("");
-  };
+  }, []);
+  // A shared link can point to a section hidden by an earlier filter.
+  useEffect(() => {
+    let frame: number;
+    const reveal = () => {
+      const id = window.location.hash.slice(1);
+      if (!rows.some((row) => row.anchor === id)) return;
+      if (!document.getElementById(id)) reset();
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const item = document.getElementById(id);
+        if (item instanceof HTMLDetailsElement) {
+          item.open = true;
+          item.scrollIntoView({ block: "start" });
+        }
+      });
+    };
+    reveal();
+    window.addEventListener("hashchange", reveal);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", reveal);
+    };
+  }, [rows, reset]);
   return (
     <section id="fees" className="scroll-mt-24">
       <h2 className="font-serif text-2xl font-bold">
@@ -210,8 +234,9 @@ export default function PrimaryFeeTable({
           type = mode(r, i);
         return (
           <details
-            className="group border-b border-stone-300"
-            key={r.id + r.unit}
+            className="group scroll-mt-24 border-b border-stone-300 target:bg-purple-50/60"
+            id={r.anchor}
+            key={r.anchor}
             data-school={r.id}
           >
             <summary
@@ -259,6 +284,9 @@ export default function PrimaryFeeTable({
                 </p>
               )}
               <table className="w-full tabular-nums text-right">
+                <caption className="mb-2 text-left font-medium">
+                  {r.name} {r.unit} · {t("小一全年學費（港元）", "小一全年学费（港元）")}
+                </caption>
                 <thead>
                   <tr>
                     <th className="text-left">{t("學年", "学年")}</th>
@@ -325,6 +353,9 @@ export default function PrimaryFeeTable({
                 </p>
               )}
               <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                <a className={link} href={`#${r.anchor}`} aria-label={`${r.name}${r.unit} ${t("收費連結", "收费链接")}`}>
+                  {t("此項收費連結", "此项收费链接")}
+                </a>
                 <a
                   className={link}
                   href={

@@ -16,9 +16,9 @@ import SecondaryEmiDseTable, {
 } from "@/components/SecondaryEmiDseTable";
 
 export const secondaryEmiDseIntro = {
-  title: "香港 18 區中學授課語言與升學資料透明度報告｜439 校實況",
+  title: "香港 18 區中學授課語言與升學資料透明度報告｜439 校及 2027/28 初中擬開科目",
   intro:
-    "逐校核對《中學概覽 2025/2026》及各校公開年報顯示：全港 439 所官津、直資及按位津貼中學合共開辦 1,733 班中一，51.7%（227 校）以英文授課數學；僅 82 校（18.7%）公開「學士實際入讀人數或比例」，98 校僅列取錄意向，另有 26 校尚待補證。",
+    "《中學概覽》2026/27 版共 439 校。2027/28 初中擬開科目中，227 校在英文授課欄列出數學，另 113 校在班組欄列出。82 校披露學士實際入讀人數或比例，26 校待補證。",
 };
 
 const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
@@ -54,10 +54,10 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
     const moiTier = s.moiTier as "emi" | "mix" | "cmi";
     const moiRaw =
       moiTier === "emi"
-        ? "全英數學"
+        ? "英文欄列數學"
         : moiTier === "mix"
-          ? "按班組英數"
-          : "中文數學";
+          ? "僅班組欄列數學"
+          : "兩欄未列數學";
     const dpText = s.dp || "接受自行分配申請";
     const scName = L(s.name, "sc");
     const scDist = L(s.districtZh, "sc");
@@ -93,18 +93,18 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
   const labels: SecondaryEmiDseLabels = {
     districtsHeading: t("全港 18 區中學授課語言與升學透明度對照"),
     districtsSub: t(
-      "按《中學概覽 2025/2026》統計 439 所中學與 1,733 班中一；點選任意分區可聯動篩選下方逐校明細。",
+      "439 校中有 437 校填報 2026/27 中一班數，共 1,733 班。數學按 2027/28 擬開科目統計；點選任意分區可聯動篩選下方逐校明細。",
     ),
     sortLabel: t("排序："),
-    sortEmi: t("按全英數學佔比"),
+    sortEmi: t("按英文欄列數學佔比"),
     sortTotal: t("按中學總數"),
     sortDegree: t("按學士實證校數"),
     sortClasses: t("按中一總班數"),
     colDistrict: t("分區"),
     colSchoolsClasses: t("校數 / 中一班"),
     colDss: t("直資"),
-    colEmiMath: t("全英數學佔比"),
-    colMixMath: t("按班組英數"),
+    colEmiMath: t("英文欄列數學佔比"),
+    colMixMath: t("僅班組欄列數學"),
     colDegreeEnrolled: t("學士實際入讀"),
     colPending: t("待補證"),
     filterDistrictBtn: t("篩選此區"),
@@ -123,9 +123,9 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
     ],
     allMoi: t("全部數學授課語言"),
     moiOptions: [
-      { value: "emi", label: t(`全英數學 (${summary.emiMath})`) },
-      { value: "mix", label: t(`按班組英數 (${summary.mixMath})`) },
-      { value: "cmi", label: t(`中文數學 (${summary.cmiMath})`) },
+      { value: "emi", label: t(`英文欄列數學 (${summary.emiMath})`) },
+      { value: "mix", label: t(`僅班組欄列數學 (${summary.mixMath})`) },
+      { value: "cmi", label: t(`兩欄未列數學 (${summary.cmiMath})`) },
     ],
     allScopes: t("全部口徑"),
     scopeFilterOptions: [
@@ -154,14 +154,14 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
 
   const faqItems: ParentQuestion[] = [
     {
-      question: "為甚麼報告將「取錄或升學意向」與「學士實際入讀比例」分開統計？",
+      question: "為甚麼報告將「取錄或升學意向」與「學士實際入讀人數或比例」分開統計？",
       answer:
-        `同一份年報或新聞稿中，「聯招或大學取錄（Offers）」、「升學意向」往往包含重複計算、有條件取錄或副學位課程，無法直接等同最終實際入讀本地或海外學士課程的人數佔全屆考生比例。目前全港 ${summary.totalSchools} 校中，僅 ${summary.degreeEnrolled} 校（${summary.degreeEnrolledPct}%）明確列出學士實際入讀人數或比例。`,
+        `同一名學生可以收到多份取錄通知，最後只入讀一個課程。港學薈查閱的 ${summary.totalSchools} 所中學中，有 ${summary.degreeEnrolled} 所（${summary.degreeEnrolledPct}%）列出學士實際入讀人數或比例。各校分母可能是全屆學生，也可能限於升學者。`,
     },
     {
-      question: "如何判斷一所中學屬於「全英數學」還是「按班組英數」？",
+      question: "227 校在英文欄列出數學，是否中一至中三所有班別都用英文？",
       answer:
-        "我們逐校檢查《中學概覽 2025/2026》兩欄資料：若「數學」出現在「以英文為教學語言」欄，歸類為全英數學（227 校）；若數學只在「按班別／組別訂定教學語言」出現，則歸為按班組英數（113 校），並保留原文備註供家長核實分班條件。",
+        "2027/28 初中擬開科目表裏，227 校在英文欄列出數學，其中 12 校的班組欄也提到數學。先計英文欄，再計只在班組欄提及的 113 校，餘下 99 校兩欄都沒列。這個分類不能推斷每一級、每一班的授課語言。",
     },
     {
       question: "為甚麼不直接在表內標示「Band 1 / Band 2 / Band 3」？",
@@ -222,12 +222,19 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         className="rounded-xl border-l-4 border-[var(--p-purple)] bg-purple-50/60 p-4 text-sm leading-relaxed text-[var(--p-fg)]"
       >
         <p className="m-0">
-          <strong>{t("研究核心結論（2026/27 核驗）：")}</strong>
+          <strong>{t("中一班數和擬開科目分屬兩個學年。")}</strong>
           {t(
-            `全港 ${summary.totalSchools} 所中學開辦 ${n(summary.totalS1Classes)} 班中一，當中 ${summary.emiMath} 校（${summary.emiMathPct}%）全級英文教數學；僅 ${summary.degreeEnrolled} 校（${summary.degreeEnrolledPct}%）在官方年報明確公開學士實際入讀比例，另有 ${summary.pending} 校（${summary.pendingPct}%）尚待補證。`,
+            `《中學概覽》2026/27 版的 ${summary.totalSchools} 所學校有 437 所填報中一班數，合共 ${n(summary.totalS1Classes)} 班。2027/28 擬開科目中，${summary.emiMath} 校（${summary.emiMathPct}%）把初中數學列為英文授課科目。另查各校升學資料，${summary.degreeEnrolled} 校（${summary.degreeEnrolledPct}%）公開學士實際入讀人數或比例，${summary.pending} 校仍待補證。披露率不能當作學生入讀大學的比例。`,
           )}
         </p>
       </aside>
+
+      <section id="math-plans" className="scroll-mt-24 space-y-3 text-sm leading-7">
+        <h2 className="font-serif text-xl font-bold">{t("英文欄列了數學，孩子入讀的班別也用英文嗎？")}</h2>
+        <p>{t("未必。皇仁舊生會中學在 2027/28 擬開科目中把中一、中二數學列在英文欄，中三數學另列班組欄。只看校名和「英數」兩個字，會漏掉年級限制。")}</p>
+        <p>{t("把 2026/27 開設科目與 2027/28 擬開科目逐行比較，有 5 校的數學分類不同。葵涌循道中學、仁濟醫院林百欣中學、青松侯寶垣中學和香海正覺蓮社佛教梁植偉中學在新一學年的班組欄增列數學。聖公會聖西門呂明才中學原列中三數學，新一學年該欄未列。")}</p>
+        <p>{t("家長要問兩件事。孩子入讀那一級有幾班用英文教數學？升班時會否重新分組？")} <a className={link} href={meta.sources[1].url}>{t("查政府存檔原表（ZIP）")}</a></p>
+      </section>
 
       {/* 4 格核心指標 */}
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4 tabular-nums">
@@ -239,12 +246,12 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
           </p>
         </div>
         <div className="rounded-2xl border border-stone-300 bg-white p-4">
-          <p className="text-xs text-[var(--p-secondary)]">{t("全級英文授課數學")}</p>
+          <p className="text-xs text-[var(--p-secondary)]">{t("英文欄列數學")}</p>
           <p className="mt-1 font-serif text-2xl font-bold text-[var(--p-purple)]">
             {summary.emiMathPct}%
           </p>
           <p className="mt-1 text-xs text-[var(--p-secondary)]">
-            {summary.emiMath} {t("校全英")} ＋ {summary.mixMath} {t("校按班組")}
+            {summary.emiMath} {t("校列英文欄")} ＋ {summary.mixMath} {t("校僅列班組欄")}
           </p>
         </div>
         <div className="rounded-2xl border border-stone-300 bg-white p-4">
@@ -275,7 +282,7 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         </h2>
         <p className="mt-1.5 text-sm text-[var(--p-secondary)]">
           {t(
-            `雖然 ${summary.hasExam} 校（${summary.hasExamPct}%）備有公開試或升學紀錄，但各校披露口徑差異極大——切忌將「取錄或升學意向」直接當作「學士實際入讀比例」。`,
+            `雖然 ${summary.hasExam} 校（${summary.hasExamPct}%）備有公開試或升學紀錄，但各校披露口徑差異極大——切忌將「取錄或升學意向」直接當作「學士實際入讀人數或比例」。`,
           )}
         </p>
         <div className="mt-4 space-y-2.5 text-sm tabular-nums">
@@ -388,13 +395,13 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
                 name: secondaryEmiDseIntro.title,
                 description: secondaryEmiDseIntro.intro,
                 locale,
-                dateModified: meta.verifiedOn,
-                temporalCoverage: "2025/2026–2026/2027",
+                dateModified: meta.subjectsCheckedOn,
+                temporalCoverage: "2024-09/2028-08",
                 variableMeasured: [
                   "中一班數",
-                  "全級英文授課數學比例",
+                  "英文欄列數學比例",
                   "公開試與升學資料七類口徑分佈",
-                  "學士實際入讀比例",
+                  "披露學士實際入讀人數或比例的學校佔比",
                 ],
                 distributions: [
                   {

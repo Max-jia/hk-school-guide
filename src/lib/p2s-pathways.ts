@@ -127,9 +127,9 @@ function classifySecMoi(s: SecondaryRaw): {
   tier: "emi" | "mix" | "cmi";
   zh: string;
 } {
-  if ((s.en ?? "").includes("數學")) return { tier: "emi", zh: "全英數學" };
-  if ((s.mix ?? "").includes("數學")) return { tier: "mix", zh: "按班組英數" };
-  return { tier: "cmi", zh: "中文數學" };
+  if ((s.en ?? "").includes("數學")) return { tier: "emi", zh: "英文欄列數學" };
+  if ((s.mix ?? "").includes("數學")) return { tier: "mix", zh: "僅班組欄列數學" };
+  return { tier: "cmi", zh: "兩欄未列數學" };
 }
 
 export function getPrimaryToSecondaryPathways(

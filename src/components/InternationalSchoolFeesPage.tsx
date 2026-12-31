@@ -20,6 +20,7 @@ import {
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/seo";
 import {
+  EDUCATION_DATA_CATALOGS,
   ORGANIZATION_ID,
   breadcrumbJsonLd,
   datasetJsonLd,
@@ -131,7 +132,7 @@ export default function InternationalSchoolFeesPage({
   const stats = getInternationalSchoolStats();
   const path = localeHref(PATH, locale);
   const fullUrl = SITE_URL + path;
-  const csvUrl = locale === "sc" ? INTL_CSV_SC : INTL_CSV_TC;
+  const csvLocales = [locale, otherLocale(locale)];
   const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
 
   const faq = [
@@ -255,12 +256,15 @@ export default function InternationalSchoolFeesPage({
             {t(DESC)}
           </p>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">
-            <a
-              href={csvUrl}
-              className="inline-flex min-h-10 items-center rounded-lg border border-[var(--p-fg)] px-4 py-2 font-semibold hover:bg-[var(--p-gray-100)]"
-            >
-              {t("下載 143 項逐年級收費 CSV")}
-            </a>
+            {csvLocales.map((language) => (
+              <a
+                key={language}
+                href={language === "sc" ? INTL_CSV_SC : INTL_CSV_TC}
+                className="inline-flex min-h-10 items-center rounded-lg border border-[var(--p-fg)] px-4 py-2 font-semibold hover:bg-[var(--p-gray-100)]"
+              >
+                {t(`逐年級收費 CSV（${language === "sc" ? "簡體" : "繁體"}）`)}
+              </a>
+            ))}
             <a
               href={localeHref("/international-schools", locale)}
               className="inline-flex min-h-10 items-center rounded-lg border border-[var(--p-gray-300)] px-4 py-2 font-semibold hover:bg-[var(--p-gray-100)]"
@@ -331,6 +335,14 @@ export default function InternationalSchoolFeesPage({
           locale={locale}
           labels={buildLabels(locale)}
         />
+
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {EDUCATION_DATA_CATALOGS.map(({ platform, url }) => (
+            <a key={url} href={url} className={link}>
+              {t(`港學薈數據合輯（${platform}）`)}
+            </a>
+          ))}
+        </div>
 
         <AdSlot placement="tool_after_result" locale={locale} />
 

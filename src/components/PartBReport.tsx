@@ -260,8 +260,8 @@ export default function PartBReport({ locale }: { locale: Locale }) {
                 description:
                   "按教育局官方年報附錄逐網彙整 36 個小一校網統一派位乙部總人數與首三、第四至十及第十一及後志願獲派比例。",
                 locale,
-                dateModified: "2026-12-16",
-                temporalCoverage: "2024–2025",
+                dateModified: "2026-12-31",
+                temporalCoverage: "2024/2025",
                 variableMeasured: [
                   "統一派位乙部總人數",
                   "首三志願獲派人數與比例",

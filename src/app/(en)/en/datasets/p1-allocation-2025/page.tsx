@@ -46,7 +46,7 @@ export default function EnP1AllocationDatasetPage() {
       name: "Hong Kong Primary One Admission (POA) Central Allocation Part B Results by School Net (2024–2025)",
       description:
         "Verified choice-band outcomes across all 36 Primary One school nets compiled from EDB POA Annual Reports 2024 & 2025, paired with 2015–2025 system totals.",
-      dateModified: "2026-12-16",
+      dateModified: "2026-12-31",
       temporalCoverage: "2015/2025",
       variableMeasured: [
         "POA Central Allocation Part B Top-3 Choice Share (%)",
@@ -194,6 +194,10 @@ export default function EnP1AllocationDatasetPage() {
       </section>
 
       <AdSlot placement="directory_mid" locale="en" />
+      <div className="my-6 flex flex-wrap gap-4 text-sm">
+        <a className="underline underline-offset-4" href="https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/primary-1-admission/POA%202024_Annual%20Report.pdf#page=33">2024 Primary One Admission report, Appendix V(a)</a>
+        <a className="underline underline-offset-4" href="https://www.edb.gov.hk/attachment/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/Annual%20Report.pdf#page=33">2025 Primary One Admission report, Appendix V(a)</a>
+      </div>
       <EnFaqSection items={faqs} />
 
       <script

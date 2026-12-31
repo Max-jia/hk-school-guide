@@ -36,7 +36,7 @@ export default function EnSspaGuidePage() {
     },
     {
       question: "How can I verify whether a Hong Kong secondary school is truly English-medium (EMI)?",
-      answer: `Always inspect the Secondary School Profiles (SSP) subject-by-subject language list rather than relying on informal labels. Out of ${stats.secondary.totalSchools} schools audited in our 2025/26 dataset, ${stats.secondary.emiMath} (${stats.secondary.emiMathPct}%) teach S1 mathematics fully in English across all classes, while ${stats.secondary.mixMath} (${stats.secondary.mixMathPct}%) teach mathematics in English only for selected streams/groups.`,
+      answer: `Check both language columns in the 2026/27 Secondary School Profiles. For 2027/28, ${stats.secondary.emiMath} of ${stats.secondary.totalSchools} schools list junior mathematics in the planned English-medium column. Of these, 12 also mention it in the class or group column. Another ${stats.secondary.mixMath} mention it only in that column. Ask about your child’s grade and class.`,
     },
     {
       question: "How many schools can a family apply to during S1 Discretionary Places?",
@@ -52,7 +52,7 @@ export default function EnSspaGuidePage() {
       description:
         "Primary-source guide to Secondary One Discretionary Places, SSPA school nets, official EMI classification, and avoiding misleading graduate disclosure denominators.",
       datePublished: "2026-12-18",
-      dateModified: "2026-12-18",
+      dateModified: "2026-12-31",
     }),
     enBreadcrumbJsonLd(PATH, [
       { name: "HK School Guide (EN)", path: "/en" },
@@ -73,7 +73,7 @@ export default function EnSspaGuidePage() {
       scHref="/cn/blog/secondary-discretionary-guide"
     >
       <p className="font-mono text-xs uppercase text-[var(--p-secondary)]">
-        System Guide · Updated 2026-12-18 · Sources: EDB SSPA &amp; CHSC SSP 2025/26
+        System Guide · Updated 2026-12-31 · EDB SSPA and CHSC Secondary School Profiles 2026/27
       </p>
       <h1 className="mt-2 font-serif text-[clamp(28px,4vw,42px)] font-bold leading-[1.12]">
         Hong Kong Secondary Allocation (SSPA) &amp; Verifying EMI Schools
@@ -83,11 +83,11 @@ export default function EnSspaGuidePage() {
       </p>
 
       <EnAnswerCapsule
-        title="SSPA &amp; Official EMI Verification Rules"
+        title="SSPA and subject-level language checks"
         bullets={[
           `Student Banding ≠ Official School Ranking: EDB never labels secondary schools as Band 1, Band 2, or Band 3. Use subject-level language of instruction and primary annual report data instead.`,
-          `Verify Math & Core Subjects: Out of ${stats.secondary.totalSchools} secondary schools audited in 2025/26, ${stats.secondary.emiMath} (${stats.secondary.emiMathPct}%) teach S1 mathematics fully in English and ${stats.secondary.mixMath} (${stats.secondary.mixMathPct}%) offer English mathematics by class/group.`,
-          `Inspect Outcome Denominators: Only ${stats.secondary.degreeEnrolled} schools (${stats.secondary.degreeEnrolledPct}%) disclose verified bachelor's degree enrolment rates; never equate university offers (${stats.secondary.offerOrIntent} schools) with actual degree enrolment.`,
+          `For 2027/28, ${stats.secondary.emiMath} of ${stats.secondary.totalSchools} schools list junior mathematics in the planned English-medium column. This does not establish the teaching language of every class.`,
+          `${stats.secondary.degreeEnrolled} schools report a count or percentage of graduates who enrolled in bachelor’s degrees. Check which students each figure covers before comparing schools.`,
         ]}
       />
 
@@ -111,7 +111,7 @@ export default function EnSspaGuidePage() {
         <section>
           <h2 className="font-serif text-2xl font-bold">3. District-by-District EMI Audit</h2>
           <p className="mt-2 text-[var(--p-secondary)]">
-            English-medium secondary seat density varies sharply across Hong Kong&apos;s 18 districts. Compare full EMI mathematics counts and degree-enrolment disclosure rates across all districts in our{" "}
+            Compare planned mathematics instruction and degree-enrolment disclosures across Hong Kong&apos;s 18 districts in our{" "}
             <Link href="/en/datasets/secondary-emi-dse-2026" className="underline">439-School Secondary EMI &amp; DSE Dataset</Link>.
           </p>
         </section>

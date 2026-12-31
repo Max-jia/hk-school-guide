@@ -64,7 +64,7 @@ try {
     // 1. 18-district CSV
     const distCsv = [
       t(
-        "地區,英文名,中學總數,中一總班數,資助數,直資數,官立數,全英數學(校),全英數學佔比,按班組英數(校),中文數學(校),含英語數學合計佔比,有公開試/升學記錄(校),公開學士實際入讀比例(校),尚待補證(校),來源出處",
+        "地區,英文名,中學總數,2026/27中一已填報班數,資助數,直資數,官立數,2027/28擬開數學英文欄(校),英文欄列數學佔比,僅班組欄列數學(校),兩欄未列數學(校),含英語數學合計佔比,有公開試/升學記錄(校),公開學士實際入讀人數或比例(校),尚待補證(校),來源出處",
       ),
       ...sortedByEmi.map((d) =>
         [
@@ -97,14 +97,14 @@ try {
     // 2. 439-school CSV
     const tierLabel = (tier) =>
       tier === "emi"
-        ? t("全英數學")
+        ? t("英文欄列數學")
         : tier === "mix"
-          ? t("按班組英數")
-          : t("中文數學");
+          ? t("僅班組欄列數學")
+          : t("兩欄未列數學");
 
     const schCsv = [
       t(
-        "地區,學校名稱,資助類型,學生性別,中一班數,數學授課語言檔位,英文授課科目,按班組教學備註,自行分配狀態,統一派位狀態,公開升學資料口徑,屆別,站內學校檔案,深度報告,官方公開資料出處",
+        "地區,學校名稱,資助類型,學生性別,2026/27中一班數,2027/28擬開科目數學分類,英文授課科目,按班組教學備註,自行分配狀態,統一派位狀態,公開升學資料口徑,屆別,站內學校檔案,深度報告,官方公開資料出處",
       ),
       ...schools.map((s) =>
         [
@@ -112,7 +112,7 @@ try {
           t(s.name),
           t(s.kind),
           t(s.sex),
-          s.classes,
+          s.classes || "",
           tierLabel(s.moiTier),
           t(s.enSubjects),
           t(s.mixNote),
@@ -161,18 +161,18 @@ footer{border-top:1px solid #a8a29e;padding-top:10px;margin-top:12px}
 a{color:inherit}
 small{display:block;line-height:1.4;color:#57534e}
 </style><main>
-<header><span>港學薈　/　全港中學教學語言與升學透明度研究</span><label>全港 18 區 439 校　·　2026.12.17</label></header>
-<h1>全港 ${summary.totalSchools} 所中學 ${summary.emiMathPct}% 英文教數學<br>僅 ${summary.degreeEnrolled} 校公開學士實際入讀比例（${summary.degreeEnrolledPct}%）</h1>
-<p>逐校核對《中學概覽 2025/2026》及各校公開年報顯示：全港 ${summary.totalSchools} 所官津、直資及按位津貼中學合共開辦 ${n(summary.totalS1Classes)} 班中一。其中 ${summary.emiMath} 校（${summary.emiMathPct}%）將「數學」列為英文授課，另有 ${summary.mixMath} 校（${summary.mixMathPct}%）按班別或分組採用英文數學；升學口徑方面，僅 ${summary.degreeEnrolled} 校列出學士實際入讀人數或比例，${summary.offerOrIntent} 校僅列取錄或升學意向，${summary.pending} 校仍待補證。</p>
+<header><span>港學薈　/　全港中學教學語言與升學透明度研究</span><label>全港 18 區 439 校　·　2026.12.31</label></header>
+<h1>全港 ${summary.totalSchools} 所中學 ${summary.emiMathPct}% 擬以英文教數學<br> ${summary.degreeEnrolled} 校公開學士實際入讀人數或比例（${summary.degreeEnrolledPct}%）</h1>
+<p>逐校核對《中學概覽 2026/27》及各校公開年報顯示：437 校填報共 ${n(summary.totalS1Classes)} 班中一。2027/28 擬開科目中， ${summary.emiMath} 校（${summary.emiMathPct}%）在英文欄列出數學，另有 ${summary.mixMath} 校（${summary.mixMathPct}%）僅在班組欄列出數學；升學口徑方面，僅 ${summary.degreeEnrolled} 校列出學士實際入讀人數或比例，${summary.offerOrIntent} 校僅列取錄或升學意向，${summary.pending} 校仍待補證。</p>
 <div class="stats">
   <div>納統中學 / 中一班數<b>${summary.totalSchools} 校</b><span>共開辦 ${n(summary.totalS1Classes)} 班中一</span></div>
-  <div>全校／全級英文數學<b>${summary.emiMathPct}%</b><span>${summary.emiMath} 校全英 ＋ ${summary.mixMath} 校分組</span></div>
+  <div>擬在英文欄列數學<b>${summary.emiMathPct}%</b><span>${summary.emiMath} 校列英文欄 ＋ ${summary.mixMath} 校僅列班組欄</span></div>
   <div>公開學士實際入讀<b>${summary.degreeEnrolled} 校</b><span>僅佔 ${summary.degreeEnrolledPct}%（非取錄率）</span></div>
   <div>升學實證尚待補證<b>${summary.pending} 校</b><span>佔 ${summary.pendingPct}%（多為新校/特定課程）</span></div>
 </div>
 <h2>18 區代表分區教學語言與實證透明度對照</h2>
 <table>
-<thead><tr><th>分區</th><th>校數 / 中一班</th><th>直資校</th><th>全英數學（佔比）</th><th>學士實際入讀實證</th></tr></thead>
+<thead><tr><th>分區</th><th>校數 / 中一班</th><th>直資校</th><th>英文欄列數學（佔比）</th><th>學士實際入讀實證</th></tr></thead>
 <tbody>
 ${featured
   .map(
@@ -184,8 +184,8 @@ ${featured
 </table>
 <small>圖條範圍 0–100%。選取英文數學比例較高、校數最多及零直資對照地區呈現；完整 18 區與 439 校明細見互動報告與 CSV。</small>
 <aside>升學數字最大的陷阱是「口徑混用」：${summary.offerOrIntent} 所中學公布的是「聯招/大學取錄或升學意向」，${summary.degreeEnrolled} 所才是「學士實際入讀人數或比例」，${summary.subjectRates} 所僅列「分科達標率或合格率」——同一表格內不能直接把取錄意向當成實際升學率比較。</aside>
-<small>資料來源　家庭與學校合作事宜委員會《中學概覽 2025/2026》（439 校授課語言及中一班數）；各校公開周年報告（2024/25 及 2025/26 學年）與公開文憑試摘要。本報告不設民間 Band 1/2/3 分級。</small>
-<footer><b>港學薈整理 · 2026.12.17</b><a href="${pageUrl}">${pageUrl.replace("https://", "")}</a></footer>
+<small>資料來源　家庭與學校合作事宜委員會《中學概覽 2026/27》（439 校，2026/27 中一班數、2027/28 擬開科目）；各校公開周年報告（2024/25 及 2025/26 學年）與公開文憑試摘要。本報告不設民間 Band 1/2/3 分級。</small>
+<footer><b>港學薈整理 · 2026.12.31</b><a href="${pageUrl}">${pageUrl.replace("https://", "")}</a></footer>
 </main></html>`;
 
     await page.setContent(t(html));
@@ -203,12 +203,12 @@ ${featured
     const pressMd = t(`# 香港 18 區中學授課語言與升學資料透明度報告｜439 校實況
 
 > 資料發布頁：${pageUrl}  
-> 核驗日期：2026-12-17 ｜ 官方基線：《中學概覽 2025/2026》及各校公開年報／文憑試公告
+> 科目及班數核驗日期：2026-12-31 ｜ 官方基線：《中學概覽 2026/27》及各校公開年報／文憑試公告
 
 ## 核心數據摘要
-- **全港納統學校與中一班數**：共 **${summary.totalSchools} 所**（資助 ${summary.kinds.aided}、直資 ${summary.kinds.dss}、官立 ${summary.kinds.gov}、按位津貼 ${summary.kinds.caput}），合共開辦 **${n(summary.totalS1Classes)} 班中一**。
-- **數學科英文授課現況**：**${summary.emiMath} 所（${summary.emiMathPct}%）** 全級以英文授課數學；**${summary.mixMath} 所（${summary.mixMathPct}%）** 按班別或分組採用英文數學；**${summary.cmiMath} 所（${summary.cmiMathPct}%）** 以中文授課數學。
-- **地區差異顯著**：中西區全英數學比例達 **81.8%（9/11 校）**、深水埗區 **68.0%（17/25 校）**、油尖旺區 **64.7%（11/17 校）**；反觀南區 **35.7%**、觀塘區 **39.4%**、大埔區 **40.0%**。此外，全港 56 所直資中學主要分佈於 15 區，**葵青、荃灣、屯門三區均為 0 所直資**。
+- **全港納統學校與中一班數**：共 **${summary.totalSchools} 所**（資助 ${summary.kinds.aided}、直資 ${summary.kinds.dss}、官立 ${summary.kinds.gov}、按位津貼 ${summary.kinds.caput}），其中 437 校填報 **${n(summary.totalS1Classes)} 班中一**。
+- **2027/28 擬開初中數學**：**${summary.emiMath} 所（${summary.emiMathPct}%）** 在英文欄列出數學；**${summary.mixMath} 所（${summary.mixMathPct}%）** 僅在班組欄列出數學；**${summary.cmiMath} 所（${summary.cmiMathPct}%）** 兩欄均未列數學。
+- **地區差異顯著**：中西區英文欄列數學比例達 **81.8%（9/11 校）**、深水埗區 **68.0%（17/25 校）**、油尖旺區 **64.7%（11/17 校）**；反觀南區 **35.7%**、觀塘區 **39.4%**、大埔區 **40.0%**。此外，全港 56 所直資中學主要分佈於 15 區，**葵青、荃灣、屯門三區均為 0 所直資**。
 - **公開升學資料口徑透明度**：${summary.hasExam} 所（${summary.hasExamPct}%）備有公開試或升學紀錄，但僅 **${summary.degreeEnrolled} 所（${summary.degreeEnrolledPct}%）** 明確披露「學士實際入讀人數或比例」；**${summary.offerOrIntent} 所（22.3%）** 列的是取錄或升學意向，**${summary.subjectRates} 所（19.4%）** 為分科成績或達標率，另有 **${summary.pending} 所（${summary.pendingPct}%）** 尚待補證。
 
 ## 可下載公開數據檔案
@@ -218,7 +218,7 @@ ${featured
 - 分享資訊圖 PNG：\`${pageUrl.replace(/\/lists\/.*/, "")}/data/secondary-emi-dse-2026-${locale}.png\`
 
 ## 引用口徑提醒
-引用本組數據時，請勿把「取錄或升學意向」（${summary.offerOrIntent} 校）與「學士實際入讀比例」（${summary.degreeEnrolled} 校）混為一談，亦不應套用民間「Band 1/2/3」標籤。
+引用本組數據時，請勿把「取錄或升學意向」（${summary.offerOrIntent} 校）與「學士實際入讀人數或比例」（${summary.degreeEnrolled} 校）混為一談，亦不應套用民間「Band 1/2/3」標籤。
 `);
     writeFileSync(`${base}-press.md`, pressMd, "utf8");
   }

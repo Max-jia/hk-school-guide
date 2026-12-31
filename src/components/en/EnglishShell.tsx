@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { EDUCATION_DATA_CATALOGS, isCatalogDataset } from "@/lib/structured-data";
 
 export function EnAnswerCapsule({
   title,
@@ -118,7 +119,7 @@ export default function EnglishShell({
             HK School Guide (hkschool.guide) — Independent Hong Kong Education Open Data
           </p>
           <p className="max-w-3xl text-xs leading-6">
-            Compiled exclusively from public Education Bureau (EDB), Committee on Home-School Co-operation (CHSC), Legislative Council and school annual report primary documents. Datasets are published under CC BY-NC 4.0 with full denominators preserved and zero fabricated Band 1/2/3 rankings.
+            Sources include the Education Bureau, the Committee on Home-School Co-operation, the Legislative Council, and individual schools and universities. When citing a figure, link to the dataset and give the year, denominator and original source.
           </p>
           <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs">
             <Link href="/en" className="underline underline-offset-4">English Hub (/en)</Link>
@@ -128,6 +129,11 @@ export default function EnglishShell({
             <Link href="/partners" className="underline underline-offset-4">Partners &amp; Media Kit</Link>
             <Link href="/privacy" className="underline underline-offset-4">Privacy</Link>
             <Link href="/terms" className="underline underline-offset-4">Terms (CC BY-NC 4.0)</Link>
+            {isCatalogDataset(tcHref) && EDUCATION_DATA_CATALOGS.map(({ platform, url }) => (
+              <a key={url} href={url} className="underline underline-offset-4">
+                Our datasets on {platform}
+              </a>
+            ))}
             <a href="/llms.txt" className="underline underline-offset-4">llms.txt</a>
           </div>
         </div>

@@ -100,14 +100,14 @@ export default async function DistrictPage({
     {
       question: `${d.zh}有官方 Band 1 中学名单或小学排名吗？`,
       answer: sec
-        ? `香港教育局与家庭与学校合作事宜委员会（CHSC）均不公布官方中学 Band 1/2/3 分级或全港小学排名，坊间榜单多属估算。建议改看官方可核查指标：${d.zh}共有 ${sec.total} 所中学（中一 ${sec.s1Classes} 班），其中 ${sec.emiMath} 所（${sec.emiMathPct}%）中一数学全英语授课、${sec.degreeEnrolled} 所（${sec.degreeEnrolledPct}%）在公开资料披露学士实际入读比例，并按校网核对本区 ${ps.length} 所小学。`
+        ? `香港教育局与家庭与学校合作事宜委员会（CHSC）均不公布官方中学 Band 1/2/3 分级或全港小学排名，坊间榜单多属估算。建议改看官方可核查指标：${d.zh}共有 ${sec.total} 所中学（中一 ${sec.s1Classes} 班），其中 ${sec.emiMath} 所（${sec.emiMathPct}%）在 2027/28 初中拟开科目的英文栏列出数学，${sec.degreeEnrolled} 所（${sec.degreeEnrolledPct}%）在公开资料披露学士实际入读人数或比例，并按校网核对本区 ${ps.length} 所小学。`
         : `香港教育局与 CHSC 均不公布官方中小学综合排名或 Banding。家长可在本页查核${d.zh}已收录的 ${ps.length} 所小学与 ${kg.length} 所幼稚园之小一校网、资助类别、学费与班师比。`,
     },
     {
       question: `对比${d.zh}中学时，除了全英授课（EMI）还应看哪些官方数据？`,
       answer: sec
         ? `全港中学对公开试与升学资料采用 7 类不同披露口径（不可混为一谈）：${d.zh} ${sec.total} 所中学中，${sec.degreeEnrolled} 所列出「学士入读人数或比例」，另有学校仅列出录取意向、分科达标率或毕业生去向分布，尚有 ${sec.pending} 所待补证。同时本区共有 ${sec.dssCount} 所直资中学（全港统一派位以外可另行报读）、${sec.aidedCount} 所资助中学与 ${sec.govCount} 所官立中学，可配合自行分配配对器与各校周年报告原件交叉核对。`
-        : `除授课语言档位（全英、按班组英文或中文授课）外，应区分校方公布的是「学士实际入读比例」、「联招录取意向」抑或「分科达标率」，并留意直资与官津中学的不同收生程序。`,
+        : `除授课语言档位（全英、按班组英文或中文授课）外，应区分校方公布的是「学士实际入读人数或比例」、「联招录取意向」抑或「分科达标率」，并留意直资与官津中学的不同收生程序。`,
     },
     {
       question: `住${d.zh}报读小一或升中，校网规则有哪些常见误区？`,
@@ -135,7 +135,7 @@ export default async function DistrictPage({
             className="mt-5 rounded-xl border border-black/15 bg-stone-50/80 p-4 dark:border-white/15 dark:bg-white/5"
           >
             <h2 className="font-serif text-base font-bold text-[var(--p-fg)]">
-              核心结论：如何查核{d.zh}中学与小学实力（无虚构 Band 标签）
+              在{d.zh}选校，先分清科目计划和实际升学去向
             </h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6 text-[var(--p-fg)]">
               <li>
@@ -143,13 +143,13 @@ export default async function DistrictPage({
               </li>
               {sec && (
                 <li>
-                  官方实录口径：{d.zh}现收 {sec.total} 所中学（中一 {sec.s1Classes} 班，直资 {sec.dssCount} 所），其中{" "}
-                  <strong>{sec.emiMath} 所（{sec.emiMathPct}%）</strong>中一数学全英语授课、
-                  <strong>{sec.degreeEnrolled} 所（{sec.degreeEnrolledPct}%）</strong>公开学士实际入读比例、{sec.pending} 所尚待补证；本区同时收录 {ps.length} 所小学及 {kg.length} 所幼稚园。
+                  {d.zh}收录 {sec.total} 所中学（中一 {sec.s1Classes} 班，直资 {sec.dssCount} 所），其中{" "}
+                  <strong>{sec.emiMath} 所（{sec.emiMathPct}%）</strong>在 2027/28 初中拟开科目的英文栏列出数学，
+                  <strong>{sec.degreeEnrolled} 所（{sec.degreeEnrolledPct}%）</strong>公开学士实际入读人数或比例、{sec.pending} 所尚待补证；本区同时收录 {ps.length} 所小学及 {kg.length} 所幼稚园。
                 </li>
               )}
               <li>
-                实操查核路径：先依门牌核对小一与升中校网，再对照中学授课语言与校方周年报告原件，最后结合预算决定官津或直资路线。
+                小一统一派位乙部先按实际住址查校网。升中一般看就读小学所属的中学校网，获批跨网派位的学生另计。中学数学可能只在个别年级用英文教，选校前要问清楚分班安排。
               </li>
             </ul>
           </section>
@@ -180,7 +180,7 @@ export default async function DistrictPage({
               {d.zh}中学官方透明度速览（{sec.total} 所）
             </h2>
             <p className="mt-2 max-w-[740px] text-sm text-[var(--p-secondary)]">
-              整理自《中学概览 2025/2026》及各校周年报告原件。不同学校公开试与升学披露口径不同，不混用“录取意向”与“学士实际入读比例”。
+              整理自《中学概览 2026/27》及各校周年报告原件。不同学校公开试与升学披露口径不同，不混用“录取意向”与“学士实际入读人数或比例”。
             </p>
             <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               <div className="rounded-lg border border-black/10 p-3 dark:border-white/10">
@@ -191,7 +191,7 @@ export default async function DistrictPage({
               <div className="rounded-lg border border-black/10 p-3 dark:border-white/10">
                 <p className="font-mono text-xs text-[var(--p-secondary)]">中一总班数</p>
                 <p className="mt-1 font-serif text-2xl font-bold text-[var(--p-fg)]">{sec.s1Classes} 班</p>
-                <p className="mt-0.5 text-xs text-[var(--p-secondary)]">2025/26 概览口径</p>
+                <p className="mt-0.5 text-xs text-[var(--p-secondary)]">2026/27 已填报班数</p>
               </div>
               <div className="rounded-lg border border-black/10 p-3 dark:border-white/10">
                 <p className="font-mono text-xs text-[var(--p-secondary)]">直资中学</p>
@@ -203,12 +203,12 @@ export default async function DistrictPage({
                 </p>
               </div>
               <div className="rounded-lg border border-black/10 p-3 dark:border-white/10">
-                <p className="font-mono text-xs text-[var(--p-secondary)]">全英教数学</p>
+                <p className="font-mono text-xs text-[var(--p-secondary)]">2027/28 拟以英文教数学</p>
                 <p className="mt-1 font-serif text-2xl font-bold text-[var(--p-fg)]">{sec.emiMath} 所</p>
                 <p className="mt-0.5 text-xs text-[var(--p-secondary)]">占本区 {sec.emiMathPct}%</p>
               </div>
               <div className="rounded-lg border border-black/10 p-3 dark:border-white/10">
-                <p className="font-mono text-xs text-[var(--p-secondary)]">学士实际入读</p>
+                <p className="font-mono text-xs text-[var(--p-secondary)]">披露学士入读数据</p>
                 <p className="mt-1 font-serif text-2xl font-bold text-[var(--p-fg)]">{sec.degreeEnrolled} 所</p>
                 <p className="mt-0.5 text-xs text-[var(--p-secondary)]">占本区 {sec.degreeEnrolledPct}%</p>
               </div>

@@ -15,9 +15,9 @@ import KgVacancyTable, {
 } from "@/components/KgVacancyTable";
 
 export const kgVacancyIntro = {
-  title: "香港幼稚園停辦與18區學位空缺地圖｜708校K1-K3實況",
+  title: "香港幼稚園停辦與18區學位空缺地圖｜708筆K1至K3紀錄",
   intro:
-    "2025/26學年全港幼稚園日校減至958所，26.0%核准學額未用；截至2026年11月3日，708所公布空缺的參加計劃幼稚園中77.7%仍有K1空缺。按18區查五年停辦數、學額與逐校K1-K3空缺。",
+    "2025/26學年全港幼稚園日校減至958所，26.0%核准學額未用；截至2026年11月3日，708筆校舍紀錄中550筆列有K1空缺（77.7%）。按18區查五年停辦數、學額與逐校K1-K3空缺。",
 };
 
 const path = "/lists/kg-closures-vacancies";
@@ -77,7 +77,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           className="rounded-lg bg-[#503683] px-4 py-3 font-semibold text-white"
           href="#schools"
         >
-          {t("查708校空缺")} ↓
+          {t("查708筆空缺紀錄")} ↓
         </a>
         <a className={link} href="#districts">
           {t("18區對照")}
@@ -92,7 +92,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {t("18區匯總 CSV")}
         </a>
         <a className={link} href={`/data/kg-closures-vacancies-schools-${locale}.csv`} download>
-          {t("708校明細 CSV")}
+          {t("708筆明細 CSV")}
         </a>
         <a className={link} href={assetBase + ".pdf"}>
           {t("一頁報告 PDF")}
@@ -112,7 +112,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         <p className="m-0">
           <strong>{t("研究核心結論（2026 年 11 月名單核對）：")}</strong>
           {t(
-            `全港 ${v26.totalSchools} 所參加幼稚園教育計劃學校之中，${v26.k1YPct}%（${v26.k1Y} 校）列有 K1 學位空缺；結合教育局《2025/26 學生人數統計》，幼稚園在讀人數由 2015 年至 2025 年累計大幅回落，五年合計停辦 ${totalClosures} 所，選校更應重視同區班制與師生比。`,
+            `教育局 2026 年 11 月 3 日的空缺表有 ${v26.totalSchools} 筆校舍紀錄，對應 701 個學校編號。K1 有空缺的佔 ${v26.k1YPct}%（${v26.k1Y} 筆），另有 ${v26.k1P} 筆正處理候補、${v26.k1N} 筆已額滿。表內沒有各校剩餘學額數目。`,
           )}
         </p>
       </aside>
@@ -155,13 +155,13 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
             </span>
             <b className="mt-1 block text-2xl">{v26.k1YPct}%</b>
             <span className="text-xs text-[var(--p-secondary)]">
-              {v26.k1Y} / {v26.totalSchools} {t("所公布校")}
+              {v26.k1Y} / {v26.totalSchools} {t("筆校舍紀錄")}
             </span>
           </div>
         </div>
         <p className="mt-4">
           {t(
-            `從兩屆前後對比看，幼稚園學額過剩是全港整體現象，但落到個別地區，家長面對的鬆緊並不相同。2024/25學年公布空缺的${v24.totalSchools}所幼稚園中，K1有空缺佔${v24.k1YPct}%；2025/26增至${v25.k1YPct}%（${v25.k1Y}/${v25.totalSchools}）；2026/27學年708所中仍有${v26.k1Y}所列明K1有空缺，另有${v26.k1P}所正處理候補、僅${v26.k1N}所額滿。`,
+            `2024/25 學年的空缺表有 ${v24.k1YPct}% 的紀錄列出 K1 空缺（${v24.k1Y}/${v24.totalSchools}），2025/26 為 ${v25.k1YPct}%（${v25.k1Y}/${v25.totalSchools}）。每份表只反映截數當天的狀態。2026/27 有 7 個學校編號各列兩個校舍編號，查詢時要對照完整編號和校址。`,
           )}
         </p>
       </section>
@@ -170,12 +170,12 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         <h2 className={title}>{t("停辦最多與空缺率最高，不是同一批地區")}</h2>
         <p>
           {t(
-            "把五年停辦分佈和最新K1空缺率並排來看，2020/21至2024/25停辦最多的是東區（15所）、沙田區（13所）和九龍城區（11所）。而2026/27開學後，參加K1收生安排並公布空缺的學校之中，K1有空缺比例最高是葵青區（90.6%，48/53）和觀塘區（88.4%，61/69）。",
+            "把五年停辦分佈和最新K1空缺率並排來看，2020/21至2024/25停辦最多的是東區（15所）、沙田區（13所）和九龍城區（11所）。而2026/27開學後，按校舍紀錄統計，K1有空缺比例最高是葵青區（90.6%，48/53）和觀塘區（88.4%，61/69）。",
           )}
         </p>
         <p>
           {t(
-            "相反，灣仔區（57.1%，8/14）和九龍城區（65.9%，29/44）仍有較高比例學校額滿或只剩候補名單。換句話說，新聞常見的「幼稚園結業潮」反映的是局部校網與舊區租金壓力，並不代表跨區熱門名校K1隨便都能插班；而在空缺較充裕的地區，家長更應把時間花在比較師生比例、全日照顧時段和接送距離，無須過度焦慮。",
+            "灣仔區 14 筆 K1 紀錄中，8 筆有空缺、2 筆正處理候補、4 筆已額滿。九龍城區 44 筆中，三類分別有 29、8 和 7 筆。即使校舍有空缺，也要再問上午、下午或全日班，還有最早可以入學的月份。",
           )}
         </p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
@@ -275,17 +275,17 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {
             question: "看到幼稚園還有 K1 空缺，是不是代表教學或管理較差？",
             answer:
-              "不能直接這樣推斷。2026年11月公布的708所參加計劃幼稚園之中，有77.7%都列出K1空缺，這與全港K1入學人口由2015年的65,323人降至2025年的34,454人有關。判斷學校是否適合，應在《幼稚園概覽》核對師生比例、質素評核報告及實際班制。",
+              "空缺表只記錄當日能否補位。2026 年 11 月 3 日，708 筆紀錄有 550 筆列出 K1 空缺，表內沒有教學評分。家長可另查質素評核報告、師生比例和實際班制。",
           },
           {
             question: "報讀前怎樣評估一所幼稚園有沒有停辦風險？",
             answer:
-              "可先看三項公開資料：一是該校是否參加「幼稚園教育計劃」並設有政府或屋邨固定校舍（教育局另有搬遷津貼協助老化地區學校遷往新區）；二是查該校最近一次K1-K3空缺狀態是否連年有大量剩餘；三是留意校方有否在《概覽》公布合併、停開某班制或改址通知。",
+              "先查校方有沒有公布合併、停開班別或改址，再問清楚新學年的開班安排及在讀生升班方案。教育局空缺表只列狀態，不能據此判斷空置人數或預測停辦。",
           },
           {
-            question: "心儀的幼稚園在名單上寫「P」，或者完全沒出現在708校名單怎麼辦？",
+            question: "心儀的幼稚園在名單上寫「P」，或者完全沒出現在空缺名單怎麼辦？",
             answer:
-              "「P」代表校方正處理候補名單上的申請，可致電學校查詢是否仍接受補交資料。若心儀學校沒有出現在名單內，通常是私立獨立或國際幼稚園（未參加K1收生安排統一公布），又或屬於並無公開空缺資料的個別校舍，須直接向學校招生處查詢。",
+              "「P」代表校方正處理候補名單上的申請。可向校方查詢是否接受補交資料。名單查不到的校舍，要直接問招生處，不能當作已經額滿。",
           },
         ]}
       />
@@ -317,10 +317,10 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
                 name: kgVacancyIntro.title,
                 description: kgVacancyIntro.intro,
                 locale,
-                dateModified: "2026-12-17",
-                temporalCoverage: "2015–2026/2027",
+                dateModified: "2026-12-31",
+                temporalCoverage: "2015/2027",
                 variableMeasured: [
-                  "708所參加幼稚園教育計劃學校K1至K3空缺狀態",
+                  "708筆校舍K1至K3空缺狀態",
                   "18區停辦及新開幼稚園數目",
                   "全港幼稚園在讀人數與學額十年變化",
                 ],
@@ -331,7 +331,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
                     encodingFormat: "text/csv",
                   },
                   {
-                    name: "708所參加計劃幼稚園空缺明細表 (CSV)",
+                    name: "708筆校舍空缺明細表 (CSV)",
                     contentUrl: `/data/kg-closures-vacancies-schools-${locale}.csv`,
                     encodingFormat: "text/csv",
                   },

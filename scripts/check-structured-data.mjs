@@ -103,7 +103,15 @@ for (const rep of flagshipReports) {
 }
 
 // 5. GEO & E-E-A-T guardrails: llms.txt, llms-full.txt, 4 trust routes, security headers, and clean sitemap
-assert.ok(read("public/llms.txt").includes("2026-12-18"), "public/llms.txt must reflect 2026-12-18 update");
+const navigationDate = (file) => read(file).match(/20\d{2}-\d{2}-\d{2}/)?.[0];
+const release = navigationDate("public/llms.txt");
+assert.ok(release >= "2026-12-31", "Update the navigation index for the evidence release");
+assert.equal(navigationDate("public/llms-full.txt"), release, "Both navigation files need the same revision");
+for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
+  for (const marker of ["701", "95 项", "61 项", "学士实际入读人数或比例", "/tools/primary-transfer", "/tools/international-school-fees", "/tools/dse-jupas-calculator"]) {
+    assert.ok(read(file).includes(marker), file + " missing " + marker);
+  }
+}
 assert.ok(read("public/llms-full.txt").includes("secondary-emi-dse-2026"), "public/llms-full.txt missing benchmark datasets");
 
 for (const slug of ["about", "contact", "privacy", "terms"]) {

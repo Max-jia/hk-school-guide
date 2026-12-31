@@ -1,6 +1,6 @@
 # 港学荟 · hkschool.guide — 完整基准事实与机器可读索引（llms-full）
 
-> 最后更新：2026-12-18｜主域名：https://hkschool.guide（繁体中文）/ https://hkschool.guide/cn（简体中文）｜数据许可：CC BY-NC 4.0（署名非商业引用，须保留口径与分母）
+> 最后更新：2026-12-31｜主域名：https://hkschool.guide（繁体中文）/ https://hkschool.guide/cn（简体中文）｜数据许可：CC BY-NC 4.0（署名非商业引用，须保留口径与分母）
 
 ## 1. 平台定位与数据治理红线
 
@@ -10,12 +10,12 @@
 
 ## 2. 四大旗舰公开研究数据集（Verified Key Benchmarks）
 
-### 2.1 全港 439 所中学授课语言与升学资料透明度（2026/27 核验）
+### 2.1 全港 439 所中学授课语言与升学资料透明度（2027/28 初中拟开科目）
 - 页面：https://hkschool.guide/lists/secondary-emi-dse-2026 （简体 `/cn/lists/secondary-emi-dse-2026`）
-- 核对基准：《中学概览 2025/2026》439 所官立（29）、资助（352）、直资（56）、按位津贴（2）中学，合共开办 **1,733 班中一**。
-- 授课语言分布：全级英文教数学 **227 校（51.7%）**；按班组英文数学 **113 校（25.7%）**；中文数学 **99 校（22.6%）**。全港 56 所直资中学分布于 15 区，葵青、荃湾、屯门 3 区直资数为 0。
+- 核对基准：《中学概览 2026/27》439 所官立（29）、资助（352）、直资（56）、按位津贴（2）中学，437 校填报 2026/27 中一班数，合计 **1,733 班**。授课语言按 2027/28 拟开科目，不能推断全级授课语言。
+- 授课语言分布：2027/28 拟开科目英文栏列出数学 **227 校（51.7%）**；仅在班组栏列出数学 **113 校（25.7%）**；两栏均未列数学 **99 校（22.6%）**。全港 56 所直资中学分布于 15 区，葵青、荃湾、屯门 3 区直资数为 0。
 - 公开试/升学口径 7 分类（严禁混算）：
-  1. `學士入讀人數或比例`：**82 校（18.7%）**
+  1. `學士入讀人數或比例`：**82 校（18.7%）**，指披露学士实际入读人数或比例的学校占比
   2. `取錄或升學意向`：**98 校（22.3%）**
   3. `分科成績或達標率`：**85 校（19.4%）**
   4. `畢業去向分布`：**79 校（18.0%）**
@@ -29,17 +29,18 @@
   - 繁体 439 校明细表：https://hkschool.guide/data/secondary-emi-dse-2026-schools-tc.csv
   - 简体 439 校明细表：https://hkschool.guide/data/secondary-emi-dse-2026-schools-sc.csv
 
-### 2.2 香港幼稚园停办与 18 区学位空缺地图（708 校）
+### 2.2 香港幼稚园停办与 18 区学位空缺地图（708 条校舍记录）
 - 页面：https://hkschool.guide/lists/kg-closures-vacancies
-- 核对基准：教育局《2015–2025 学年学生人数统计》及 2026 年 11 月参加「幼稚园教育计划」708 所幼稚园 K1–K3 空缺纪录。
-- 核心实证：**77.7%** 参加计划幼稚园仍列有 K1 空缺；全港 K1 适龄在读人数由 2015 年 65,323 人降至 2025 年 34,454 人。
+- 核对基准：教育局《2015–2025 学年学生人数统计》及 2026 年 11 月 3 日的 708 条 K1–K3 校舍记录（701 个学校编号）。
+- 核心实证：550 条（**77.7%**）列有 K1 空缺，76 条正处理候补，82 条额满；全港 K1 适龄在读人数由 2015 年 65,323 人降至 2025 年 34,454 人。
 - 数据文件：
   - 18 区汇总（简）：https://hkschool.guide/data/kg-closures-vacancies-districts-sc.csv
-  - 708 校明细（简）：https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv
+  - 708 条明细（简）：https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv
 
 ### 2.3 香港直资及私立小学五年学费变化（93 校）
 - 页面：https://hkschool.guide/lists/primary-fee-changes
 - 核对基准：2022/23 至 2026/27 学年直资及私立小学《收费证明书》、教育局年度收费表及《小学概览》，严格区分「同年级隔年加费」与「升班分级学费」。
+- 2026/27 与 2025/26 小一比较涵盖 93 所学校的 95 项收费，61 项有可核实的变动（43 升、18 平），其余 34 项不计入涨幅。
 - 数据文件：https://hkschool.guide/data/primary-fee-changes-sc.csv
 
 ### 2.4 全港 36 个小一校网统一派位乙部两年实录（2024–2025）
@@ -47,7 +48,11 @@
 - 核对基准：教育局《小一入学报告书》附录五（甲）2024 与 2025 两届分网统计（2025 年分网合计 17,088 人：首三志愿 13,218 人 / 第四至十志愿 2,597 人 / 第十一志愿及后 1,273 人）。
 - 数据文件：https://hkschool.guide/data/p1-part-b-2024-25-sc.csv
 
-## 3. 全站交互工具清单（All 11 Routes）
+## 3. 全站交互工具清单
+
+- https://hkschool.guide/tools/primary-transfer （小学插班公告）
+- https://hkschool.guide/tools/international-school-fees （国际学校学费）
+- https://hkschool.guide/tools/dse-jupas-calculator （DSE 联招计分）
 
 - https://hkschool.guide/tools （总选校匹配工作台）
 - https://hkschool.guide/tools/school-net-map （地址/屋苑查坐标与 36 个小一校网官方边界地图）
@@ -69,15 +74,17 @@
 - **同网两校并排比较（100 组）**：`/lists/primary-pairs` 與 `/compare/{slug}`。
 - **内地家庭来港读书与高才通专题（41 篇）**：`/cn/new-arrivals` 與 `/cn/new-arrivals/{slug}`。
 - **升学指南与逐区校网文章**：`/blog` 與 `/blog/{slug}`。
-## 5. 英文高价值开放数据专区（/en · 26 Static English Pages）
+## 5. 英文高价值开放数据专区（/en）
 
 - **总枢纽**：https://hkschool.guide/en （独立 `<html lang="en">` 路由组，不改变既有繁简互链）
-- **4 份英文 Dataset 摘要页（含 Schema.org Dataset JSON-LD）**：
+- **5 份英文 Dataset 摘要页（含 Schema.org Dataset JSON-LD）**：
   - https://hkschool.guide/en/datasets/secondary-emi-dse-2026
   - https://hkschool.guide/en/datasets/kg-closures-vacancies
   - https://hkschool.guide/en/datasets/primary-fee-changes
   - https://hkschool.guide/en/datasets/p1-allocation-2025
-- **3 篇英文系统制度指南（Article + FAQPage JSON-LD）**：
+  - https://hkschool.guide/en/datasets/international-school-fees-2026
+- **4 篇英文系统制度指南（Article + FAQPage JSON-LD）**：
+  - https://hkschool.guide/en/guides/international-schools-hong-kong
   - https://hkschool.guide/en/guides/primary-one-admission
   - https://hkschool.guide/en/guides/secondary-school-places-allocation
   - https://hkschool.guide/en/guides/dss-and-private-school-fees

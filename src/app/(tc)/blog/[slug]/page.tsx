@@ -1,3 +1,5 @@
+import { articleEvidence } from "@/lib/article-evidence";
+import { EvidenceBlock } from "@/components/schools/SchoolEvidence";
 import ParentFaq from "@/components/ParentFaq";
 import { blogQuestions, questionsInBody } from "@/lib/reading-questions";
 import { schoolComparisonStages } from "@/lib/school-comparison-series";
@@ -104,6 +106,10 @@ export default async function BlogPostPage({
     .slice(0, 3);
 
   const articleLead = blogDescription(post, locale);
+  const evidence = articleEvidence(slug, articleLead) ?? {title: "家長先看", lines: [articleLead], links: []};
+  if (cluster && !post.schoolReport) {
+    evidence.links.push(["更多「" + cluster.title + "」", "/blog/topics/" + cluster.slug]);
+  }
   const nextStepActions = buildBlogNextStepActions({
     slug,
     stage,
@@ -164,51 +170,7 @@ export default async function BlogPostPage({
                     </p>
                   )}
                 </header>
-                <section
-                  id="article-answer-capsule"
-                  aria-label={L("核心結論速覽", locale)}
-                  className="mt-6 rounded-2xl border border-black/15 bg-stone-50/90 p-4 dark:border-white/15 dark:bg-white/5 sm:p-5"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h2 className="!m-0 !border-0 !p-0 font-serif text-base font-bold text-[var(--p-fg)]">
-                      核心结论速览
-                    </h2>
-                    <span className="font-mono text-xs text-[var(--p-secondary)]">
-                      {BLOG_STAGE_LABELS[stage]} · {BLOG_TOPIC_LABELS[topic]}
-                    </span>
-                  </div>
-                  <p className="mb-0 mt-2 text-sm leading-6 text-[var(--p-fg)]">
-                    {articleLead}
-                  </p>
-                  <div className="mt-3 flex flex-wrap gap-2 text-xs text-[var(--p-secondary)]">
-                    <span className="rounded-full border border-black/15 px-2.5 py-1 dark:border-white/15">
-                      {meta?.verifiedAt
-                        ? `官方资料核对 ${readableDate(meta.verifiedAt)}`
-                        : meta?.updatedAt
-                          ? `内容更新 ${readableDate(meta.updatedAt)}`
-                          : "按学校及教育局当届公告核实"}
-                    </span>
-                    <span className="rounded-full border border-black/15 px-2.5 py-1 dark:border-white/15">
-                      零商业买榜 · 不编造民间 Band 标签
-                    </span>
-                    {post.schoolReport && (
-                      <a
-                        href={localeHref(`/reports/${post.schoolReport.slug}`, locale)}
-                        className="rounded-full border border-black/15 px-2.5 py-1 font-semibold text-[var(--p-fg)] underline underline-offset-4 dark:border-white/15"
-                      >
-                        查看对应学校深度报告 →
-                      </a>
-                    )}
-                    {!post.schoolReport && cluster && (
-                      <a
-                        href={localeHref(`/blog/topics/${cluster.slug}`, locale)}
-                        className="rounded-full border border-black/15 px-2.5 py-1 font-semibold text-[var(--p-fg)] underline underline-offset-4 dark:border-white/15"
-                      >
-                        更多「{cluster.title}」→
-                      </a>
-                    )}
-                  </div>
-                </section>
+                <EvidenceBlock entry={evidence} id="article-answer-capsule" locale={locale} />
                 <BlogNextStepBar slug={slug} locale={locale} actions={nextStepActions} />
                 {series && <BlogSeriesNavigation series={series} slug={slug} locale={locale} position="top" />}
                 {sidebarGroups && <BlogRelatedLinks slug={slug} locale={locale} config={sidebarGroups} compact />}

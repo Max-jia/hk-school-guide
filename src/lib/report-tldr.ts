@@ -79,10 +79,9 @@ for (const row of primaryFeeHistory.rows) {
 const kgByProfilePath = new Map(
   kindergartens.map((k) => [`/schools/kindergarten/${k.slug}`, k]),
 );
-const kgVacancyByProfilePath = new Map(
-  kgVacancyData.schools
-    .filter((s) => s.profileSlug)
-    .map((s) => [`/schools/kindergarten/${s.profileSlug}`, s]),
+const kgVacancyByProfilePath = Map.groupBy(
+  kgVacancyData.schools.filter(s => s.profileSlug),
+  s => "/schools/kindergarten/" + s.profileSlug,
 );
 
 const eventsBySchoolName = new Map<string, typeof events>();
@@ -113,7 +112,7 @@ function clip(text: string, max = 46): string {
 
 function vacancyLabel(code: string): string {
   if (code === "Y") return "有空缺";
-  if (code === "P") return "候補";
+  if (code === "P") return "正處理候補";
   if (code === "N") return "額滿";
   return code;
 }
@@ -241,9 +240,9 @@ export function getReportTldr(slug: string, locale: Locale): ReportTldrData | nu
     const ev = matchSchoolEvent(s.name);
     const isDp = s.dp === "接受自行分配申請";
     const mathStatus = s.en.includes("數學")
-      ? "數學以英文授課"
+      ? "英文欄列數學，另查年級和班組安排"
       : s.mix.includes("數學")
-        ? "數學按班別／組別安排"
+        ? "僅班組欄列數學"
         : "詳見《中學概覽》分科表";
 
     const cells: TldrCell[] = [
@@ -264,8 +263,8 @@ export function getReportTldr(slug: string, locale: Locale): ReportTldrData | nu
         sub: t([s.dp || "校本申請", s.central].filter(Boolean).join(" · ")),
       },
       {
-        label: t("2027/28 初中英文授課"),
-        value: t(s.en && s.en !== "-" ? clip(s.en, 44) : "未列全科英文授課"),
+        label: t("2027/28 初中擬開科目（英文欄）"),
+        value: t(s.en && s.en !== "-" ? clip(s.en, 44) : "英文欄未列科目"),
         sub: t(mathStatus),
       },
       {
@@ -315,7 +314,8 @@ export function getReportTldr(slug: string, locale: Locale): ReportTldrData | nu
   // Kindergarten or international / multi-campus school report
   const singleProfile = profiles.length === 1 ? profiles[0] : null;
   const kgFee = singleProfile ? kgByProfilePath.get(singleProfile.href) : undefined;
-  const kgVac = singleProfile ? kgVacancyByProfilePath.get(singleProfile.href) : undefined;
+  const kgRows = singleProfile ? kgVacancyByProfilePath.get(singleProfile.href) : undefined;
+  const kgVac = kgRows?.length === 1 ? kgRows[0] : undefined;
 
   if (metaInfo?.stage === "kindergarten" || kgFee || kgVac) {
     const distName = kgFee?.district || kgVac?.districtZh || singleProfile?.district || metaInfo?.entry.d || "";
@@ -346,13 +346,21 @@ export function getReportTldr(slug: string, locale: Locale): ReportTldrData | nu
         hrefLabel: t("2026/27 幼稚園概覽原表"),
       });
     }
-    if (kgVac) {
+    if (kgRows && kgRows.length > 1 && singleProfile) {
+      cells.push({
+        label: t("2026/27 K1–K3 空缺"),
+        value: t(`教育局分列 ${kgRows.length} 個校址，空缺須逐址查閱`),
+        sub: t("2026-11-03 紀錄，現時空缺請向校方確認"),
+        href: singleProfile.href + "#school-evidence",
+        hrefLabel: t("按校址查空缺"),
+      });
+    } else if (kgVac) {
       cells.push({
         label: t("2026/27 K1–K3 空缺"),
         value: t(`K1 ${vacancyLabel(kgVac.k1)} · K2 ${vacancyLabel(kgVac.k2)} · K3 ${vacancyLabel(kgVac.k3)}`),
-        sub: t(`教育局 2026-11-03 名單（SCRN ${kgVac.scrn}）`),
+        sub: t(`教育局 ${kgVac.asAt} 紀錄（SCRN ${kgVac.scrn}），現時空缺請向校方確認`),
         href: "/lists/kg-closures-vacancies",
-        hrefLabel: t("查全港 708 校空缺"),
+        hrefLabel: t("查 708 筆校舍空缺紀錄"),
       });
     } else {
       cells.push({

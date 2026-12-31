@@ -17,7 +17,7 @@ import {
 const path = "/tools/primary-to-secondary-pathways";
 const title = "小一選校逆推升中圖譜｜135所一條龍・直屬・聯繫小學與中學實證";
 const desc =
-  "打通全港 135 所具升中銜接小學（32 龍 / 28 直屬 / 75 聯繫）與 209 條《中學概覽》對應中學實證，按中學授課語言（EMI）、學士實際入讀比例、小一校網與學費測考條件逆推選校。";
+  "打通全港 135 所具升中銜接小學（32 龍 / 28 直屬 / 75 聯繫）與 209 條《中學概覽》對應中學實證，按2027/28初中擬開科目、學士實際入讀人數或比例、小一校網與學費測考條件逆推選校。";
 
 export function p2sPathwaysMetadata(locale: Locale): Metadata {
   const url = localeHref(path, locale);
@@ -91,7 +91,7 @@ function buildLabels(
       { value: "男", label: t("男校") },
       { value: "女", label: t("女校") },
     ],
-    toggleEmiSec: t(`對應中學全英授課數學 (${counts.emi})`),
+    toggleEmiSec: t(`2027/28 初中擬開科目英文欄列數學 (${counts.emi})`),
     toggleDegreeSec: t(`對應中學公開學士實際入讀 (${counts.deg})`),
     toggleFreePrimary: t(`只看免費官津小一 (${counts.free})`),
     toggleZeroExamP1: t(`小一全年 0 測考 (${counts.zeroExam})`),
@@ -191,7 +191,7 @@ export default function P2SPathwaysPage({ locale }: { locale: Locale }) {
                 {t("教育局中學學位分配辦法")}
               </a>
               <a className={link} href="https://www.chsc.hk/ssp2026/">
-                {t("《中學概覽 2025/2026》")}
+                {t("《中學概覽 2026/27》")}
               </a>
             </div>
           </div>

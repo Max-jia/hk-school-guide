@@ -28,7 +28,7 @@ export default function EnDssFeesGuidePage() {
   const faqs = [
     {
       question: "What is the difference between DSS and Private schools in Hong Kong?",
-      answer: `Both Direct Subsidy Scheme (DSS) and Private schools admit students independently through interviews rather than POA/SSPA computer allocation. However, DSS schools receive government per-student subsidies and publish lower tuition (2026/27 DSS primary median: HK$${stats.primaryFees.dssMedian2026.toLocaleString()}), whereas Private primary programmes receive no recurrent subsidy (2026/27 verified median: HK$${stats.primaryFees.privateMedian2026.toLocaleString()}).`,
+      answer: `DSS schools receive government subsidies. Private schools generally rely on fees. In 2026/27, median annual Primary 1 tuition was HK$${stats.primaryFees.dssMedian2026.toLocaleString()} across ${stats.primaryFees.dssRecords} DSS schools and HK$${stats.primaryFees.privateMedian2026.toLocaleString()} across ${stats.primaryFees.privateRecords} of ${stats.primaryFees.privateRows} private fee schedules with a confirmed amount. Check the fee for your child's section before accepting an offer.`,
     },
     {
       question: "Are all Hong Kong districts served by DSS secondary schools?",
@@ -87,8 +87,8 @@ export default function EnDssFeesGuidePage() {
         title="2026/27 Verified Tuition &amp; Supply Snapshot"
         bullets={[
           `Government & Aided (${stats.p1Allocation.poaRosterSchools} POA primary schools; ${stats.secondary.kinds.gov + stats.secondary.kinds.aided} secondary schools): HK$0 annual tuition; allocated strictly via POA and SSPA rules.`,
-          `DSS Primary (median HK$${stats.primaryFees.dssMedian2026.toLocaleString()}/year in 2026/27) & DSS Secondary (${stats.secondary.kinds.dss} schools): government-subsidized independent schools that allow fee remission schemes and cross-district admission.`,
-          `Private Primary (median HK$${stats.primaryFees.privateMedian2026.toLocaleString()}/year across verified 2026/27 records): full-cost local and international-stream primary schools outside POA/SSPA.`,
+          `Across ${stats.primaryFees.dssRecords} DSS primary schools, median annual P1 tuition was HK$${stats.primaryFees.dssMedian2026.toLocaleString()}. The secondary school study covers ${stats.secondary.kinds.dss} DSS schools. Ask each school whether your family qualifies for fee remission.`,
+          `The median was HK$${stats.primaryFees.privateMedian2026.toLocaleString()} for the ${stats.primaryFees.privateRecords} of ${stats.primaryFees.privateRows} private fee schedules with confirmed 2026/27 P1 tuition. Two schools list separate sections.`,
         ]}
       />
 
@@ -111,13 +111,13 @@ export default function EnDssFeesGuidePage() {
             </tr>
             <tr>
               <td className="py-2.5 pr-3 font-medium">Direct Subsidy Scheme (DSS)</td>
-              <td className="py-2.5 pr-3">HK${stats.primaryFees.dssMedian2026.toLocaleString()} P1 median</td>
+              <td className="py-2.5 pr-3">HK${stats.primaryFees.dssMedian2026.toLocaleString()} P1 median ({stats.primaryFees.dssRecords} schools)</td>
               <td className="py-2.5 pr-3">Hong Kong-wide (no home net limit)</td>
               <td className="py-2.5">School-based interviews; surrender Central Allocation if accepted</td>
             </tr>
             <tr>
               <td className="py-2.5 pr-3 font-medium">Private / Independent</td>
-              <td className="py-2.5 pr-3">HK${stats.primaryFees.privateMedian2026.toLocaleString()} P1 median</td>
+              <td className="py-2.5 pr-3">HK${stats.primaryFees.privateMedian2026.toLocaleString()} P1 median ({stats.primaryFees.privateRecords} of {stats.primaryFees.privateRows} schedules)</td>
               <td className="py-2.5 pr-3">Hong Kong-wide (no home net limit)</td>
               <td className="py-2.5">School-based interviews; independent enrolment schedules</td>
             </tr>

@@ -25,10 +25,10 @@ for (const locale of ["tc", "sc"]) {
     const moiTier = s.moiTier;
     const moiRaw =
       moiTier === "emi"
-        ? "全英數學"
+        ? "英文欄列數學"
         : moiTier === "mix"
-          ? "按班組英數"
-          : "中文數學";
+          ? "僅班組欄列數學"
+          : "兩欄未列數學";
     const dpText = s.dp || "接受自行分配申請";
     const scName = scText(s.name);
     const scDist = scText(s.districtZh);

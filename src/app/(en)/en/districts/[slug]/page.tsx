@@ -28,12 +28,12 @@ export async function generateMetadata({
   const detail = getEnDistrictDetail(slug);
   if (!detail) return {};
   const { district, nets, sec, primarySchools } = detail;
-  const emiPart = sec ? `, ${sec.emiMath}/${sec.total} full EMI math secondary schools` : "";
+  const emiPart = sec ? `, ${sec.emiMath}/${sec.total} listing maths under English (2027/28 plans) secondary schools` : "";
   const ogImage = buildOgImageUrl({
     title: `${district.en} Schools Guide`,
     badge: `POA Net ${nets.p1Nets.join("/")} · SSPA ${nets.s1Net}`,
     sub: sec
-      ? `${primarySchools.length} POA Primary · ${sec.emiMath}/${sec.total} Full EMI Math Secondary`
+      ? `${primarySchools.length} POA Primary · ${sec.emiMath}/${sec.total} Maths under English (2027/28 plans) Secondary`
       : `${primarySchools.length} Government & Aided Primary Schools`,
     meta: "Official EDB & CHSC Data · Zero Band Labels",
     locale: "en",
@@ -61,16 +61,16 @@ export default async function EnDistrictPage({
   const faqs = [
     {
       question: `Are there official Band 1 school rankings in ${district.en}?`,
-      answer: `No. Hong Kong's Education Bureau (EDB) does not assign Band 1, Band 2, or Band 3 labels to schools or publish primary school league tables. In ${district.en}, ${sec ? `${sec.emiMath} of ${sec.total} secondary schools (${sec.emiMathPct}%) teach S1 mathematics fully in English and ${sec.degreeEnrolled} (${sec.degreeEnrolledPct}%) publish bachelor's degree enrolment rates` : "official secondary EMI and annual report disclosures provide the primary verification baseline"}.`,
+      answer: `No. Hong Kong's Education Bureau (EDB) does not assign Band 1, Band 2, or Band 3 labels to schools or publish primary school league tables. In ${district.en}, ${sec ? `${sec.emiMath} of ${sec.total} secondary schools (${sec.emiMathPct}%) list maths in the English column of their 2027/28 junior secondary plans and ${sec.degreeEnrolled} (${sec.degreeEnrolledPct}%) publish bachelor’s enrolment counts or percentages` : "official secondary EMI and annual report disclosures provide the primary verification baseline"}.`,
     },
     {
       question: `Which Primary One (POA) school nets cover ${district.en}?`,
       answer: `${district.en} covers POA School Net ${nets.p1Nets.join(", ")} (${primarySchools.length} Government/Aided primary schools listed in EDB's 2027/28 discretionary places roster), while secondary central allocation uses Secondary Net ${nets.s1Net}. Always check exact building boundaries on the official net map when living near district borders.`,
     },
     {
-      question: `How many kindergarten K1 vacancies exist in ${district.en} for 2026/27?`,
+      question: `How many site records listed K1 vacancies in ${district.en} for 2026/27?`,
       answer: kg
-        ? `As of November 2026, ${kg.vacancy2026_27.k1Y} of ${kg.vacancy2026_27.total} participating Scheme kindergartens (${kg.vacancy2026_27.k1YPct}%) in ${district.en} reported K1 vacancies, while ${kg.closures.fiveYearTotal} kindergartens closed across 2020/21–2024/25.`
+        ? `On 3 November 2026, ${kg.vacancy2026_27.k1Y} of ${kg.vacancy2026_27.total} site records (${kg.vacancy2026_27.k1YPct}%) in ${district.en} reported K1 vacancies, while ${kg.closures.fiveYearTotal} kindergartens closed across 2020/21–2024/25.`
         : `Scheme kindergarten vacancy registers are published annually by EDB in November for K1–K3 places.`,
     },
   ];
@@ -119,10 +119,10 @@ export default async function EnDistrictPage({
         bullets={[
           `School Nets: POA Primary Net ${nets.p1Nets.join(", ")} (${primarySchools.length} Government & Aided schools on the 2027/28 discretionary roster); SSPA Secondary Net ${nets.s1Net}.`,
           sec
-            ? `Secondary Schools (${sec.total} total, ${sec.s1Classes} S1 classes): ${sec.aidedCount} Aided, ${sec.govCount} Government, ${sec.dssCount} DSS; ${sec.emiMath} (${sec.emiMathPct}%) teach S1 math fully in English; ${sec.degreeEnrolled} (${sec.degreeEnrolledPct}%) disclose actual bachelor's enrolment (${sec.pending} pending verification).`
+            ? `Secondary Schools (${sec.total} total, ${sec.s1Classes} S1 classes): ${sec.aidedCount} Aided, ${sec.govCount} Government, ${sec.dssCount} DSS; ${sec.emiMath} (${sec.emiMathPct}%) list maths under English in their 2027/28 plans; ${sec.degreeEnrolled} (${sec.degreeEnrolledPct}%) disclose actual bachelor’s enrolment counts or percentages (${sec.pending} pending verification).`
             : "Secondary transparency statistics compiled in the 439-school territory dataset.",
           kg
-            ? `Kindergarten Supply: ${kg.vacancy2026_27.k1Y} of ${kg.vacancy2026_27.total} Scheme KGs (${kg.vacancy2026_27.k1YPct}%) reported K1 vacancies in Nov 2026; ${kg.closures.fiveYearTotal} KGs closed over 5 academic years (2025 unused capacity: ${kg.enrolment2025.unusedPct}%).`
+            ? `Kindergarten Supply: ${kg.vacancy2026_27.k1Y} of ${kg.vacancy2026_27.total} site records (${kg.vacancy2026_27.k1YPct}%) reported K1 vacancies on 3 November 2026; ${kg.closures.fiveYearTotal} KGs closed over 5 academic years (2025 unused capacity: ${kg.enrolment2025.unusedPct}%).`
             : "Kindergarten enrolment & vacancy metrics compiled from EDB datasets.",
         ]}
       />
@@ -139,7 +139,7 @@ export default async function EnDistrictPage({
             <p className="mt-1 font-serif text-2xl font-bold">
               {sec.emiMath}/{sec.total}
             </p>
-            <p className="text-xs text-[var(--p-secondary)]">{sec.emiMathPct}% full EMI math</p>
+            <p className="text-xs text-[var(--p-secondary)]">{sec.emiMathPct}% listing maths under English (2027/28 plans)</p>
           </div>
         )}
         {sec && (
@@ -156,7 +156,7 @@ export default async function EnDistrictPage({
             <p className="font-mono text-xs text-[var(--p-secondary)]">2026/27 K1 Vacancies</p>
             <p className="mt-1 font-serif text-2xl font-bold">{kg.vacancy2026_27.k1YPct}%</p>
             <p className="text-xs text-[var(--p-secondary)]">
-              {kg.vacancy2026_27.k1Y}/{kg.vacancy2026_27.total} Scheme KGs
+              {kg.vacancy2026_27.k1Y}/{kg.vacancy2026_27.total} site records
             </p>
           </div>
         )}

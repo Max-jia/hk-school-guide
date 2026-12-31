@@ -17,7 +17,7 @@ export const metadata = enPageMetadata({
   path: PATH,
   title: "Hong Kong Kindergarten Closures & K1 Vacancies Dataset (2015–2026/27)",
   description:
-    "Ten-year EDB kindergarten enrolment series (2015–2025), 110 closures over 5 academic years, and 2026/27 K1–K3 vacancy rates across 708 non-profit Scheme kindergartens.",
+    "Ten-year EDB kindergarten enrolment series (2015–2025), 110 closures over 5 academic years, and 2026/27 K1–K3 vacancy rates across 708 site records.",
   ogImage: "/data/kg-closures-vacancies-tc.png",
 });
 
@@ -43,8 +43,8 @@ export default function EnKgDatasetPage() {
       answer: `Across 2020/21 to 2024/25 (compiling LegCo LCQ20 Annex 1 and EDB089 Finance Committee replies), ${totalClosuresFiveYr} kindergartens ceased operation (including mergers and relocations, while 7 new registrations also appeared in 2024/25).`,
     },
     {
-      question: "Do most Scheme kindergartens still have K1 places left in 2026/27?",
-      answer: `Yes. As of ${v26.asAt}, ${v26.k1Y} out of ${v26.totalSchools} Scheme kindergartens (${v26.k1YPct}%) still listed K1 vacancies in EDB's published register, ${v26.k1P} had waiting lists only, and ${v26.k1N} were full.`,
+      question: "How many site records listed K1 vacancies on 3 November 2026?",
+      answer: `On 3 November 2026, ${v26.k1Y} out of ${v26.totalSchools} site records (${v26.k1YPct}%) still listed K1 vacancies in EDB's published register, ${v26.k1P} indicated waiting lists were being processed, and ${v26.k1N} were full.`,
     },
   ];
 
@@ -53,14 +53,14 @@ export default function EnKgDatasetPage() {
       path: PATH,
       name: "Hong Kong Kindergarten Closures, Enrolment Contraction & 18-District K1–K3 Vacancies (2015–2026/27)",
       description:
-        "Compiled from EDB Enrolment Statistics 2025/26, LegCo written replies on kindergarten closures, and 2024/25–2026/27 Scheme K1–K3 vacancy registers (708 schools).",
-      dateModified: meta.checkedOn,
+        "Compiled from EDB Enrolment Statistics 2025/26, LegCo written replies on kindergarten closures, and 2024/25–2026/27 Scheme K1–K3 vacancy registers (708 site records).",
+      dateModified: "2026-12-31",
       temporalCoverage: "2015/2027",
       variableMeasured: [
         "Day Kindergarten Count & Total Enrolment",
         "K1 Enrolment & Unused Approved Places",
         "5-Year Kindergarten Closures by District",
-        "Scheme Kindergarten K1–K3 Vacancy Status (708 Schools)",
+        "Scheme Kindergarten K1–K3 Vacancy Status (708 Site Records)",
       ],
       distributions: [
         {
@@ -69,7 +69,7 @@ export default function EnKgDatasetPage() {
           encodingFormat: "text/csv",
         },
         {
-          name: "708-School K1–K3 Vacancy Roster CSV",
+          name: "708-Record K1–K3 Vacancy Roster CSV",
           contentUrl: "/data/kg-closures-vacancies-schools-tc.csv",
           encodingFormat: "text/csv",
         },
@@ -104,7 +104,7 @@ export default function EnKgDatasetPage() {
         Hong Kong Kindergarten Closures &amp; K1 Vacancies Dataset (2015–2026/27)
       </h1>
       <p className="mt-3 max-w-3xl text-base leading-7 text-[var(--p-secondary)]">
-        Combines ten years of Education Bureau enrolment data (2015–2025), Legislative Council closure records, and the November 2026 vacancy register covering {v26.totalSchools} non-profit kindergartens participating in the Kindergarten Education Scheme.
+        Combines ten years of Education Bureau enrolment data (2015–2025), Legislative Council closure records, and the November 2026 vacancy register covering {v26.totalSchools} site records for 701 school numbers. Seven numbers have two site codes each.
       </p>
 
       <EnAnswerCapsule
@@ -112,7 +112,7 @@ export default function EnKgDatasetPage() {
         bullets={[
           `K1 student headcount dropped by ${(firstYear.k1Enrolment - latestYear.k1Enrolment).toLocaleString()} (-${(((firstYear.k1Enrolment - latestYear.k1Enrolment) / firstYear.k1Enrolment) * 100).toFixed(1)}%) between ${firstYear.year} (${firstYear.k1Enrolment.toLocaleString()}) and ${latestYear.year} (${latestYear.k1Enrolment.toLocaleString()}).`,
           `System-wide unused approved places reached ${latestYear.unused.toLocaleString()} (${latestYear.unusedPct}% of ${latestYear.accommodation.toLocaleString()} places) in ${latestYear.year}.`,
-          `${totalClosuresFiveYr} kindergartens closed over the 5 academic years from 2020/21 to 2024/25, while ${v26.k1YPct}% (${v26.k1Y}/${v26.totalSchools}) of Scheme kindergartens still had K1 vacancies as of ${v26.asAt}.`,
+          `${totalClosuresFiveYr} kindergartens closed over the 5 academic years from 2020/21 to 2024/25, while ${v26.k1YPct}% (${v26.k1Y}/${v26.totalSchools}) of site records listed a K1 vacancy on 3 November 2026.`,
         ]}
       />
 
@@ -127,7 +127,7 @@ export default function EnKgDatasetPage() {
           href="/data/kg-closures-vacancies-schools-tc.csv"
           className="rounded-lg border border-black/20 px-4 py-2 font-medium hover:bg-black/5 dark:border-white/20"
         >
-          Download 708-School Vacancy CSV
+          Download 708-Record Vacancy CSV
         </a>
         <a
           href="/data/kg-closures-vacancies-tc.pdf"
@@ -139,7 +139,7 @@ export default function EnKgDatasetPage() {
           href="/lists/kg-closures-vacancies"
           className="rounded-lg bg-[var(--p-fg)] px-4 py-2 font-medium text-[var(--p-bg)] no-underline"
         >
-          Open Interactive 708-School Finder (TC) →
+          Open Interactive 708-Record Finder (TC) →
         </Link>
       </div>
 
@@ -212,6 +212,9 @@ export default function EnKgDatasetPage() {
       </section>
 
       <AdSlot placement="directory_mid" locale="en" />
+      <div className="my-6 flex flex-wrap gap-4 text-sm">
+        <a className="underline underline-offset-4" href="https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/K1-K3_vacancy_information_tc_202627.csv">Education Bureau vacancy register, 3 November 2026 (CSV)</a>
+      </div>
       <EnFaqSection items={faqs} />
 
       <script

@@ -16,7 +16,7 @@ export const metadata = enPageMetadata({
   path: "/en",
   title: "Hong Kong School Admissions, Open Datasets & 18 Districts Guide",
   description:
-    "Verified English open-data hub for Hong Kong families: 439 secondary EMI & DSE records, 708 kindergarten K1 vacancies, 93 DSS/private primary fee histories, and all 36 POA school nets.",
+    "Verified English open-data hub for Hong Kong families: 439 secondary EMI & DSE records, 708 kindergarten site records, 93 DSS/private primary fee histories, and all 36 POA school nets.",
   languages: {
     "zh-Hant-HK": "/",
     "zh-Hans": "/cn",
@@ -75,9 +75,9 @@ export default function EnHomePage() {
       <EnAnswerCapsule
         title="At-a-Glance Verified Benchmarks (Hong Kong Education System)"
         bullets={[
-          `Secondary EMI & Transparency (${stats.secondary.totalSchools} schools, ${stats.secondary.totalS1Classes.toLocaleString()} S1 classes): ${stats.secondary.emiMath} schools (${stats.secondary.emiMathPct}%) teach S1 mathematics fully in English; ${stats.secondary.degreeEnrolled} schools (${stats.secondary.degreeEnrolledPct}%) disclose actual bachelor's degree enrolment rather than only university offers.`,
-          `Kindergarten Contraction (${stats.kindergarten.firstYear.year}–${stats.kindergarten.latestYear.year}): K1 enrolment fell from ${stats.kindergarten.firstYear.k1Enrolment.toLocaleString()} to ${stats.kindergarten.latestYear.k1Enrolment.toLocaleString()}, with ${stats.kindergarten.totalClosuresFiveYr} closures in 5 years and ${stats.kindergarten.v26.k1YPct}% (${stats.kindergarten.v26.k1Y} of ${stats.kindergarten.v26.totalSchools}) reporting K1 vacancies in Nov 2026.`,
-          `DSS & Private Primary Tuition (${stats.primaryFees.uniqueSchoolCount} schools / ${stats.primaryFees.totalRows} programmes): 2026/27 median annual tuition is HK$${stats.primaryFees.dssMedian2026.toLocaleString()} for DSS primary schools and HK$${stats.primaryFees.privateMedian2026.toLocaleString()} for Private primary programmes.`,
+          `Secondary EMI & Transparency (${stats.secondary.totalSchools} schools, ${stats.secondary.totalS1Classes.toLocaleString()} S1 classes): ${stats.secondary.emiMath} schools (${stats.secondary.emiMathPct}%) list maths in the English column of their 2027/28 junior secondary plans; ${stats.secondary.degreeEnrolled} schools (${stats.secondary.degreeEnrolledPct}%) disclose bachelor’s enrolment counts or percentages.`,
+          `Kindergarten Contraction (${stats.kindergarten.firstYear.year}–${stats.kindergarten.latestYear.year}): K1 enrolment fell from ${stats.kindergarten.firstYear.k1Enrolment.toLocaleString()} to ${stats.kindergarten.latestYear.k1Enrolment.toLocaleString()}, with ${stats.kindergarten.totalClosuresFiveYr} closures in 5 years and ${stats.kindergarten.v26.k1YPct}% (${stats.kindergarten.v26.k1Y} of ${stats.kindergarten.v26.totalSchools} site records) reporting K1 vacancies on 3 November 2026.`,
+          `Median annual P1 tuition in 2026/27 was HK$${stats.primaryFees.dssMedian2026.toLocaleString()} across ${stats.primaryFees.dssRecords} DSS schools and HK$${stats.primaryFees.privateMedian2026.toLocaleString()} across the ${stats.primaryFees.privateRecords} of ${stats.primaryFees.privateRows} private fee schedules with a confirmed amount for that intake.`,
           `Primary One Allocation (${stats.p1Allocation.netsCount} School Nets, 2025): ${stats.p1Allocation.totalAllocated2025.toLocaleString()} children were allocated places system-wide; in Central Allocation Part B (${stats.p1Allocation.partBTotal2025.toLocaleString()} children), ${stats.p1Allocation.partBTop3Pct2025}% received one of their top three choices.`,
         ]}
       />
@@ -96,19 +96,19 @@ export default function EnHomePage() {
               </Link>
             </h3>
             <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
-              District-by-district breakdown of 1,733 S1 classes, 56 DSS schools, full English-medium mathematics share ({stats.secondary.emiMathPct}%), and 7 distinct graduate-outcome reporting tiers.
+              District-by-district breakdown of 1,733 S1 classes, 56 DSS schools, 2027/28 plans listing maths under English ({stats.secondary.emiMathPct}%), and 7 distinct graduate-outcome reporting tiers.
             </p>
           </article>
 
           <article className="rounded-xl border border-black/15 p-5 dark:border-white/15">
-            <p className="font-mono text-xs text-[var(--p-secondary)]">KINDERGARTEN · 708 SCHOOLS</p>
+            <p className="font-mono text-xs text-[var(--p-secondary)]">KINDERGARTEN · 708 SITE RECORDS</p>
             <h3 className="mt-1 font-serif text-xl font-bold">
               <Link href="/en/datasets/kg-closures-vacancies" className="underline underline-offset-4">
                 Kindergarten Closures &amp; 18-District K1 Vacancies
               </Link>
             </h3>
             <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
-              Ten-year EDB enrolment trajectory (2015–2025), 5-year closures (110 schools), and November 2026 K1–K3 vacancy rates across 708 Scheme kindergartens.
+              Ten-year EDB enrolment trajectory (2015–2025), 5-year closures (110 schools), and November 2026 K1–K3 vacancy rates across 708 site records.
             </p>
           </article>
 
@@ -120,7 +120,7 @@ export default function EnHomePage() {
               </Link>
             </h3>
             <p className="mt-2 text-sm leading-6 text-[var(--p-secondary)]">
-              Verified 2022/23–2026/27 Primary 1 tuition fees cross-checked against EDB Fee Certificates and annual DSS schedules across 95 programme entries.
+              Check 95 fee schedules from 2022/23 to 2026/27. For 61 of them, both 2025/26 and 2026/27 P1 fees could be verified.
             </p>
           </article>
 

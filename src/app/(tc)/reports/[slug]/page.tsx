@@ -1,3 +1,4 @@
+import ReportEvidence from "@/components/ReportEvidence";
 import ReportSelectionFacts from "@/components/ReportSelectionFacts";
 import ParentFaq from "@/components/ParentFaq";
 import { reportQuestions } from "@/lib/reading-questions";
@@ -197,7 +198,10 @@ export default async function ReportPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
       <ReportViewer
-        quickFacts={reportGradeScope(slug)==="school" ? <ReportSelectionFacts slug={slug} locale={locale}/> : null}
+        quickFacts={<>
+          <ReportEvidence slug={slug} locale={locale} hasSources={sourceReferences.length > 0} />
+          {reportGradeScope(slug) === "school" && <ReportSelectionFacts slug={slug} locale={locale} />}
+        </>}
         faq={<ParentFaq items={reportQuestions(d.body + "\n" + d.premiumHtml)} locale={locale} path={"/reports/" + slug}/>}
         slug={slug}
         hero={L(d.hero, locale)}

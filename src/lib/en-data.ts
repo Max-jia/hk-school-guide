@@ -6,7 +6,7 @@ import feeJson from "@/content/primary-fee-history.json";
 import p1HistoryJson from "@/content/p1-allocation-history.json";
 import p1NetsJson from "@/content/p1-nets.json";
 import { SITE_URL } from "./seo";
-import { ORGANIZATION_ID, WEBSITE_ID, orgSameAsUrls } from "./structured-data";
+import { ORGANIZATION_ID, WEBSITE_ID, datasetCatalogs, orgSameAsUrls } from "./structured-data";
 
 export type EnDistrictMeta = {
   slug: string;
@@ -149,7 +149,7 @@ const SECONDARY_SCOPE_EN: Record<string, { label: string; note: string }> = {
   },
   "尚待補證": {
     label: "Pending Primary Verification",
-    note: "Public SSP 2025/26 and school website inspection did not locate a verifiable single-cohort exam/progression table.",
+    note: "Review of public profiles and school websites did not locate a verifiable single-cohort exam/progression table.",
   },
 };
 
@@ -158,6 +158,8 @@ const FEE_UNIT_EN: Record<string, string> = {
   "國際部": "International Stream",
   "英文小學部": "English Primary Section",
   "國際小學部": "International Primary Section",
+  "非本地課程": "Non-local curriculum",
+  "G1–6 課程": "Grades 1–6",
 };
 
 const FINANCE_EN: Record<string, string> = {
@@ -184,6 +186,10 @@ const THROUGH_TRAIN_EN: Record<string, string> = {
 };
 
 const SHORT_SUFFIX_TOKENS = new Set([
+  "DC",
+  "GT",
+  "PKC",
+  "VSA",
   "LMC",
   "HKUGA",
   "WKF",
@@ -204,7 +210,7 @@ function toTitleCaseSchoolName(raw: string): string {
   const smallWords = new Set(["AND", "OF", "THE", "IN", "FOR", "AT"]);
   return tokens
     .map((word, idx) => {
-      if (word === "HKUGA" || word === "ELCHK") return word;
+      if (["HKUGA", "ELCHK", "KKCA", "G.T."].includes(word)) return word;
       if (idx > 0 && smallWords.has(word)) return word.toLowerCase();
       return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
     })
@@ -278,26 +284,21 @@ export type EnFeeRowSummary = {
   unitEn: string;
   fee2022: number | null;
   fee2026: number | null;
+  certificateUrl: string;
+  reference2022: boolean;
+  referenceChange: boolean;
   fourYearDelta: number | null;
   fourYearPct: number | null;
 };
 
 export function getEnFeeDataset() {
-  type RawFeeRow = {
-    id: string;
-    name: string;
-    unit: string;
-    kind: string;
-    search: string;
-    cells: (string | number | null)[][];
-  };
-  const rows = feeJson.rows as RawFeeRow[];
+  const rows = feeJson.rows;
   const uniqueSchoolCount = new Set(rows.map((r) => r.id)).size;
   const normalized: EnFeeRowSummary[] = rows.map((r) => {
     const f22 = typeof r.cells[0]?.[0] === "number" ? r.cells[0][0] : null;
-    const f26 = typeof r.cells[4]?.[0] === "number" ? r.cells[4][0] : null;
-    const delta = f22 !== null && f26 !== null ? f26 - f22 : null;
-    const pct = f22 && delta !== null ? Number(((delta / f22) * 100).toFixed(1)) : null;
+    // An undated current price cannot be assigned to the 2026/27 intake.
+    const f26 = typeof r.cells[4]?.[0] === "number" && r.cells[4][1] !== "現行價"
+      ? r.cells[4][0] : null;
     return {
       id: r.id,
       englishName: toTitleCaseSchoolName(r.search || r.name) || r.name,
@@ -306,8 +307,11 @@ export function getEnFeeDataset() {
       unitEn: FEE_UNIT_EN[r.unit] ?? r.unit,
       fee2022: f22,
       fee2026: f26,
-      fourYearDelta: delta,
-      fourYearPct: pct,
+      certificateUrl: String(r.cells[4][2] ?? ""),
+      reference2022: ["概覽", "存檔參考"].includes(String(r.cells[0][1])),
+      fourYearDelta: r.span?.delta ?? null,
+      fourYearPct: r.span?.pct ?? null,
+      referenceChange: r.span?.reference ?? false,
     };
   });
 
@@ -317,10 +321,12 @@ export function getEnFeeDataset() {
   const privFees26 = privRows.map((r) => r.fee2026).filter((v): v is number => v !== null);
 
   return {
+    dssSchedule: feeJson.dss,
     totalRows: normalized.length,
     uniqueSchoolCount,
     uniqueDssCount: new Set(dssRows.map((r) => r.id)).size,
     uniquePrivateCount: new Set(privRows.map((r) => r.id)).size,
+    privateRows: privRows.length,
     missing2026Count: normalized.filter((r) => r.fee2026 === null).length,
     dss2026: {
       verifiedRows: dssFees26.length,
@@ -411,6 +417,9 @@ export function getEnOverviewStats() {
     primaryFees: {
       uniqueSchoolCount: fee.uniqueSchoolCount,
       totalRows: fee.totalRows,
+      dssRecords: fee.dss2026.verifiedRows,
+      privateRecords: fee.private2026.verifiedRows,
+      privateRows: fee.privateRows,
       dssMedian2026: fee.dss2026.median,
       privateMedian2026: fee.private2026.median,
     },
@@ -606,6 +615,7 @@ export function enDatasetJsonLd({
     license: "https://creativecommons.org/licenses/by-nc/4.0/",
     dateModified,
     temporalCoverage,
+    includedInDataCatalog: datasetCatalogs(path),
     spatialCoverage: {
       "@type": "Place",
       name: "Hong Kong Special Administrative Region",

@@ -1,3 +1,4 @@
+import { schoolEvidence } from "@/lib/school-evidence";
 import type { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
@@ -19,6 +20,7 @@ import { checkedOn, estatePath, estates } from "@/lib/estate-school-nets";
 export const SITEMAP_SECTIONS = ["core", "reports", "blog", "schools", "estates"] as const;
 export type SitemapSection = (typeof SITEMAP_SECTIONS)[number];
 
+const EVIDENCE_RELEASE = "2026-12-31";
 const REPORTS_DIR = path.join(process.cwd(), "src/content/reports");
 const DISTRICTS = districts as { slug: string }[];
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -88,17 +90,17 @@ function formatLastMod(val: string | Date | undefined): string | undefined {
 function buildCoreEntries(): MetadataRoute.Sitemap {
   const datasetDates: Record<string, string> = {
     "/lists": "2026-12-18",
-    "/lists/secondary-emi-dse-2026": "2026-12-18",
-    "/lists/kg-closures-vacancies": "2026-12-17",
-    "/lists/primary-fee-changes": "2026-12-16",
-    "/lists/p1-allocation-2025": "2026-12-16",
+    "/lists/secondary-emi-dse-2026": EVIDENCE_RELEASE,
+    "/lists/kg-closures-vacancies": EVIDENCE_RELEASE,
+    "/lists/primary-fee-changes": EVIDENCE_RELEASE,
+    "/lists/p1-allocation-2025": EVIDENCE_RELEASE,
     "/lists/primary-pairs": "2026-11-24",
   };
 
   const base: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
-      lastModified: "2026-12-18",
+      lastModified: EVIDENCE_RELEASE,
       changeFrequency: "weekly",
       priority: 1,
     },
@@ -109,11 +111,11 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     { url: `${SITE_URL}/tools/primary-transfer`, lastModified: "2026-12-24", changeFrequency: "daily", priority: 0.7 },
-    { url: `${SITE_URL}/tools/admissions-calendar-2027`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/tools/admissions-calendar-2027`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/tools/kg-subsidy-calculator`, lastModified: "2026-12-09", changeFrequency: "yearly", priority: 0.7 },
     { url: `${SITE_URL}/tools/p1-self-check`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/tools/p1-school-net`, lastModified: "2026-11-15", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE_URL}/tools/school-net-map`, lastModified: "2026-12-17", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/tools/school-net-map`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/s1-discretionary-matcher`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/primary-to-secondary-pathways`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/tools/hk-education-cost-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
@@ -140,7 +142,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/districts`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
     ...DISTRICTS.map((d) => ({
       url: `${SITE_URL}/districts/${d.slug}`,
-      lastModified: "2026-12-18",
+      lastModified: EVIDENCE_RELEASE,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
@@ -162,12 +164,12 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
   ];
 
   const enStaticPaths: { path: string; priority: number; lastModified?: string }[] = [
-    { path: "/en", priority: 0.85 },
-    { path: "/en/datasets/secondary-emi-dse-2026", priority: 0.8 },
-    { path: "/en/datasets/kg-closures-vacancies", priority: 0.8 },
-    { path: "/en/datasets/primary-fee-changes", priority: 0.8 },
-    { path: "/en/datasets/p1-allocation-2025", priority: 0.8 },
-    { path: "/en/datasets/international-school-fees-2026", priority: 0.85 },
+    { path: "/en", priority: 0.85, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/datasets/secondary-emi-dse-2026", priority: 0.8, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/datasets/kg-closures-vacancies", priority: 0.8, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/datasets/primary-fee-changes", priority: 0.8, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/datasets/p1-allocation-2025", priority: 0.8, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/datasets/international-school-fees-2026", priority: 0.85, lastModified: EVIDENCE_RELEASE },
     { path: "/en/tools/dse-jupas-calculator", priority: 0.85, lastModified: "2026-12-20" },
     { path: "/en/jupas-scores", priority: 0.9, lastModified: "2026-12-20" },
     ...JUPAS_UNIVERSITY_IDS.map((id) => ({
@@ -181,10 +183,10 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     { path: "/en/guides/primary-one-admission", priority: 0.75 },
-    { path: "/en/guides/secondary-school-places-allocation", priority: 0.75 },
-    { path: "/en/guides/dss-and-private-school-fees", priority: 0.75 },
+    { path: "/en/guides/secondary-school-places-allocation", priority: 0.75, lastModified: EVIDENCE_RELEASE },
+    { path: "/en/guides/dss-and-private-school-fees", priority: 0.75, lastModified: EVIDENCE_RELEASE },
     { path: "/en/guides/international-schools-hong-kong", priority: 0.8 },
-    ...DISTRICTS.map((d) => ({ path: `/en/districts/${d.slug}`, priority: 0.7 })),
+    ...DISTRICTS.map((d) => ({ path: `/en/districts/${d.slug}`, priority: 0.7, lastModified: EVIDENCE_RELEASE })),
   ];
 
   return [
@@ -313,7 +315,7 @@ function buildSchoolsEntries(): MetadataRoute.Sitemap {
         ) ?? (school.stage === "secondary" ? "2026-10-10" : undefined);
       return {
         url: `${SITE_URL}/schools/${school.stage}/${school.slug}`,
-        lastModified: checkedDate,
+        lastModified: schoolEvidence(school) ? maxIsoDate([checkedDate, EVIDENCE_RELEASE]) : checkedDate,
         changeFrequency: "monthly" as const,
         priority: 0.65,
       };

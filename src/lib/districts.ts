@@ -50,19 +50,19 @@ export function districtMetadata(slug: string, locale: Locale): Metadata {
   const kgCount = (kindergartens as { district_zh: string }[]).filter((s) => s.district_zh === d.zh).length;
   const title = L(`${d.zh}小学、中学与幼稚园盘点：校网、授课语言、学费与升学查核`, locale);
   const secFact = sec
-    ? `本区共${sec.total}所中学（${sec.emiMath}所全英数学、${sec.degreeEnrolled}所披露学士入读比例）、`
+    ? `本区${sec.total}所中学中，${sec.emiMath}所在2027/28初中拟开科目的英文栏列出数学，${sec.degreeEnrolled}所披露学士入读人数或比例。另列`
     : "";
   const description = L(
-    `${d.zh}（${d.en}）官方选校资料：${secFact}${psCount}所小学及${kgCount}所幼稚园。香港教育局不公布官方Band分级或排名，按校网、授课语言与学费查核。${d.blurb}`,
+    `${d.zh}（${d.en}）选校资料：${secFact}${psCount}所小学及${kgCount}所幼稚园。香港教育局不公布官方Band分级或排名，按校网、授课语言与学费查核。${d.blurb}`,
     locale,
   );
   const canonical = localeHref(`/districts/${slug}`, locale);
   const ogImage = buildOgImageUrl({
-    title: L(`${d.zh}中學、小學與幼稚園官方盤點`, locale),
+    title: L(`${d.zh}中學、小學與幼稚園選校資料`, locale),
     badge: L(`香港 18 區 · ${d.en}`, locale),
     sub: L(
       sec
-        ? `${sec.total} 所中學（${sec.emiMath} 所全英數學 / ${sec.degreeEnrolled} 所學士入讀實證）· ${psCount} 所小學 · ${kgCount} 所幼稚園`
+        ? `${sec.total} 所中學 · 2027/28 初中擬開科目英文欄列數學 ${sec.emiMath} 校 · ${psCount} 所小學 · ${kgCount} 所幼稚園`
         : `${psCount} 所小學 · ${kgCount} 所幼稚園 · 零虛構 Band 標籤`,
       locale,
     ),

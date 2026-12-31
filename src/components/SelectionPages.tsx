@@ -13,7 +13,14 @@ import SiteFooter from "@/components/SiteFooter";
 import SchoolListSearch from "@/components/SchoolListSearch";
 import { L, languageAlternates, localeHref, otherLocale, type Locale } from "@/lib/i18n";
 import { buildOgImageUrl } from "@/lib/og-image";
-import { breadcrumbJsonLd, jsonLdGraph, serializeJsonLd, webPageJsonLd } from "@/lib/structured-data";
+import {
+  EDUCATION_DATA_CATALOGS,
+  breadcrumbJsonLd,
+  isCatalogDataset,
+  jsonLdGraph,
+  serializeJsonLd,
+  webPageJsonLd,
+} from "@/lib/structured-data";
 import { primaryNetArticles } from "@/lib/blog-clusters";
 import {
   lists,
@@ -147,6 +154,22 @@ export function SelectionFrame({
           <p className="mt-4 text-lg">{t(intro)}</p>
         </header>
         {children}
+        {isCatalogDataset(path) && (
+          <aside id="dataset-reuse" className="mt-8 border-t border-[var(--p-gray-300)] pt-5 text-sm">
+            <h2 className="font-semibold">{t("如何引用這份數據")}</h2>
+            <p className="mt-2">
+              {t("引用時請註明港學薈、統計年份及統計對象，並附上本頁和原表連結。涉及百分比時，請一併列出分母。")}
+            </p>
+            <div className={nav + " mt-2"}>
+              {go("/terms", "數據使用條款（CC BY-NC 4.0）")}
+              {EDUCATION_DATA_CATALOGS.map(({ platform, url }) => (
+                <a key={url} href={url} className={link}>
+                  {t(`港學薈數據合輯（${platform}）`)}
+                </a>
+              ))}
+            </div>
+          </aside>
+        )}
         <AdSlot placement="directory_mid" locale={locale} />
       </main>
       <SiteFooter locale={locale} />

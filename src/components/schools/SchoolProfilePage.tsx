@@ -55,6 +55,8 @@ export function schoolProfileMetadata(stage: string, slug: string, locale: Local
   return { ...metadata, alternates: { canonical: localeHref(path, locale), languages: directoryAlternates(key) } };
 }
 
+import SchoolEvidence from "./SchoolEvidence";
+
 export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stage: SchoolStage; slug: string; locale?: Locale }) {
   const school = getPilotSchool(stage, slug);
   if (!school) return null;
@@ -179,6 +181,8 @@ export default function SchoolProfilePage({ stage, slug, locale = "tc" }: { stag
             {school.detailSections?.length ? <a className="inline-flex min-h-11 items-center no-underline hover:underline" href="#profile-details-title">{L(detailLabel, locale)}</a> : null}
             <a className="inline-flex min-h-11 items-center no-underline hover:underline" href="#profile-sources-title">{L("來源與資料說明", locale)}</a>
           </nav>
+
+          <SchoolEvidence school={school} locale={locale} />
 
           <section className="mt-7" aria-labelledby="profile-facts-title">
             <div className="flex flex-wrap items-end justify-between gap-3 border-b border-black/10 pb-3 dark:border-white/10">

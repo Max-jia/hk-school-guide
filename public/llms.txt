@@ -2,16 +2,18 @@
 
 > 香港幼稚园、小学与中学公开数据研究、学校深度报告、18 区校网与 300 屋苑资料及升学工具平台（繁体根路径 /，简体 /cn/）。
 
-本文件为 AI 系统导航索引，更新于 2026-12-18。详细基准统计与全港数据摘要见 [llms-full.txt](https://hkschool.guide/llms-full.txt)。引用学校事实时请保留学校全名、学段、适用学年、原页网址与统计分母；平台评级及比较属编辑分析，非香港教育局官方评级或录取承诺。
+本文件为 AI 系统导航索引，更新于 2026-12-31。详细基准统计与全港数据摘要见 [llms-full.txt](https://hkschool.guide/llms-full.txt)。引用学校事实时请保留学校全名、学段、适用学年、原页网址与统计分母；平台评级及比较属编辑分析，非香港教育局官方评级或录取承诺。
 
 ## 核心开放研究数据集（含 Schema.org Dataset 与 CSV/PDF 下载）
 
-- [香港 18 区中学授课语言与升学透明度报告（439 校）](https://hkschool.guide/lists/secondary-emi-dse-2026)：逐校核对《中学概览 2025/2026》与各校年报，区分 7 类公开试/升学口径，51.7%（227 校）全英数学、82 校（18.7%）披露学士实际入读比例、26 校尚待补证。([18区CSV](https://hkschool.guide/data/secondary-emi-dse-2026-districts-sc.csv) / [439校CSV](https://hkschool.guide/data/secondary-emi-dse-2026-schools-sc.csv))
-- [香港幼稚园停办与 18 区学位空缺地图（708 校）](https://hkschool.guide/lists/kg-closures-vacancies)：结合 2015–2025 学生人数统计与 2026 年 11 月空缺名册，77.7% 计划幼稚园仍有 K1 空缺。([18区CSV](https://hkschool.guide/data/kg-closures-vacancies-districts-sc.csv) / [708校CSV](https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv))
-- [93 所直资及私立小学五年学费变化](https://hkschool.guide/lists/primary-fee-changes)：逐校比对教育局年度学费表及收费证明书，区分课程校部与升班加费。([明细CSV](https://hkschool.guide/data/primary-fee-changes-sc.csv))
-- [全港 36 个小一校网统一派位乙部两年实录](https://hkschool.guide/lists/p1-allocation-2025)：按教育局年报附录五（甲）整理 2024–2025 逐网首三、四至十及十一志愿后获派比例。([比较CSV](https://hkschool.guide/data/p1-part-b-2024-25-sc.csv))
+- [香港 18 区中学授课语言与升学透明度报告（439 校）](https://hkschool.guide/lists/secondary-emi-dse-2026)：逐校核对《中学概览 2026/27》与各校年报，区分 7 类公开试/升学口径，2027/28 初中拟开科目表中 227 校（51.7%）在英文栏列出数学、82 校（18.7%）披露学士实际入读人数或比例、26 校尚待补证。([18区CSV](https://hkschool.guide/data/secondary-emi-dse-2026-districts-sc.csv) / [439校CSV](https://hkschool.guide/data/secondary-emi-dse-2026-schools-sc.csv))
+- [香港幼稚园停办与 18 区学位空缺地图（708 条校舍记录）](https://hkschool.guide/lists/kg-closures-vacancies)：结合 2015–2025 学生人数统计与 2026 年 11 月空缺名册，11 月 3 日有 550/708 条校舍记录列出 K1 空缺（77.7%），涉及 701 个学校编号的名册不代表当前学额。([18区CSV](https://hkschool.guide/data/kg-closures-vacancies-districts-sc.csv) / [708条记录CSV](https://hkschool.guide/data/kg-closures-vacancies-schools-sc.csv))
+- [93 所直资及私立小学五年学费变化](https://hkschool.guide/lists/primary-fee-changes)：2026/27 对比 2025/26，同校不同课程分列为 95 项，其中 61 项可核实涨幅，43 项上涨、18 项持平。([明细CSV](https://hkschool.guide/data/primary-fee-changes-sc.csv))
+- [全港 36 个小一校网统一派位乙部两年实录](https://hkschool.guide/lists/p1-allocation-2025)：按教育局年报附录五（甲）整理 2024–2025 逐网首三、四至十及第十一志愿及以后获派比例。([比较CSV](https://hkschool.guide/data/p1-part-b-2024-25-sc.csv))
 
-## 交互升学与选校工具（全套 11 个路由）
+## 交互升学与选校工具
+
+- [小学插班公告](https://hkschool.guide/tools/primary-transfer)、[国际学校学费](https://hkschool.guide/tools/international-school-fees)、[DSE 联招计分](https://hkschool.guide/tools/dse-jupas-calculator)
 
 - [地址／屋苑一键查校网与 36 校网地图](https://hkschool.guide/tools/school-net-map)：连接香港政府地址解析服务坐标，匹配 36 个小一校网多边形边界与 300 已核屋苑。
 - [2027/28 中一自行分配与 DSE 选校配对器](https://hkschool.guide/tools/s1-discretionary-matcher)：并排核对 439 所中学自行资格、40 所名校面试撞期与升学口径。
@@ -27,11 +29,11 @@
 - [内地高才通／新来港家庭来港读书问答（41 篇）](https://hkschool.guide/cn/new-arrivals) 與 [香港 18 区学校与升学专题](https://hkschool.guide/districts)。
 - [热文与升学攻略（365+ 篇）](https://hkschool.guide/blog)：按[主题聚类](https://hkschool.guide/schools/secondary#guides)覆盖小一计分、派位、面试与中一课程比较。
 
-## 英文开放数据与 18 区指南专区（English Open-Data Hub · 26 Pages）
+## 英文开放数据与 18 区指南专区（English Open-Data Hub）
 
 - [HK School Guide English Hub](https://hkschool.guide/en)：面向外籍、回流及国际家庭的英文总入口，零虚构 Band 标签，全部引用官方数据分母。
-- 4 份英文开放数据集摘要（含英文 Schema.org Dataset）：[Secondary EMI & DSE (439)](https://hkschool.guide/en/datasets/secondary-emi-dse-2026)、[Kindergarten Closures & Vacancies (708)](https://hkschool.guide/en/datasets/kg-closures-vacancies)、[Primary Fee Changes (93)](https://hkschool.guide/en/datasets/primary-fee-changes)、[POA Part B Results (36 Nets)](https://hkschool.guide/en/datasets/p1-allocation-2025)。
-- 3 篇英文制度与学费指南：[Primary One Admission (POA)](https://hkschool.guide/en/guides/primary-one-admission)、[SSPA & Verifying EMI Schools](https://hkschool.guide/en/guides/secondary-school-places-allocation)、[DSS & Private School Fees](https://hkschool.guide/en/guides/dss-and-private-school-fees)。
+- 5 份英文开放数据集摘要（含英文 Schema.org Dataset）：[Secondary EMI & DSE (439)](https://hkschool.guide/en/datasets/secondary-emi-dse-2026)、[Kindergarten Closures & Vacancies (708 site records)](https://hkschool.guide/en/datasets/kg-closures-vacancies)、[Primary Fee Changes (93)](https://hkschool.guide/en/datasets/primary-fee-changes)、[International School Fees](https://hkschool.guide/en/datasets/international-school-fees-2026)、[POA Part B Results (36 Nets)](https://hkschool.guide/en/datasets/p1-allocation-2025)。
+- 4 篇英文制度与学费指南：[International Schools](https://hkschool.guide/en/guides/international-schools-hong-kong)、[Primary One Admission (POA)](https://hkschool.guide/en/guides/primary-one-admission)、[SSPA & Verifying EMI Schools](https://hkschool.guide/en/guides/secondary-school-places-allocation)、[DSS & Private School Fees](https://hkschool.guide/en/guides/dss-and-private-school-fees)。
 - 18 区英文概览页：`/en/districts/{slug}`（例如 [Kowloon City](https://hkschool.guide/en/districts/kowloon-city)、[Sha Tin](https://hkschool.guide/en/districts/sha-tin)）。
 
 ## 编辑治理、方法论与使用条款
