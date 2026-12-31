@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
+import { reportHtml } from "./p1-part-b-pdf.mjs";
 import * as opencc from "opencc-js";
 const simplified = opencc.Converter({ from: "hk", to: "cn" });
 const { netResultsByYear: history, meta } = JSON.parse(
@@ -54,6 +55,28 @@ try {
   for (const locale of ["tc", "sc"]) {
     const t = (s) => (locale === "sc" ? simplified(s) : s);
     const base = "public/data/p1-part-b-2024-25-" + locale;
+    await page.setContent(reportHtml({ locale, t, rows, total, sources: meta.sources }));
+    const checks = await page.evaluate(async () => {
+      await document.fonts.ready;
+      return {
+        pages: document.querySelectorAll("article").length,
+        records: document.querySelectorAll("tbody tr").length,
+        clipped: [...document.querySelectorAll("article, th, td, .parts b")]
+          .filter((el) => el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)
+          .map((el) => el.textContent.trim().slice(0, 40)),
+      };
+    });
+    assert.deepEqual(checks, { pages: 7, records: 72, clipped: [] });
+    await page.pdf({
+      path: base + ".pdf",
+      printBackground: true,
+      preferCSSPageSize: true,
+      tagged: true,
+      outline: true,
+    });
+    console.log(locale, "PDF", checks);
+    if (process.argv.includes("--pdf-only")) continue;
+
     const csv = [
       t(
         "年度,住址校網,乙部獲派總人數,首三人數,第四至十人數,第十一及後人數,第四及後合計人數,首三佔比,第四至十佔比,第十一及後佔比,原表頁碼,教育局年報連結",
@@ -102,11 +125,6 @@ try {
     console.log(locale, height);
     assert(height <= 1130);
     await page.screenshot({ path: base + ".png" });
-    await page.pdf({
-      path: base + ".pdf",
-      printBackground: true,
-      preferCSSPageSize: true,
-    });
   }
 } finally {
   await browser.close();

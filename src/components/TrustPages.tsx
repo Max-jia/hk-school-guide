@@ -206,7 +206,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
           title: "四大旗艦公開數據專題",
           body: [
             "除了全港三學段名錄與 10 餘項交互計算工具，港學薈亦發布並持續維護 4 份可下載、可復算的開放數據專題：439 所中學授課語言與升學透明度、幼稚園停辦與 18 區空缺（708 筆校舍紀錄）、93 所直私小學五年學費變化，以及 36 個小一校網統一派位乙部兩年實錄。",
-            "每一份數據專題均附對應地區匯總與逐校明細 CSV、一頁 PDF 摘要、分享資訊圖及引用口徑說明，歡迎家長、研究人員與新聞機構按規範引用。",
+            "每份數據專題均附 CSV 明細、PDF 報告、分享資訊圖及引用口徑說明，歡迎家長、研究人員與新聞機構按規範引用。",
           ],
         },
       ]}
@@ -272,7 +272,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
         {
           title: "媒體與研究引用聯絡",
           body: [
-            "本站 4 份公開數據專題隨附完整 CSV、一頁 PDF 及新聞摘要 Markdown，媒體報道按 CC BY-NC 4.0 口徑標明「資料來源：港學薈（hkschool.guide）」及對應專題頁網址即可直接取用圖表。",
+            "本站 4 份公開數據專題隨附完整 CSV、PDF 報告及新聞摘要 Markdown，媒體報道按 CC BY-NC 4.0 口徑標明「資料來源：港學薈（hkschool.guide）」及對應專題頁網址即可直接取用圖表。",
           ],
         },
       ]}
@@ -471,7 +471,7 @@ export function TermsPage({ locale }: { locale: Locale }) {
         {
           title: "公開數據專題與 CC BY-NC 4.0 引用授權",
           body: [
-            "本站 4 份公開研究數據專題所提供的結構化彙總數據集、一頁圖表 PDF 及 CSV 檔案，除另有註明者外，按 Creative Commons Attribution-NonCommercial 4.0（CC BY-NC 4.0）授權供個人閱讀、學校交流、學術研究及新聞報道免費非商業使用。",
+            "本站 4 份公開研究數據專題所提供的結構化彙總數據集、圖表 PDF 及 CSV 檔案，除另有註明者外，按 Creative Commons Attribution-NonCommercial 4.0（CC BY-NC 4.0）授權供個人閱讀、學校交流、學術研究及新聞報道免費非商業使用。",
             "轉載或引用時，請保留原始統計口徑、學年與統計分母（例如不得把「聯招取錄意向」寫成「實際學士入讀率」），並清楚註明「資料來源：港學薈（hkschool.guide）」及附回對應研究專題頁網址。未經書面同意，不得用於商業代寫、大量轉售或包裝為付費報告。",
           ],
         },

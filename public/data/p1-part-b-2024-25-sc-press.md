@@ -19,4 +19,4 @@
 
 **建议图说**　2024及2025年全港36个住址校网小一统一派位乙部志愿分布与代表校网对照。资料来源为香港教育局《小一入学报告书》，港学荟整理。
 
-[简体专题](https://hkschool.guide/cn/lists/p1-allocation-2025) · [繁體專題](https://hkschool.guide/lists/p1-allocation-2025) · [36网两年数据 CSV](https://hkschool.guide/data/p1-part-b-2024-25-sc.csv) · [一页 PDF](https://hkschool.guide/data/p1-part-b-2024-25-sc.pdf) · [分享图](https://hkschool.guide/data/p1-part-b-2024-25-sc.png)
+[简体专题](https://hkschool.guide/cn/lists/p1-allocation-2025) · [繁體專題](https://hkschool.guide/lists/p1-allocation-2025) · [36网两年数据 CSV](https://hkschool.guide/data/p1-part-b-2024-25-sc.csv) · [36网合计与逐网明细 PDF（7页）](https://hkschool.guide/data/p1-part-b-2024-25-sc.pdf) · [分享图](https://hkschool.guide/data/p1-part-b-2024-25-sc.png)

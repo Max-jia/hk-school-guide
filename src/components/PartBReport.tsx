@@ -125,7 +125,7 @@ export default function PartBReport({ locale }: { locale: Locale }) {
         </p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm mt-4">
           {[
-            ["pdf", "一頁報告 PDF"],
+            ["pdf", "36網合計與逐網明細 PDF（7頁）"],
             ["png", "分享圖 PNG"],
             ["csv", "36網兩年數據 CSV"],
             ["press.md", "媒體資料（Markdown）"],
@@ -298,7 +298,7 @@ export default function PartBReport({ locale }: { locale: Locale }) {
                     encodingFormat: "text/csv",
                   },
                   {
-                    name: "一頁數據圖表摘要 (PDF)",
+                    name: "2024、2025年乙部36網合計與逐網明細 (PDF)",
                     contentUrl: `${asset}.pdf`,
                     encodingFormat: "application/pdf",
                   },
