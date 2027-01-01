@@ -16,6 +16,13 @@ const kgData = JSON.parse(
   fs.readFileSync(path.join(ROOT, "src/content/kg-closures-vacancies.json"), "utf8"),
 );
 
+const locations = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "src/content/kg-vacancy-locations.json"), "utf8"),
+);
+if (kgData.schools.some(s => !Object.hasOwn(locations.sessions, s.scrn) || s.asAt !== locations.vacancyAsAt)) {
+  throw new Error("Reconcile the vacancy snapshot with the school location file before updating.");
+}
+
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 for (const locale of ["tc", "sc"]) {
@@ -66,6 +73,9 @@ for (const locale of ["tc", "sc"]) {
 
   const kgRows = kgData.schools.map((s) => ({
     scrn: s.scrn,
+    sessions: locations.sessions[s.scrn],
+    site: t(locations.duplicateSites[s.scrn] || ""),
+    otherName: t(locations.nameVariants[s.scrn] || ""),
     districtSlug: s.districtSlug,
     districtLabel: t(s.districtZh),
     nameTc: s.nameTc,

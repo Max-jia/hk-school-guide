@@ -37,6 +37,7 @@ export interface Group {
   intro: string;
   note: string;
   district?: string;
+  mathGuide?: { url: string; counts: string; example: string; overlap: number };
   net?: string;
   ps?: PS[];
   ss?: SS[];
@@ -48,6 +49,13 @@ export const assessment = (s: PS, i = 0) => s.assess[i] + "次測驗、" + s.ass
 export const math = (s: SS) => s.en.includes("數學");
 export const divided = (s: SS) => s.mix.includes("數學");
 
+const mathsExamples: Record<string, string> = {
+  "九龍城區": "聖公會蔡功譜中學在英文欄列中一及中二數學，中文欄也有數學。查中一班別時，不宜假定中三會沿用同一安排。",
+  "灣仔區": "香港鄧鏡波書院的中一、中二數學列在英文欄，中三另列班組欄。班組欄共6校，扣除這所已在英文欄計過的學校，另有5校。",
+  "中西區": "聖士提反堂中學在班組欄列明，部分組別用英語教數學和綜合科學。若孩子想讀英文數學，先問兩科是否各自編組。",
+  "深水埗區": "惠僑英文中學、東華三院張明添中學和聖公會聖馬利亞堂莫慶堯中學只在班組或校本欄列出數學，須再查分班條件。",
+};
+
 function addSecondary(prefix: string, district: string, subset = false) {
   const local = secondary.filter((s) => !district || s.district === district);
   const ss = subset ? local.filter((s) => math(s) || divided(s)) : local;
@@ -55,14 +63,24 @@ function addSecondary(prefix: string, district: string, subset = false) {
   const name = district || "全港";
   const en = ss.filter(math).length,
     mix = ss.filter(divided).length;
+  const overlap = ss.filter(s => math(s) && divided(s)).length;
+  const union = en + mix - overlap;
+  const counts = `《中學概覽》2027/28初中擬開科目中，${name}${local.length}校有${en}校在英文欄列數學，${mix - overlap}校只在班組或校本欄列數學，${local.length - union}校兩欄均未列。`;
+  const mathGuide = mathsExamples[district] ? {
+    counts, overlap, example: mathsExamples[district],
+    url: "/blog/" + prefix + "secondary-dse-english-medium#math-groups",
+  } : undefined;
   lists.push({
     section: district ? "中學" : "全港",
     district,
+    mathGuide,
     ss,
     slug: prefix + (subset ? "secondary-maths" : "secondary-dse-english"),
     title:
       name + (subset ? "初中數學授課語言｜英文授課與按班安排" : "中學名單｜初中授課語言、DSE成績與升學去向"),
-    intro: subset
+    intro: mathGuide
+      ? counts + (subset ? `下表列出前兩組共${union}校，按校名去重。` : `全區有${outcomes}校附公開試或升學記錄。另列2026/27中一班數。`)
+      : subset
       ? `在${name}${local.length}所概覽學校中，${en}所把數學列於英文授課欄，${mix}所列於按班別、組別或校本安排欄。兩欄都列的學校只顯示一次，共${ss.length}所。`
       : `按2026/27《中學概覽》整理${name}${ss.length}所學校的中一班數、下一學年初中擬用的授課語言，另有${outcomes}所附公開試或升學資料核對記錄。`,
     note: subset

@@ -18,7 +18,7 @@ import SecondaryEmiDseTable, {
 export const secondaryEmiDseIntro = {
   title: "香港 18 區中學授課語言與升學資料透明度報告｜439 校及 2027/28 初中擬開科目",
   intro:
-    "《中學概覽》2026/27 版共 439 校。2027/28 初中擬開科目中，227 校在英文授課欄列出數學，另 113 校在班組欄列出。82 校披露學士實際入讀人數或比例，26 校待補證。",
+    "《中學概覽》2026/27 版共 439 校。2027/28 初中擬開科目中，227 校在英文授課欄列出數學，另 113 校只在班組或校本欄列出。比較九龍城、灣仔、中西區和深水埗的分班。82 校披露學士實際入讀人數或比例，26 校待補證。",
 };
 
 const link = "underline underline-offset-4 decoration-[var(--p-purple)]";
@@ -152,7 +152,16 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
     clearDistrictFilter: t("清除分區"),
   };
 
+  const focus = districts.filter(d => ["kowloon-city","wan-chai","central-western","sham-shui-po"].includes(d.slug));
   const faqItems: ParentQuestion[] = [
+    {
+      question: "2027/28九龍城有多少所中學在初中英文欄列出數學？",
+      answer: "按校址統計，九龍城35校中有21校在英文欄列數學。另10校只在班組或校本欄列數學，4校兩欄均未列。聖公會蔡功譜中學的英文欄只寫中一及中二，不能推斷全校三個年級都用英文。",
+    },
+    {
+      question: "比較灣仔和中西區，怎樣避免把同一所學校計兩次？",
+      answer: "2027/28初中擬開科目中，灣仔16校有10校在英文欄列數學，另5校只列班組或校本欄。香港鄧鏡波書院兩欄都有，只計入英文欄。中西區11校有9校列英文欄，2校只列班組或校本欄。",
+    },
     {
       question: "為甚麼報告將「取錄或升學意向」與「學士實際入讀人數或比例」分開統計？",
       answer:
@@ -241,6 +250,25 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      <section id="math-districts" className="scroll-mt-24 space-y-3">
+        <h2 className="font-serif text-2xl font-bold">{t("孩子想讀英文數學，這四區怎樣查？")}</h2>
+        <p>{t("九龍城35校中，21校在2027/28初中英文授課欄列出數學。這21校包括聖公會蔡功譜中學，該校只在英文欄列中一及中二數學。想一路讀到中三，還要查適用年級和班別。")}</p>
+        <table className="w-full text-left text-sm tabular-nums">
+          <caption className="pb-2 text-left">{t("《中學概覽》2027/28初中擬開科目，按校址計，每校只計一次")}</caption>
+          <thead><tr>{["地區","總校數","英文欄列數學","僅班組或校本欄","兩欄未列"].map(x =>
+            <th scope="col" key={x} className="max-w-24 py-2 pr-1">{t(x)}</th>)}</tr></thead>
+          <tbody>{focus.map(d => (
+            <tr className="border-t border-stone-200" key={d.slug}>
+              <th scope="row" className="py-3 pr-2 whitespace-nowrap">
+                <a className={link} href={localeHref("/blog/" + d.districtArticleSlug + "#math-groups",locale)}>{t(d.zh)}</a>
+              </th>
+              <td>{d.total}</td><td>{d.emiMath}</td><td>{d.mixMath}</td><td>{d.cmiMath}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+        <p>{t("灣仔的班組或校本欄有6校提到數學。其中香港鄧鏡波書院把中一、中二數學放在英文欄，中三放在班組欄。它已算入英文欄的10校，所以另計5校。中西區兩欄沒有重複。")}</p>
+        <p className="text-sm">{t("點地區看學校例子。這些數字不能用來估算英文班的學位數目。")} <a className={link} href={meta.sources[1].url}>{t("查原表（ZIP）")}</a></p>
+      </section>
       {/* 4 格核心指標 */}
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4 tabular-nums">
         <div className="rounded-2xl border border-stone-300 bg-white p-4">
@@ -400,7 +428,7 @@ export default function SecondaryEmiDseReport({ locale }: { locale: Locale }) {
                 name: secondaryEmiDseIntro.title,
                 description: secondaryEmiDseIntro.intro,
                 locale,
-                dateModified: meta.subjectsCheckedOn,
+                dateModified: "2027-01-01",
                 temporalCoverage: "2024-09/2028-08",
                 variableMeasured: [
                   "中一班數",

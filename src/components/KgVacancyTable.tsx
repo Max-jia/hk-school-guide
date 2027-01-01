@@ -37,6 +37,9 @@ export type KgDistrictRow = {
 
 export type KgSchoolRow = {
   scrn: string;
+  sessions: string;
+  site: string;
+  otherName: string;
   districtSlug: string;
   districtLabel: string;
   nameTc: string;
@@ -50,7 +53,7 @@ export type KgSchoolRow = {
 };
 
 type DistrictOrder = "k1YPct" | "unusedPct" | "closures" | "totalVac";
-type GradeFilter = "all" | "k1Y" | "k2Y" | "k3Y" | "k1P" | "k1N" | "full";
+type GradeFilter = "all" | "k1Day" | "k1Y" | "k2Y" | "k3Y" | "k1P" | "k1N" | "full";
 
 const control =
   "w-full rounded-lg border border-stone-300 bg-transparent px-2.5 py-2 text-base";
@@ -177,6 +180,7 @@ export default function KgVacancyTable({
     if (selectedDistrict !== "all" && s.districtSlug !== selectedDistrict) {
       return false;
     }
+    if (gradeFilter === "k1Day" && (s.k1 !== "Y" || !s.sessions?.includes("全日"))) return false;
     if (gradeFilter === "k1Y" && s.k1 !== "Y") return false;
     if (gradeFilter === "k2Y" && s.k2 !== "Y") return false;
     if (gradeFilter === "k3Y" && s.k3 !== "Y") return false;
@@ -194,7 +198,8 @@ export default function KgVacancyTable({
       s.nameLabel.toLowerCase().includes(query) ||
       s.nameEn.toLowerCase().includes(query) ||
       s.districtLabel.toLowerCase().includes(query) ||
-      s.scrn.toLowerCase().includes(query)
+      s.otherName?.toLowerCase().includes(query) ||
+      (s.scrn.replace("-", "").includes(query.replace(/[-\s]/g, "")) && /\d/.test(query))
     );
   });
 
@@ -459,6 +464,7 @@ export default function KgVacancyTable({
             >
               <option value="all">{t("全部紀錄", "全部记录")}</option>
               <option value="k1Y">{t("K1 有空缺（Y）", "K1 有空缺（Y）")}</option>
+              <option value="k1Day">{t("K1列Y＋校址列全日", "K1列Y＋校址列全日")}</option>
               <option value="k2Y">{t("K2 有空缺（Y）", "K2 有空缺（Y）")}</option>
               <option value="k3Y">{t("K3 有空缺（Y）", "K3 有空缺（Y）")}</option>
               <option value="k1P">{t("K1 正處理候補（P）", "K1 正处理候补（P）")}</option>
@@ -468,6 +474,11 @@ export default function KgVacancyTable({
           </label>
         </div>
 
+        {gradeFilter === "k1Day" && (
+          <p className="mb-3 border-l-2 border-[var(--p-purple)] pl-3 text-sm">
+            {t("2026年11月，K1列Y且校址有全日班。全日班是否招收K1及有沒有空缺，請致電確認。", "2026年11月，K1列Y且校址有全日班。全日班是否招收K1及有没有空缺，请致电确认。")}
+          </p>
+        )}
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span role="status" className="font-medium">
             {loadFailed
@@ -524,6 +535,11 @@ export default function KgVacancyTable({
                   {s.nameLabel}
                 </h3>
                 <p className="text-xs text-[var(--p-secondary)]">{s.nameEn}</p>
+                {s.site && <p className="mt-2">{s.site}</p>}
+                {s.otherName && <p>{t("校址表名稱", "校址表名称")} · {s.otherName}</p>}
+                <p className="mt-2 text-xs">{s.sessions
+                  ? t("校址班制（未分年級）", "校址班制（未分年级）") + " · " + s.sessions
+                  : t("這個編號的班制待確認", "这个编号的班制待确认")}</p>
                 <div className="mt-3 flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1">
                     <b>K1</b> <StatusBadge code={s.k1} locale={locale} />

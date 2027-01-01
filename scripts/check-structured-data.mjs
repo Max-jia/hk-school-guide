@@ -143,6 +143,24 @@ for (const [rel, expectedLen] of [
   ["public/directory-data/kg-vacancy-schools-sc.json", 708],
 ]) {
   const rows = JSON.parse(read(rel));
+  if (rel.includes("kg-vacancy-schools")) {
+    const y = rows.filter(row => row.k1 === "Y");
+    assert.equal(new Set(rows.map(row => row.scrn)).size, 708, rel);
+    assert.equal(y.length, 550, rel);
+    assert.equal(y.filter(row => row.sessions.includes("全日")).length, 475, rel);
+    assert.deepEqual(rows.filter(row => !row.sessions).map(row => row.scrn), ["532550-0002"], rel);
+    assert.match(rows.find(row => row.scrn === "532550-0002").site, /大南街221.*2026年9月/, rel);
+    const pairs = new Map();
+    for (const row of rows) {
+      const school = row.scrn.slice(0, 6);
+      if (!pairs.has(school)) pairs.set(school, []);
+      pairs.get(school).push(row);
+    }
+    const shared = Array.from(pairs.values()).filter(pair => pair.length > 1);
+    assert.equal(shared.length, 7, rel);
+    assert.ok(shared.every(pair => pair.length === 2 && pair.every(row => row.site)), rel);
+    assert.equal(shared.filter(([a, b]) => a.k1 !== b.k1).length, 4, rel);
+  }
   assert.equal(rows.length, expectedLen, `${rel}: expected ${expectedLen} rows, got ${rows.length}`);
 }
 

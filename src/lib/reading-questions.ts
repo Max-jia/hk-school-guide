@@ -133,7 +133,8 @@ const secondaryNetQuestions: ParentQuestion[] = [
 ];
 
 export function blogQuestions(post: BlogPost, isComparison: boolean): ParentQuestion[] {
-  const items = [...(post.faq || [])].slice(0, 6);
+  const limit = ["k1-late-application-2027-28", "p1-central-allocation-form-2027"].includes(post.slug) ? 7 : 6;
+  const items = [...(post.faq || [])].slice(0, limit);
   if (items.length >= 4) return items;
   // Several older guides already publish parent questions as bold lead-ins
   // inside paragraphs. Mark up those answers before adding any new copy.
@@ -144,7 +145,9 @@ export function blogQuestions(post: BlogPost, isComparison: boolean): ParentQues
   }
   const primary = /^primary-net-\d+-analysis$|^net40-ranking$/.test(post.slug);
   const secondary = post.slug.endsWith("-secondary-net-analysis");
-  if (primary) {
+  // Older tables have count and percent columns. Never read a pair of annual counts as those columns.
+  const twoYears = primary && tableRows(post.body).some(([, a, b]) => a === "2024年" && b === "2025年");
+  if (primary && !twoYears) {
     const intro = post.body.match(/<h2[^>]*>[^<]*(?:前三|首三)[\s\S]*?<\/h2>\s*<p[^>]*>([\s\S]*?)<\/p>/);
     const row = tableRows(post.body).find(([label]) => /^(?:第一至第三|首三)/.test(label));
     if (intro && row?.length === 3) {

@@ -90,8 +90,8 @@ function formatLastMod(val: string | Date | undefined): string | undefined {
 function buildCoreEntries(): MetadataRoute.Sitemap {
   const datasetDates: Record<string, string> = {
     "/lists": "2026-12-18",
-    "/lists/secondary-emi-dse-2026": EVIDENCE_RELEASE,
-    "/lists/kg-closures-vacancies": EVIDENCE_RELEASE,
+    "/lists/secondary-emi-dse-2026": "2027-01-01",
+    "/lists/kg-closures-vacancies": "2027-01-01",
     "/lists/primary-fee-changes": "2027-01-01",
     "/lists/p1-allocation-2025": EVIDENCE_RELEASE,
     "/lists/primary-pairs": "2026-11-24",
@@ -157,6 +157,7 @@ function buildCoreEntries(): MetadataRoute.Sitemap {
       url: SITE_URL + itemPath,
       lastModified:
         datasetDates[itemPath] ??
+        (/^\/lists\/(kowloon-city|wan-chai|central-western|sham-shui-po)-secondary-(maths|dse-english)$/.test(itemPath) ? "2027-01-01" : undefined) ??
         (itemPath.startsWith("/compare/") ? "2026-11-24" : itemPath.endsWith("-secondary-dse-english") ? "2026-12-18" : undefined),
       changeFrequency: "monthly" as const,
       priority: datasetDates[itemPath] ? 0.85 : 0.7,

@@ -3,6 +3,15 @@ import secondary from "@/content/secondary-emi-dse-2026.json";
 import { articleNet, netEvidence, type Evidence, type EvidenceLink } from "./school-evidence";
 
 const featured: Record<string, [string, string]> = {
+  "net40-ranking": ["深水埗40網有多少人獲派乙部第十一志願或以後？", "深水埗40網2025年有117人獲派乙部第十一志願或以後，佔1,074人的10.9%。2024年有180人，佔1,150人的15.7%。兩屆都只計經乙部獲派的兒童。"],
+  "primary-net-31-analysis": ["31網和41網，哪邊獲派乙部首三志願的比例較高？", "2025年31網298/382（78.0%）、41網434/524（82.8%）獲派乙部首三志願。若改看第十一或以後，31網佔6.0%，低於41網的7.6%。分母都是各網當年經乙部獲派的人數。"],
+  "primary-net-12-analysis": ["灣仔12網近兩屆有多少人獲派乙部首三志願？", "2025年灣仔12網獲派乙部首三志願有418/557（75.0%），2024年有386/499（77.4%）。乙部共多了58人，獲派首三的人數上升，比例卻下降。"],
+  "primary-net-34-analysis": ["34網乙部第四至第十志願有多少人？", "2025年34網經乙部獲派的796人中，157人獲派第四至第十志願（19.7%）。另有163人獲派第十一或以後。兩組合共320人未獲首三。"],
+  "primary-net-62-analysis": ["荃灣62網有多少人沒獲派乙部首三志願？", "2025年荃灣62網乙部823人中，234人未獲首三（28.4%）。分開看，132人獲派第四至第十志願，102人獲派第十一或以後。"],
+  "primary-net-95-analysis": ["西貢95網兩屆乙部派位，哪一段變化最大？", "西貢95網乙部首三由2024年741/920（80.5%）降至2025年721/1,065（67.7%）。第四至第十志願人數從116增至220，第十一或以後從63增至124。"],
+  "kowloon-city-secondary-dse-english-medium": ["九龍城有多少所中學擬用英文教初中數學？", "《中學概覽》2027/28擬開科目中，九龍城35校有21校在初中英文欄列出數學，10校只在班組或校本欄列出，4校兩欄均未列。聖公會蔡功譜中學的英文欄只寫中一、中二數學。"],
+  "wan-chai-secondary-dse-english-medium": ["灣仔為何有10校列英文數學、6校列班組，合計卻只有15校？", "灣仔區16校的2027/28初中擬開科目中，香港鄧鏡波書院把中一、中二數學列在英文欄，中三數學列在班組欄。兩欄合計時，同一所學校只計一次。"],
+  "central-western-secondary-dse-english-medium": ["中西區11所中學都列了數學，是否全級用英文？", "中西區11校的2027/28初中擬開科目中，9校在英文欄列數學。聖士提反堂中學和樂善堂梁銶琚書院只在班組或校本欄列數學，入學前要再問分組條件。"],
   "kg-waitlist-transfer-guide": ["已經註冊，還可以等候補、轉校嗎？", "先問候補學校是否保留申請。若兩所都是計劃園，新校正式補錄並確認期限後，先回原校取消註冊，再到新校註冊。電子文件要由原校掃碼，仍有效的舊版紙本要先取回。只接到查詢意願的電話，先保留原位。"],
   "k1-late-application-2027-28": ["空缺表的P代表還能報名嗎？", "P表示校方正在處理候補申請，是否仍收新表要問該校舍。2026年11月3日的空缺表供2026/27學年插班參考。若孩子2027年9月才入K1，教育局預計2027年1月底公布該學年的空缺資訊。"],
   "secondary-language-guide": ["《中學概覽》英文欄有數學，代表全級用英文嗎？", "不能這樣推斷。港學薈核對439校的2027/28初中擬開科目，227校在英文欄列出數學，當中12校也在班組欄列出數學。皇仁舊生會中學便把中一、中二列在英文欄，中三另列班組欄。"],
@@ -73,8 +82,24 @@ const schoolSources: Record<string, EvidenceLink[]> = {
 
 export function articleEvidence(slug: string, lead: string): Evidence | undefined {
   const net = articleNet(slug);
-  if (net) return netEvidence(net);
+  if (net) {
+    const row = netEvidence(net);
+    const focus = featured[slug];
+    if (!row || !focus) return row;
+    return { title: focus[0], lines: [focus[1]], links: [...row.links, ["兩年各段人數", "/blog/" + slug + "#part-b"]] };
+  }
   const d = secondary.districts.find(row => row.districtArticleSlug === slug);
+  if (d && featured[slug]) {
+    const [title, answer] = featured[slug];
+    return {
+      title, lines: [answer],
+      links: [
+        ["分年級查兩校例子", "/blog/" + slug + "#math-groups"],
+        ["原表及欄目（ZIP）", secondary.meta.sources[1].url],
+        [d.zh + "逐校名單", "/lists/" + d.slug + "-secondary-dse-english"],
+      ],
+    };
+  }
   if (d && slug === "sham-shui-po-secondary-dse-english-medium") {
     return {
       title: "深水埗哪幾所中學要先查數學分班？",

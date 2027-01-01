@@ -108,9 +108,13 @@ export function ListEvidence({ group: g, locale }: { group: Group; locale: Local
     const en = ss.filter(math),
       mix = ss.filter(divided);
     const e = ss.find((s) => s.exam);
+    if (g.mathGuide) items.push({
+      question: scope + "有多少所中學在2027/28初中英文授課欄列出數學？",
+      answer: g.mathGuide.counts + g.mathGuide.example,
+    });
     values.push(
       ["英文授課欄列數學", en.length],
-      ["按班或校本欄列數學", mix.length],
+      [g.mathGuide ? "只在班組或校本欄列數學" : "按班或校本欄列數學", mix.length - (g.mathGuide?.overlap ?? 0)],
       ["概覽列參加統一派位", ss.filter((s) => s.central === "參加統一派位").length],
     );
     items.push(

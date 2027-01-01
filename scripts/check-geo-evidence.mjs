@@ -22,6 +22,16 @@ const links = new Set();
 const target = new Map();
 const fallback = new Set();
 const parentGuides = new Map([
+  ["net40-ranking", "part-b"],
+  ["primary-net-31-analysis", "part-b"],
+  ["primary-net-12-analysis", "part-b"],
+  ["primary-net-34-analysis", "part-b"],
+  ["primary-net-62-analysis", "part-b"],
+  ["primary-net-95-analysis", "part-b"],
+  ["p1-central-allocation-form-2027", "compare-31-41"],
+  ["kowloon-city-secondary-dse-english-medium", "math-groups"],
+  ["wan-chai-secondary-dse-english-medium", "math-groups"],
+  ["central-western-secondary-dse-english-medium", "math-groups"],
   ["secondary-language-guide", "math-by-grade"],
   ["sham-shui-po-secondary-dse-english-medium", "math-groups"],
   ["secondary-central-allocation-guide", "cross-net"],

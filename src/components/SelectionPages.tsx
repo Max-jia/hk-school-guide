@@ -1,3 +1,4 @@
+import secondaryData from "@/content/secondary-emi-dse-2026.json";
 import PrimaryFeeReport, { feeIntro } from "@/components/PrimaryFeeReport";
 import PartBReport from "@/components/PartBReport";
 import KgVacancyReport, { kgVacancyIntro } from "@/components/KgVacancyReport";
@@ -402,6 +403,17 @@ function FilterPage({ slug, locale }: { slug: string; locale: Locale }) {
   return (
     <>
       <div className={panel}>
+        {g.mathGuide && (
+          <section id="math-scope" className="mb-3 scroll-mt-24 space-y-2">
+            <h2 className="font-semibold">{t("數學在哪一級用英文？")}</h2>
+            <p>{t(g.mathGuide.example)}</p>
+            <div className={nav}>
+              {go(g.mathGuide.url, "查本區分班例子")}
+              {go("/lists/secondary-emi-dse-2026#math-districts", "各區對照")}
+              {go(secondaryData.meta.sources[1].url, "家校會原表（ZIP）")}
+            </div>
+          </section>
+        )}
         <p>{t(g.note)}</p>
         {ss && (
           <p className={muted + " mt-2"}>

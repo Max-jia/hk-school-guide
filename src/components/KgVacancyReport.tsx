@@ -1,3 +1,4 @@
+import locations from "@/content/kg-vacancy-locations.json";
 import data from "@/content/kg-closures-vacancies.json";
 import { L, localeHref, type Locale } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/seo";
@@ -17,7 +18,7 @@ import KgVacancyTable, {
 export const kgVacancyIntro = {
   title: "香港幼稚園停辦與18區學位空缺地圖｜708筆K1至K3紀錄",
   intro:
-    "截至2026年11月3日，2026/27學年空缺表有708筆校舍紀錄，涉及701個學校編號，550筆列有K1空缺，76筆標P（正處理候補）。按區查K1至K3、停辦及學額，另見2027/28補報安排。",
+    "教育局2026年11月3日空缺表有708筆紀錄。550筆K1標Y，當中475個校址另列全日班，仍要向校方確認全日位。按地區、校舍編號及班制查K1至K3，另看2027/28補報時間。",
 };
 
 const path = "/lists/kg-closures-vacancies";
@@ -50,8 +51,14 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
   }));
 
   const comparison = districts.filter((d) => d.slug === "wan-chai" || d.slug === "kowloon-city");
+  const sessions: Record<string, string> = locations.sessions;
+  const addresses: Record<string, string> = locations.duplicateSites;
+  const variants: Record<string, string> = locations.nameVariants;
   const schools: KgSchoolRow[] = data.schools.map((s) => ({
     scrn: s.scrn,
+    sessions: sessions[s.scrn],
+    site: t(addresses[s.scrn] || ""),
+    otherName: t(variants[s.scrn] || ""),
     districtSlug: s.districtSlug,
     districtLabel: t(s.districtZh),
     nameTc: s.nameTc,
@@ -64,6 +71,9 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
     profileSlug: s.profileSlug,
   }));
 
+  const shared = schools.filter(s => addresses[s.scrn]).sort((a, b) => a.scrn.localeCompare(b.scrn));
+  const y = schools.filter(s => s.k1 === "Y");
+  const day = y.filter(s => s.sessions.includes("全日"));
   const v24 = data.vacancySnapshots["2024_25"];
   const v25 = data.vacancySnapshots["2025_26"];
   const v26 = data.vacancySnapshots["2026_27"];
@@ -81,6 +91,8 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         >
           {t("查708筆空缺紀錄")} ↓
         </a>
+        <a className={link} href="#whole-day">{t("只找全日班")}</a>
+        <a className={link} href="#same-name">{t("7組同名校舍")}</a>
         <a className={link} href="#districts">
           {t("18區對照")}
         </a>
@@ -123,6 +135,37 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         </p>
       </aside>
 
+      <section id="whole-day" className="scroll-mt-24 space-y-3">
+        <h2 className={title}>{t("K1有空缺，還剩多少個全日位？")}</h2>
+        <p>{t("這張表查不到全日位數目。教育局2026年11月3日的空缺表按校址和年級標示狀態。K1寫Y，只表示當日幼兒班有空缺，沒有分上午、下午或全日。")}</p>
+        <p>{t(`港學薈用完整校舍編號對照教育局同月《學校位置及資料》。${y.length}筆K1列Y的紀錄中，${day.length}個校址的授課時間包括全日，餘下${y.length - day.length}個只列半日。班制按整個校址登記，未細分年級。`)}</p>
+        <p>{t("例如元朗遵道幼稚園，597384-0001的K1列Y，校址表只列上午及下午。美孚地利亞的216208-0002也列Y，校址表有全日班。若家中沒有人能在中午接放學，我會先打給地利亞，問「想插班讀這學年的K1，這個校址有全日班嗎？現在空出的是哪一班？哪個月可以入學？」")}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {go("#schools", "到空缺狀態選「K1列Y＋校址列全日」")}
+          {go(data.meta.sources.vacancy_2026_27.url, "教育局空缺表（CSV）")}
+          {go(locations.source, "教育局11月校址及班制存檔（ZIP）")}
+        </div>
+      </section>
+      <section id="same-name" className="scroll-mt-24 space-y-3">
+        <h2 className={title}>{t("兩行校名一樣，要看哪一行？")}</h2>
+        <p>{t("先對校址，再看完整編號（SCRN）。前六位相同，後四位也要對上。2026年11月3日的708筆紀錄中，7個學校編號各有兩行，其中4組的K1狀態不同。")}</p>
+        <p>{t("例如地利亞英文小學暨幼稚園，美孚百老匯街84至86號的K1列N，美孚新邨第8期138號舖則列Y。兩邊相隔多遠、在哪裏接放學，都要按實際上課地址安排。")}</p>
+        <details className="rounded-xl border border-stone-300 p-3">
+          <summary className="cursor-pointer font-semibold">{t("查7組校名、14個編號及K1狀態")}</summary>
+          <table className="mt-3 w-full text-left text-sm leading-6">
+            <caption className="text-left text-xs">{t("2026/27學年，2026年11月3日。Y有空缺，N沒有空缺。")}</caption>
+            <thead><tr><th scope="col">{t("校名及校址")}</th><th scope="col">SCRN</th><th scope="col">K1</th></tr></thead>
+            <tbody>{shared.map(row => (
+              <tr key={row.scrn} className="border-t border-stone-200 align-top">
+                <th scope="row" className="py-2 pr-2">{row.nameLabel}<span className="block break-words font-normal">{row.site}</span></th>
+                <td className="whitespace-nowrap py-2 pr-2 text-xs tabular-nums">{row.scrn}</td>
+                <td className="py-2">{row.k1}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+          <p className="mt-3 text-sm">{t("智樂幼稚園532550-0002的K1在11月3日列N。9月1日的校址表把這個編號列在大南街221號地下，10月及11月的校址表未再列出。現時在哪裏上課、有甚麼班別，請向校方確認。")} {go(locations.historicalSite.source, "教育局9月校址表（ZIP）")} {go("https://applications.edb.gov.hk/schoolsearch/schoolfee/532550.pdf", "智樂收費證明書")}</p>
+        </details>
+      </section>
       <section className="rounded-2xl border border-stone-300 px-4 py-5 sm:p-6">
         <h2 className={title}>{t("全港幼稚園規模與空缺現況")}</h2>
         <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4 tabular-nums">
@@ -195,7 +238,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
             ))}
           </tbody>
         </table>
-        <p>{t("若要全日班，先問列Y的校舍有沒有全日位，哪個月可以入學。P表示學校正處理候補，可問校方是否接受新申請。只查孩子要讀的年級。迦南幼稚園（九龍塘）和迦南幼稚園（窩打老道）的K1當日都列P，K2卻分別列Y和N。")}</p>
+        <p>{t("只找全日班，可先致電兩張表都符合條件的校址。灣仔8筆K1列Y的紀錄中，4個校址列有全日班。九龍城29筆中有23個。P表示學校正處理候補，可問校方是否接受新申請。只查孩子要讀的年級。迦南幼稚園（九龍塘）和迦南幼稚園（窩打老道）的K1當日都列P，K2卻分別列Y和N。")}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {go(data.meta.sources.vacancy_2026_27.url, "教育局空缺原表（CSV）")}
           {go("/blog/k1-late-application-2027-28#status-p", "標P還能申請嗎？何時再查新學年？")}
@@ -255,12 +298,13 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
         districts={districts}
         initialSchools={schools.slice(0, 24)}
         totalSchools={schools.length}
-        schoolsDataUrl={`/directory-data/kg-vacancy-schools-${locale}.json`}
+        schoolsDataUrl={`/directory-data/kg-vacancy-schools-${locale}.json?v=20261109-2`}
         locale={locale}
       />
 
       <section className="space-y-3 scroll-mt-20" id="method">
         <h2 className={title}>{t("統計口徑與官方出處")}</h2>
+        <p className="text-sm">{t("11月9日校址表的學校編號取前十位，與11月3日空缺表去掉連字號的SCRN配對，同址不同時段只計一次。708筆中707筆配對成功。智樂的532550-0002只補上9月的地址，沒有用舊班制填補11月的空白。158720-0001及158259-0001在兩表的校名寫法不同，搜尋結果同時列出兩個名稱。查現時校址及班制，請再向校方確認。")}</p>
         <ul className="list-disc space-y-2 pl-5 text-sm">
           {data.meta.notes.map((note, idx) => (
             <li key={idx}>{t(note)}</li>
@@ -285,6 +329,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {go(data.meta.sources.vacancy_2026_27.url, "教育局2026/27 K1-K3空缺CSV")}
           {go("https://data.gov.hk/tc-data/dataset/hk-edb-freekg-k1-k3-vacancy-information/resource/6f9f12a5-76cc-44b5-9bf1-722b2bf323bd", "政府空缺代碼說明")}
           {go("https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/202728%20K1%20Admission%20Arrangements/EDBCM80_2026_TC.pdf#page=5", "教育局通函第19段")}
+          {go(locations.source, "2026年11月9日校址及授課時間原表（ZIP）")}
           {go("https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/kindergarten-k1-admission-arrangements/2728_admission_arrangements.html", "2027/28收生安排")}
           {go(data.meta.sources.kgp_2026_press.url, "2026/27概覽新聞公報")}
         </div>
@@ -300,6 +345,10 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
           {
             question: "2026年11月灣仔和九龍城的K1空缺情況有甚麼差別？",
             answer: "教育局2026年11月3日的2026/27學年空缺表中，灣仔區14筆K1紀錄有8筆列Y（57.1%），九龍城區44筆有29筆列Y（65.9%）。兩區相差21筆校舍紀錄，表內沒有列明學位數量或班別。",
+          },
+          {
+            question: "計劃幼稚園的K1有空缺，能看出還剩幾個全日學位嗎？",
+            answer: "不能。2026年11月3日的550筆K1有空缺紀錄中，475個校址在同月校址表列有全日班。這只是可以優先查詢的校址數目。是否開辦K1全日班、還有幾個位及可入學月份，要向校方確認。",
           },
           {
             question: "空缺表上有兩行相同校名，應該看哪一行？",
@@ -350,7 +399,7 @@ export default function KgVacancyReport({ locale }: { locale: Locale }) {
                 name: kgVacancyIntro.title,
                 description: kgVacancyIntro.intro,
                 locale,
-                dateModified: "2026-12-31",
+                dateModified: "2027-01-01",
                 temporalCoverage: "2015/2027",
                 variableMeasured: [
                   "708筆校舍K1至K3空缺狀態",
